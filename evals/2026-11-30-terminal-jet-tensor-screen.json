@@ -1,0 +1,13 @@
+{
+  "experiment": "terminal-jet-tensor-screen",
+  "date": "2026-11-30",
+  "source": "src/dqi/qv2_m4/kit/repo/runs/20261119T035200Z-dqi-split-finish/terminal_jet_tensor.py",
+  "screen": "exhaustive_small_field_and_random_word_check",
+  "ordinary_products": 99,
+  "derivative_terms": 153,
+  "fused_symbolic_products": 252,
+  "tower_generator": 4096,
+  "checked_pairs": 6400,
+  "decision": "close_as_non_gate",
+  "reason": "The fused terminal has 252 symbolic products and no measured path to the required approximately 60000-80000 mean-Toffoli reduction. Do not launch a private kernel for this variant without a new resource ledger."
+}
