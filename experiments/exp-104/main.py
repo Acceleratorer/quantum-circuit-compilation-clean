@@ -57,7 +57,8 @@ def find_competition(input_root: Path) -> Path:
 def safe_extract(archive: Path, destination: Path) -> Path:
     with tarfile.open(archive, "r:gz") as tar:
         tar.extractall(destination, filter="data")
-    builds = [p for p in destination.rglob("build.py") if p.is_file()]
+    builds = [p for p in destination.rglob("build.py")
+              if p.is_file() and (p.parent / "BUILD.json").is_file() and (p.parent / "README.md").is_file()]
     if len(builds) != 1:
         raise RuntimeError(f"expected one source build.py in {archive.name}, found {len(builds)}")
     return builds[0].parent
