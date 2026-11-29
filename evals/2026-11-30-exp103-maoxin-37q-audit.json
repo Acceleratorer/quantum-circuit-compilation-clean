@@ -1,0 +1,70 @@
+{
+  "experiment": "exp-103",
+  "status": "closed_no_go_provenance_and_score_gate",
+  "notebook": "maoxin123/qcc-33-314-37-qubit-invsqrt-at-60-639",
+  "notebook_path": "D:\\qccaudit\\maoxin\\qcc-33-314-37-qubit-invsqrt-at-60-639.ipynb",
+  "notebook_sha256": "7debc4b58d33f225a3205fa420084bfe748603a459e1eab864ef4bafb212c523",
+  "cell_count": 10,
+  "code_cell_count": 5,
+  "static_parse": true,
+  "executed_notebook_code": false,
+  "embedded_invsqrt": {
+    "present": true,
+    "declared_sha256": "fb9f8e5aa5cee8b1f65dfd0e3c30e134478f411d3f4ac01158152000ac02cda0",
+    "lzma_base64_payload_valid": true
+  },
+  "pinned_public_artifacts": {
+    "count": 17,
+    "names": [
+      "dfthcsos/angle_k_0.kmb",
+      "dfthcsos/angle_k_1.kmb",
+      "dfthcsos/angle_k_10.kmb",
+      "dfthcsos/angle_k_11.kmb",
+      "dfthcsos/angle_k_12.kmb",
+      "dfthcsos/angle_k_13.kmb",
+      "dfthcsos/angle_k_14.kmb",
+      "dfthcsos/angle_k_2.kmb",
+      "dfthcsos/angle_k_3.kmb",
+      "dfthcsos/angle_k_4.kmb",
+      "dfthcsos/angle_k_5.kmb",
+      "dfthcsos/angle_k_6.kmb",
+      "dfthcsos/angle_k_7.kmb",
+      "dfthcsos/angle_k_8.kmb",
+      "dfthcsos/angle_k_9.kmb",
+      "dfthcsos/submission.npz",
+      "dqi.kmb"
+    ],
+    "includes_dqi": true,
+    "chemistry_loader_count": 15,
+    "includes_submission_npz": true
+  },
+  "function_names": [
+    "candidates",
+    "run",
+    "sha_stream",
+    "walk"
+  ],
+  "generator_markers": [],
+  "archive_staging_detected": true,
+  "official_verifier_calls_detected": true,
+  "source_owned_dqi_generator_present": false,
+  "source_owned_chemistry_generator_present": false,
+  "source_owned_full_portfolio": false,
+  "declared_metrics": {
+    "projected_clean_draw_gm": 33.31432,
+    "declared_default_draw_gm": 33.2635,
+    "invsqrt_qubits": 37,
+    "invsqrt_cost": 60639.93,
+    "dqi_qubits": 900,
+    "dqi_cost": 305025362000.0,
+    "chemistry_qubits": 405,
+    "chemistry_cost": 249036788.09
+  },
+  "score_gate_context": {
+    "current_rank1_score": 34.83858,
+    "clean_projection_gap": 1.5242270000000033,
+    "approx_required_dqi_cost_with_best_known_other_components": 266715000000,
+    "public_dqi_is_near_gate": false
+  },
+  "decision": "Close: strong embedded inverse is a measurement reference, but DQI and chemistry are copied public artifacts and the full portfolio is not source-owned."
+}

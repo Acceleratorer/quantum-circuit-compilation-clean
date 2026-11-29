@@ -2,8 +2,10 @@
 id: exp-102
 title: Screen Rithvik milestone DQI source generator
 task: dqi
+tests: private Kaggle build; official DQI verifier, 102,400 shots
 status: closed_no_go_score_gate
 date: 2026-11-30
+result: Both published output hashes reproduced; best output is 309.449B with zero errors, 20.92% above the current rank-1 gate; no submission.
 ---
 
 # exp-102 — Rithvik milestone DQI source screen
