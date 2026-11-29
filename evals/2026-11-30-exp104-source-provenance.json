@@ -1,0 +1,36 @@
+{
+  "experiment": "exp-104",
+  "status": "PASS",
+  "archives": {
+    "dqi": {
+      "task": "dqi",
+      "root": "D:\\qccaudit\\team1\\dqi_v150\\dqi_source",
+      "archive_sha256": null,
+      "has_build_entry": true,
+      "recipe_count": 1,
+      "compiled_circuit_files_in_archive": [],
+      "compiled_circuit_recipe_inputs": [],
+      "source_owned_build_claim": true
+    },
+    "chemistry": {
+      "task": "chemistry",
+      "root": "D:\\qccaudit\\team1\\chemistry_v154\\source\\chemistry_source",
+      "archive_sha256": null,
+      "has_build_entry": true,
+      "recipe_count": 1,
+      "compiled_circuit_files_in_archive": [],
+      "compiled_circuit_recipe_inputs": [],
+      "source_owned_build_claim": true
+    },
+    "invsqrt": {
+      "task": "invsqrt",
+      "root": "D:\\qccaudit\\team1\\isr_v154\\source\\isr_source",
+      "archive_sha256": null,
+      "has_build_entry": true,
+      "recipe_count": 1,
+      "compiled_circuit_files_in_archive": [],
+      "compiled_circuit_recipe_inputs": [],
+      "source_owned_build_claim": true
+    }
+  }
+}
