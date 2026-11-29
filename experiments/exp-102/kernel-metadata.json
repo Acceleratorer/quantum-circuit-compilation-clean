@@ -1,0 +1,15 @@
+{
+  "id": "accelra/exp-102-rithvik-milestone-dqi-source",
+  "title": "exp-102-rithvik-milestone-dqi-source",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": ["google-verifiable-quantum-circuit-compilation"],
+  "dataset_sources": ["rithvikredrouthu/qcc-milestone-generators"],
+  "kernel_sources": [],
+  "model_sources": []
+}

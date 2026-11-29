@@ -2,7 +2,7 @@
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
-## Current status (2026-11-27)
+## Current status (2026-11-30)
 
 | Item | Value |
 |---|---:|
@@ -10,11 +10,10 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 | Best eligible source-owned submission | exp-065, Kaggle ref `58832495`, score **28.71611** |
 | Current source-built proposal (not submitted) | S-001, projected verifier GM **31.79818**; gap to rank 1 **2.86368**; archive SHA `acad50cc…9871152d` |
 | Latest measured public submission (provenance-excluded) | exp-082, ref `58958257`, score **33.08801** |
-| Latest leaderboard snapshot | `Accelra` rank **947 / 3820** with an ineligible public-archive score of `33.17067`; source [`snapshot`](kaggle/snapshots/2026-11-27/google-verifiable-quantum-circuit-compilation-publicleaderboard-2026-11-27T153613Z.csv) |
-| Rank 1 in that snapshot | **34.66186** (`Cat with 2 Qubits`); gap from eligible exp-065: **5.94575** |
-| Latest private DQI verifier run | exp-089 QV2: exact source hash, official PASS, **333,238.013 mean T** at Q=889; S-001 projection **32.42186**, still **2.24000** below rank 1 |
+| Latest leaderboard check | Rank 1 **34.83858** (`Cat with 2 Qubits`); gap from eligible exp-065: **6.12247** |
+| Latest private DQI verifier run | exp-102 Rithvik source: exact hashes, official PASS, **327,945.969 mean T** at Q=890, zero errors; S-001 projection **32.70093** |
 | Lower-cost measurement-only DQI reference | exp-069: **305.042B** at Q=900, zero observed errors; dataset rejected under exp-056, so its source/circuits are not eligible for reuse |
-| Current DQI tie gate at `Q=890` | **275,376.53 mean T** with v155 Invsqrt and V20 chemistry fixed; QV2 score is **22.19% above** the derived gate |
+| Current DQI tie gate at `Q=890` | **255.910B verifier cost** (about **271,207.18 mean T** at the measured repetition factor); exp-102 is **20.92% above** |
 
 Submissions `58771243` and `58479383` used public circuit archives, so their
 scores are historical Kaggle measurements only. Neither demonstrates our own
@@ -37,6 +36,12 @@ ten DQI rewrites changed the final circuit hash from exp-071's `4b572141…` to
 rewritten circuit locally, so it is not the current base.
 See the [exp-082 evaluation](evals/2026-11-26-exp082-source-built-v22-chemistry.json)
 and [updated DQI gate](evals/2026-11-26-dqi-score-equivalent-gate.json).
+
+Exp-102 rebuilt Rithvik's Apache-2.0 DQI generator from source and reproduced
+both published output hashes. The zero-error output measured `327,945.969`
+mean T and `309.449B` verifier cost, which is `20.92%` above the current
+rank-1 gate. It is retained as a reproducible screen and was not submitted;
+see the [exp-102 receipt](evals/2026-11-30-exp102-rithvik-dqi-source.json).
 
 Proposal S-001 combines exp-085's source-built v155 Invsqrt, exp-063's
 source-built DQI, and exp-074's source-built V20 chemistry. Its exact archive
