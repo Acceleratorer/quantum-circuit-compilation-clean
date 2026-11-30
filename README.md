@@ -2,18 +2,18 @@
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
-## Current status (2026-11-30)
+## Current status (2026-12-01)
 
 | Item | Value |
 |---|---:|
-| Highest recorded account score (public archive; ineligible) | **33.17067**, submission `58771243` |
-| Best eligible source-owned submission | exp-065, Kaggle ref `58832495`, score **28.71611** |
-| Current source-built proposal (not submitted) | S-001, projected verifier GM **31.79818**; gap to rank 1 **2.86368**; archive SHA `acad50cc…9871152d` |
-| Latest measured public submission (provenance-excluded) | exp-082, ref `58958257`, score **33.08801** |
-| Latest leaderboard check | Rank 1 **34.83858** (`Cat with 2 Qubits`); gap from eligible exp-065: **6.12247** |
-| Latest private DQI verifier run | exp-102 Rithvik source: exact hashes, official PASS, **327,945.969 mean T** at Q=890, zero errors; S-001 projection **32.70093** |
-| Lower-cost measurement-only DQI reference | exp-069: **305.042B** at Q=900, zero observed errors; dataset rejected under exp-056, so its source/circuits are not eligible for reuse |
-| Current DQI tie gate at `Q=890` | **255.910B verifier cost** (about **271,207.18 mean T** at the measured repetition factor); exp-102 is **20.92% above** |
+| Live rank 1 | **34.95734**, `Cat with 2 Qubits` |
+| Latest public frontier reference | **33.32754**, v44, submission `59147462` |
+| Latest multi-salt-safe public DQI | **305.034B**, artifact `6f78ecdd`, Q=900 |
+| Current rank-1 DQI cost gate | **257.362B** |
+| Public DQI gap to gate | **18.5231%** |
+| Latest indexed private DQI candidate | **317.509B**, artifact `3c03fa53`, Q=889 |
+
+The latest public frontier is a strong reference portfolio, but it is not a Top-1 candidate. The latest public DQI remains 18.5231% above the current rank-1 cost gate; the indexed private candidate is 23.3704% above it. No submission is made from either artifact. The bounded screen is recorded in [`exp-107`](experiments/exp-107/README.md), with the receipt in [`evals/2026-12-01-exp107-frontier-screen.json`](evals/2026-12-01-exp107-frontier-screen.json).
 
 Submissions `58771243` and `58479383` used public circuit archives, so their
 scores are historical Kaggle measurements only. Neither demonstrates our own

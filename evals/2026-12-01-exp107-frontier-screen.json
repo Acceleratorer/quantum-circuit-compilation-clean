@@ -1,0 +1,28 @@
+{
+  "experiment": "exp-107",
+  "status": "CLOSED_NO_GO_SCORE_GATE",
+  "checked_utc": "2026-12-01",
+  "leaderboard": {"rank_1_team": "Cat with 2 Qubits", "rank_1_score": 34.95734},
+  "public_frontier": {
+    "dataset": "pablodiegoo/google-quantum-compilation-verified-circuits-atlas",
+    "release": "v44",
+    "official_submission_ref": 59147462,
+    "official_score": 33.32754,
+    "dqi_artifact": "6f78ecdd",
+    "dqi_qubits": 900,
+    "dqi_cost": 305033672024.0,
+    "multi_salt_safe": true,
+    "source": "published verifier receipt"
+  },
+  "gate": 257362135701.191,
+  "public_dqi_above_gate_pct": 18.523135189613827,
+  "private_candidate": {
+    "dataset": "manwithacat/vqcc-private-dqi-candidates",
+    "dqi_artifact": "3c03fa53dd86",
+    "dqi_qubits": 889,
+    "dqi_cost": 317508715032.3,
+    "generator_rebuild": "Matt Liston published generator, byte-for-byte",
+    "above_gate_pct": 23.37040729291347
+  },
+  "decision": "do_not_download_or_submit"
+}
