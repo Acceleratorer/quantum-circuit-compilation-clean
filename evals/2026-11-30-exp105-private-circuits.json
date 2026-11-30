@@ -1,0 +1,156 @@
+{
+  "experiment": "exp-105",
+  "status": "CANDIDATE_VERIFIER_PASS_SCORE_GATE_FAIL",
+  "date": "2026-11-30",
+  "source": {
+    "dataset": "codrin18/vqcc-private-circuits",
+    "license": "CC0-1.0",
+    "compiled_artifacts_used": true,
+    "source_receipt_available": false
+  },
+  "candidate": {
+    "invsqrt": {
+      "status": "PASS",
+      "score": 129444.61534751115,
+      "num_qubits": 58,
+      "toffoli_equivalent": 2231.8037128881233,
+      "circuit_sha256": "6c8fc0e6cab14b91ba0573ab7620147cb33ef7cbefb7d65eebbba5c03ed5de44",
+      "verified_shots": 3133452
+    },
+    "dqi": {
+      "status": "PASS",
+      "score": 427297396722.2411,
+      "num_qubits": 927,
+      "toffoli_count": 417411.15380859375,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "circuit_sha256": "c8d6272154acbc1b40d546e5d3b69091f1bcefc7d494dda5a8a8b57da3d1fd14",
+      "verified_shots": 102400
+    },
+    "chemistry": {
+      "status": "CONTRACT_MISMATCH",
+      "angle_loader_count": 19,
+      "expected_loader_count": 15,
+      "verified": false
+    }
+  },
+  "gates": {
+    "rank1_score": 34.95734,
+    "dqi_tie_gate_approx": 254000000000,
+    "best_public_dqi": 305024049282,
+    "submit": false
+  },
+  "decision": "closed_no_go_score_gate_and_contract",
+  "artifacts": [
+    {
+      "path": "dfthcsos/angle_k_0.kmb",
+      "bytes": 470487,
+      "sha256": "55390fe563f5805a912c556a3fde2fb08702b123fa7d74b7c0e9b0c6bb069375"
+    },
+    {
+      "path": "dfthcsos/angle_k_1.kmb",
+      "bytes": 450786,
+      "sha256": "f7ee34561aa2c37deb153c2bb15f5ef1ed0e81bbdf3abffa9b84deb218b21eae"
+    },
+    {
+      "path": "dfthcsos/angle_k_10.kmb",
+      "bytes": 490489,
+      "sha256": "d536ff5deda72b761456289f1a3a0da9ad3820decf08ae88b713eee7e119de60"
+    },
+    {
+      "path": "dfthcsos/angle_k_11.kmb",
+      "bytes": 490748,
+      "sha256": "5c60094cfed50e2b7d448cfd39081c1a1c40f8a401febf8a5a9b94ded1608a97"
+    },
+    {
+      "path": "dfthcsos/angle_k_12.kmb",
+      "bytes": 489535,
+      "sha256": "729b2735290381b40aca677e3ead9edffe1cd3cf722fbfd9c98c035c69742472"
+    },
+    {
+      "path": "dfthcsos/angle_k_13.kmb",
+      "bytes": 490292,
+      "sha256": "f00acb756f09418ce82ccf350febd8281959427139c47ee091a5efe577a531cf"
+    },
+    {
+      "path": "dfthcsos/angle_k_14.kmb",
+      "bytes": 493108,
+      "sha256": "f125bd68fd58ae05bbe3b5be59b0249b8e9258adc1c4589a80968921e742fe92"
+    },
+    {
+      "path": "dfthcsos/angle_k_15.kmb",
+      "bytes": 491515,
+      "sha256": "af0f6b96872b8b3c96647647bef4f24dd1ff718c18ed3713d77827b44496191a"
+    },
+    {
+      "path": "dfthcsos/angle_k_16.kmb",
+      "bytes": 494560,
+      "sha256": "b846c63991f49b77e638c0c11f0d931f21872a34f0f349e99cb003da74cfaf7b"
+    },
+    {
+      "path": "dfthcsos/angle_k_17.kmb",
+      "bytes": 493694,
+      "sha256": "f883363dfb96b25231080500c2bd95dca1b5ff62f868af27601438e0c0d72c6a"
+    },
+    {
+      "path": "dfthcsos/angle_k_18.kmb",
+      "bytes": 491591,
+      "sha256": "654a6415cafcc00c38310cc5acd6412098b7b44b4fb22dd33b65c1241300db25"
+    },
+    {
+      "path": "dfthcsos/angle_k_2.kmb",
+      "bytes": 471108,
+      "sha256": "62df6af9f9d4891231cf4f59195676dbbeb42741bddd996133768be4bc617758"
+    },
+    {
+      "path": "dfthcsos/angle_k_3.kmb",
+      "bytes": 470226,
+      "sha256": "4b1ea0e5afed610d7ec66a0583acc698e40558b20429aa718a7fa083ff929fb8"
+    },
+    {
+      "path": "dfthcsos/angle_k_4.kmb",
+      "bytes": 476092,
+      "sha256": "dd40c0fe61028f4ad3ca6750d3a2e970a73d39d0c9953ba7dedc00e221df91e6"
+    },
+    {
+      "path": "dfthcsos/angle_k_5.kmb",
+      "bytes": 481451,
+      "sha256": "a5b7fb4717e1c363bfe85df6bfbd2984123aa966a5f6c0e30ae49d7daf58a588"
+    },
+    {
+      "path": "dfthcsos/angle_k_6.kmb",
+      "bytes": 482119,
+      "sha256": "21650a390db13f4a6e6fe04ca300b45fba3ac178bfffd6a30bde2b4d8bbc3e20"
+    },
+    {
+      "path": "dfthcsos/angle_k_7.kmb",
+      "bytes": 471956,
+      "sha256": "14911ac8b7cb82e81a01a2dbcb510263c96a1f8e7ef3117d38c488b5399722a9"
+    },
+    {
+      "path": "dfthcsos/angle_k_8.kmb",
+      "bytes": 491903,
+      "sha256": "7283f190cc0ff4d06359071199c345bd989a75d86d721deb85aa8b1835f4d469"
+    },
+    {
+      "path": "dfthcsos/angle_k_9.kmb",
+      "bytes": 490070,
+      "sha256": "4a2a703b52ad0f02c981b7d7618d0d95f3e2fb8fcd2c66b58deb76dcedafbdaa"
+    },
+    {
+      "path": "dfthcsos/submission.npz",
+      "bytes": 1382220,
+      "sha256": "10c34e00b84a58a8432a865e4c36a8023547af20b2f0a288847800a2a0b26f22"
+    },
+    {
+      "path": "dqi.kmb",
+      "bytes": 512081327,
+      "sha256": "c8d6272154acbc1b40d546e5d3b69091f1bcefc7d494dda5a8a8b57da3d1fd14"
+    },
+    {
+      "path": "invsqrt.kmb",
+      "bytes": 188480,
+      "sha256": "6c8fc0e6cab14b91ba0573ab7620147cb33ef7cbefb7d65eebbba5c03ed5de44"
+    }
+  ]
+}
