@@ -1,0 +1,25 @@
+{
+  "experiment": "exp-106",
+  "status": "CLOSED_NO_GO_SCORE_GATE",
+  "leaderboard": {
+    "rank_1_team": "Cat with 2 Qubits",
+    "rank_1_score": 34.95734,
+    "checked_utc": "2026-12-01"
+  },
+  "public_reference": {
+    "notebook": "dziyanavalenta/31-45-every-circuit-generated-submission",
+    "title_score": 31.45,
+    "downloaded_archive_used_as_build_input": false,
+    "submitted": false
+  },
+  "dqi": {
+    "source_archive_sha256": "55da8b50e5b20a76e196d297391482a4864f1527f42360322f9139b04a297783",
+    "circuit_sha256": "1abd01dedaeaad13194426261b221691268e7b88b53c5817eaf8e8d45c5e2912",
+    "qubits": 890,
+    "native_mean_toffolis": 359300.734,
+    "common_r_verifier_bill": 339035243514,
+    "tie_gate": 257362135701.191,
+    "above_tie_gate_pct": 31.7347023835842
+  },
+  "decision": "do_not_submit"
+}
