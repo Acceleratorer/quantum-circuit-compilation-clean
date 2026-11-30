@@ -1,0 +1,16 @@
+{
+  "checked_utc": "2026-12-01",
+  "target_submission": 59141386,
+  "target_team": "Cat with 2 Qubits",
+  "target_score": 34.95734,
+  "api_checks": {
+    "submission_status": "HTTP 403",
+    "submission_download": "HTTP 403",
+    "message": "You don't have access to this resource. If this is a competition, you may need to accept its rules first."
+  },
+  "browser_check": {
+    "cua_browsers": [],
+    "result": "No browser session available to accept rules"
+  },
+  "decision": "PAUSE_COMPETITION_SOURCE_INSPECTION"
+}
