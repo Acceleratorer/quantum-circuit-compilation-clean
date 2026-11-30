@@ -2,9 +2,9 @@
 id: exp-104
 title: Rebuild Diana v154 source portfolio
 task: portfolio
-status: running
+status: rerun_after_build_timeout
 date: 2026-11-30
-result: Pending Kaggle Linux source build and official verifier measurement.
+result: v2 timed out inside the chemistry source generator after 7200 seconds; v3 raises only the source-build timeout to 21600 seconds.
 ---
 
 # exp-104 — Diana v154 source portfolio
@@ -27,3 +27,11 @@ The v150 DQI member is measured already in exp-100 at `341.530B`, so this run
 is useful only if the v154 ISR and chemistry members are strong enough to move
 the portfolio projection materially toward the live leader. No submission is
 made from the kernel; submit only after reviewing the receipt and gate.
+
+## Retry note
+
+Version 2 completed the DQI and ISR source steps, then the chemistry archive's
+deterministic generator exceeded its generic 7200-second wrapper timeout. The
+retry keeps the same source archives and provenance audit and raises only that
+wrapper timeout to 21600 seconds, matching the chemistry package's documented
+multi-hour worst case on constrained Kaggle CPUs.

@@ -17,6 +17,7 @@ import zipfile
 
 
 OUT = Path("/kaggle/working/exp104")
+BUILD_TIMEOUT_SECONDS = int(os.environ.get("QCCA_BUILD_TIMEOUT_SECONDS", "21600"))
 KICKMIX_SHA256 = "c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e"
 VERIFIER_SHA256 = "f14274bc0943fb9769ddb9fd25194e65"
 SOURCE_ARCHIVES = {
@@ -83,7 +84,7 @@ def build_source(task: str, archive: Path, destination: Path, record: dict) -> P
     source_root = safe_extract(archive, destination / "source")
     out = destination / "built"
     run = subprocess.run([sys.executable, "-B", str(source_root / "build.py"), str(out)],
-                         cwd=source_root, capture_output=True, text=True, timeout=7200)
+                         cwd=source_root, capture_output=True, text=True, timeout=BUILD_TIMEOUT_SECONDS)
     (destination / "build.stdout.log").write_text(run.stdout, encoding="utf-8")
     (destination / "build.stderr.log").write_text(run.stderr, encoding="utf-8")
     record["build_returncode"] = run.returncode
