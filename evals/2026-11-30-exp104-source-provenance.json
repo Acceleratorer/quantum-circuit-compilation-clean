@@ -1,6 +1,21 @@
 {
   "experiment": "exp-104",
-  "status": "PASS",
+  "status": "PASS_STATIC_ONLY",
+  "measurement": {
+    "v2": "ERROR_CHEMISTRY_BUILD_TIMEOUT_7200S",
+    "v3": "KAGGLE_PRIVATE_KERNEL_RECEIPT_UNAVAILABLE_VIA_API",
+    "submission_made": false
+  },
+  "public_comparator": {
+    "kernel": "goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-31439",
+    "board_score": 33.31439,
+    "invsqrt_score": 60639.86404645118,
+    "dqi_score": 305024049282.0,
+    "chemistry_score": 249036495.052562,
+    "geometric_score": 33.3278,
+    "source_chemistry_v154_score": 256334995.4141029,
+    "source_chemistry_gap_ratio": 1.029307
+  },
   "archives": {
     "dqi": {
       "task": "dqi",
