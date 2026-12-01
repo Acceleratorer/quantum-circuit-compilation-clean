@@ -31,5 +31,12 @@
   "submission_ref": 59209086,
   "submission_status": "PENDING",
   "submitted_at_utc": "2026-12-01T13:46:14.300000Z",
-  "leaderboard_score": null
+  "leaderboard_score": null,
+  "external_leaderboard_corrobation": {
+    "score": 33.403,
+    "rank": 80,
+    "team": "Zige Qiao",
+    "snapshot": "live leaderboard downloaded during exp-109 audit",
+    "is_our_submission": false
+  }
 }
