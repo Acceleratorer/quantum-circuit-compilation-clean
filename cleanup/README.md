@@ -1,5 +1,19 @@
 # Workspace prune — 2026-11-13
 
+## Workspace prune — 2026-12-01
+
+The workspace was remeasured after the D80/source screens. The cleanup removed
+823 reproducible circuit/build artifacts outside the protected source bundles,
+verifier inputs, D80 snapshot, and evidence repository: `14,435,947,734` bytes
+(about `13.445 GiB`). The exact paths and byte counts are recorded in
+[`2026-12-01-workspace-prune-manifest.json`](2026-12-01-workspace-prune-manifest.json).
+
+The executable cleanup is [`workspace_prune.py`](workspace_prune.py); it defaults
+to a dry run and requires `--apply` to delete. The source-owned `S-001.zip`
+reference was moved outside Git's ignored `submissions/` directory to
+`kaggle/staging/preserved-submissions/` and retained with SHA-256
+`acad50cc8e1e059655ad0f0f7753ae1c9760ce694d508980644722ff9871152d`.
+
 The Kaggle workspace contained 57.38 GiB of downloaded/generated files. A pre-delete
 manifest was written to `2026-11-13-prune-manifest.json`; the listed targets were
 verified to stay inside the competition workspace and were removed with their sizes
