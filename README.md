@@ -24,6 +24,10 @@ Exp-113 audited the retained integration_v6/v7 source packets. Their own
 models are about 23.9k T worse than the D80 baseline and their native release
 chain is unexecuted, so neither is admitted to a full build or submission.
 
+Exp-114 refreshed Kaggle's newest public leads. They either harvest the known
+33.40294 archive, reproduce a 306.423B/Q900 DQI with one error, or change only
+chemistry. No new eligible source-owned DQI path was found.
+
 Submissions `58771243` and `58479383` used public circuit archives, so their
 scores are historical Kaggle measurements only. Neither demonstrates our own
 generator or counts as eligible evidence for the source-owned goal; see the

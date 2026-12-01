@@ -1,0 +1,29 @@
+{
+  "experiment": "exp-114",
+  "status": "CLOSED_NO_GO_PROVENANCE_AND_SCORE_GATE",
+  "checked_utc": "2026-12-02",
+  "leaderboard": {"rank_1_score": 35.08412, "our_best_score": 33.40290, "team_best_score": 33.40293},
+  "leads": {
+    "junmiaotiao_qcc_portfolio_assembly": {
+      "local_geometric_mean": 30.45904993157112,
+      "dqi": 307617521171.36926,
+      "provenance": "own overrides explicitly harvest goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-40294",
+      "eligible_source_owned": false
+    },
+    "atakan_qcc_cost_surface": {
+      "dqi": 306423123329.58777,
+      "Q": 900,
+      "value_errors": 1,
+      "source": "matched upstream ZIP",
+      "eligible_new_candidate": false
+    },
+    "varianceofx_36q_chemistry_refit": {
+      "scope": "chemistry-only",
+      "dqi_breakthrough": false,
+      "eligible_dqi_candidate": false
+    },
+    "goodpjw_v30_gate": {"available_t": 13108.0, "target_t": 13106.0, "status": "waiting_for_upstream_source"}
+  },
+  "invariants": ["no compiled public archive used as build input", "no private kernel launched", "no submission launched"],
+  "decision": "CLOSED_NO_GO_PROVENANCE_AND_SCORE_GATE"
+}

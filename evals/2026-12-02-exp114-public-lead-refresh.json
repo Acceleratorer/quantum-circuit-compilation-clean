@@ -1,0 +1,9 @@
+{
+  "experiment": "exp-114",
+  "receipt": "experiments/exp-114/receipt.json",
+  "status": "CLOSED_NO_GO_PROVENANCE_AND_SCORE_GATE",
+  "rank_1_score": 35.08412,
+  "our_best_score": 33.40290,
+  "new_eligible_source_owned_candidate": false,
+  "submission": false
+}
