@@ -2,7 +2,7 @@
 id: plan
 updated: 2026-12-02
 direction: D-005
-status: public_frontier_audit_closed_no_gate
+status: public_frontier_audit_closed_no_gate\nlatest_audit: exp-118 Q831 lead rejected as pinned old DQI
 ---
 
 ## Next experiment
@@ -16,7 +16,7 @@ gate or reuse known frontier circuits.  Do not launch another Kaggle kernel
 or submission until a new source-owned construction has a resource estimate
 near the gate.
 
-The exp-111 refresh closed the current public-lead route. The measured QV2
+The exp-111 refresh closed the current public-lead route. Exp-118 then rejected the Q831 title lead: its notebook pins the already measured 3c03fa53 DQI and has no executed output or new source. The measured QV2
 baseline is 317.509B; even zero observed errors at the same cost would be
 313.736B, still 20.68% above the current DQI tie gate. Do not launch another
 private kernel until a new algorithmic construction or source-level
