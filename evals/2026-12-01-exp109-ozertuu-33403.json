@@ -1,0 +1,13 @@
+{
+  "experiment": "exp-109",
+  "archive_sha256": "2bb653ad71c4a38d8d6db4c191c2dd923345eec5720708c8646729d2985c1778",
+  "member_count": 18,
+  "source_kernel": "ozertuu/google-quantum-ai-vqcc-33-40300-sota-apex",
+  "chemistry_official_pass": true,
+  "chemistry_score": 249036082.33492184,
+  "dqi_claimed_score": 305027519333.88,
+  "invsqrt_claimed_score": 60159.25,
+  "submission_ref": 59209086,
+  "submission_status": "PENDING",
+  "leaderboard_score": null
+}

@@ -1,0 +1,35 @@
+{
+  "experiment": "exp-109",
+  "status": "SUBMITTED_PENDING",
+  "source_kernel": "ozertuu/google-quantum-ai-vqcc-33-40300-sota-apex",
+  "source_dataset": "ozertuu/quantum-sim-linalg-cache",
+  "archive_sha256": "2bb653ad71c4a38d8d6db4c191c2dd923345eec5720708c8646729d2985c1778",
+  "member_count": 18,
+  "source_hash_prefixes": {
+    "dqi": "3bfc0146",
+    "invsqrt": "446917c9",
+    "chemistry_submission": "4f814bfe"
+  },
+  "official_source_receipt": {
+    "chemistry": {
+      "status": "PASS",
+      "score": 249036082.33492184,
+      "qubits": 405,
+      "toffoli_count": 13108
+    },
+    "dqi_claimed": {
+      "status": "PASS_5_SALTS",
+      "score": 305027519333.88,
+      "qubits": 900
+    },
+    "invsqrt_claimed": {
+      "status": "PASS",
+      "score": 60159.25,
+      "qubits": 37
+    }
+  },
+  "submission_ref": 59209086,
+  "submission_status": "PENDING",
+  "submitted_at_utc": "2026-12-01T13:46:14.300000Z",
+  "leaderboard_score": null
+}
