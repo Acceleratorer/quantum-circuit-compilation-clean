@@ -1,0 +1,30 @@
+{
+  "experiment": "exp-111",
+  "checked_utc": "2026-12-02",
+  "leaderboard": {
+    "rank_1_team": "Entangled Team",
+    "rank_1_score": 35.08412,
+    "our_submission": 59209086,
+    "our_submission_score": 33.40290,
+    "our_team_best": 33.40293,
+    "gap_to_rank_1": 1.68122
+  },
+  "sources_checked": [
+    {"kernel": "davidpiln/acc1-one-shared-denominator-for-a-dqi-decoder", "finding": "incomplete design note; prior exp-098 mapping closes direct transfer"},
+    {"kernel": "rishabhbafnaiiitd/quantum-circuit-compilation-rank-1-breakthrough", "finding": "extracts pinned compiled archive; no generator; projections are not official measurements"},
+    {"kernel": "areebbb/qai-trim-the-loader-tune-the-circuit-33-40294", "finding": "public portfolio/refit; inherited compiled DQI"},
+    {"kernel": "goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-40294", "finding": "small fixed-circuit chemistry refit; inherited DQI"},
+    {"kernel": "atakanaldemir/qcc-shared-products-and-controlled-refits", "finding": "small fixed-circuit chemistry refit; inherited DQI"}
+  ],
+  "downloaded_notebooks_executed": false,
+  "compiled_public_circuits_used": false,
+  "private_kernel_launched": false,
+  "submission_launched": false,
+  "dqi_gate": {
+    "baseline_common_r_bill": 339035243514.0,
+    "tie_gate_bill": 257362135701.191,
+    "required_native_t_reduction": 57861,
+    "qubit_cap": 890
+  },
+  "decision": "CLOSED_NO_GO_SOURCE_AND_SCORE_GATE"
+}

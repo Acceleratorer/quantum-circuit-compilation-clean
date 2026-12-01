@@ -1,0 +1,6 @@
+{
+  "experiment": "exp-111",
+  "status": "CLOSED_NO_GO_SOURCE_AND_SCORE_GATE",
+  "receipt": "experiments/exp-111/receipt.json",
+  "invariants": ["no downloaded notebook executed", "no compiled public circuit used", "no submission"]
+}
