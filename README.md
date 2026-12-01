@@ -20,6 +20,10 @@ forward/reverse algebraic probe with phase and scratch repayment, but its
 conservative 1,104-T charge is only 1.91% of the 57,861-T DQI gate. It is
 closed as a no-go for a D80 build or submission; see [`exp-112`](experiments/exp-112/README.md).
 
+Exp-113 audited the retained integration_v6/v7 source packets. Their own
+models are about 23.9k T worse than the D80 baseline and their native release
+chain is unexecuted, so neither is admitted to a full build or submission.
+
 Submissions `58771243` and `58479383` used public circuit archives, so their
 scores are historical Kaggle measurements only. Neither demonstrates our own
 generator or counts as eligible evidence for the source-owned goal; see the

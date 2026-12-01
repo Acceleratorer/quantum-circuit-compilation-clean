@@ -1,0 +1,8 @@
+{
+  "experiment": "exp-113",
+  "receipt": "experiments/exp-113/receipt.json",
+  "status": "CLOSED_NO_GO_SOURCE_GATE",
+  "source_models": {"integration_v6_mean_t": 383177.84819089656, "integration_v7_mean_t": 383156.1974647618, "baseline_mean_t": 359300.734},
+  "release_evidence": {"v6_native_jobs": 0, "v7_native_jobs": 0, "v6_joined_panels": "not_run", "v7_joined_panels": "not_run", "fresh_official_salts": 0},
+  "submission": false
+}

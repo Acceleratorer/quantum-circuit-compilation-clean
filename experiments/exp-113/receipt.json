@@ -1,0 +1,34 @@
+{
+  "experiment": "exp-113",
+  "status": "CLOSED_NO_GO_SOURCE_GATE",
+  "checked_utc": "2026-12-02",
+  "baseline": {"Q": 890, "native_mean_t": 359300.734, "common_r_tie_gate": 257362135701.191, "current_bill": 339035243514.0},
+  "directions": {
+    "integration_v6": {
+      "Q": 889,
+      "source_mean_t": 383177.84819089656,
+      "delta_t_vs_baseline": 23877.114190896566,
+      "source_status": "SOURCE_MODEL_NOT_WHOLE_NATIVE_OR_OFFICIAL_MEASUREMENT",
+      "joined_panel_status": "SOURCE_PLAN_NOT_EXECUTED",
+      "native_jobs_launched": 0,
+      "fresh_official_salts": 0
+    },
+    "integration_v7": {
+      "Q": 889,
+      "source_mean_t": 383156.1974647618,
+      "delta_t_vs_baseline": 23855.463464761793,
+      "source_status": "SOURCE_EXPECTATION_NOT_OFFICIAL_MEASUREMENT",
+      "whole_width_measured": false,
+      "native_jobs_launched": 0,
+      "fresh_official_salts": 0
+    }
+  },
+  "proxy": {
+    "integration_v6_bill": 360753576160.798,
+    "integration_v7_bill": 360733192474.9548,
+    "v6_gap_above_gate": 103391440459.60696,
+    "v7_gap_above_gate": 103371056773.76376
+  },
+  "invariants": ["no compiled public circuit used", "no full build launched", "no submission launched"],
+  "decision": "CLOSED_NO_GO_SOURCE_GATE"
+}
