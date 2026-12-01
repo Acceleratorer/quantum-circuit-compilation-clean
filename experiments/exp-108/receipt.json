@@ -1,6 +1,6 @@
 {
   "experiment": "exp-108",
-  "status": "VERIFIED_READY_FOR_SUBMIT",
+  "status": "SCORED",
   "source_kernel": "goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-40293",
   "source_kernel_receipt": "kaggle/staging/v74-kernel-output/receipt.json",
   "archive_sha256": "c49319a5940e3100608f9754006bacc8f8bdf0a7937e1d60bb650acc57b4e9ee",
@@ -30,8 +30,14 @@
     }
   },
   "local_default_salt_geometric_mean": 33.35197983843037,
-  "leaderboard_score": null,
+  "leaderboard_score": 33.40293,
   "submission_ref": 59199813,
-  "submission_status": "PENDING",
-  "submitted_at_utc": "2026-12-01T09:43:06.187000Z"
+  "submission_status": "COMPLETE",
+  "submitted_at_utc": "2026-12-01T09:43:06.187000Z",
+  "leaderboard_rank": 142,
+  "leaderboard_team": "Accelra",
+  "leaderboard_snapshot": "kaggle/snapshots/2026-12-01/google-verifiable-quantum-circuit-compilation-publicleaderboard-2026-12-01T130451Z.csv",
+  "leaderboard_snapshot_utc": "2026-12-01T13:04:51Z",
+  "leaderboard_top1_score": 35.04794,
+  "gap_to_top1": 1.64501
 }

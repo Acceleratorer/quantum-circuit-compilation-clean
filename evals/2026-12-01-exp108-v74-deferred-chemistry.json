@@ -6,5 +6,13 @@
   "all_member_hashes_match_source_receipt": true,
   "official_verifier_source": "goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-40293 receipt.json",
   "official_status": "PASS/PASS/PASS",
-  "default_salt_geometric_mean": 33.35197983843037
+  "default_salt_geometric_mean": 33.35197983843037,
+  "leaderboard_score": 33.40293,
+  "leaderboard_rank": 142,
+  "leaderboard_team": "Accelra",
+  "leaderboard_top1_score": 35.04794,
+  "gap_to_top1": 1.64501,
+  "submission_ref": 59199813,
+  "submission_status": "COMPLETE",
+  "leaderboard_snapshot": "kaggle/snapshots/2026-12-01/google-verifiable-quantum-circuit-compilation-publicleaderboard-2026-12-01T130451Z.csv"
 }

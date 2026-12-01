@@ -2,7 +2,7 @@
 id: exp-108
 title: v74 deferred phase repair plus chemistry refit
 task: portfolio
-status: verified_ready_for_submit
+status: scored
 date: 2026-12-01
 tests: source notebook receipt; archive member hash check; exact official verifier receipts
 ---
@@ -38,4 +38,4 @@ chemistry member is the previous release.
 
 ## Submission
 
-Kaggle accepted this archive as submission 59199813 at 2026-12-01T09:43:06.187000Z. CLI status remains PENDING; no public or private score is available yet.
+Kaggle completed submission 59199813 with public score `33.40293`. The leaderboard snapshot at `2026-12-01T13:04:51Z` places Accelra at rank `142`; rank 1 is `35.04794`, a gap of `1.64501`. Private score is not exposed by the CLI yet.
