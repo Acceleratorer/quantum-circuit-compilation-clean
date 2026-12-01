@@ -1,0 +1,30 @@
+{
+  "experiment": "exp-115",
+  "status": "CLOSED_NO_GO_QUANTITATIVE_SCREEN",
+  "gate": {
+    "required_reduction_t": 57861,
+    "baseline_mean_t": 359300.734
+  },
+  "h065": {
+    "generic_runtime_i24_call_sites": 0,
+    "generic_i24_upper_bound_t": 748,
+    "specialized_pair_upper_bound_t": 1003,
+    "wild_all_inverse_upper_bound_t": 3212,
+    "wild_upper_bound_fraction_of_gate": 0.05552857257022357
+  },
+  "h139_h158": {
+    "full_scan_t": 45045,
+    "measured_skip_scan_t": 44275,
+    "residual_gate_deficit_if_scan_free_t": 13586,
+    "h139_best_known_delta_t": 19961,
+    "h158_break_even_and_per_cell": 29.04
+  },
+  "h195": {
+    "value_model": false,
+    "source_owned_port": false,
+    "measured_build": false
+  },
+  "full_build": false,
+  "submission": false,
+  "decision": "CLOSED_NO_GO_QUANTITATIVE_SCREEN"
+}

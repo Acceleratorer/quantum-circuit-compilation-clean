@@ -1,0 +1,46 @@
+{
+  "experiment": "exp-115",
+  "status": "CLOSED_NO_GO_QUANTITATIVE_SCREEN",
+  "checked_utc": "2026-12-02",
+  "required_reduction_t": 57861,
+  "source_hashes": {
+    "src/dqi/pro_q2_897/final_decoder/decode.py": "a5f5dcb7be195b8a5e345c3d475c0eb807dbdf5e62192d0753088442f12627ff",
+    "src/dqi/pro_q2_897/exp/scan/scan.py": "bab543d7fbaa33666e8c718a40ec47ac2b9a52e06e59de27bbbe45e68c754b55",
+    "src/dqi/pro_q2_897/exp/jet24/pro_jet.py": "168975c442003084f644852b5bc012c44f7ea681d224ca736bf438fffffd377b",
+    "src/dqi/pro_q2_897/exp/arithmetic/field.py": "c1b8b2ff583ffd5997856605c35d37f7116aa5811e52a3ce04a1ae7215d381c3"
+  },
+  "h065": {
+    "generic_runtime_i24_call_sites": 0,
+    "specialized_local_forward_calls": 17,
+    "specialized_local_reverse_calls": 17,
+    "jet_forward_calls": 56,
+    "jet_reverse_calls": 56,
+    "generic_i24_upper_bound_t": 748,
+    "specialized_pair_upper_bound_t": 1003,
+    "wild_all_inverse_upper_bound_t": 3212,
+    "wild_upper_bound_fraction_of_gate": 0.05552857257022357,
+    "decision": "not_admissible"
+  },
+  "h139_h158": {
+    "scan_points": 4095,
+    "skipped_points": 70,
+    "active_points": 4025,
+    "scan_cell_t": 11,
+    "measured_skip_scan_t": 44275,
+    "residual_gate_deficit_if_scan_free_t": 13586,
+    "residual_gate_deficit_if_scan_free_t": 13586,
+    "h139_best_known_and": 34,
+    "h139_best_known_delta_t": 19961,
+    "h158_break_even_and_per_cell": 29.04,
+    "decision": "not_admissible_alone"
+  },
+  "h195": {
+    "value_model": false,
+    "source_owned_port": false,
+    "measured_build": false,
+    "decision": "unpriced_not_admissible"
+  },
+  "full_build": false,
+  "submission": false,
+  "decision": "CLOSED_NO_GO_QUANTITATIVE_SCREEN"
+}

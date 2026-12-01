@@ -28,6 +28,12 @@ Exp-114 refreshed Kaggle's newest public leads. They either harvest the known
 33.40294 archive, reproduce a 306.423B/Q900 DQI with one error, or change only
 chemistry. No new eligible source-owned DQI path was found.
 
+Exp-115 quantified the remaining H065, H139/H158, and H195 ideas before any
+large build. A deliberately wild inverse credit reaches only 3,212T, deleting
+the entire current scan still leaves a 13,586T deficit, and H195 has no value or
+cleanup contract. The screen is closed as a no-go; see
+[`exp-115`](experiments/exp-115/README.md) and its [receipt](experiments/exp-115/receipt.json).
+
 Submissions `58771243` and `58479383` used public circuit archives, so their
 scores are historical Kaggle measurements only. Neither demonstrates our own
 generator or counts as eligible evidence for the source-owned goal; see the
