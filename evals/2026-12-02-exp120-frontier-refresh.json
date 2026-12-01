@@ -1,0 +1,16 @@
+{
+  "experiment": "exp-120",
+  "status": "closed_no_go_frontier_refresh",
+  "date": "2026-12-02",
+  "full_build": false,
+  "submission": false,
+  "source_owned_near_gate_candidate": false,
+  "leaderboard_rank_1": 35.08412,
+  "best_own_submission": 33.40290,
+  "gap_to_rank_1_approx": 1.68122,
+  "dqi_common_r_bill": 257362135701.191,
+  "required_mean_t_reduction": 57861,
+  "max_qubits": 900,
+  "audited_candidate_groups": 14,
+  "decision": "Keep the build queue frozen until a source-owned DQI design has a quantitative path near 257.362B."
+}

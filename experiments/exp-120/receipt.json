@@ -1,0 +1,49 @@
+{
+  "experiment": "exp-120",
+  "checked_utc": "2026-12-02",
+  "status": "CLOSED_NO_GO_FRONTIER_REFRESH",
+  "leaderboard_rank_1": 35.08412,
+  "best_own_submission": 33.40290,
+  "team_best_approx": 33.40293,
+  "gap_to_rank_1_approx": 1.68122,
+  "gate": {
+    "retained_dqi_qubits": 890,
+    "retained_dqi_mean_t": 359300.734,
+    "dqi_common_r_bill": 257362135701.191,
+    "required_mean_t_reduction": 57861,
+    "max_qubits": 900
+  },
+  "audited_public_groups": [
+    "ghazarosbarseghyan91/vqcc-dennis-fused-dqi-25735-clean-pick",
+    "ghazarosbarseghyan91/vqcc-33-25735-13112-t-chemistry-clean-dqi",
+    "ghazarosbarseghyan91/vqcc-goodpjw-13106-t-clean-dqi-v30-gate",
+    "ghazarosbarseghyan91/vqcc-33-28872-goodpjw-13108-t-clean-dqi",
+    "darkgobelin/qc-36q-invsqrt",
+    "darkgobelin/qc-invsqrt-swap",
+    "b05204047elias/when-fewer-qubits-cost-less",
+    "manwithacat/how-the-newest-circuit-families-work",
+    "goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-4054",
+    "areebbb/qai-trim-the-loader-tune-the-circuit-33-40543",
+    "alexchilton/33-41-lb-which-circuits-survive-private-salt",
+    "kozykappa/vqcc-33-40-private-salt-survivors-deferred-aud",
+    "pablodiegoo/google-quantum-compilation-starter-notebook",
+    "junmiaotiao/qcc-portfolio-assembly"
+  ],
+  "strongest_measured_public_receipt": {
+    "id": "goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-4054",
+    "invsqrt_qubits": 36,
+    "invsqrt_cost": 60145.769,
+    "dqi_qubits": 900,
+    "dqi_cost": 306423000000.0,
+    "dqi_observed_errors": 1,
+    "chemistry_t": 13108,
+    "source_owned_new_dqi": false
+  },
+  "invariants": [
+    "no compiled public circuit copied into a source-owned build",
+    "no private Kaggle kernel launched",
+    "no competition submission launched",
+    "no top-1 claim made"
+  ],
+  "decision": "No eligible source-owned DQI construction justified a private build or submission."
+}
