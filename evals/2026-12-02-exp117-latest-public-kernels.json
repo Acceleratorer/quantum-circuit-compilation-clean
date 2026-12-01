@@ -1,0 +1,24 @@
+{
+  "experiment": "exp-117",
+  "status": "closed_no_go_public_artifacts",
+  "date": "2026-12-02",
+  "scope": "latest public kernels after exp-116",
+  "kernels": {
+    "areebbb/qai-trim-the-loader-33-40543-pending": {
+      "metadata": "kaggle/staging/public-refresh-2026-12-02/latest-areeb/kernel-metadata.json",
+      "finding": "chemistry/invsqrt refit; notebook states all 15 chemistry loaders and DQI match V37 byte for byte; no new DQI generator"
+    },
+    "prvsiyan/verifier-guided-quantum-circuit-optimization": {
+      "metadata": "kaggle/staging/public-refresh-2026-12-02/latest-prvsiyan/kernel-metadata.json",
+      "finding": "verifier-guided portfolio selector over attached public inputs; selects known 3fb3bafb DQI; no new DQI generator"
+    }
+  },
+  "current_gate": {
+    "dqi_common_r_bill": 257362135701.191,
+    "baseline_mean_t_reduction_required": 57861,
+    "max_qubits": 900
+  },
+  "new_build_launched": false,
+  "new_submission_made": false,
+  "decision": "No new source-owned DQI construction found; keep baseline frozen and do not submit public artifacts."
+}
