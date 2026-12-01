@@ -8,12 +8,23 @@
   "dqi_claimed_score": 305027519333.88,
   "invsqrt_claimed_score": 60159.25,
   "submission_ref": 59209086,
-  "submission_status": "PENDING",
-  "leaderboard_score": null,
+  "submission_status": "COMPLETE",
+  "leaderboard_score": 33.4029,
   "external_leaderboard_corrobation": {
     "score": 33.403,
     "rank": 80,
     "team": "Zige Qiao",
     "is_our_submission": false
-  }
+  },
+  "team_rank_live": 161,
+  "team_best_score_live": 33.40293,
+  "leaderboard_top1_score": 35.04794,
+  "gap_to_top1": 1.64504,
+  "score_tie_ranks_live": [
+    257,
+    258,
+    259,
+    260
+  ],
+  "private_score": null
 }

@@ -1,6 +1,6 @@
 {
   "experiment": "exp-109",
-  "status": "SUBMITTED_PENDING",
+  "status": "SCORED",
   "source_kernel": "ozertuu/google-quantum-ai-vqcc-33-40300-sota-apex",
   "source_dataset": "ozertuu/quantum-sim-linalg-cache",
   "archive_sha256": "2bb653ad71c4a38d8d6db4c191c2dd923345eec5720708c8646729d2985c1778",
@@ -29,14 +29,26 @@
     }
   },
   "submission_ref": 59209086,
-  "submission_status": "PENDING",
+  "submission_status": "COMPLETE",
   "submitted_at_utc": "2026-12-01T13:46:14.300000Z",
-  "leaderboard_score": null,
+  "leaderboard_score": 33.4029,
   "external_leaderboard_corrobation": {
     "score": 33.403,
     "rank": 80,
     "team": "Zige Qiao",
     "snapshot": "live leaderboard downloaded during exp-109 audit",
     "is_our_submission": false
-  }
+  },
+  "team_rank_live": 161,
+  "team_best_score_live": 33.40293,
+  "top1_score_live": 35.04794,
+  "gap_to_top1": 1.64504,
+  "score_tie_ranks_live": [
+    257,
+    258,
+    259,
+    260
+  ],
+  "private_score": null,
+  "score_note": "Kaggle CLI reports 33.40290 for submission 59209086. The leaderboard team row for Accelra retains the team best 33.40293 at rank 161; CLI does not map the submission ref to a separate leaderboard row."
 }

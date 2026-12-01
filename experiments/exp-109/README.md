@@ -2,14 +2,14 @@
 id: exp-109
 title: Ozertuu 33.40300 public cache DQI rewrite
 task: portfolio
-status: submitted_pending
+status: scored
 date: 2026-12-01
 ---
 
 # exp-109 — Ozertuu public-cache DQI rewrite
 
-This is the exact 18-member archive emitted by `ozertuu/google-quantum-ai-vqcc-33-40300-sota-apex`. The kernel claims DQI `3bfc0146` passes five salts at `305027519333.88`, while chemistry was officially verified PASS at `249036082.33492184` and invsqrt uses the 37-qubit `446917c9` circuit.
+The exact 18-member archive emitted by `ozertuu/google-quantum-ai-vqcc-33-40300-sota-apex` was submitted as Kaggle ref **59209086**. Kaggle completed it with public score **33.40290**.
+
+The live leaderboard's Accelra team row remains at the team's best score **33.40293**, rank **161**. The 33.40290 score is tied at displayed ranks 257–260; the CLI does not expose a mapping from this submission ref to a separate row. Rank 1 is **35.04794**.
 
 Archive SHA-256: `2bb653ad71c4a38d8d6db4c191c2dd923345eec5720708c8646729d2985c1778`.
-
-Kaggle submission **59209086** was accepted at `2026-12-01T13:46:14.300000Z`; status is currently `PENDING`. Record the leaderboard score only after Kaggle reports `COMPLETE`.
