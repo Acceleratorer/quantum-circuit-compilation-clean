@@ -1,0 +1,46 @@
+{
+  "checked_utc": "2026-12-01",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "live_frontier": {
+    "top1_team": "Entangled Team",
+    "top1_score": 35.04794
+  },
+  "our_best": {
+    "experiment": "exp-109",
+    "submission_ref": 59209086,
+    "team_best_score": 33.40293,
+    "submission_score": 33.40290,
+    "archive_sha256": "2bb653ad71c4a38d8d6db4c191c2dd923345eec5720708c8646729d2985c1778"
+  },
+  "gap_to_top1": 1.64504,
+  "closed_public_leads": [
+    {
+      "lead": "prvsiyan/vqcc-frontier-components",
+      "finding": "Repackages known frontier components; local empty-salt GM was about 33.35198. No improvement."
+    },
+    {
+      "lead": "konradbhopenottaken/qcc-light-mu-selector-dqi",
+      "finding": "Expanded 6f29266 has structure-index cost about 305.779B at Q=900, far above the DQI gate."
+    },
+    {
+      "lead": "wenbodai/qcc-33-40221-verified-three-task-portfolio",
+      "finding": "Public old portfolio measured about 305.042B for DQI and remains below exp-109."
+    },
+    {
+      "lead": "alexchilton/33-40-lb-which-circuits-survive-private-salt",
+      "finding": "Reuses known frontier circuits and does not provide a new source-owned DQI construction."
+    }
+  ],
+  "access_note": "Top-1 archive and submission downloads still return HTTP 403; no archive was inspected or copied.",
+  "decision": "NO_NEW_SUBMISSION_OR_PRIVATE_BUILD",
+  "candidate_gate": {
+    "common_r_dqi_bill_b": 257.362,
+    "requirements": [
+      "source-owned generator",
+      "Q <= 890",
+      "projected mean T near <= 275k, preferably <= 257k",
+      "multi-salt correctness plan",
+      "reproducible provenance"
+    ]
+  }
+}

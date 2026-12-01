@@ -1,17 +1,20 @@
 ---
 id: plan
-updated: 2026-11-28
+updated: 2026-12-01
 direction: D-005
 status: v156_screen_closed_no_gate_pause
 ---
 
 ## Next experiment
 
-There is no active experiment.  Exp-101 screened the rank-1 team's v156
-source-owned DQI generator and closed it locally: Q=890, native mean
-359,300.734, common-R bill 339.035B, versus the current 257.362B tie gate.
-Do not launch another Kaggle kernel or submission until a new source-owned
-construction has a resource estimate near the gate.
+There is no active experiment.  The latest live frontier is 35.04794; our
+best completed submission is exp-109 at 33.40290 (team best 33.40293), a
+1.64504-point gap.  Exp-101's source-owned DQI screen remains closed at
+Q=890, native mean 359,300.734, common-R bill 339.035B versus the current
+257.362B gate.  The public leads checked on 2026-12-01 also stay above the
+gate or reuse known frontier circuits.  Do not launch another Kaggle kernel
+or submission until a new source-owned construction has a resource estimate
+near the gate.
 
 The exp-090 audit closed the current public-lead route. The measured QV2
 baseline is 317.509B; even zero observed errors at the same cost would be
@@ -40,7 +43,16 @@ shared scale through its node extractor; the public 31,600-T figure is from an
 incomplete different decoder and would still leave about 26,262 T above the
 current DQI gate while adding 24 qubits. No private kernel was launched.
 
-## Current gate
+## Current gate (refreshed 2026-12-01)
+
+- Live rank 1 is `35.04794`; exp-109 is our best completed submission at
+  `33.40290`, with team best `33.40293` and a `1.64504` gap. See the
+  [frontier refresh receipt](../evals/2026-12-01-frontier-refresh.json).
+- The fixed-component DQI common-R gate is approximately `257.362B`.
+  Existing public DQI candidates around `305B` do not clear it. No new
+  submission or private build is justified by the current evidence.
+
+## Historical gate
 
 - Exp-089 rebuilt QV2 exactly and passed the official verifier, but its score
   is 22.19% above the refreshed tie gate. The S-001 substitution projection is
