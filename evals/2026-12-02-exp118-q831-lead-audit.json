@@ -1,0 +1,53 @@
+{
+  "experiment": "exp-118",
+  "checked_utc": "2026-12-02",
+  "status": "closed_no_go_pinned_old_dqi",
+  "lead": "toshiaki517/qv2-beat-1-h8-search-private-dqi-q831",
+  "retrieval": "kaggle kernels pull",
+  "metadata": {
+    "id": "toshiaki517/qv2-beat-1-h8-search-private-dqi-q831",
+    "id_no": 147719395,
+    "title": "QV2 beat #1 (h8 search + private dqi Q831)",
+    "code_file": "qv2-beat-1-h8-search-private-dqi-q831.ipynb",
+    "language": "python",
+    "kernel_type": "notebook",
+    "is_private": false,
+    "enable_gpu": false,
+    "enable_tpu": false,
+    "enable_internet": false,
+    "keywords": [],
+    "dataset_sources": [],
+    "kernel_sources": [],
+    "competition_sources": [
+      "google-verifiable-quantum-circuit-compilation"
+    ],
+    "model_sources": [],
+    "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+    "machine_shape": "None"
+  },
+  "findings": {
+    "notebook_outputs": 0,
+    "dataset_sources": [],
+    "kernel_sources": [],
+    "competition_sources": [
+      "google-verifiable-quantum-circuit-compilation"
+    ],
+    "declared_dqi_source": "Matt Liston compiler on Syed Asad Ali version-12 decoder source",
+    "pinned_dqi_sha256": "3c03fa53dd86be8e2ea3caa5d37597d371bc49426605a57a6ae8d31adc3c2ef3",
+    "pinned_dqi_matches_existing_exp089": true,
+    "q831_claim_verified": false,
+    "new_source_owned_dqi": false
+  },
+  "gate": {
+    "dqi_common_r_bill": 257362135701.191,
+    "required_mean_t_reduction": 57861,
+    "max_qubits": 900
+  },
+  "invariants": [
+    "no notebook executed",
+    "no compiled public circuit used as build input",
+    "no private kernel launched",
+    "no submission launched"
+  ],
+  "decision": "Reject Q831 as an eligible candidate; retain frozen source baseline and require a new source-owned DQI generator with measured near-gate cost."
+}\n
