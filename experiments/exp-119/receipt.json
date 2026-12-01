@@ -1,0 +1,93 @@
+{
+  "experiment": "exp-119",
+  "checked_utc": "2026-12-02",
+  "status": "CLOSED_NO_GO_PUBLIC_DQI_SOURCE_SCAN",
+  "scope": "public Kaggle kernels and source artifacts found in the post-exp-118 frontier scan",
+  "gate": {
+    "leaderboard_rank_1": 35.08412,
+    "best_own_submission": 33.4029,
+    "team_best_approx": 33.40293,
+    "retained_dqi_qubits": 890,
+    "retained_dqi_mean_t": 359300.734,
+    "dqi_common_r_bill": 257362135701.191,
+    "required_mean_t_reduction": 57861,
+    "max_qubits": 900
+  },
+  "candidates": [
+    {
+      "id": "romakulichkin/dqi-reed-solomon-decoding-from-scratch",
+      "source_status": "classical NumPy BM/Chien/Forney explainer; no quantum generator",
+      "resource_estimate": null,
+      "decision": "reject_no_eligible_circuit"
+    },
+    {
+      "id": "zongaobian/quantum-circuits-signed-digits-bm-psi-qrom",
+      "source_status": "precomputed compiled components; no circuit search/build",
+      "resource_estimate": {
+        "local_projection": 22.27911,
+        "is_kaggle_score": false
+      },
+      "decision": "reject_no_new_source_owned_build"
+    },
+    {
+      "id": "avazaku/dqi-exact-42-and-arithmetic-full-verification",
+      "source_status": "genuine source-owned build with full verifier",
+      "resource_estimate": {
+        "qubits": 1895,
+        "mean_t_approx": 4503000,
+        "dqi_bill_approx": 16170000000000
+      },
+      "decision": "reject_width_and_cost_gate"
+    },
+    {
+      "id": "muchat007/895q-streamed-decoder-measured-node-choices",
+      "source_status": "genuine source-level variant; incomplete valid portfolio",
+      "resource_estimate": {
+        "qubits": 895,
+        "measured_cost_improvement_fraction": 0.00072
+      },
+      "decision": "reject_insufficient_gain_and_chemistry_audit_failure"
+    },
+    {
+      "id": "toshiaki517/qcc-prv-h8-live-search-v3",
+      "source_status": "source-level chemistry-loader search",
+      "resource_estimate": null,
+      "decision": "reject_chemistry_only_does_not_close_dqi_gate"
+    },
+    {
+      "id": "chemistry_refit_and_assembly_kernels",
+      "members": [
+        "varianceofx/vqcc-36-qubit-chemistry-refit",
+        "lestep/vqcc-hybrid-v36",
+        "maoxin123/qcc-33-328-36-qubit-invsqrt-at-60-566",
+        "mizeroluckygall/qcc-33-405-chem-loaders-t-repair",
+        "goodpjw2008/qcc-shorter-chemistry-loaders"
+      ],
+      "source_status": "chemistry changes or compiled-artifact assembly",
+      "resource_estimate": {
+        "chemistry_cost_approx": 249036176.7794
+      },
+      "decision": "reject_no_dqi_reduction"
+    },
+    {
+      "id": "avazaku/gauge-amplitude-cycle-888-qubit-dqi",
+      "source_status": "chemistry optimization plus upstream DQI",
+      "resource_estimate": {
+        "chemistry_gain_fraction_approx": 0.00000353
+      },
+      "decision": "reject_no_new_dqi_algorithm"
+    }
+  ],
+  "idea_ledger_context": {
+    "h065": "priced below the required reduction",
+    "h139_h158": "scan-cell elimination remains below the gate",
+    "h195": "unpriced; no source-owned cleanup schedule"
+  },
+  "invariants": [
+    "no compiled public circuit copied into a source-owned build",
+    "no private Kaggle kernel launched",
+    "no competition submission launched",
+    "no top-1 claim made"
+  ],
+  "decision": "No eligible source-owned DQI construction was found near the gate; retain the baseline and wait for a measured algorithmic lead."
+}

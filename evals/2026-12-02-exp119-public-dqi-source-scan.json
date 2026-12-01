@@ -1,0 +1,21 @@
+{
+  "experiment": "exp-119",
+  "status": "closed_no_go_public_dqi_source_scan",
+  "date": "2026-12-02",
+  "full_build": false,
+  "submission": false,
+  "source_owned_near_gate_candidate": false,
+  "leaderboard_rank_1": 35.08412,
+  "best_own_submission": 33.40290,
+  "dqi_common_r_bill": 257362135701.191,
+  "required_mean_t_reduction": 57861,
+  "max_qubits": 900,
+  "audited_candidates": 7,
+  "strongest_near_width_candidate": {
+    "id": "muchat007/895q-streamed-decoder-measured-node-choices",
+    "qubits": 895,
+    "measured_cost_improvement_fraction": 0.00072,
+    "decision": "far_below_gate"
+  },
+  "decision": "No eligible source-owned DQI construction justified a private build or submission."
+}
