@@ -35,3 +35,7 @@ costs is `33.35197983843037`. This is a projection, not a leaderboard score.
 
 Submit only this v74 archive. Do not submit the older deferred archive whose
 chemistry member is the previous release.
+
+## Submission
+
+Kaggle accepted this archive as submission 59199813 at 2026-12-01T09:43:06.187000Z. CLI status remains PENDING; no public or private score is available yet.
