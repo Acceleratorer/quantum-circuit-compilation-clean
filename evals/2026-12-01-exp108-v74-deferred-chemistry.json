@@ -1,0 +1,10 @@
+{
+  "experiment": "exp-108",
+  "archive": "kaggle/staging/out-deferred-v74/submission.zip",
+  "archive_sha256": "c49319a5940e3100608f9754006bacc8f8bdf0a7937e1d60bb650acc57b4e9ee",
+  "member_count": 18,
+  "all_member_hashes_match_source_receipt": true,
+  "official_verifier_source": "goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-40293 receipt.json",
+  "official_status": "PASS/PASS/PASS",
+  "default_salt_geometric_mean": 33.35197983843037
+}
