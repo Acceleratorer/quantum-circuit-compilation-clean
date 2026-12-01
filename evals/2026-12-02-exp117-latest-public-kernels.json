@@ -4,12 +4,12 @@
   "date": "2026-12-02",
   "scope": "latest public kernels after exp-116",
   "kernels": {
-    "areebbb/qai-trim-the-loader-33-40543-pending": {
-      "metadata": "kaggle/staging/public-refresh-2026-12-02/latest-areeb/kernel-metadata.json",
-      "finding": "chemistry/invsqrt refit; notebook states all 15 chemistry loaders and DQI match V37 byte for byte; no new DQI generator"
+    "ozertuu/google-quantum-ai-vqcc-33-40543-sota-apex": {
+      "retrieval": "kaggle kernels pull",
+      "finding": "stages ozertuu/quantum-sim-linalg-cache and asserts prior artifact prefixes 3bfc0146, 4c903fac, and 4f814bfe; no new DQI generator"
     },
     "prvsiyan/verifier-guided-quantum-circuit-optimization": {
-      "metadata": "kaggle/staging/public-refresh-2026-12-02/latest-prvsiyan/kernel-metadata.json",
+      "retrieval": "kaggle kernels pull",
       "finding": "verifier-guided portfolio selector over attached public inputs; selects known 3fb3bafb DQI; no new DQI generator"
     }
   },

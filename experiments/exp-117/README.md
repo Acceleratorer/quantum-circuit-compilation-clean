@@ -8,26 +8,26 @@ status: closed_no_go_public_artifacts
 
 # exp-117 — Latest public kernel audit
 
-This bounded audit checked the two newest relevant public kernels after
-exp-116. It did not execute a public notebook, copy a compiled circuit into a
-source-owned build, launch a private kernel, or submit a candidate.
+This bounded audit checked the newest relevant public kernels after exp-116
+using `kaggle kernels pull`. It did not execute a public notebook, copy a
+compiled circuit into a source-owned build, launch a private kernel, or submit
+a candidate.
 
 ## Findings
 
 ### `areebbb/qai-trim-the-loader-33-40543-pending`
 
-The notebook metadata attaches public datasets and prior kernels. Its own text
-states that all 15 chemistry loaders and the DQI circuit match the prior V37
-portfolio byte for byte. The advertised improvement is chemistry/invsqrt
-refit work. It has no new DQI generator or source-owned decoder construction.
+The notebook stages `ozertuu/quantum-sim-linalg-cache` and asserts the
+published prefixes `3bfc0146` (DQI), `4c903fac` (inverse), and `4f814bfe`
+(chemistry table). Its credits identify those components as prior public work;
+it has no new DQI generator or source-owned decoder construction.
 
 ### `prvsiyan/verifier-guided-quantum-circuit-optimization`
 
 The notebook scans attached public inputs, runs official verifiers on distinct
 components, and selects the cheapest passing members. Its DQI discussion
-selects the known `3fb3bafb` decoder from public evidence and explicitly
-reports a public-draw score around 33.40293. It is a portfolio selector, not a
-new DQI generator.
+selects the known `3fb3bafb` decoder from public evidence. It is a portfolio
+selector, not a new DQI generator.
 
 ## Decision
 
