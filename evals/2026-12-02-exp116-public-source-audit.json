@@ -1,0 +1,34 @@
+{
+  "experiment": "exp-116",
+  "status": "closed_no_go_public_source_audit",
+  "date": "2026-12-02",
+  "scope": "public Kaggle source audit after exp-115",
+  "public_sources": [
+    {
+      "ref": "alexchilton/uncompute-dqi-port",
+      "license": "Apache-2.0",
+      "finding": "contains a full BM decoder source tree and a certified 442397T/Q1837 discovered circuit; width and TQ cost are far outside the Q<=900 frontier"
+    },
+    {
+      "ref": "davidpiln/acc1-one-shared-denominator-for-a-dqi-decoder",
+      "license": "Apache-2.0",
+      "finding": "claims about 31600T saved for a different incomplete decoder at +24Q; exp-098 already maps the mechanism to QV2 and closes it"
+    },
+    {
+      "ref": "manwithacat/the-real-150k-was-the-friends-we-made",
+      "finding": "current public frontier is a provenance/selection notebook; it does not publish a new source-owned DQI construction"
+    },
+    {
+      "ref": "mizeroluckygall/quantum-circuits-33-405-chem-loaders-t-repair",
+      "finding": "uses known 3fb3bafb DQI and chemistry/invsqrt refits"
+    }
+  ],
+  "current_gate": {
+    "dqi_mean_t": 57861,
+    "note": "exp-115 remaining reduction gate relative to our D80 baseline"
+  },
+  "new_build_launched": false,
+  "new_submission_made": false,
+  "decision": "No new source-owned construction with a quantified path near the gate was found. Keep the current source-owned baseline and do not launch a full build or submission from these public artifacts.",
+  "provenance_rule": "Compiled public circuits and downloaded outputs remain research evidence only; they are not build inputs."
+}
