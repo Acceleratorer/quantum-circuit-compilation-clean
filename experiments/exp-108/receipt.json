@@ -7,11 +7,31 @@
   "member_count": 18,
   "member_hashes_verified": true,
   "official_receipt": {
-    "invsqrt": {"status":"PASS","score":60159.25084103902,"qubits":36,"verified_shots":200540928,"sha256":"c04bf1d09ff7e51bede10680cdeef79e87781dfa5c179fa2bea34f28a4cafa87"},
-    "dqi": {"status":"PASS","score":306423123329.58777,"qubits":900,"verified_shots":102400,"sha256":"3fb3bafb43fe78f55c2d3f8b8ca996dd20738f177992cef3fca227b481ffcc0f"},
-    "dfthcsos": {"status":"PASS","score":249036082.33492184,"qubits":405,"verified_shots":78016,"submission_sha256":"4f814bfec859ef805b6b543cd2f40984c5fc9b2cca5a5552e638cece1bfa79f2"}
+    "invsqrt": {
+      "status": "PASS",
+      "score": 60159.25084103902,
+      "qubits": 36,
+      "verified_shots": 200540928,
+      "sha256": "c04bf1d09ff7e51bede10680cdeef79e87781dfa5c179fa2bea34f28a4cafa87"
+    },
+    "dqi": {
+      "status": "PASS",
+      "score": 306423123329.58777,
+      "qubits": 900,
+      "verified_shots": 102400,
+      "sha256": "3fb3bafb43fe78f55c2d3f8b8ca996dd20738f177992cef3fca227b481ffcc0f"
+    },
+    "dfthcsos": {
+      "status": "PASS",
+      "score": 249036082.33492184,
+      "qubits": 405,
+      "verified_shots": 78016,
+      "submission_sha256": "4f814bfec859ef805b6b543cd2f40984c5fc9b2cca5a5552e638cece1bfa79f2"
+    }
   },
   "local_default_salt_geometric_mean": 33.35197983843037,
   "leaderboard_score": null,
-  "submission_ref": null
+  "submission_ref": 59199813,
+  "submission_status": "PENDING",
+  "submitted_at_utc": "2026-12-01T09:43:06.187000Z"
 }
