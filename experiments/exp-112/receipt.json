@@ -1,0 +1,34 @@
+{
+  "experiment": "exp-112",
+  "status": "CLOSED_NO_GO_FULL_BUILD",
+  "checked_utc": "2026-12-02",
+  "source_basis": {
+    "exp-110": "experiments/exp-110/receipt.json",
+    "source_module": "dqi_int_pdrfix.py",
+    "compiled_circuit_used": false,
+    "public_archive_used": false,
+    "generator_patched": false
+  },
+  "probe": {
+    "module": "module/exp-112/paired_forward_return_probe.py",
+    "states": 16,
+    "directions": ["forward", "reverse"],
+    "payloads": 2,
+    "current_patch_semantic_failures": 1,
+    "complete_semantic_failures": 0,
+    "complete_round_trip_failures": 0,
+    "phase_debt_repaid": true,
+    "scratch_repaid": true,
+    "missing_state": {"B": 0, "C": 1, "F": 1, "C2": 0},
+    "missing_correction": "q0_(U-3)' * s_(U-3) + s_(U-4)"
+  },
+  "resource": {
+    "four_blocks_two_directions_t": 1104,
+    "required_reduction_t": 57861,
+    "fraction_of_required_reduction": 0.01908020946751698,
+    "five_digit_promotion_threshold_t": 10000
+  },
+  "decision": "CLOSED_NO_GO_FULL_BUILD",
+  "reason": "The completed source law is algebraically reversible, but its conservative resource charge is only 1,104 T, below the five-digit admission threshold and far below the 57,861-T DQI gate.",
+  "next_step": "Do not patch frozen D80 or submit. Inspect only a new source-owned direction with a measured five-digit reduction or close the DQI branch."
+}

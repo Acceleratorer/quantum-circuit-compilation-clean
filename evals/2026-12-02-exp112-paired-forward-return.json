@@ -1,0 +1,27 @@
+{
+  "experiment": "exp-112",
+  "receipt": "experiments/exp-112/receipt.json",
+  "status": "CLOSED_NO_GO_FULL_BUILD",
+  "screen": {
+    "states": 16,
+    "directions": ["forward", "reverse"],
+    "complete_semantic_failures": 0,
+    "complete_round_trip_failures": 0,
+    "phase_debt_repaid": true,
+    "scratch_repaid": true,
+    "full_build": "not_run",
+    "submission": false
+  },
+  "gate": {
+    "required_reduction_t": 57861,
+    "measured_or_charged_reduction_t": 1104,
+    "fraction": 0.01908020946751698
+  },
+  "invariants": [
+    "no compiled public circuit used",
+    "no private archive used",
+    "frozen D80 source not patched",
+    "no full build",
+    "no submission"
+  ]
+}

@@ -15,6 +15,11 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 
 The latest public frontier is a strong reference portfolio, but it is not a Top-1 candidate. Our best completed submission is exp-109 at `33.40290`/`33.40293`, while the refreshed rank-1 row is `35.08412`; the gap is `1.68122`. The latest public DQI remains above the current rank-1 cost gate. The bounded refresh is recorded in [`exp-111`](experiments/exp-111/README.md), with the receipt in [`evals/2026-12-02-exp111-public-frontier-audit.json`](evals/2026-12-02-exp111-public-frontier-audit.json).
 
+Exp-112 completed the remaining paired C/F selector law in a 16-state,
+forward/reverse algebraic probe with phase and scratch repayment, but its
+conservative 1,104-T charge is only 1.91% of the 57,861-T DQI gate. It is
+closed as a no-go for a D80 build or submission; see [`exp-112`](experiments/exp-112/README.md).
+
 Submissions `58771243` and `58479383` used public circuit archives, so their
 scores are historical Kaggle measurements only. Neither demonstrates our own
 generator or counts as eligible evidence for the source-owned goal; see the
