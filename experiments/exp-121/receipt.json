@@ -1,0 +1,43 @@
+{
+  "experiment": "exp-121",
+  "checked_utc": "2026-12-02",
+  "kernel": "prvsiyan/verifier-guided-quantum-circuit-optimization",
+  "status": "CLOSED_NO_GO_KNOWN_COMPONENTS",
+  "kernel_metadata": {
+    "dataset_sources": [
+      "prvsiyan/vqcc-verified-best-of-circuits-1106a",
+      "prvsiyan/vqcc-frontier-components"
+    ],
+    "kernel_sources": [
+      "atakanaldemir/qcc-cost-surface-and-phase-checks",
+      "goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-4054"
+    ]
+  },
+  "output": {
+    "archive_sha256": "450b08e39978378cdd4cdbf79c21e624f6e8c0556ef0b0632f00c22d0ac4dd88",
+    "local_geometric_mean": 33.35447160944746,
+    "score_floor": 33.25
+  },
+  "components": {
+    "invsqrt": {
+      "sha256": "4c903fac94428b7f3c6754b6867766ea5c3452c20a5a649815bc8b0494ea4e09",
+      "qubits": 36,
+      "cost": 60145.76913585312
+    },
+    "dqi": {
+      "sha256": "3fb3bafb43fe78f55c2d3f8b8ca996dd20738f177992cef3fca227b481ffcc0f",
+      "qubits": 900,
+      "cost": 306423123329.58777,
+      "value_errors": 1,
+      "phase_errors": 0
+    },
+    "chemistry": {
+      "sha256": "721a4c289982b26876fd15d42e293330194fe2266767a339b8a04482b393ba71",
+      "toffoli_count": 13108,
+      "cost": 249036082.27470684
+    }
+  },
+  "source_owned_new_component": false,
+  "submission": false,
+  "decision": "The kernel is a verifier-guided assembly of known public components; no new eligible candidate."
+}

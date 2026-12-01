@@ -1,0 +1,20 @@
+{
+  "experiment": "exp-122",
+  "checked_utc": "2026-12-02",
+  "status": "CLOSED_NO_GO_DIRECT_LINEAR_ELIMINATION",
+  "map": "source_owned_qv2_initial_70_word_map",
+  "field": "GF(2^12)",
+  "matrix_rows": 70,
+  "matrix_columns": 70,
+  "full_rank": 70,
+  "rank_without_last_output_word": 69,
+  "rank_without_last_two_output_words": 68,
+  "last_word_adds_rank": 1,
+  "last_two_words_add_rank": 2,
+  "direct_linear_word_elimination_refuted": true,
+  "required_dqi_reduction_t": 57861,
+  "source_owned": true,
+  "full_build": false,
+  "submission": false,
+  "decision": "The final two words are independent under the source initial map; no direct linear u,v elimination is admissible."
+}
