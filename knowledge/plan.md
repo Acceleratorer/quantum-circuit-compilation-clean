@@ -1,22 +1,22 @@
 ---
 id: plan
-updated: 2026-12-01
+updated: 2026-12-02
 direction: D-005
-status: v156_screen_closed_no_gate_pause
+status: public_frontier_audit_closed_no_gate
 ---
 
 ## Next experiment
 
-There is no active experiment.  The latest live frontier is 35.04794; our
+There is no active experiment.  The latest live frontier is 35.08412; our
 best completed submission is exp-109 at 33.40290 (team best 33.40293), a
-1.64504-point gap.  Exp-101's source-owned DQI screen remains closed at
+1.68122-point gap.  Exp-101's source-owned DQI screen remains closed at
 Q=890, native mean 359,300.734, common-R bill 339.035B versus the current
 257.362B gate.  The public leads checked on 2026-12-01 also stay above the
 gate or reuse known frontier circuits.  Do not launch another Kaggle kernel
 or submission until a new source-owned construction has a resource estimate
 near the gate.
 
-The exp-090 audit closed the current public-lead route. The measured QV2
+The exp-111 refresh closed the current public-lead route. The measured QV2
 baseline is 317.509B; even zero observed errors at the same cost would be
 313.736B, still 20.68% above the current DQI tie gate. Do not launch another
 private kernel until a new algorithmic construction or source-level
