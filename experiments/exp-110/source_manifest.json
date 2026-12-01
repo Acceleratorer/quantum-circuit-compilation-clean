@@ -1,0 +1,23 @@
+[
+  {
+    "name": "dqi_zn_pdl2.py",
+    "path": "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\source-dqi_source\\dqi_source\\repo\\experiments\\dqi\\iterations\\767_dqi_d79_release\\package_d80\\build\\work\\v156\\kit\\gpt-answers\\d80_dqi_d79_continue\\inputs\\leader\\gen\\dqi\\tools\\dqi_zn_pdl2.py",
+    "sha256": "170d0f1b08a7ebedf57da7c1e0b6c7869a736d3fdebf09781fea27d73d852eb2",
+    "lines": 728,
+    "bytes": 29135
+  },
+  {
+    "name": "dqi_z2_pdr.py",
+    "path": "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\source-dqi_source\\dqi_source\\repo\\experiments\\dqi\\iterations\\767_dqi_d79_release\\package_d80\\build\\work\\v156\\kit\\gpt-answers\\d80_dqi_d79_continue\\inputs\\leader\\gen\\dqi\\tools\\dqi_z2_pdr.py",
+    "sha256": "a860ee21926de9725b2e6839efb2e6322db3beda9ceb77e2ca900963ad344b93",
+    "lines": 818,
+    "bytes": 34503
+  },
+  {
+    "name": "dqi_int_pdrfix.py",
+    "path": "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\source-dqi_source\\dqi_source\\repo\\experiments\\dqi\\iterations\\767_dqi_d79_release\\package_d80\\build\\work\\v156\\kit\\gpt-answers\\d80_dqi_d79_continue\\inputs\\leader\\gen\\dqi\\tools\\dqi_int_pdrfix.py",
+    "sha256": "5e3531ab70d11d42b1b74c39d03645adf6cc45e28dabca6f793037fdae09f503",
+    "lines": 232,
+    "bytes": 10184
+  }
+]

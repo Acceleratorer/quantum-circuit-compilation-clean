@@ -1,0 +1,69 @@
+{
+  "experiment": "exp-110",
+  "status": "CLOSED_NO_GO_FULL_BUILD",
+  "checked_utc": "2026-12-02",
+  "baseline": {
+    "trial": "d80_006_virtual_compact",
+    "qubits": 890,
+    "static_t": 360498,
+    "native_mean_t": 359300.734,
+    "native_shots": 4096,
+    "value_failures": 0,
+    "phase_failures": 0,
+    "raw_sha256": "1abd01dedaeaad13194426261b221691268e7b88b53c5817eaf8e8d45c5e2912"
+  },
+  "gate": {
+    "common_r_bill": 257362135701.191,
+    "current_bill": 339035243514.0,
+    "required_reduction_t": 57861
+  },
+  "screen": {
+    "abi_covered": [
+      "ordinary",
+      "single_gap",
+      "double_gap",
+      "forward",
+      "reverse",
+      "payload_heads",
+      "q0_q1",
+      "beta_source_chart",
+      "gap_flags",
+      "gauge_carrier",
+      "phase_debt",
+      "normalization_restoration",
+      "scratch_allocation_repayment"
+    ],
+    "source_hashes_recorded": true,
+    "ast_resource_ledger": "experiments/exp-110/receipt.json",
+    "documented_direct_repair_credit_t": 64,
+    "direct_credit_fraction_of_required": 0.0011060990995662018,
+    "synthetic_probe": "ran",
+    "full_build": "not_run",
+    "submission": false,
+    "synthetic_probe_receipt": "experiments/exp-110/probe_receipt.json",
+    "synthetic_probe_status": "PASS_WITH_UNREPAIRED_ADJACENT_LAW"
+  },
+  "decision": "synthetic_probe_only",
+  "reason": "The B,C and F,C2 repairs match the source law; the C,F state remains partial and needs q0_(U-3)'*s_(U-3)+s_(U-4).",
+  "laws": {
+    "B_and_C_double_gap_route": {
+      "pass": true,
+      "scope": "all four F/C2 combinations"
+    },
+    "F_and_C2_adjacent_gap": {
+      "pass": true,
+      "scope": "selector state (B,C)=(0,0)"
+    },
+    "C_and_F_adjacent_gap": {
+      "partial_selector_pass": true,
+      "full_law_pass": false,
+      "unrepaired_state": {
+        "B": 0,
+        "C": 1,
+        "F": 1,
+        "C2": 0
+      },
+      "missing_correction": "q0_(U-3)' * s_(U-3) + s_(U-4)"
+    }
+  }
+}

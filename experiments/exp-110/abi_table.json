@@ -1,0 +1,83 @@
+{
+  "experiment": "exp-110",
+  "title": "paired n=8/7 ABI and resource screen",
+  "date": "2026-12-02",
+  "status": "CLOSED_NO_GO_FULL_BUILD",
+  "objective": "Screen the paired descent/return source ABI before launching a D80-sized build.",
+  "baseline": {
+    "trial": "d80_006_virtual_compact",
+    "qubits": 890,
+    "static_t": 360498,
+    "native_mean_t": 359300.734,
+    "native_shots": 4096,
+    "value_failures": 0,
+    "phase_failures": 0,
+    "raw_sha256": "1abd01dedaeaad13194426261b221691268e7b88b53c5817eaf8e8d45c5e2912"
+  },
+  "gate": {
+    "common_r_bill": 257362135701.191,
+    "current_d80_bill": 339035243514,
+    "required_mean_t_reduction_approx": 57861,
+    "older_qv2_reduction_target_approx": 80000
+  },
+  "source_files": [
+    {
+      "name": "dqi_zn_pdl2.py",
+      "sha256": "170d0f1b08a7ebedf57da7c1e0b6c7869a736d3fdebf09781fea27d73d852eb2",
+      "lines": 728
+    },
+    {
+      "name": "dqi_z2_pdr.py",
+      "sha256": "a860ee21926de9725b2e6839efb2e6322db3beda9ceb77e2ca900963ad344b93",
+      "lines": 818
+    },
+    {
+      "name": "dqi_int_pdrfix.py",
+      "sha256": "5e3531ab70d11d42b1b74c39d03645adf6cc45e28dabca6f793037fdae09f503",
+      "lines": 232
+    }
+  ],
+  "abi": {
+    "ordinary": {
+      "descent": "q1'=f_L[-1], q0'=f_L[-2]; B=[q1'=0]; payload heads v[-1] and source heads g[-2]/g[-3] are live.",
+      "return": "F is the local gap flag; return computes S0/S1 products, route carry and CG correction, then restores the line order.",
+      "normalization": "digit scale is suppressed/replayed through the line's scale hooks; deferred masks are repaid through scale_before_inverse/erase_normpair."
+    },
+    "single_gap": {
+      "flags": "B=[q1_L'=0], C=[q1_(U-2)'=0], F=[q1_(U-3)'=0], C2=[q1_(U-4)'=0].",
+      "descent": "B is clipped from q1' and may be parked/rebuilt across convolution; F selects g[-2]/g[-3].",
+      "return": "route selectors implement [not B]q0_L's_L, ZB*s_(U-2), s_(U-3), and s_(U-4) terms; live flags can be shared with q_post."
+    },
+    "double_gap": {
+      "condition": "B AND C (and adjacent (C,F)/(F,C2) cases).",
+      "repair": "hD=B*C toggles the route's Z0 bit; lower/CG use B AND NOT F; v2 route adds the (F,C2) law.",
+      "known_gap": "source notes a third adjacent law remains un-repaired; full correctness cannot be assumed from the module docstring."
+    },
+    "forward": {
+      "inputs": "line direct_pre frame, quotient words, payload heads, g frame, scale a/ai, and phase returned_gap.",
+      "outputs": "paired P correction, convolution payload outputs, Y correction, clipped/restored quotient flag, handed gap state."
+    },
+    "reverse": {
+      "inputs": "given_gap, handed zero Z0, deferred scale masks, inverse ai, and restored f/g frame.",
+      "outputs": "inverse convolution, Y undo, P undo after norm repayment, restored phase and scratch state."
+    },
+    "scratch": {
+      "payload": "p_parts uses a 12-qubit CG plus payload fan-outs; convs uses D1 and optional z plus 12-bit measurement masks.",
+      "return": "lower_payload uses three 12-qubit words d/e1/e2; cg_part uses a 12-qubit CG; route uses masked 12-bit words and boolean selector flags.",
+      "repayment": "accumulators are measured and classically-controlled phase products are freed; flags are cleared or handed to q_post."
+    }
+  },
+  "resource_screen": {
+    "visible_local_savings": {
+      "double_gap_repair": "about 4 T per block-direction for two payloads per source note",
+      "route_selector_rewrite": "about 4 ANDs per route versus original selector form per source note",
+      "baseline_d80_gain": "512.734 mean T versus frozen D79, already included in current baseline"
+    },
+    "optimistic_total_reduction_t": 5000,
+    "credible_total_reduction_t": 2000,
+    "required_reduction_t": 57861,
+    "headroom_ratio_optimistic": 0.0864,
+    "decision": "The source ABI is concrete enough for a component probe, but the current resource ledger is more than one order of magnitude short of the DQI gate. Do not launch a full build or submit."
+  },
+  "next_admissible_step": "small synthetic n=8/7 forward-return probe covering ordinary, single-gap, double-gap, both directions, phase debt and scratch repayment; promote only if measured reduction is at least 10000 T before full build consideration."
+}

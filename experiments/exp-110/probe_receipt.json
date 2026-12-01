@@ -1,0 +1,469 @@
+{
+  "experiment": "exp-110",
+  "probe": "paired_return_gap_selector_truth_table",
+  "state_count": 16,
+  "rows": [
+    {
+      "B": 0,
+      "C": 0,
+      "F": 0,
+      "C2": 0,
+      "base": {
+        "o": 1,
+        "h2": 1,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 1
+      },
+      "repaired": {
+        "o": 1,
+        "h2": 1,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 1
+      }
+    },
+    {
+      "B": 0,
+      "C": 0,
+      "F": 0,
+      "C2": 1,
+      "base": {
+        "o": 1,
+        "h2": 1,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 1
+      },
+      "repaired": {
+        "o": 1,
+        "h2": 1,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 1
+      }
+    },
+    {
+      "B": 0,
+      "C": 0,
+      "F": 1,
+      "C2": 0,
+      "base": {
+        "o": 0,
+        "h2": 0,
+        "sL": 1,
+        "sU2": 0,
+        "z0_enable": 1
+      },
+      "repaired": {
+        "o": 0,
+        "h2": 0,
+        "sL": 1,
+        "sU2": 0,
+        "z0_enable": 1
+      }
+    },
+    {
+      "B": 0,
+      "C": 0,
+      "F": 1,
+      "C2": 1,
+      "base": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 1
+      },
+      "repaired": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 1,
+        "z0_enable": 1
+      }
+    },
+    {
+      "B": 0,
+      "C": 1,
+      "F": 0,
+      "C2": 0,
+      "base": {
+        "o": 0,
+        "h2": 0,
+        "sL": 1,
+        "sU2": 1,
+        "z0_enable": 1
+      },
+      "repaired": {
+        "o": 0,
+        "h2": 0,
+        "sL": 1,
+        "sU2": 0,
+        "z0_enable": 1
+      }
+    },
+    {
+      "B": 0,
+      "C": 1,
+      "F": 0,
+      "C2": 1,
+      "base": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 1
+      },
+      "repaired": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 1,
+        "z0_enable": 1
+      }
+    },
+    {
+      "B": 0,
+      "C": 1,
+      "F": 1,
+      "C2": 0,
+      "base": {
+        "o": 0,
+        "h2": 0,
+        "sL": 1,
+        "sU2": 0,
+        "z0_enable": 1
+      },
+      "repaired": {
+        "o": 0,
+        "h2": 0,
+        "sL": 1,
+        "sU2": 0,
+        "z0_enable": 1
+      }
+    },
+    {
+      "B": 0,
+      "C": 1,
+      "F": 1,
+      "C2": 1,
+      "base": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 1
+      },
+      "repaired": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 1
+      }
+    },
+    {
+      "B": 1,
+      "C": 0,
+      "F": 0,
+      "C2": 0,
+      "base": {
+        "o": 1,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 0
+      },
+      "repaired": {
+        "o": 1,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 0
+      }
+    },
+    {
+      "B": 1,
+      "C": 0,
+      "F": 0,
+      "C2": 1,
+      "base": {
+        "o": 1,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 0
+      },
+      "repaired": {
+        "o": 1,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 0
+      }
+    },
+    {
+      "B": 1,
+      "C": 0,
+      "F": 1,
+      "C2": 0,
+      "base": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 0
+      },
+      "repaired": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 0
+      }
+    },
+    {
+      "B": 1,
+      "C": 0,
+      "F": 1,
+      "C2": 1,
+      "base": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 0
+      },
+      "repaired": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 0
+      }
+    },
+    {
+      "B": 1,
+      "C": 1,
+      "F": 0,
+      "C2": 0,
+      "base": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 0
+      },
+      "repaired": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 1
+      }
+    },
+    {
+      "B": 1,
+      "C": 1,
+      "F": 0,
+      "C2": 1,
+      "base": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 0
+      },
+      "repaired": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 1
+      }
+    },
+    {
+      "B": 1,
+      "C": 1,
+      "F": 1,
+      "C2": 0,
+      "base": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 0
+      },
+      "repaired": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 1
+      }
+    },
+    {
+      "B": 1,
+      "C": 1,
+      "F": 1,
+      "C2": 1,
+      "base": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 0
+      },
+      "repaired": {
+        "o": 0,
+        "h2": 0,
+        "sL": 0,
+        "sU2": 0,
+        "z0_enable": 1
+      }
+    }
+  ],
+  "laws": {
+    "B_and_C_double_gap_route": {
+      "pass": true,
+      "states": [
+        {
+          "B": 1,
+          "C": 1,
+          "F": 0,
+          "C2": 0,
+          "base": {
+            "o": 0,
+            "h2": 0,
+            "sL": 0,
+            "sU2": 0,
+            "z0_enable": 0
+          },
+          "repaired": {
+            "o": 0,
+            "h2": 0,
+            "sL": 0,
+            "sU2": 0,
+            "z0_enable": 1
+          }
+        },
+        {
+          "B": 1,
+          "C": 1,
+          "F": 0,
+          "C2": 1,
+          "base": {
+            "o": 0,
+            "h2": 0,
+            "sL": 0,
+            "sU2": 0,
+            "z0_enable": 0
+          },
+          "repaired": {
+            "o": 0,
+            "h2": 0,
+            "sL": 0,
+            "sU2": 0,
+            "z0_enable": 1
+          }
+        },
+        {
+          "B": 1,
+          "C": 1,
+          "F": 1,
+          "C2": 0,
+          "base": {
+            "o": 0,
+            "h2": 0,
+            "sL": 0,
+            "sU2": 0,
+            "z0_enable": 0
+          },
+          "repaired": {
+            "o": 0,
+            "h2": 0,
+            "sL": 0,
+            "sU2": 0,
+            "z0_enable": 1
+          }
+        },
+        {
+          "B": 1,
+          "C": 1,
+          "F": 1,
+          "C2": 1,
+          "base": {
+            "o": 0,
+            "h2": 0,
+            "sL": 0,
+            "sU2": 0,
+            "z0_enable": 0
+          },
+          "repaired": {
+            "o": 0,
+            "h2": 0,
+            "sL": 0,
+            "sU2": 0,
+            "z0_enable": 1
+          }
+        }
+      ]
+    },
+    "F_and_C2_adjacent_gap": {
+      "pass": true,
+      "states": [
+        {
+          "B": 0,
+          "C": 0,
+          "F": 1,
+          "C2": 1,
+          "base": {
+            "o": 0,
+            "h2": 0,
+            "sL": 0,
+            "sU2": 0,
+            "z0_enable": 1
+          },
+          "repaired": {
+            "o": 0,
+            "h2": 0,
+            "sL": 0,
+            "sU2": 1,
+            "z0_enable": 1
+          }
+        }
+      ]
+    },
+    "C_and_F_adjacent_gap": {
+      "partial_selector_pass": true,
+      "full_law_pass": false,
+      "states": [
+        {
+          "B": 0,
+          "C": 1,
+          "F": 1,
+          "C2": 0,
+          "base": {
+            "o": 0,
+            "h2": 0,
+            "sL": 1,
+            "sU2": 0,
+            "z0_enable": 1
+          },
+          "repaired": {
+            "o": 0,
+            "h2": 0,
+            "sL": 1,
+            "sU2": 0,
+            "z0_enable": 1
+          }
+        }
+      ],
+      "unrepaired": true
+    }
+  },
+  "decision": "ABI_PROBE_PASS_WITH_UNREPAIRED_ADJACENT_LAW",
+  "full_build_admission": false,
+  "reason": "The B,C and F,C2 laws match the source patch; the C,F law remains partial, exactly as the module note warns."
+}
