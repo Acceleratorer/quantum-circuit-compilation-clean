@@ -6,14 +6,14 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 
 | Item | Value |
 |---|---:|
-| Live rank 1 | **35.08412**, `Entangled Team` |
-| Latest public frontier reference | **33.32754**, v44, submission `59147462` |
+| Live rank 1 | **35.16799**, `Entangled Team` |
+| Latest public frontier reference | **33.40543**, exp-132, submission `59247233` |
 | Latest multi-salt-safe public DQI | **305.034B**, artifact `6f78ecdd`, Q=900 |
 | Current rank-1 DQI cost gate | **257.362B** |
 | Public DQI gap to gate | **18.5231%** |
 | Latest indexed private DQI candidate | **317.509B**, artifact `3c03fa53`, Q=889 |
 
-The latest public frontier is a strong reference portfolio, but it is not a Top-1 candidate. Our best completed submission is exp-109 at `33.40290`/`33.40293`, while the refreshed rank-1 row is `35.08412`; the gap is `1.68122`. The latest public DQI remains above the current rank-1 cost gate. The bounded refresh is recorded in [`exp-111`](experiments/exp-111/README.md), with the receipt in [`evals/2026-12-02-exp111-public-frontier-audit.json`](evals/2026-12-02-exp111-public-frontier-audit.json).
+The latest public frontier is a strong reference portfolio, but it is not a Top-1 candidate. Exp-132 scored `33.40543`, while the refreshed rank-1 row is `35.16799`; the gap is `1.76256`. The latest public DQI remains above the current rank-1 cost gate. The complete submission receipt is recorded in [`exp-132`](experiments/exp-132/README.md), with the evaluation in [`evals/2026-12-02-exp132-public-frontier-submission.json`](evals/2026-12-02-exp132-public-frontier-submission.json).
 
 Exp-112 completed the remaining paired C/F selector law in a 16-state,
 forward/reverse algebraic probe with phase and scratch repayment, but its

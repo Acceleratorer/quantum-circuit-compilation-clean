@@ -1,0 +1,31 @@
+{
+  "experiment": "exp-132",
+  "checked_utc": "2026-12-02",
+  "status": "complete_public_frontier_not_top1",
+  "submission": {
+    "ref": 59247233,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": 33.40543,
+    "description": "exp-132 verified public frontier candidate 33.40543 reference"
+  },
+  "archive": {
+    "path": "tmp/outputs_new/goodpjw/submission.zip",
+    "sha256": "328d6a5250a22e4d11db3029253ecc4fe5e44d4d9d047572c4a62904c7dba2ad",
+    "size_bytes": 151391338,
+    "member_count": 18,
+    "crc_testzip": "PASS"
+  },
+  "verifiers": {
+    "invsqrt": {"status": "PASS", "score": 60145.76913585312, "qubits": 36},
+    "dqi": {"status": "PASS", "score": 306423123329.58777, "qubits": 900, "value_errors": 1, "phase_errors": 0},
+    "dfthcsos": {"status": "PASS", "score": 249036082.33492184, "qubits": 405}
+  },
+  "local_geometric_mean": 33.354471606759176,
+  "leaderboard": {
+    "rank_1_team": "Entangled Team",
+    "rank_1_score": 35.16799,
+    "gap_to_rank_1": 1.76256
+  },
+  "provenance": "public Kaggle artifact lineage; not source-owned",
+  "decision": "retain_as_public_reproducibility_frontier; do not resubmit unchanged archive"
+}
