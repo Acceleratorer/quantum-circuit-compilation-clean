@@ -3,7 +3,7 @@ id: plan
 updated: 2026-12-02
 direction: D-005
 status: public_frontier_and_h195_linear_screen_closed_no_go
-latest_audit: exp-122 closed direct linear elimination of the final u,v words
+latest_audit: exp-123 closed compiled-only light-mu DQI lead at 306.425B
 ---
 
 ## Next experiment
@@ -26,9 +26,10 @@ or submission until a source-owned DQI algorithm or transformation has an
 explicit resource screen near 257.362B.
 
 Exp-119 remains the bounded public DQI source scan; exp-120 is the frontier
-refresh; exp-121 is the public optimizer audit; exp-122 is the H195 rank screen.
-All closed without a build or submission. Compiled public circuits remain
-provenance-excluded from source-owned work.
+refresh; exp-121 is the public optimizer audit; exp-122 is the H195 rank screen;
+exp-123 verifies the newly published light-mu DQI member and closes it on the
+score gate. All closed without a Top-1 build or submission. Compiled public
+circuits remain provenance-excluded from source-owned work.
 
 ## Current gate (refreshed 2026-12-02)
 
@@ -43,6 +44,8 @@ provenance-excluded from source-owned work.
 - Exp-121: the prvsiyan optimizer assembles known components; local GM is
   33.35447 and no new circuit is generated.
 - Exp-122: direct linear H195 `u,v` elimination is refuted by exact rank.
+- Exp-123: compiled-only light-mu DQI hash `6f292c66...` passes at Q=900 and
+  `306.425B`, about 19.06% above the source-owned common-R gate; no submission.
 - Exp-110 paired ABI repair has only about 1,104T static credit, far below the
   required gate.
 
