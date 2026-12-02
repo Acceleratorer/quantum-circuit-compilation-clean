@@ -1,0 +1,22 @@
+{
+  "experiment": "exp-133",
+  "status": "closed_no_go_dqi_gate",
+  "lead": "Cat with 2 Qubits / Syed Asad Ali v17 public portfolio",
+  "evidence": {
+    "dqi": {"score": 336559961203.1761, "Q": 890, "value_errors": 0, "phase_errors": 0},
+    "invsqrt": {"score": 72440.3509518131, "Q": 43},
+    "chemistry": {"score": 295006518.9699476, "Q": 427}
+  },
+  "gate": {
+    "current_dqi_gate": 257362135701.191,
+    "dqi_excess_fraction": 0.30772912762092
+  },
+  "projection": {
+    "exp132_reference": 33.40543,
+    "all_three_replaced": 28.7599743978803,
+    "dqi_only_replaced": 32.3770116679621
+  },
+  "provenance": "public Apache-2.0 benchmark; not source-owned by this repository",
+  "submission": null,
+  "decision": "Do not submit"
+}
