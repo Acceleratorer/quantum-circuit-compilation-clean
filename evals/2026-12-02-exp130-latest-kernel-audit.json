@@ -1,0 +1,35 @@
+{
+  "experiment": "exp-130",
+  "status": "closed_no_go_no_new_component",
+  "checked_utc": "2026-12-02",
+  "leaderboard": {
+    "rank_1": 35.08412,
+    "best_public": 33.40543,
+    "best_own_completed": 33.40293
+  },
+  "kernels": {
+    "jinusun/vqcc-lb-33-40543-frontier-headroom-audit": {
+      "finding": "pins existing public frontier components and closes cheap inverse, chemistry, and DQI liveness screens",
+      "new_source_owned_component": false
+    },
+    "lestep/vqcc-hybrid-v36": {
+      "finding": "portfolio selector over attached public archives; no new decoder or inverse source",
+      "new_source_owned_component": false
+    },
+    "varianceofx/vqcc-36-qubit-chemistry-refit": {
+      "chemistry_score": 249036176.7794,
+      "finding": "worse than retained chemistry candidate",
+      "new_source_owned_component": false
+    },
+    "b05204047elias/when-fewer-qubits-cost-less": {
+      "finding": "tutorial reusing known 36-qubit inverse, 6-anchor DQI, and public chemistry",
+      "new_source_owned_component": false
+    },
+    "adisak/vqcc-tutorial-exact-chemistry-loader-simulation": {
+      "finding": "loader analysis; no official verifier run and no portfolio improvement",
+      "new_source_owned_component": false
+    }
+  },
+  "submission": false,
+  "decision": "Keep quota reserved for a genuinely new source-owned component."
+}
