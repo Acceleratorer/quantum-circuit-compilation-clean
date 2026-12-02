@@ -1,0 +1,15 @@
+{
+  "experiment": "exp-134",
+  "status": "closed_no_go_dqi_gate",
+  "source": "aiokajima/quantum-goodpjw-3340544-reproduction-public",
+  "public_score": 33.40544,
+  "evidence": {
+    "dqi": {"score": 306423123329.58777, "Q": 900, "value_errors": 1, "phase_errors": 0},
+    "invsqrt": {"score": 60145.76913585312, "Q": 36},
+    "chemistry": {"score": 249035835.81753036, "Q": 405}
+  },
+  "gate": {"current_dqi_gate": 257362135701.191, "dqi_excess_fraction": 0.19077110182125},
+  "archive": {"sha256": "067bf857d46979d1a6a807c4a1c5ead177679b807b17d4db4e00c911a4eb046d", "member_count": 18, "crc_testzip": "PASS"},
+  "submission": null,
+  "decision": "Do not submit"
+}

@@ -1,0 +1,19 @@
+{
+  "experiment": "exp-134",
+  "status": "closed_no_go_dqi_gate",
+  "source": "aiokajima/quantum-goodpjw-3340544-reproduction-public",
+  "public_score": 33.40544,
+  "archive": {
+    "sha256": "067bf857d46979d1a6a807c4a1c5ead177679b807b17d4db4e00c911a4eb046d",
+    "member_count": 18,
+    "crc_testzip": "PASS"
+  },
+  "components": {
+    "dqi": {"status": "PASS", "score": 306423123329.58777, "qubits": 900, "value_errors": 1, "phase_errors": 0, "sha256": "3fb3bafb43fe78f55c2d3f8b8ca996dd20738f177992cef3fca227b481ffcc0f"},
+    "invsqrt": {"status": "PASS", "score": 60145.76913585312, "qubits": 36, "sha256": "4c903fac94428b7f3c6754b6867766ea5c3452c20a5a649815bc8b0494ea4e09"},
+    "chemistry": {"status": "PASS", "score": 249035835.81753036, "qubits": 405, "sha256": "33cf4f887c305dd999c2c878fe0492ee89110f7a9b6b41f6ffd602600c971aec"}
+  },
+  "gate": {"current_dqi_gate": 257362135701.191, "dqi_excess_fraction": 0.19077110182125},
+  "submission": null,
+  "decision": "Do not submit; retain as public benchmark."
+}
