@@ -1,0 +1,19 @@
+{
+  "experiment": "exp-131",
+  "checked_utc": "2026-12-02",
+  "status": "closed_no_go_public_artifact",
+  "kernels": [
+    "ozertuu/google-quantum-ai-vqcc-33-40544-sota-apex",
+    "goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-40544",
+    "alexchilton/33-41-lb-which-circuits-survive-private-salt"
+  ],
+  "public_frontier": 33.40543,
+  "rank_1": 35.08412,
+  "local_verified_reference_gm": 33.354482612477284,
+  "known_members": {
+    "invsqrt": "4c903fac94428b7f3c6754b6867766ea5c3452c20a5a649815bc8b0494ea4e09",
+    "dqi": "3fb3bafb43fe78f55c2d3f8b8ca996dd20738f177992cef3fca227b481ffcc0f"
+  },
+  "submission": false,
+  "decision": "Do not submit public-artifact refresh; wait for source-owned improvement."
+}
