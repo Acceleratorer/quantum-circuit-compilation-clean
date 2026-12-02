@@ -1,0 +1,21 @@
+{
+  "experiment": "exp-135",
+  "source": "zongaobian/quantum-circuits-signed-digits-bm-psi-qrom",
+  "archive_sha256": "d2dfbf888b9132303b707f639ebb189a03fac85f27d8a7ab287049023c80ae05",
+  "official_verification": {
+    "status": "PASS",
+    "shots": 4096,
+    "Q": 883,
+    "T": 468081.8425292969,
+    "value_errors": 0,
+    "phase_errors": 0
+  },
+  "gate": {
+    "rank1_dqi_gate": 257362135701.191,
+    "unpenalized_q2t": 364958263719.82495,
+    "conservative_score": 434760350875.70703,
+    "excess_fraction": 0.6892941523475828
+  },
+  "decision": "closed_no_go_dqi_gate",
+  "submission": null
+}

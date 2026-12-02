@@ -1,0 +1,28 @@
+{
+  "experiment": "exp-135",
+  "status": "closed_no_go_dqi_gate",
+  "source": "zongaobian/quantum-circuits-signed-digits-bm-psi-qrom",
+  "source_dataset": "zongaobian/quantum-circuits-signed-digits-bmpsi-and-qrom",
+  "archive_sha256": "d2dfbf888b9132303b707f639ebb189a03fac85f27d8a7ab287049023c80ae05",
+  "dqi_member_sha256": "80897db7042fee6354f05b4edd6199e6e32530b7e8dd38758f660cc56bc32b78",
+  "official_verification": {
+    "status": "PASS",
+    "verified_shots": 4096,
+    "value_errors": 0,
+    "phase_errors": 0,
+    "num_qubits": 883,
+    "toffoli_count": 468081.8425292969,
+    "effective_error_rate": 0.00016921106807093686,
+    "repetition_factor_local": 1.0789572518465567,
+    "score_local": 393774365261.83325
+  },
+  "gate_analysis": {
+    "rank1_dqi_gate": 257362135701.191,
+    "q_squared_times_t": 364958263719.82495,
+    "conservative_repetition_factor": 1.1912604648115832,
+    "conservative_score": 434760350875.70703,
+    "excess_fraction": 0.6892941523475828,
+    "submission": null
+  },
+  "decision": "Do not submit; public archive is far above the DQI gate and is not source-owned."
+}
