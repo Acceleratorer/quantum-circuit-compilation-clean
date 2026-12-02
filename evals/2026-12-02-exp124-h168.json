@@ -1,0 +1,23 @@
+{
+  "experiment": "exp-124",
+  "status": "CLOSED_NO_GO_SOURCE_AND_RESOURCE_GATE",
+  "idea": "H168",
+  "task": "invsqrt",
+  "source": "kaggle/staging/exp124/kadirov/before-you-spend-a-submission-141-vqcc-ideas.ipynb",
+  "evidence": {
+    "model_full_domain_failures": 0,
+    "worst_error_tolerance_ratio": 0.9098,
+    "stock_error_tolerance_ratio": 0.9488,
+    "estimated_loader_ands": 29,
+    "stock_loader_ands": 28,
+    "complete_circuit": false,
+    "official_verifier_receipt": false
+  },
+  "resource_context": {
+    "related_h167_quick_q": 55,
+    "related_h167_quick_q_times_c": 95940,
+    "stock_frontier_q_times_c": 80163
+  },
+  "build_launched": false,
+  "submission": false
+}
