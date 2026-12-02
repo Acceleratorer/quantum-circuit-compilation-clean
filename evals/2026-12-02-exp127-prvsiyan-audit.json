@@ -1,0 +1,10 @@
+{
+  "experiment": "exp-127",
+  "status": "CLOSED_NO_GO_KNOWN_COMPONENTS",
+  "kernel": "prvsiyan/verifier-guided-quantum-circuit-optimization",
+  "archive_sha256": "450b08e39978378cdd4cdbf79c21e624f6e8c0556ef0b0632f00c22d0ac4dd88",
+  "official_verifiers": {"dqi":"PASS", "invsqrt":"PASS", "chemistry":"PASS"},
+  "metrics": {"geometric_mean":33.35447160944746,"dqi_mean_t":316111.1348046875,"dqi_qubits":900,"invsqrt_cost":60145.76913585312,"chemistry_cost":249036082.27470684,"rank1":35.08412},
+  "provenance": "known public components; no new source-owned DQI",
+  "decision": "audit_only_no_submission"
+}
