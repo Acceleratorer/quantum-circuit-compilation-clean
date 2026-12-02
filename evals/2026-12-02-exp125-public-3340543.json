@@ -1,0 +1,10 @@
+{
+  "experiment": "exp-125",
+  "status": "VERIFIED_PUBLIC_FRONTIER_NOT_TOP1",
+  "source": "goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-4054",
+  "archive_sha256": "328d6a5250a22e4d11db3029253ecc4fe5e44d4d9d047572c4a62904c7dba2ad",
+  "official_verifiers": {"dqi":"PASS", "invsqrt":"PASS", "chemistry":"PASS"},
+  "metrics": {"local_geometric_mean":33.354471606759176,"public_score":33.40543,"rank1_score":35.08412,"gap_to_rank1":1.68122},
+  "submission_refs": ["public kernel artifact; no new submission made in this record"],
+  "decision": "retain_as_public_reproducibility_frontier"
+}
