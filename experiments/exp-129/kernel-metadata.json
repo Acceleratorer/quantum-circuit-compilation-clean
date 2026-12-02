@@ -1,0 +1,15 @@
+{
+  "id": "accelra/exp-129-qzip-verifier",
+  "title": "exp-129-qzip-verifier",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["alexchilton/qcc-schur-dqi-rebuild"],
+  "competition_sources": ["google-verifiable-quantum-circuit-compilation"],
+  "model_sources": [],
+  "machine_shape": "None"
+}

@@ -1,0 +1,32 @@
+{
+  "experiment": "exp-129",
+  "status": "closed_no_go_score_gate",
+  "source": {
+    "dataset": "alexchilton/qcc-schur-dqi-rebuild",
+    "files": {
+      "dqi_oz882.qzip": "d715144d5656e13f3d40138c2f283b8d152d7437cbb83b04581a812c2e31fe7e",
+      "kirill_qrom_tower42.qzip": "3e2afa7bdf57cdee34c2cdcbdb2e21e71ea79119ea541e2b97ea9dc47528e1ad",
+      "chem_j4.qzip": "5c5f2915eb2a02a382bfaa7c42bbc5f7546b90cdb8eaef840acdbd549f46b3f5",
+      "chem_rustad_mm.qzip": "4e3dc1c381fe5a1b02fbb175e07050e83d97e3592a4f7c7ad65429ce61fcd72"
+    }
+  },
+  "frontier": {
+    "best_public_score": 33.40543,
+    "rank1_score": 35.08412,
+    "dqi_frontier_score_approx": 305024000000.0
+  },
+  "chemistry": {
+    "chem_j4": {"status":"PASS", "toffoli_per_pass":20966.0, "qubits":423, "submission_sha256":"957905195456942e45429afb6b1f6c2a79bc8180c4200ff710de3142051e7745"},
+    "chem_rustad_mm": {"status":"PASS", "toffoli_per_pass":21922.0, "qubits":415, "submission_sha256":"5d3fdb4b9cb9d6a60e0c043c5584293eff9c2e17e23c8fc1698a7d7d59d4a813"}
+  },
+  "kirill_smoke": {
+    "invsqrt": {"status":"PASS", "shots_per_x":1, "max_x":256, "score":163807.11290743932, "num_qubits":95, "circuit_sha256":"497b161bc468654b5b2570cfaa006ce336dec9b8c89f82f048fcca4e6e8f7919"},
+    "dqi": {"status":"PASS", "num_shots":2048, "score":14477048314704.564, "num_qubits":1818, "toffoli_count":583422.9296875, "effective_error_rate":0.042396719301426355, "circuit_sha256":"05453a3aec72bb0f62db66fe6e3326804475233f4e92cfe5f37ca446146969c4"}
+  },
+  "gate": {
+    "dqi_static_lower_bound_q2t": 1927170000000.0,
+    "dqi_lower_bound_ratio_to_frontier": 6.318,
+    "decision": "no_submission"
+  }
+}
+
