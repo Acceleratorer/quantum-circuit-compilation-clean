@@ -1,0 +1,27 @@
+{
+  "experiment": "exp-123",
+  "status": "CLOSED_NO_GO_SCORE_GATE",
+  "kernel": "accelra/exp-123-light-mu-dqi-verification",
+  "kernel_version": 3,
+  "source_dataset": "konradbhopenottaken/qcc-light-mu-selector-dqi",
+  "compiled_only": true,
+  "candidate_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+  "official_verifier": {
+    "status": "PASS",
+    "score": 306425274449.66595,
+    "toffoli_count": 316113.3539355469,
+    "max_toffoli_count": 318962,
+    "num_qubits": 900,
+    "value_errors": 1,
+    "phase_errors": 0,
+    "verified_shots": 102400,
+    "repetition_factor": 1.1967314991687559
+  },
+  "gate": {
+    "source_owned_common_r_bill": 257362135701.191,
+    "above_gate_pct": 19.06385281377967,
+    "required_mean_t_reduction_approx": 57861,
+    "meets_gate": false
+  },
+  "submission": false
+}
