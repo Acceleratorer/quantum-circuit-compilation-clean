@@ -1,0 +1,16 @@
+{
+  "experiment": "exp-128",
+  "status": "closed_no_go_public_artifacts",
+  "leader_score": 35.08412,
+  "best_existing_public_score": 33.40543,
+  "scan_results": {
+    "alexchilton_33_41": {"local_gm": 33.4054, "source_owned": false},
+    "junmiaotiao_assembly": {"local_gm": 33.30875791209151, "source_owned": false},
+    "kozykappa_cheapest_set": {"local_gm": 33.35447160944746, "source_owned": false, "archive_sha256": "450b08e39978378cdd4cdbf79c21e624f6e8c0556ef0b0632f00c22d0ac4dd88"},
+    "mizeroluckygall_repair": {"local_gm": 33.354471606759176, "source_owned": false},
+    "darkgobelin_36q": {"local_gm": 33.398385981845706, "source_owned": false},
+    "exp128_ahmed": {"local_gm": 24.9416, "source_owned": false},
+    "exp128_dmitrii": {"local_gm": 25.009, "source_owned": false}
+  },
+  "decision": "no_submission"
+}
