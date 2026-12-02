@@ -33,8 +33,9 @@ The kernel's downloaded receipt reports local default-salt verifier GM `33.57154
 - Submission ref: `59272114`
 - Initial status: `PENDING`
 - Remaining daily submissions immediately after upload: 2
-- Submitted: `2026-12-02 21:?? UTC` (Kaggle CLI accepted the upload; exact timestamp is read from the submission poll)
+- Submitted: `2026-12-02 21:41:38 UTC`
 
 ## Decision
 
 This is the only next candidate worth a submission slot because its DQI member differs from exp-136. Do not submit the same archive again.
+
