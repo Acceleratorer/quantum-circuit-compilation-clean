@@ -1,0 +1,12 @@
+{
+  "experiment": "exp-126",
+  "status": "CLOSED_NO_BINARY_SCREEN",
+  "question": "Can the existing v12 shared-control pass be screened for another large DQI reduction?",
+  "evidence": {
+    "checked_in_kmx_or_kmb_files": 0,
+    "existing_v12_documented_static_toffoli_like": 367880,
+    "existing_v12_documented_qubits": 890,
+    "required_mean_reduction_for_current_gate": 57861
+  },
+  "decision": "No new circuit binary is present in the repository, so no honest post-pass count or verifier run can be produced from this checkout. Do not claim an optimization or launch a submission."
+}
