@@ -42,6 +42,12 @@
     "projected_all_components": 28.7599743978803,
     "projected_dqi_only": 32.3770116679621
   },
+  "archive": {
+    "path": "kaggle/staging/exp-133-public-cat2/submission_zip.bin",
+    "sha256": "9ef248303b4d44ad282d34e2df9ef9d49290282efa7ace18373e5152ad5724ad",
+    "member_count": 36,
+    "crc_testzip": "PASS"
+  },
   "submission": null,
   "decision": "Do not submit; retain as public benchmark and attribution reference."
 }

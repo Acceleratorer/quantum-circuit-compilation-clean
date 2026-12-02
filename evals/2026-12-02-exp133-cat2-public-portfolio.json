@@ -16,6 +16,11 @@
     "all_three_replaced": 28.7599743978803,
     "dqi_only_replaced": 32.3770116679621
   },
+  "archive": {
+    "sha256": "9ef248303b4d44ad282d34e2df9ef9d49290282efa7ace18373e5152ad5724ad",
+    "member_count": 36,
+    "crc_testzip": "PASS"
+  },
   "provenance": "public Apache-2.0 benchmark; not source-owned by this repository",
   "submission": null,
   "decision": "Do not submit"
