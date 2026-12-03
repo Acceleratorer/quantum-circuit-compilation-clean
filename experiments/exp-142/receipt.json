@@ -1,0 +1,35 @@
+{
+  "id": "exp-142",
+  "date": "2026-12-03",
+  "status": "blocked_pending_kaggle_rules_acceptance",
+  "scope": "competition access and source-owned frontier audit",
+  "kaggle": {
+    "slug": "google-verifiable-quantum-circuit-compilation",
+    "listed": true,
+    "userRank": 159,
+    "latestOwnedSubmission": {"id": 59272114, "score": 33.62285, "rank": 94},
+    "leaderboardEndpoint": "403 until web rules acceptance",
+    "acceptRulesEndpoint": "/api/i/competitions.UserService/AcceptRules",
+    "acceptRulesAttempt": "400 with API token; web session unauthenticated"
+  },
+  "frontier": {
+    "liveRank1": 35.16799,
+    "publicBestObserved": 33.62285,
+    "dqiGate": 255525221514.835,
+    "sourceOwnedD80Projected": 339000000000,
+    "exp112": "closed_no_go_full_build",
+    "rank1Notebook": "unverified projection only",
+    "decision": "do_not_submit_new_archive"
+  },
+  "provenance": {
+    "policy": "reject copied archives or model-only claims",
+    "checked": "exp126, exp127, exp128, exp133, exp140, exp141 plus latest public kernel metadata",
+    "result": "no source-owned near-gate candidate found"
+  },
+  "next": [
+    "finish Kaggle web sign-in and accept rules",
+    "refresh leaderboard/submission access",
+    "continue only a source-owned candidate with static DQI <= gate",
+    "record terminal score before claiming progress"
+  ]
+}
