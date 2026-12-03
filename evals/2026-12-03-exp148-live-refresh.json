@@ -1,0 +1,41 @@
+{
+  "experiment": "exp-148",
+  "status": "closed_no_go_no_new_source",
+  "captured_utc": "2026-12-03T12:40:00Z",
+  "leaderboard": {
+    "source": "Kaggle CLI competitions leaderboard --format json",
+    "snapshot": "evals/leaderboard-2026-12-03-live.csv",
+    "rank1": 35.26648,
+    "rank2": 35.03188,
+    "accelra_score": 33.62285,
+    "accelra_rank": 375,
+    "ranked_teams": 4124,
+    "gap_to_rank1": 1.64363,
+    "rank1_team": "Entangled Team",
+    "rank2_team": "Cat with 2 Qubits"
+  },
+  "submissions": [
+    {
+      "ref": 59272114,
+      "status": "COMPLETE",
+      "score": 33.62285
+    },
+    {
+      "ref": 59271837,
+      "status": "COMPLETE",
+      "score": 33.62172
+    }
+  ],
+  "source_gate": {
+    "status": "DERIVED_NOT_MEASURED",
+    "prior_gate_from_exp120": 257362135701.191,
+    "prior_leader_score": 35.08412,
+    "current_leader_score": 35.26648,
+    "method": "Scale exp-120 fixed-component gate by (prior leader/current leader)^3; hold Invsqrt, chemistry, Q, and repetition factor fixed.",
+    "dqi_cost": 253390350619.13818,
+    "mean_toffolis_at_q890_fixed_r": 266619.8329335414,
+    "best_public_dqi_cost": 305027519333.88153,
+    "best_public_excess_fraction": 0.2037850635928804
+  },
+  "decision": "Do not submit; latest public kernels remain portfolio assembly, audit, chemistry, or decoder designs above the gate. Reopen only on a complete source-owned decoder near the gate."
+}

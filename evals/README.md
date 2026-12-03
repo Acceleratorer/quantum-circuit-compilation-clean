@@ -2,10 +2,16 @@
 
 This directory separates local verifier estimates from Kaggle results.
 
+## 2026-12-03 exp-148 live refresh — queue closed
+
+- Kaggle CLI currently reports rank 1 at `35.26648`, rank 2 at `35.03188`, and Accelra's terminal best at `33.62285`.
+- The refreshed fixed-component tie calculation gives a derived source-owned DQI target of `253,390,350,619.138` (`266,619.833` mean Toffolis at Q=890 with fixed repetition factor).
+- The cheapest public DQI remains `305,027,519,333.882`, or `20.38%` above that target. No complete source-owned decoder was found; no submission was made. See [the receipt](2026-12-03-exp148-live-refresh.json) and [live snapshot](leaderboard-2026-12-03-live.csv).
+
 ## 2026-12-03 exp-143 Apache public-circuit dataset — closed no-go
 
 - `manwithacat/vqcc-apache-public-circuits` was screened from its manifest and helper without downloading or executing the 10,469 circuit payload files.
-- The best DQI is `305.022B`, while the current derived source-owned tie gate is `255.525B` (`19.3707%` lower).
+- The best DQI is `305.022B`, while the derived source-owned tie gate in that historical audit was `255.525B` (`19.3707%` lower).
 - The helper's `33.62317` geometric mean is a local projection, not a Kaggle score. No archive was built or submitted. See [the receipt](2026-12-03-exp143-apache-dataset-audit.json) and [experiment notes](../experiments/exp-143/README.md).
 
 ## 2026-12-03 exp-139 frontier refresh — closed no-go
@@ -13,7 +19,7 @@ This directory separates local verifier estimates from Kaggle results.
 - The terminal leaderboard snapshot has 4,104 ranked teams: rank 1 is 35.16799, rank 2 is 35.03188, and Accelra is rank 94 at 33.62285.
 - Submissions 59272114 and 59271837 are terminal at 33.62285 and 33.62172.
 - The refreshed public manifest has 166 DQI rows; its cheapest DQI is 305,027,519,333.88.
-- Rescaling exp-120's fixed-component tie gate to the current leader gives a derived target of 255,525,221,514.835; this is not a measured leader DQI cost.
+- Rescaling exp-120's fixed-component tie gate to that historical leader gives a derived target of 255,525,221,514.835; this is not a measured leader DQI cost.
 - No new source-owned decoder was found, so no new submission was made. See the receipt, experiment, and leaderboard snapshot in this directory.
 
 ## 2026-11-26 exp-077 phase-product rank screen — no-go
