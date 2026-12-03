@@ -1,3 +1,3 @@
-# Milestone: exp-136 submission accepted
+# Milestone: exp-136 submission completed
 
-The 33.62172 public Apache bundle was successfully uploaded as Kaggle submission `59271837`. The result remains `PENDING`; no rank or final score is asserted until Kaggle finishes evaluation.
+Kaggle submission 59271837 returned COMPLETE at public score **33.62172**. This is the public Apache bundle reference; it is not a source-owned generator result.

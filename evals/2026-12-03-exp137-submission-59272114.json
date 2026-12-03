@@ -3,8 +3,8 @@
   "competition": "google-verifiable-quantum-circuit-compilation",
   "account": "accelra",
   "submission_ref": 59272114,
-  "status": "PENDING",
-  "public_score": null,
+  "status": "COMPLETE",
+  "public_score": 33.62285,
   "private_score": null,
   "claimed_upstream_score": 33.62285,
   "archive_sha256": "6e1e54f710a54b072a619a053ab92e38b32876c89919679b326b15e4c22e400d",
@@ -14,5 +14,6 @@
   "dqi_sha256": "3fb3bafb43fe78f55c2d3f8b8ca996dd20738f177992cef3fca227b481ffcc0f",
   "chemistry_table_sha256": "91b65cdf2beee3c2bde8e87c240db34b4f686a9f6d7e056a607df4c1be6c7167",
   "kernel": "ozertuu/google-quantum-ai-vqcc-33-62285-sota-apex",
-  "note": "Kaggle accepted the upload; terminal score pending."
+  "note": "Kaggle terminal result recorded. Public compiled-circuit archive; not source-owned prize-eligibility evidence.",
+  "latest_public_rank_snapshot": 94
 }

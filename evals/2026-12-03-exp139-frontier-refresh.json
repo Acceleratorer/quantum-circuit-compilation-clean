@@ -1,0 +1,52 @@
+{
+  "experiment": "exp-139",
+  "status": "closed_no_go_no_new_source",
+  "leaderboard": {
+    "snapshot": "evals/leaderboard-2026-12-03.csv",
+    "rank1": 35.16799,
+    "rank2": 35.03188,
+    "accelra_rank": 94,
+    "accelra_score": 33.62285,
+    "gap_to_rank1": 1.54514,
+    "snapshot_as_of_utc": "2026-12-03T01:01:59Z",
+    "ranked_teams": 4104
+  },
+  "submissions": [
+    {
+      "ref": 59272114,
+      "status": "COMPLETE",
+      "score": 33.62285
+    },
+    {
+      "ref": 59271837,
+      "status": "COMPLETE",
+      "score": 33.62172
+    }
+  ],
+  "manifest": {
+    "sha256": "3a2bd9f6daeed981a109db7493f7631e063741c036d6a962c4d66faf7740952d",
+    "dqi_rows": 166,
+    "best_dqi_sha12": "3bfc0146d522",
+    "best_dqi_cost": 305027519333.88153
+  },
+  "source_gate": {
+    "status": "DERIVED_NOT_MEASURED",
+    "prior_gate_from_exp120": 257362135701.191,
+    "prior_leader_score": 35.08412,
+    "current_leader_score": 35.16799,
+    "method": "Scale the exp-120 fixed-component tie gate by (prior leader score/current leader score)^3; hold Invsqrt, chemistry, Q, and repetition factor fixed.",
+    "dqi_cost": 255525221514.83536,
+    "mean_toffolis_at_q890_fixed_r": 270798.9844775421,
+    "best_public_excess_fraction": 0.1937276388044229
+  },
+  "decision": "Do not submit; no new source-owned decoder found.",
+  "public_kernel_audit": {
+    "frontier_analysis_notebook_sha256": "d3587d13b106cb9963ee48056ab91f0743a03938686c6b48d5a2d851a8cad0a1",
+    "frontier_analysis_saved_output_cells": 0,
+    "chemistry_refit_notebook_sha256": "59c6f53b4bcc5c4aa78430ca92a229f6017b5b57baba797b059a75e73fedc3b5",
+    "chemistry_refit_output_receipt_sha256": "77b9224888552726e6a64aee4a508e923b777e21286b4fce265fe222630d621d",
+    "chemistry_refit_archive_sha256": "45a62e1c3346a7aca1cd598a3398e4f397b4f939dae6599b6d36233a9995f031",
+    "chemistry_refit_dqi_sha256": "1e6787a014401f75fa2f1a6f759c2cce8b63c9973dcdff57a053dcbb41a30f90",
+    "rank1_team_member_kernel_search": "no new public VQCC kernel found via Kaggle CLI"
+  }
+}

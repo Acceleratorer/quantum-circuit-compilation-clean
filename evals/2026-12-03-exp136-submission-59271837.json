@@ -3,13 +3,14 @@
   "competition": "google-verifiable-quantum-circuit-compilation",
   "account": "accelra",
   "submission_ref": 59271837,
-  "status": "PENDING",
-  "public_score": null,
+  "status": "COMPLETE",
+  "public_score": 33.62172,
   "private_score": null,
   "claimed_upstream_score": 33.62172,
   "archive_sha256": "8ad8ecbd7ce0f61abeaaae849d93c7ce86a9a7ac509bf2d6f2321f3eca1a5d01",
   "archive_members": 18,
   "archive_integrity": "PASS",
   "submitted_at_utc": "2026-12-02T21:31:00.197000Z",
-  "note": "Kaggle accepted the upload; terminal score pending."
+  "note": "Kaggle terminal result recorded. Public compiled-circuit archive; not source-owned prize-eligibility evidence.",
+  "latest_public_rank_snapshot": null
 }

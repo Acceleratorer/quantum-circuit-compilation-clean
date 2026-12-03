@@ -4,9 +4,11 @@ title: Public 33.62172 Apache bundle submission
 task: portfolio
 competition: google-verifiable-quantum-circuit-compilation
 date: 2026-12-03
-status: submitted_pending
+status: complete
 submission_ref: 59271837
 claimed_public_score: 33.62172
+public_score: 33.62172
+terminal_status: COMPLETE
 ---
 
 # exp-136 — Public 33.62172 Apache bundle
@@ -26,12 +28,12 @@ This experiment submits the independently downloaded public `aaronflouro/vqcc-33
 
 - Account: `accelra`
 - Submission ref: `59271837`
-- Initial status: `PENDING`
+- Initial upload status: `PENDING`
 - Submitted UTC: `2026-12-02 21:31:00`
 - Remaining daily submissions immediately after upload: 3
 
-The score and rank are not claimed until Kaggle returns a terminal status. This receipt is intentionally kept separate from the local verifier audits because the archive is source provenance from a public Kaggle artifact, not a source-built candidate.
+Kaggle returned COMPLETE with public score 33.62172. The 2026-12-03 leaderboard snapshot places the team at rank 94 for its best score 33.62285. This receipt is intentionally kept separate from the local verifier audits because the archive is source provenance from a public Kaggle artifact, not a source-built candidate.
 
-## Next action
+## Decision
 
-Poll ref `59271837`, then record the terminal public score/private score and update the milestone. Do not spend another submission slot on this same archive.
+Terminal result: 33.62172. Do not spend another submission slot on this same archive.

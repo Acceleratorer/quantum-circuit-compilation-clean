@@ -1,59 +1,29 @@
 ---
 id: plan
-updated: 2026-12-02
-direction: D-005
-status: public_frontier_and_h195_linear_screen_closed_no_go
-latest_audit: exp-123 closed compiled-only light-mu DQI lead at 306.425B
+updated: 2026-12-03
+direction: source_owned_dqi_near_rank1_gate
+status: no_active_build_waiting_for_new_quantified_source_lead
+latest_audit: exp-139 public frontier and rank-1 audit; no new source-owned DQI
 ---
 
-## Next experiment
+## Objective
 
-There is no active full build. The latest live frontier is 35.08412; our
-best completed submission is exp-109 at 33.40290 (team best approximately
-33.40293), a 1.68122-point gap. Exp-120 refreshed the public frontier and
-exp-121 audited the newest public optimizer; neither found a source-owned DQI
-construction near the common-R gate.
+Continue toward a prize-eligible Top-1 result. A leaderboard score from public compiled circuits is useful as a reference, but does not satisfy the source-owned generator requirement. The latest public leaderboard snapshot places Accelra at rank 94 with 33.62285, 1.54514 points behind rank 1 at 35.16799. The best eligible source-owned submission remains exp-065 at 28.71611.
 
-The retained source-owned DQI baseline is Q≈890 with mean T≈359,300.734 and a
-common-R bill of approximately 257.362B. A new candidate still needs roughly
-57,861 mean-Toffoli reduction at Q<=900. The strongest complete public receipt
-checked in exp-120 is a Q=900 DQI at 306.423B with one observed error, assembled
-from known public components. Exp-122 tested the concrete H195 shortcut: the
-source-owned 70-word initial map has exact rank 70 over GF(2^12), and removing
-the last one or two output words lowers rank to 69 or 68. Directly dropping or
-linearly reconstructing `u,v` is closed. Do not launch another private kernel
-or submission until a source-owned DQI algorithm or transformation has an
-explicit resource screen near 257.362B.
+## Current engineering gate
 
-Exp-119 remains the bounded public DQI source scan; exp-120 is the frontier
-refresh; exp-121 is the public optimizer audit; exp-122 is the H195 rank screen;
-exp-123 verifies the newly published light-mu DQI member and closes it on the
-score gate. All closed without a Top-1 build or submission. Compiled public
-circuits remain provenance-excluded from source-owned work.
+The retained source-owned decoder baseline is approximately Q=890 and 359,300.734 mean Toffolis. Exp-120 derived a 257.362B tie gate at leader score 35.08412. Re-scaling that fixed-component gate to the 2026-12-03 leader score 35.16799 gives a current common-R DQI target of 255.525B, or about 270,799 mean Toffolis at Q=890 and fixed repetition factor. This is a derived tie target, not a measured leader component cost. The cheapest circuit in the refreshed public manifest is 305.028B and is not a source generator. Do not launch a large build, private verifier job, or submission until a source-owned algorithm has an explicit resource screen close to that gate.
 
-## Current gate (refreshed 2026-12-02)
+## Latest evidence
 
-- Live rank 1 is `35.08412`; exp-109 is our best completed submission at
-  `33.40290`, with team best approximately `33.40293`.
-- The fixed-component DQI common-R gate is approximately `257.362B`.
-  Existing public DQI candidates around `305B` do not clear it.
+- Exp-136 (59271837) completed at 33.62172; exp-137 (59272114) completed at 33.62285. Both are public compiled-circuit archives, not eligible source-owned submissions.
+- Exp-139 refreshed the public manifest and audited recent notebooks. The analysis notebook adds no circuit; newest archive/refit notebooks reuse known DQI hashes; no public kernel from rank 1's members exposed a new VQCC decoder.
+- The best public DQI remains about 19.37% above the source-owned common-R gate.
+- Recent bounded screens (exp-110 through exp-139) closed selector, rank, scan, and public-artifact leads without an admissible near-gate source construction.
 
-## Closed recent directions
+## Reopen conditions
 
-- Exp-120: no source-owned near-gate DQI build in the public frontier refresh.
-- Exp-121: the prvsiyan optimizer assembles known components; local GM is
-  33.35447 and no new circuit is generated.
-- Exp-122: direct linear H195 `u,v` elimination is refuted by exact rank.
-- Exp-123: compiled-only light-mu DQI hash `6f292c66...` passes at Q=900 and
-  `306.425B`, about 19.06% above the source-owned common-R gate; no submission.
-- Exp-110 paired ABI repair has only about 1,104T static credit, far below the
-  required gate.
+1. A source-owned DQI design has a defensible resource estimate near 255.525B, including width, Toffolis, cleanup, and phase correctness; or
+2. New primary evidence supplies a materially better source-level construction or a verified Top-1 candidate that can be independently attributed and rebuilt.
 
-## Not pursued
-
-- Public component assembly, chemistry-only refits, inverse-square-root-only
-  changes, and static audits without a new DQI generator.
-- Direct port of the published complete reversible BM circuit; it misses the
-  eligible Q²T gate by a wide margin.
-- D-005 remains closed; its proposed BM state could not be mapped to the pinned
-  exp-063 generator.
+Then rebuild from source, run the official verifiers, record exact hashes and salts, compare the complete portfolio score, and only submit a distinct candidate with evidence of improvement.

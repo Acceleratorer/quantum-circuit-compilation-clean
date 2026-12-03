@@ -4,9 +4,11 @@ title: Public 33.62285 candidate with 3fb3bafb DQI
 task: portfolio
 competition: google-verifiable-quantum-circuit-compilation
 date: 2026-12-03
-status: submitted_pending
+status: complete
 submission_ref: 59272114
 claimed_public_score: 33.62285
+public_score: 33.62285
+terminal_status: COMPLETE
 ---
 
 # exp-137 — 3fb3bafb DQI swap
@@ -25,17 +27,17 @@ This candidate is the newer public archive emitted by `ozertuu/google-quantum-ai
 - Claimed upstream public score: `33.62285`
 - Kernel provenance: `ozertuu/google-quantum-ai-vqcc-33-62285-sota-apex`
 
-The kernel's downloaded receipt reports local default-salt verifier GM `33.5715476613`; the title's `33.62285` is treated as a public-LB claim until Kaggle returns our terminal score.
+The kernel receipt reports local default-salt verifier GM 33.5715476613; Kaggle returned terminal public score 33.62285.
 
 ## Kaggle submission
 
 - Account: `accelra`
 - Submission ref: `59272114`
-- Initial status: `PENDING`
+- Initial upload status: `PENDING`
 - Remaining daily submissions immediately after upload: 2
 - Submitted: `2026-12-02 21:41:38 UTC`
 
 ## Decision
 
-This is the only next candidate worth a submission slot because its DQI member differs from exp-136. Do not submit the same archive again.
+This submission completed at 33.62285, matching the upstream public claim. It is a public compiled-circuit reference, not source-owned evidence. Do not resubmit the same archive.
 

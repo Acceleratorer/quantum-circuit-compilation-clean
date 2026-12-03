@@ -2,6 +2,14 @@
 
 This directory separates local verifier estimates from Kaggle results.
 
+## 2026-12-03 exp-139 frontier refresh — closed no-go
+
+- The terminal leaderboard snapshot has 4,104 ranked teams: rank 1 is 35.16799, rank 2 is 35.03188, and Accelra is rank 94 at 33.62285.
+- Submissions 59272114 and 59271837 are terminal at 33.62285 and 33.62172.
+- The refreshed public manifest has 166 DQI rows; its cheapest DQI is 305,027,519,333.88.
+- Rescaling exp-120's fixed-component tie gate to the current leader gives a derived target of 255,525,221,514.835; this is not a measured leader DQI cost.
+- No new source-owned decoder was found, so no new submission was made. See the receipt, experiment, and leaderboard snapshot in this directory.
+
 ## 2026-11-26 exp-077 phase-product rank screen — no-go
 
 - The experiment built the older `pro_q2_897` source variant, not exp-074's

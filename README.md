@@ -6,18 +6,20 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 
 | Item | Value |
 |---|---:|
-| Live rank 1 | **35.16799**, `Entangled Team` |
-| Latest submitted frontier references | **33.62172** exp-136 (`59271837`) and **33.62285 claim** exp-137 (`59272114`), both pending |
-| Latest multi-salt-safe public DQI | **305.034B**, artifact `6f78ecdd`, Q=900 |
-| Current rank-1 DQI cost gate | **257.362B** |
-| Public DQI gap to gate | **18.5231%** |
-| Latest indexed private DQI candidate | **317.509B**, artifact `3c03fa53`, Q=889 |
+| Live rank 1 (2026-12-03 snapshot) | **35.16799**, Entangled Team |
+| Accelra public rank | **94**, score **33.62285** |
+| Terminal submissions | exp-137 59272114: **33.62285**; exp-136 59271837: **33.62172** |
+| Gap to public rank 1 | **1.54514** score points |
+| Best public DQI in refreshed manifest | **305.028B**, artifact **3bfc0146**, Q=900 |
+| Source-owned DQI score-equivalent gate | **255.525B** |
+| Best public DQI gap to gate | **19.3728%** |
+| Best eligible source-owned submission | **28.71611**, exp-065 (58832495) |
 
-The latest public frontier is **35.16799**. Exp-136 and exp-137 are pending Kaggle evaluation; their upstream public claims are 33.62172 and 33.62285 respectively. Neither is counted as a terminal score until Kaggle returns `COMPLETE`. The latest public DQI remains above the current rank-1 cost gate. The complete submission receipt is recorded in [`exp-132`](experiments/exp-132/README.md), with the pending submission receipts in [`exp-136`](experiments/exp-136/README.md) and [`exp-137`](experiments/exp-137/README.md).
+The two 33.62 submissions are terminal Kaggle results, but both were assembled from public compiled circuits and do not establish a prize-eligible source-owned result. The latest refreshed public-circuit manifest still has no DQI near the source-owned gate. Exp-139 records the leaderboard and source audit; no new submission was made. See the [leaderboard snapshot](evals/leaderboard-2026-12-03.csv), [exp-139](experiments/exp-139/README.md), and terminal receipts for [exp-136](experiments/exp-136/README.md) and [exp-137](experiments/exp-137/README.md).
 
 Exp-112 completed the remaining paired C/F selector law in a 16-state,
 forward/reverse algebraic probe with phase and scratch repayment, but its
-conservative 1,104-T charge is only 1.91% of the 57,861-T DQI gate. It is
+conservative 1,104-T charge is only 1.91% of the prior 57,861-T DQI reduction screen. It is
 closed as a no-go for a D80 build or submission; see [`exp-112`](experiments/exp-112/README.md).
 
 Exp-113 audited the retained integration_v6/v7 source packets. Their own
@@ -39,16 +41,7 @@ scores are historical Kaggle measurements only. Neither demonstrates our own
 generator or counts as eligible evidence for the source-owned goal; see the
 [provenance receipt](evals/2026-11-23-submission-58771243-provenance.json).
 
-The latest full leaderboard snapshot is from `2026-11-27T15:36:13Z`; its CSV
-has 3,820 ranked teams. Accelra's `33.17067` leaderboard score is from a public
-circuit archive. Exp-065 is the best eligible source-owned submission at
-`28.71611` (ref `58832495`), while S-001 is a `31.79818` verifier projection,
-not a Kaggle score. The live leader is at `34.66186`; with S-001's other
-components fixed, matching it requires DQI mean Toffolis at or below
-`275,376.53` at `Q=890` under the fixed repetition factor. This is a
-score-equivalence gate, not the leader's measured DQI cost. The refreshed
-leaderboard and gate are recorded in
-[`evals/2026-11-27-live-gate-153613Z.json`](evals/2026-11-27-live-gate-153613Z.json).
+The 2026-12-03 leaderboard snapshot has 4,104 ranked teams. Accelra's terminal best is 33.62285 at rank 94, while rank 1 is 35.16799. Exp-065 remains the best eligible source-owned submission at 28.71611 (ref 58832495); S-001 is a historical verifier projection, not a Kaggle score. The current derived DQI tie target is 255,525,221,514.835 under fixed other components, Q, and repetition factor. This is a score-equivalence target, not the leader's measured DQI cost. See the [current snapshot](evals/leaderboard-2026-12-03.csv) and [exp-139 audit](experiments/exp-139/README.md).
 Exp-072's
 ten DQI rewrites changed the final circuit hash from exp-071's `4b572141…` to
 `6f78ecdd…`; exp-066 and exp-072 both observed four value errors on that
