@@ -1,0 +1,10 @@
+{
+  "experiment": "exp-150",
+  "date": "2026-12-03",
+  "status": "closed_no_go_source_screen",
+  "candidates": ["acc1", "candidate_1", "candidate_2", "candidate_3", "candidate_4"],
+  "complete_source_owned_lead": false,
+  "gate_mean_toffolis_q890": 266619.8329335414,
+  "build_started": false,
+  "submission_made": false
+}
