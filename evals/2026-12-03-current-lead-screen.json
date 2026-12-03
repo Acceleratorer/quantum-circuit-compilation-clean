@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-03",
+  "objective": "find a source-owned path toward rank 1",
+  "authoritative_snapshot": {
+    "rank_1_score": 35.16799,
+    "rank_1_team": "Entangled Team",
+    "best_user_submission": 33.62285,
+    "best_user_rank": 94,
+    "score_gap": 1.54514
+  },
+  "screened_public_kernels": [
+    {
+      "kernel": "areebbb/qai-trim-the-loader-tune-the-circuit-33-62335",
+      "finding": "chemistry loader and coefficient work; DQI is byte-for-byte reused",
+      "decision": "reject as a DQI lead"
+    },
+    {
+      "kernel": "mizeroluckygall/quantum-circuits-33-62335-archive-audit",
+      "finding": "copies the ozertuu scored archive and audits it",
+      "decision": "reject as a new circuit lead"
+    },
+    {
+      "kernel": "kozykappa/vqcc-33-6234-frontier-48-dead-toffolis-audit",
+      "finding": "public archive uses DQI 3fb3bafb; 48 never-run invsqrt gates cost zero",
+      "decision": "reject as a Top-1 lever"
+    },
+    {
+      "kernel": "lestep/vqcc-hybrid-v36",
+      "finding": "portfolio assembly and cached public circuit sources",
+      "decision": "reject as source-owned improvement"
+    },
+    {
+      "kernel": "tonylica/quantum-ai-32-85306-ready",
+      "finding": "source build reproduces DQI 4b572141; public notebook is an older 32.85306 release",
+      "decision": "retain as lineage evidence, not a new lead"
+    }
+  ],
+  "decision": "closed_no_new_source_owned_lead",
+  "next_gate": "Do not download or build another large archive until a public source describes a complete DQI design with projected Q²T at or below 255.525B, or an independently measurable equivalent.",
+  "large_archive_downloaded": false,
+  "submission_made": false
+}
