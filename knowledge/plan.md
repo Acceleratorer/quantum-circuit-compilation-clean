@@ -3,7 +3,7 @@ id: plan
 updated: 2026-12-03
 direction: source_owned_dqi_near_rank1_gate
 status: no_active_build_waiting_for_new_quantified_source_lead
-latest_audit: exp-139 public frontier and rank-1 audit; no new source-owned DQI
+latest_audit: exp-145 Goodpjw 33.62335 chemistry-only frontier; no new source-owned DQI
 ---
 
 ## Objective
@@ -19,6 +19,7 @@ The retained source-owned decoder baseline is approximately Q=890 and 359,300.73
 - Exp-136 (59271837) completed at 33.62172; exp-137 (59272114) completed at 33.62285. Both are public compiled-circuit archives, not eligible source-owned submissions.
 - Exp-139 refreshed the public manifest and audited recent notebooks. The analysis notebook adds no circuit; newest archive/refit notebooks reuse known DQI hashes; no public kernel from rank 1's members exposed a new VQCC decoder.
 - The best public DQI remains about 19.37% above the source-owned common-R gate.
+- Exp-145's newest public 33.62335 lead keeps the exact same DQI hash `3fb3bafb` and measured cost `306.423B`; its gain is chemistry weights only. See [exp-145](../experiments/exp-145/README.md).
 - Recent bounded screens (exp-110 through exp-139) closed selector, rank, scan, and public-artifact leads without an admissible near-gate source construction.
 
 ## Reopen conditions
