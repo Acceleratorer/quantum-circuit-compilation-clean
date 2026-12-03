@@ -1,0 +1,24 @@
+{
+  "experiment": "exp-152",
+  "date": "2026-12-03",
+  "submission_59309388": "PENDING",
+  "leaderboard_rank1_cached": 35.26648,
+  "dqi_dual_moment": {
+    "full_q": 953,
+    "full_cost": 414662404876.89,
+    "paired_q": 899,
+    "paired_cost": 768739911446.18,
+    "decision": "no-go"
+  },
+  "areeb_chemistry": {
+    "official_status": "PASS",
+    "cost": 244297358.40741697,
+    "current_pending_cost": 244297118.60,
+    "decision": "worse-than-pending"
+  },
+  "v156_build": {
+    "status": "stopped-before-source-emission",
+    "reason": "three pinned input archives absent"
+  },
+  "submission_made": false
+}
