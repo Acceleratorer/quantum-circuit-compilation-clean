@@ -2,6 +2,12 @@
 
 This directory separates local verifier estimates from Kaggle results.
 
+## 2026-12-03 exp-143 Apache public-circuit dataset — closed no-go
+
+- `manwithacat/vqcc-apache-public-circuits` was screened from its manifest and helper without downloading or executing the 10,469 circuit payload files.
+- The best DQI is `305.022B`, while the current derived source-owned tie gate is `255.525B` (`19.3707%` lower).
+- The helper's `33.62317` geometric mean is a local projection, not a Kaggle score. No archive was built or submitted. See [the receipt](2026-12-03-exp143-apache-dataset-audit.json) and [experiment notes](../experiments/exp-143/README.md).
+
 ## 2026-12-03 exp-139 frontier refresh — closed no-go
 
 - The terminal leaderboard snapshot has 4,104 ranked teams: rank 1 is 35.16799, rank 2 is 35.03188, and Accelra is rank 94 at 33.62285.

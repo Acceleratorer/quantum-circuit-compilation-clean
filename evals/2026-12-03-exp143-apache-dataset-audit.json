@@ -1,0 +1,57 @@
+{
+  "experiment": "exp-143",
+  "checked_utc": "2026-12-03",
+  "status": "closed_no_go_score_gate",
+  "scope": "audit manwithacat/vqcc-apache-public-circuits without downloading the full archive",
+  "dataset": {
+    "slug": "manwithacat/vqcc-apache-public-circuits",
+    "license": "apache-2.0",
+    "manifest_rows": 824,
+    "catalog_files": 10469,
+    "manifest_sha256": "8b87d88d1be0ee0a73c498e46c0b341b0973e492d6b305387e56bc7e96bed651",
+    "picker_sha256": "949e70a6b6e198722e104141a66772e3b12d945db3a6d5207022d8f9c7c49eff",
+    "catalog_sha256": "19c0e17deb624b4a0b8a2dcb66c698a0c96e4dffd36c8732205ee8ff67c465a3"
+  },
+  "best_manifest_picks": {
+    "dqi": {
+      "sha256": "3fb3bafb43fe78f55c2d3f8b8ca996dd20738f177992cef3fca227b481ffcc0f",
+      "qubits": 900,
+      "zero_failure_cost": 305022264877.43475,
+      "author": "The Loose Goose",
+      "source": "https://www.kaggle.com/datasets/konradbhopenottaken/qcc-light-mu-selector-dqi"
+    },
+    "invsqrt": {
+      "sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+      "qubits": 36,
+      "local_cost": 60127.786384860774,
+      "author": "Ertugrul Ozer",
+      "source": "https://www.kaggle.com/code/ozertuu/google-quantum-ai-vqcc-33-62172-sota-apex"
+    },
+    "chemistry": {
+      "sha256": "7961b0d6d9ae970762d2690a10d9ed908644b0167357419aac395ad4b6e322c1",
+      "qubits": 405,
+      "local_cost": 244302831.7019293,
+      "author": "manwithacat (Hedge Wizardry HW-32)",
+      "source": "https://www.kaggle.com/code/manwithacat/vqcc-hedge-wizardry-notebook"
+    }
+  },
+  "screen": {
+    "derived_source_owned_dqi_tie_gate": 255525221514.835,
+    "dqi_excess_fraction_vs_gate": 0.193707,
+    "projected_portfolio_gm": 33.6231664294848,
+    "projected_portfolio_gm_is_kaggle_score": false
+  },
+  "provenance": {
+    "payload_downloaded": false,
+    "source_rebuild_available": false,
+    "official_verifier_run_in_this_experiment": false,
+    "reason": "The dataset exposes public circuit binaries and manifest records, but no independently reproducible source build for the DQI pick."
+  },
+  "kaggle_context": {
+    "rank1_score": 35.16799,
+    "latest_owned_submission": 59272114,
+    "latest_owned_score": 33.62285,
+    "latest_owned_rank": 94
+  },
+  "decision": "Do not build or submit this dataset pick. Keep it as attributed public-frontier context; reopen only with a source-owned DQI implementation at or below the gate and official verifier receipts."
+}
