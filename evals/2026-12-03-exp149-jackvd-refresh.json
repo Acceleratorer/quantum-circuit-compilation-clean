@@ -1,0 +1,33 @@
+{
+  "experiment": "exp-149",
+  "checked_utc": "2026-12-03",
+  "status": "closed_no_go_source_gate",
+  "source": {
+    "dataset": "jackvd/dqi-dual-moment-decoder",
+    "archive": "dqi-derivative-quotient-and-public-waves.tar.xz",
+    "archive_sha256": "939f71bc34fa04d2daba1080083fccddf47f5909bba2a75884406fb9ffd79d70",
+    "generator_url_status": "404_via_git_api",
+    "downloaded_code_executed": false,
+    "downloaded_code_copied": false
+  },
+  "candidate": {
+    "qubits": 899,
+    "mean_toffoli_default": 313186.63731445314,
+    "mean_toffoli_matched": 313187.2215234375,
+    "default_cost": 301529172643.8008,
+    "verified_shots": 102400,
+    "value_errors": 0,
+    "phase_errors": 0,
+    "repetition_factor": 1.1912604648115832
+  },
+  "live_gate": {
+    "source": "evals/2026-12-03-exp148-live-refresh.json",
+    "dqi_cost": 253390350619.13818,
+    "mean_toffolis_at_q890_fixed_r": 266619.8329335414,
+    "excess_fraction": 0.1800368310268523
+  },
+  "large_archive_downloaded": false,
+  "build_launched": false,
+  "submission_made": false,
+  "decision": "Retain public measurement context; do not build or submit without an independently authored source-owned rewrite near the live gate."
+}

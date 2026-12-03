@@ -19,6 +19,8 @@ The two 33.62 submissions are terminal Kaggle results, but both were assembled f
 
 The latest terminal screens are also closed: [exp-144](experiments/exp-144/README.md) verified a chemistry refit but left DQI at 306.423B; [exp-145](experiments/exp-145/README.md) reproduced the public 33.62335 chemistry-only frontier with the same DQI hash; [exp-146](experiments/exp-146/README.md) found 48 never-run invsqrt Toffolis but zero safe deletions and negligible measured saving; and [exp-147](experiments/exp-147/README.md) screened eight DQI-related notebooks without finding a source-owned candidate near the gate. None was submitted.
 
+Exp-149 refreshed the JackVD derivative-quotient/public-waves measurement against the live gate. Its Q899 candidate is 301.529B with zero observed errors, still 18.0037% above the 253.390B source-owned gate; no source-owned rewrite or build was justified. See [the exp-149 receipt](evals/2026-12-03-exp149-jackvd-refresh.json).
+
 Exp-140 screened the JackVD `dqi-dual-moment-decoder` lead. Its public Q899 derivative-quotient/two-wave artifact reports **301.529B** with zero observed verifier errors, about **1.1469%** below the prior public-manifest best, but still **18.0037%** above the derived source-owned gate. The archive and generator URL did not provide a source-owned path for this repository, so no submission was made; see [the exp-140 evaluation](evals/2026-12-03-exp140-jackvd-dqi-lead.json).
 
 Exp-141 screened the updated `manwithacat/vqcc-hedge-wizardry` catalog. Its latest DQI micro-tweak saves 99.9 mean Toffolis, which is far below the roughly 47k mean-Toffoli reduction still required; no circuit was downloaded or submitted. See [the exp-141 evaluation](evals/2026-12-03-exp141-hedge-wizardry.json).

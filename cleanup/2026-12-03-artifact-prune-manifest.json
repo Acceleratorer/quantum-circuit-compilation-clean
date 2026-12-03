@@ -1,0 +1,1218 @@
+{
+  "mode": "apply",
+  "root": "D:\\Code\\Kaggle\\competitions\\Google Quantum AI",
+  "protected_roots": [
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\github_publish",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\source-dqi_source",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\source-chemistry_source",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\source-isr_source",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\dqi-v156-src",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\output-dziya-31",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\official_dfthcsos"
+  ],
+  "entry_count": 192,
+  "total_bytes": 367819080,
+  "entries": [
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-bm-and-mask.tar.xz",
+      "bytes": 179520,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "dc1a64a7b30215010ed4f6bf77caf843bce9eedbe178df7edeee1b9ade5721fc"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-c19-degree-and-low-lift.tar.xz",
+      "bytes": 186480,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "b23028f0dc625e7ab91ff1b3f1cdc07cf9cfb62433b906fa6eee072b3bf7867d"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-c19-paired-and-batched.tar.xz",
+      "bytes": 276484,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "90d5d6bfaa1fbe40f5d7d76809649846c6d13f223a4b0b869d95193052610860"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-c19-shared-norms-and-series.tar.xz",
+      "bytes": 302288,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "2a00cf2413aa1efa7437b7f68eed3fba0c16ee8934a326d3e381eea19a2fd6ca"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-c32-chart-and-mask-receiver.tar.xz",
+      "bytes": 172572,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "d9c54aae88cb20c6e80377a7442e582ab16ea639a1e8fb2a6794384a377034e6"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-deferred-wrap-and-pole-chains.tar.xz",
+      "bytes": 207320,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "dd2be8104c8edcb6887dd0392b604978aab0ae8118278538f4aed0bc0dddd507"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-derivative-quotient-and-public-waves.tar.xz",
+      "bytes": 1304456,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "939f71bc34fa04d2daba1080083fccddf47f5909bba2a75884406fb9ffd79d70"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-direct-coefficient-preparation.tar.xz",
+      "bytes": 182008,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "e1cd4432e7954c197bb9ab6c4581ea68e8416dacb44e5687d4792863f3630bd4"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-dual-moments.tar.xz",
+      "bytes": 572528,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "bf143477ff4ba702c646b5cbcd9d6bc55e7c09dc28cafb50d77d204ea4cf0c56"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-forney-history-and-schur-poles.tar.xz",
+      "bytes": 611564,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "fdc165fcdd56a45272d35df304b50e905e9c6b69fdf2981dc6fecffec04f5ab0"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-grouped-pivot-axis-recovery.tar.xz",
+      "bytes": 182300,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "9daab5683f98cbfbb1d2ac6b6d76ffb89af2e2499b1d9289e31a01da538433de"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-hermite-decoder-and-high-tail-repair.tar.xz",
+      "bytes": 204768,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "e3c5ef0096bef094296624abbdbb3bff67f30e802e1798df56d12f0424afea16"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-hermite-stop-certificate.tar.xz",
+      "bytes": 168764,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "f0098c4caa5877c710c0e675fca646c4c5dfbe6b7887ce6d61ff24ca0f1c22f7"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-laurent-window.tar.xz",
+      "bytes": 131484,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "b6d1e25c143f4b746c0f7c781c1d48f478b4bb1d76342aea888a9e5178865f70"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-local-history-and-products.tar.xz",
+      "bytes": 214076,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "6288f4d36fcced3a972f066f42cfaf8722e7153d03bf82eccaf97ca80f1720d4"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-nine-wire-reciprocal-and-signed-fiber.tar.xz",
+      "bytes": 166204,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "48ca045aa893f56db64d27165c7d9f03da6765a0ff36c7dfb24c84f9e1eacc87"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-physical-hermite-prefix-collisions.tar.xz",
+      "bytes": 173464,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "4ca539a13d6394d4770294d27e56b5898249bc659bbd6a9463dcbddf8152dbbf"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-pivot-and-quotient.tar.xz",
+      "bytes": 195732,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "047c1c6a7474d6b13cef78dc9487b766177938ad5bb91d1cab000fa6cd974828"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/jackvd_all/dqi-pivot-return-and-packed-divsteps.tar.xz",
+      "bytes": 226672,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "7c4369c92f4f9cf0099c8e0553c17ec86e8723a4269eea7f26e2ed98ffb95728"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/lb_new/google-verifiable-quantum-circuit-compilation.zip",
+      "bytes": 136543,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "053c6f56887229d30651c903073d228580149120926a24134daa639832edc96c"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/leaderboard_live_20261203/google-verifiable-quantum-circuit-compilation.zip",
+      "bytes": 136562,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "5a939af05379fcc16a0abfeb592dcdc0b36c8831bc57cbb58d2396f7029b34e8"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/t7421_output/submission.zip",
+      "bytes": 109591685,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "0ccd0b922b1b8a3d9124fabcabc56aecce19caa51eaa475ffdef5f2c6778f293"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_rank1_lead/submission.zip",
+      "bytes": 77892097,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "3843ec742064b17cd25235eaaf2630b5c7bbe2e7a3b2f6c7f791f285334ae6d5"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/datasets/konrad_light/dqi_3fb3bafb.kmb.xz",
+      "bytes": 45001736,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "8ecb4e799b134a2d6ecbda7303c7cb2c0535fc1b9d07ceb392721232c54bdf51"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/datasets/konrad_light/dqi_6f292c66.kmb.xz",
+      "bytes": 37394072,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "4b9ab9d56397aa71073bec700637ca5464b52ba4692352944c81d132fefef058"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/d16/field_1_between_products.kmx.xz",
+      "bytes": 17028,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "8f421131c07e404e87fd541c7cc969deea39a9b073a6d24cc185c2a3cb4d085e"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/d16/field_1_entry.kmx.xz",
+      "bytes": 13400,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "f8dc431fdd318240c94669a8a9b6dce3d421c949ae74c18cfd78a37af35a3aec"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/d16/field_1_exit.kmx.xz",
+      "bytes": 3328,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "d7712ff73281832477e9545ecc0cd4f3c90cf4beb79b7793050fc4a2e91df6e9"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/d16/field_2_between_products.kmx.xz",
+      "bytes": 31004,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "5305d3b6ecddc9ba580001cb31eaebc76068834d97691a7b5f1d6ec72a230b2d"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/d16/field_2_entry.kmx.xz",
+      "bytes": 25692,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "ca93e0cddd736aedca34ec541f16edd014f42e5de8129942d7edd382ca89dd54"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/d16/field_2_exit.kmx.xz",
+      "bytes": 4900,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "9dfb6f5aad861612ae847868ef22f42c40597a60c36b2ed138cfabef8b43b5d3"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/d16/field_3_between_products.kmx.xz",
+      "bytes": 5224,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "ef06df298d103043c5655b0ad8bf7285e7152a445f5130ec685502b351a01d68"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/d16/field_3_entry.kmx.xz",
+      "bytes": 2424,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "bcd6083ba86b1673d6aa170b079d4682229bc920e04ad29b41ebe06a2b5340d8"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/d16/field_3_exit.kmx.xz",
+      "bytes": 1476,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "a9f174075a1ef19cef467a371896834ef60e17d86b3a5b4a7e1ba55df6252a22"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/d16/field_4_between_products.kmx.xz",
+      "bytes": 6876,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "1e2316dc8f8e5f97e7ab94c402ed284ecb26e183220fb8b3eec03e10bff69f8a"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/d16/field_4_entry.kmx.xz",
+      "bytes": 2228,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "cae0dbee0eae7f9feec2a2312fa66cb0d548b26ee9d84ef48e2ceb4f523e0d7c"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/d16/field_4_exit.kmx.xz",
+      "bytes": 1264,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "68afe9684782ef61f9f7966055d2c9a31a4dc900c5d210691ed51822083635e9"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/decoder/classical_decoder_entry.kmx.xz",
+      "bytes": 510456,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "5b1b1ca4d384b896c9c274f9cdc9894144ccd6b6ca518e5ecb1388ade0bdc7d7"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/decoder/decoder_return.kmx.xz",
+      "bytes": 26351692,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "b2da55202f6b574ee9af452f25f34772c2a0e90bfc5ce102129c0861faaf1fcf"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/decoder/field_1_to_field_2.kmx.xz",
+      "bytes": 1633036,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "f0f6af1d53b5756222d77e5b3e5481514d0bfe5f3e13c41f2017c1e2d1c1991f"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/decoder/field_2_to_root_1330_phase.kmx.xz",
+      "bytes": 15234648,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "cc6817aca653d1a7c8e7b416dc41a8b15047fb04b61bae1d61915a2af6253733"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/decoder/field_3_to_field_4.kmx.xz",
+      "bytes": 4793580,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "fb6fc6ee06430378c2a0b2de7dc5cd44118e74efe3de0ad05a02a93477335923"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/decoder/pa001_field_1.kmx.xz",
+      "bytes": 23820,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "3dde63bd530c0f5d0dccdcd43d29ce9245c3edef789f58c70599e8e3f3b4fe6c"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/decoder/pa001_field_2.kmx.xz",
+      "bytes": 40084,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "b68b9ff9d737f716bf9205099e86df9ff22b84db23a1a57996e763e44410abd6"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/decoder/pa001_field_3.kmx.xz",
+      "bytes": 7012,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "949b81bcc8ee177f7882dfceaae1cc22c72fe65d7cd762af9da443a07effb4bd"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/decoder/pa001_field_4.kmx.xz",
+      "bytes": 8736,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "401e5310607b799a074ba542aa0ef4bc06d1fd7bd8a09adc1fcc75d59189cd0b"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/decoder/quantum_decoder_to_field_1.kmx.xz",
+      "bytes": 18215040,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "d8572b0756f03fa4ccb5066dfcd04c9f019b915e428135838f837d50fd46a32c"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/decoder/registers.kmx.xz",
+      "bytes": 66844,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "d987b4fd6279ec55d3d47b671c54624a1bac4ec4b97cae6628682a96db0a2d0c"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/tony_task_generators/dqi/decoder/root_1330_phase_to_field_3.kmx.xz",
+      "bytes": 9611788,
+      "reason": "reproducible build/download artifact outside protected roots",
+      "sha256": "07bed4ee82da76ce488d11d5923e0f13be7157829db72f299dbaa2f823bb6bd2"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/__pycache__",
+      "bytes": 41409,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/bleach/__pycache__",
+      "bytes": 61689,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/certifi/__pycache__",
+      "bytes": 2373,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/charset_normalizer/__pycache__",
+      "bytes": 115128,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/colorama/__pycache__",
+      "bytes": 41597,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/dateutil/__pycache__",
+      "bytes": 31718,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/dotenv/__pycache__",
+      "bytes": 36959,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/idna/__pycache__",
+      "bytes": 59966,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kaggle/__pycache__",
+      "bytes": 141595,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/__pycache__",
+      "bytes": 70058,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/__pycache__",
+      "bytes": 72544,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/packaging/__pycache__",
+      "bytes": 42872,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/requests/__pycache__",
+      "bytes": 238828,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/__pycache__",
+      "bytes": 11861,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/slugify/__pycache__",
+      "bytes": 22485,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/tqdm/__pycache__",
+      "bytes": 113187,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/urllib3/__pycache__",
+      "bytes": 246668,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/webencodings/__pycache__",
+      "bytes": 24115,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/bleach/_vendor/__pycache__",
+      "bytes": 43618,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/bleach/_vendor/html5lib/__pycache__",
+      "bytes": 419640,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/bleach/_vendor/html5lib/filters/__pycache__",
+      "bytes": 29815,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/bleach/_vendor/html5lib/treebuilders/__pycache__",
+      "bytes": 19787,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/bleach/_vendor/html5lib/treewalkers/__pycache__",
+      "bytes": 5642,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/bleach/_vendor/html5lib/_trie/__pycache__",
+      "bytes": 6007,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/google/protobuf/__pycache__",
+      "bytes": 248161,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/google/protobuf/internal/__pycache__",
+      "bytes": 278484,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/google/protobuf/pyext/__pycache__",
+      "bytes": 1882,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kaggle/api/__pycache__",
+      "bytes": 527140,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kaggle/models/__pycache__",
+      "bytes": 22443,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/abuse/__pycache__",
+      "bytes": 194,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/admin/__pycache__",
+      "bytes": 194,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/agents/__pycache__",
+      "bytes": 195,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/benchmarks/__pycache__",
+      "bytes": 199,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/blobs/__pycache__",
+      "bytes": 194,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/common/__pycache__",
+      "bytes": 195,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/community/__pycache__",
+      "bytes": 198,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/competitions/__pycache__",
+      "bytes": 201,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/datasets/__pycache__",
+      "bytes": 197,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/discussions/__pycache__",
+      "bytes": 200,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/education/__pycache__",
+      "bytes": 198,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/kernels/__pycache__",
+      "bytes": 196,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/licenses/__pycache__",
+      "bytes": 197,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/models/__pycache__",
+      "bytes": 195,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/search/__pycache__",
+      "bytes": 195,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/security/__pycache__",
+      "bytes": 197,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/tags/__pycache__",
+      "bytes": 193,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/users/__pycache__",
+      "bytes": 194,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/abuse/types/__pycache__",
+      "bytes": 786,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/admin/services/__pycache__",
+      "bytes": 1626,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/admin/types/__pycache__",
+      "bytes": 3697,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/agents/services/__pycache__",
+      "bytes": 13630,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/agents/types/__pycache__",
+      "bytes": 120153,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/benchmarks/services/__pycache__",
+      "bytes": 30103,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/benchmarks/types/__pycache__",
+      "bytes": 406930,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/blobs/services/__pycache__",
+      "bytes": 1710,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/blobs/types/__pycache__",
+      "bytes": 8530,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/common/services/__pycache__",
+      "bytes": 2850,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/common/types/__pycache__",
+      "bytes": 28030,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/community/types/__pycache__",
+      "bytes": 19955,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/competitions/services/__pycache__",
+      "bytes": 29648,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/competitions/types/__pycache__",
+      "bytes": 380290,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/datasets/databundles/__pycache__",
+      "bytes": 209,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/datasets/services/__pycache__",
+      "bytes": 9773,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/datasets/types/__pycache__",
+      "bytes": 172153,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/datasets/databundles/types/__pycache__",
+      "bytes": 24109,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/discussions/services/__pycache__",
+      "bytes": 7100,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/discussions/types/__pycache__",
+      "bytes": 176140,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/education/services/__pycache__",
+      "bytes": 1638,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/education/types/__pycache__",
+      "bytes": 19624,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/kernels/services/__pycache__",
+      "bytes": 9474,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/kernels/types/__pycache__",
+      "bytes": 123884,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/licenses/types/__pycache__",
+      "bytes": 8140,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/models/services/__pycache__",
+      "bytes": 17288,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/models/types/__pycache__",
+      "bytes": 261203,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/search/services/__pycache__",
+      "bytes": 1506,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/search/types/__pycache__",
+      "bytes": 137872,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/security/services/__pycache__",
+      "bytes": 5013,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/security/types/__pycache__",
+      "bytes": 92836,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/tags/types/__pycache__",
+      "bytes": 10357,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/users/services/__pycache__",
+      "bytes": 4153,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/users/types/__pycache__",
+      "bytes": 57138,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/char/__pycache__",
+      "bytes": 1268,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/core/__pycache__",
+      "bytes": 2342,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/ctypeslib/__pycache__",
+      "bytes": 22874,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/f2py/__pycache__",
+      "bytes": 502396,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/fft/__pycache__",
+      "bytes": 81217,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/lib/__pycache__",
+      "bytes": 879701,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/linalg/__pycache__",
+      "bytes": 129026,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/ma/__pycache__",
+      "bytes": 396958,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/matrixlib/__pycache__",
+      "bytes": 36753,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/polynomial/__pycache__",
+      "bytes": 469592,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/random/__pycache__",
+      "bytes": 10434,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/rec/__pycache__",
+      "bytes": 281,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/strings/__pycache__",
+      "bytes": 285,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/testing/__pycache__",
+      "bytes": 3609,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/typing/__pycache__",
+      "bytes": 7281,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/_core/__pycache__",
+      "bytes": 1014305,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/_typing/__pycache__",
+      "bytes": 49025,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/_utils/__pycache__",
+      "bytes": 14457,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/f2py/_backends/__pycache__",
+      "bytes": 474,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/numpy/testing/_private/__pycache__",
+      "bytes": 122766,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/constants/__pycache__",
+      "bytes": 232511,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/fft/__pycache__",
+      "bytes": 145190,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/linalg/__pycache__",
+      "bytes": 524231,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/optimize/__pycache__",
+      "bytes": 1336885,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/sparse/__pycache__",
+      "bytes": 631487,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/spatial/__pycache__",
+      "bytes": 191853,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/special/__pycache__",
+      "bytes": 361277,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/_external/__pycache__",
+      "bytes": 360,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/_lib/__pycache__",
+      "bytes": 176837,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/fft/_duccfft/__pycache__",
+      "bytes": 23799,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/optimize/_highspy/__pycache__",
+      "bytes": 11830,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/optimize/_lsq/__pycache__",
+      "bytes": 135335,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/optimize/_shgo_lib/__pycache__",
+      "bytes": 68208,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/optimize/_trlib/__pycache__",
+      "bytes": 794,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/optimize/_trustregion_constr/__pycache__",
+      "bytes": 111229,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/sparse/linalg/__pycache__",
+      "bytes": 228850,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/sparse/linalg/_dsolve/__pycache__",
+      "bytes": 45425,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/sparse/linalg/_eigen/__pycache__",
+      "bytes": 20877,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/sparse/linalg/_isolve/__pycache__",
+      "bytes": 121786,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/sparse/linalg/_eigen/arpack/__pycache__",
+      "bytes": 71969,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/sparse/linalg/_eigen/lobpcg/__pycache__",
+      "bytes": 40000,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/spatial/transform/__pycache__",
+      "bytes": 292536,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/_external/array_api_compat/__pycache__",
+      "bytes": 4480,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/_external/array_api_extra/__pycache__",
+      "bytes": 60482,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/_external/packaging_version/__pycache__",
+      "bytes": 23745,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/_external/array_api_compat/common/__pycache__",
+      "bytes": 77070,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/_external/array_api_compat/numpy/__pycache__",
+      "bytes": 29867,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/_external/array_api_extra/_lib/__pycache__",
+      "bytes": 63447,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/_external/array_api_extra/_lib/_utils/__pycache__",
+      "bytes": 25050,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/scipy/_lib/_uarray/__pycache__",
+      "bytes": 29801,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/urllib3/contrib/__pycache__",
+      "bytes": 8228,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/urllib3/http2/__pycache__",
+      "bytes": 5442,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/urllib3/util/__pycache__",
+      "bytes": 114027,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": "kaggle/staging/audit-manwithacat-apache/__pycache__",
+      "bytes": 14948,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": "kaggle/staging/exp129-kernel/__pycache__",
+      "bytes": 11723,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": "kaggle/staging/exp128-dmitrii/src/__pycache__",
+      "bytes": 3536,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": "kickmix_engine/kickmix_engine/__pycache__",
+      "bytes": 287848,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": "tmp/competition_data_20261203/verifiers/dfthcsos/__pycache__",
+      "bytes": 542,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": "tmp/competition_data_20261203/verifiers/dfthcsos/scoreinfra/__pycache__",
+      "bytes": 85277,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": "tmp/rank1_outputs/manwithacat/kickmix_engine/kickmix_engine/__pycache__",
+      "bytes": 287848,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": "tmp/rank1_outputs/manwithacat2/kickmix_engine/kickmix_engine/__pycache__",
+      "bytes": 287848,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": "tmp/rank1_outputs/manwithacat3/kickmix_engine/kickmix_engine/__pycache__",
+      "bytes": 287848,
+      "reason": "Python bytecode cache"
+    }
+  ]
+}

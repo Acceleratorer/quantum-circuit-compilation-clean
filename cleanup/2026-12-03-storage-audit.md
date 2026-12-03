@@ -1,12 +1,22 @@
 # Storage audit — 2026-12-03
 
-The workspace had grown to roughly 35.4 GB in generated Kaggle artifacts:
+The current PowerShell byte audit sees about **2.29 GiB of logical file
+content** across 23,919 files. The Explorer properties screenshot reports
+66.5 GB of allocated size, which is inconsistent with the logical byte sum;
+long NTFS paths and copied/generated staging trees are the leading suspects.
+This audit therefore records logical bytes and avoids claiming a physical
+disk total until an allocation-aware scan handles those paths reliably.
 
-- `kaggle/staging/`: about 18.4 GB, mostly generated `.kmb` files and submission archives.
-- `tmp/` outside `github_publish/`: about 13.8 GB, mostly repeated candidate outputs and downloaded notebook outputs.
-- `tmp/github_publish/` ignored files: about 3.1 GB, including nested staging data and caches.
+The dry-run cleanup identified 192 reproducible artifacts totaling
+367,819,080 bytes (0.343 GiB). It protects `tmp/github_publish`, the
+canonical source snapshots, and the official verifier data. Applying it
+removes only generated `.kmb`, `.kmx`, `.npz`, archive, and Python cache files
+outside those protected roots.
 
-The cleanup removes only reproducible, ignored artifacts. The Git repository keeps source code, logs, evaluations, tests, milestones, knowledge notes, and compact receipts. Large `.kmb`, `.zip`, `.npz`, and temporary download outputs remain excluded by `.gitignore` and must be regenerated only after a source-owned candidate clears the resource gate.
+The Git repository keeps source code, logs, evaluations, tests, milestones,
+knowledge notes, and compact receipts. Large circuit binaries and temporary
+download outputs stay excluded by `.gitignore` and are regenerated only after
+a source-owned candidate clears the resource gate.
 
 The latest verified competition state remains recorded in `milestone/2026-12-03-exp147-source-dqi-screen.md`:
 
