@@ -17,6 +17,8 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 
 The two 33.62 submissions are terminal Kaggle results, but both were assembled from public compiled circuits and do not establish a prize-eligible source-owned result. The latest refreshed public-circuit manifest still has no DQI near the source-owned gate. Exp-139 records the leaderboard and source audit; no new submission was made. See the [leaderboard snapshot](evals/leaderboard-2026-12-03.csv), [exp-139](experiments/exp-139/README.md), and terminal receipts for [exp-136](experiments/exp-136/README.md) and [exp-137](experiments/exp-137/README.md).
 
+Exp-140 screened the JackVD `dqi-dual-moment-decoder` lead. Its public Q899 derivative-quotient/two-wave artifact reports **301.529B** with zero observed verifier errors, about **1.1469%** below the prior public-manifest best, but still **18.0037%** above the derived source-owned gate. The archive and generator URL did not provide a source-owned path for this repository, so no submission was made; see [the exp-140 evaluation](evals/2026-12-03-exp140-jackvd-dqi-lead.json).
+
 Exp-112 completed the remaining paired C/F selector law in a 16-state,
 forward/reverse algebraic probe with phase and scratch repayment, but its
 conservative 1,104-T charge is only 1.91% of the prior 57,861-T DQI reduction screen. It is

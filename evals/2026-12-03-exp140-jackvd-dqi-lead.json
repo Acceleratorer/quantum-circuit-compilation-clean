@@ -1,0 +1,50 @@
+{
+  "experiment": "exp-140",
+  "checked_utc": "2026-12-03",
+  "status": "closed_no_go_source_gate",
+  "source": {
+    "dataset": "jackvd/dqi-dual-moment-decoder",
+    "license_metadata": "other",
+    "observed_updated_utc": "2026-12-03T01:52:00Z",
+    "archive": "dqi-derivative-quotient-and-public-waves.tar.xz",
+    "archive_sha256": "939f71bc34fa04d2daba1080083fccddf47f5909bba2a75884406fb9ffd79d70",
+    "archive_size_bytes": 1304456,
+    "circuit_sha256": "710960df781d936ed470e894d0a42b0dc438e7714c1ad55d04c4547829ce070",
+    "generator_url": "https://github.com/JackTVanDyke/cooperative-quantum-research/commit/ca43917985b4ef12fff4159ff0e273d56e131a18",
+    "generator_url_status": "404_via_git_api",
+    "downloaded_code_executed": false,
+    "downloaded_code_copied": false
+  },
+  "candidate": {
+    "qubits": 899,
+    "mean_toffoli_default": 313186.63731445314,
+    "mean_toffoli_matched": 313187.2215234375,
+    "default_cost": 301529172643.8008,
+    "matched_cost": 301529735107.29926,
+    "verified_shots": 102400,
+    "value_errors": 0,
+    "phase_errors": 0,
+    "repetition_factor": 1.1912604648115832,
+    "max_toffoli_count": 334085,
+    "num_ops": 79335296
+  },
+  "comparison": {
+    "best_public_manifest_cost": 305027519333.88153,
+    "default_saving_vs_best_public": 3498346690.0807495,
+    "default_saving_fraction_vs_best_public": 0.011468954334744708,
+    "derived_source_owned_tie_target": 255525221514.83536,
+    "default_excess_cost_vs_gate": 46003951128.96542,
+    "default_excess_fraction_vs_gate": 0.1800368310268523,
+    "required_reduction_from_default_to_gate": 0.1525688235257765
+  },
+  "static_ideas": [
+    "boolean value propagation",
+    "predicate forwarding",
+    "dead-store elimination",
+    "read-only leaf lowering",
+    "extra finalist waves on finite charts 3 and 12",
+    "derivative-quotient amplitude recovery",
+    "half-degree Bezout receiver"
+  ],
+  "decision": "Do not submit; retain as public measurement context until an independently authored source-owned rewrite exists."
+}
