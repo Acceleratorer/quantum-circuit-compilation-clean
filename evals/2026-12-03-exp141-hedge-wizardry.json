@@ -1,0 +1,25 @@
+{
+  "experiment": "exp-141",
+  "checked_utc": "2026-12-03",
+  "status": "closed_no_go_score_gate",
+  "source": {
+    "dataset": "manwithacat/vqcc-hedge-wizardry",
+    "license": "apache-2.0",
+    "readme_sha256": "6a61ad9dfdb36b3455def2bbaadf6e83cc8ee29e3618b9afea37b180faae36",
+    "downloaded_code_executed": false,
+    "downloaded_code_copied": false
+  },
+  "latest_entries": {
+    "HW-31": {"task": "dqi", "mean_toffoli_delta": -99.9, "expected_gm_delta_fraction": 0.00009},
+    "HW-32": {"task": "chemistry", "expected_gm_delta_fraction": 0.00001}
+  },
+  "screen": {
+    "base_mean_toffoli": 313186.63731445314,
+    "projected_mean_after_hw31": 313086.737314453,
+    "projected_cost_fixed_r": 301432991131.699,
+    "derived_source_owned_tie_target": 255525221514.83536,
+    "projected_excess_fraction_vs_gate": 0.1796587,
+    "required_additional_reduction_fraction": 0.1522
+  },
+  "decision": "Do not submit; retain as attributed micro-optimization context."
+}

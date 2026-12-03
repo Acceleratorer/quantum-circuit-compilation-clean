@@ -19,6 +19,8 @@ The two 33.62 submissions are terminal Kaggle results, but both were assembled f
 
 Exp-140 screened the JackVD `dqi-dual-moment-decoder` lead. Its public Q899 derivative-quotient/two-wave artifact reports **301.529B** with zero observed verifier errors, about **1.1469%** below the prior public-manifest best, but still **18.0037%** above the derived source-owned gate. The archive and generator URL did not provide a source-owned path for this repository, so no submission was made; see [the exp-140 evaluation](evals/2026-12-03-exp140-jackvd-dqi-lead.json).
 
+Exp-141 screened the updated `manwithacat/vqcc-hedge-wizardry` catalog. Its latest DQI micro-tweak saves 99.9 mean Toffolis, which is far below the roughly 47k mean-Toffoli reduction still required; no circuit was downloaded or submitted. See [the exp-141 evaluation](evals/2026-12-03-exp141-hedge-wizardry.json).
+
 Exp-112 completed the remaining paired C/F selector law in a 16-state,
 forward/reverse algebraic probe with phase and scratch repayment, but its
 conservative 1,104-T charge is only 1.91% of the prior 57,861-T DQI reduction screen. It is
