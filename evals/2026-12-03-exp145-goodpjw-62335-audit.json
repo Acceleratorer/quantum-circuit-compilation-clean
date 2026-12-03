@@ -1,0 +1,18 @@
+{
+  "experiment": "exp-145",
+  "checked_utc": "2026-12-03",
+  "status": "closed_no_go_dqi_gate",
+  "kernel": "goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62335",
+  "receipt_sha256": "dc6f14a55c2ec034a86714750cc78ed2094944996088c2cc6489234f0bf130c4",
+  "submission_sha256": "6b62934c1c8f72cfa68b09aaf0677d74ef3b1a7c6cf79ab1e678cc57727a4b8d",
+  "public_board_score": 33.62335,
+  "local_default_salt_gm": 33.572052281295136,
+  "components": {
+    "invsqrt": {"sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1", "score": 60127.786384860774},
+    "dqi": {"sha256": "3fb3bafb43fe78f55c2d3f8b8ca996dd20738f177992cef3fca227b481ffcc0f", "score": 306423123329.58777, "value_errors": 1, "phase_errors": 0},
+    "chemistry": {"score": 244298424.4168454}
+  },
+  "derived_source_owned_dqi_tie_gate": 255525221514.835,
+  "provenance": {"new_dqi_hash": false, "source_owned_dqi_rebuild": false, "official_verifier_receipt": true},
+  "decision": "Do not submit; chemistry-only public refit with unchanged compiled DQI."
+}
