@@ -1,0 +1,19 @@
+{
+  "experiment": "exp-147",
+  "checked_utc": "2026-12-03",
+  "status": "closed_no_go_resource_gate",
+  "screened": [
+    {"kernel": "romakulichkin/dqi-reed-solomon-decoding-from-scratch", "classification": "classical_educational_no_circuit"},
+    {"kernel": "sheroleg/quantum-circuits-from-zero-2-the-dqi-decoder", "classification": "tutorial_and_historical_baselines"},
+    {"kernel": "avazaku/probe-ranked-jacobi-889-qubit-dqi", "classification": "chemistry_only_upstream_dqi"},
+    {"kernel": "avazaku/gauge-amplitude-cycle-888-qubit-dqi", "classification": "chemistry_only_upstream_dqi"},
+    {"kernel": "avazaku/column-epigraph-889-qubit-dqi", "classification": "chemistry_only_upstream_dqi"},
+    {"kernel": "avazaku/epigraph-rank-scales-889-qubit-dqi", "classification": "chemistry_only_upstream_dqi"},
+    {"kernel": "dmitriigluzdov/quantum-circuit-compilation-from-source", "classification": "source_build_above_gate", "qubits": 892, "mean_toffoli_approx": 400000},
+    {"kernel": "toshiaki517/qv2beat", "classification": "source_build_failed_missing_generator_input", "terminal_error": "AssertionError: kits == []"}
+  ],
+  "derived_source_owned_dqi_mean_toffoli_gate": 270799,
+  "large_archive_downloaded": false,
+  "submission_made": false,
+  "decision": "No screened lead clears the source-owned resource gate."
+}
