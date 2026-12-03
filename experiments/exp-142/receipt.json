@@ -14,7 +14,13 @@
     },
     "leaderboardEndpoint": "accessible",
     "acceptRulesEndpoint": "/api/i/competitions.UserService/AcceptRules",
-    "acceptRulesAttempt": "400 with API token; web session unauthenticated"
+    "acceptRulesAttempt": "web rules accepted; CLI leaderboard access restored",
+    "currentLeaderboard": {
+      "rank1": 35.16799,
+      "top1Team": "Entangled Team",
+      "userLatestScore": 33.62285,
+      "userLatestKnownRank": 94
+    }
   },
   "frontier": {
     "liveRank1": 35.16799,
@@ -31,9 +37,8 @@
     "result": "no source-owned near-gate candidate found"
   },
   "next": [
-    "finish Kaggle web sign-in and accept rules",
-    "refresh leaderboard/submission access",
     "continue only a source-owned candidate with static DQI <= gate",
-    "record terminal score before claiming progress"
+    "run all official verifiers before submission",
+    "record terminal Kaggle score before any Top-1 claim"
   ]
 }
