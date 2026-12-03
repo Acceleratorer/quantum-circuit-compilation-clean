@@ -4,4 +4,4 @@ Milestones are outcome gates, not activity logs. Each file states the score targ
 
 Latest source-owned rank-1 gate: [2026-12-03 exp-139 frontier refresh](2026-12-03-exp139-frontier-refresh.md). The build queue is closed until a measured source-owned DQI reaches the derived 255.525B target.
 
-Latest audit: [2026-12-03 exp-146 dead-Toffoli audit](2026-12-03-exp146-kozy-dead-toffoli-audit.md). Public chemistry and invsqrt refinements did not change the DQI gate; no submission was made.
+Latest audit: [2026-12-03 exp-147 source DQI screen](2026-12-03-exp147-source-dqi-screen.md). No source-owned lead cleared the gate; no submission was made.
