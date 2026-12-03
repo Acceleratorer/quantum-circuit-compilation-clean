@@ -1,0 +1,24 @@
+{
+  "experiment": "exp-144",
+  "checked_utc": "2026-12-03",
+  "status": "closed_no_go_dqi_gate",
+  "kernel": "jinusun/vqcc-lb-33-62317-slack-tightened-chem-audit",
+  "receipt_sha256": "6e88f7c8ad648725bd4f78aca689f76d4fe72e7c18b1eb00d754a96b4e6d575c",
+  "submission_sha256": "4a83c6c0932ea46be5d815f2e2eddc1acd823de9eda09903ed456426003f1194",
+  "verifiers": {
+    "invsqrt": {"status": "PASS", "score": 60127.786384860774},
+    "dqi": {"status": "PASS", "score": 306423123329.58777, "value_errors": 1, "phase_errors": 0},
+    "chemistry": {"status": "PASS", "score": 244309440.86447397},
+    "chemistry_refit": {"status": "PASS", "score": 244302381.38889855}
+  },
+  "default_salt_geometric_mean": 33.57154766126134,
+  "derived_source_owned_dqi_tie_gate": 255525221514.835,
+  "dqi_excess_fraction_vs_gate": 0.199178,
+  "provenance": {
+    "archive_members_hash_checked": true,
+    "source_owned_dqi_rebuild": false,
+    "official_verifier_run": true,
+    "archive_downloaded": true
+  },
+  "decision": "Do not submit: the chemistry refit is small and the public DQI remains above the source-owned gate."
+}
