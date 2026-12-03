@@ -1,3 +1,3 @@
 # exp-142 milestone
 
-The repository now records the Kaggle access blocker, current owned score, and the no-go decision for unverified projected Top-1 claims.
+Kaggle rules acceptance is complete and leaderboard access is restored. The owned baseline is 33.62285; current Top-1 is 35.16799. No unsupported submission was made.
