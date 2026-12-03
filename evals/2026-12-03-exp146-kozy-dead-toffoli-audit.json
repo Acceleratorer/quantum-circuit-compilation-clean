@@ -1,0 +1,19 @@
+{
+  "experiment": "exp-146",
+  "checked_utc": "2026-12-03",
+  "status": "closed_no_go_score_gate",
+  "kernel": "kozykappa/vqcc-33-6234-frontier-48-dead-toffolis-audit",
+  "submission_sha256": "7aebf59d0fc00d263038114822648f4cc7e1129cd74b3e701e1ed72c23f8772b",
+  "redraw_sha256": "c063f9f4d447aa8aad5fe1717a7ed284f02b51fd595184d43ae9d7afa2b34ca8",
+  "invsqrt": {
+    "original_sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+    "redraw_sha256": "648b715b4653b3cae35ce1f539d90c2bfd7a73f923fcfb3e2aab0013a522486d",
+    "official_verifier": "PASS",
+    "redraw_score": 60127.7627607106,
+    "never_runs": 48,
+    "safe_deletions": 0,
+    "rotation_saving_per_shot": 3.8538422302281106e-06
+  },
+  "dqi": {"changed": false, "status": "unchanged_public_frontier"},
+  "decision": "Do not submit; invsqrt saving is negligible and DQI is unchanged."
+}
