@@ -9,6 +9,7 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 | Live rank 1 (2026-12-03 snapshot) | **35.26648**, Entangled Team |
 | Accelra live rank | **375 / 4,124**, score **33.62285** |
 | Terminal submissions | exp-137 59272114: **33.62285**; exp-136 59271837: **33.62172** |
+| Latest pending submission | exp-151 59309388: public 33.62341 archive |
 | Gap to public rank 1 | **1.64363** score points |
 | Best public DQI in refreshed manifest | **305.028B**, artifact **3bfc0146**, Q=900 |
 | Source-owned DQI score-equivalent gate | **253.390B** |
@@ -16,6 +17,8 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 | Best eligible source-owned submission | **28.71611**, exp-065 (58832495) |
 
 The two 33.62 submissions are terminal Kaggle results, but both were assembled from public compiled circuits and do not establish a prize-eligible source-owned result. The latest refreshed public-circuit manifest still has no DQI near the source-owned gate. Exp-148 records the live leaderboard refresh and keeps the build queue closed. See the [live leaderboard snapshot](evals/leaderboard-2026-12-03-live.csv), [exp-148](experiments/exp-148/README.md), and terminal receipts for [exp-136](experiments/exp-136/README.md) and [exp-137](experiments/exp-137/README.md).
+
+Exp-151 submitted the public 33.62341 archive once as a baseline uplift. Its 18-member zip and verifier receipt are recorded in [the exp-151 receipt](evals/2026-12-03-exp151-public-62341.json); it remains public compiled-circuit evidence, not a source-owned Top-1 result.
 
 The latest terminal screens are also closed: [exp-144](experiments/exp-144/README.md) verified a chemistry refit but left DQI at 306.423B; [exp-145](experiments/exp-145/README.md) reproduced the public 33.62335 chemistry-only frontier with the same DQI hash; [exp-146](experiments/exp-146/README.md) found 48 never-run invsqrt Toffolis but zero safe deletions and negligible measured saving; and [exp-147](experiments/exp-147/README.md) screened eight DQI-related notebooks without finding a source-owned candidate near the gate. None was submitted.
 
