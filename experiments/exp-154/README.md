@@ -13,6 +13,7 @@ status: complete
 - Kaggle submission: `59352707`
 - Terminal status: `COMPLETE`
 - Public score: **33.62344**
+- Accelra public rank in the latest snapshot: **170 / 4,124**
 - Live rank-1 reference: **35.26648**
 - Gap to rank 1: **1.64304** points
 - Improvement over exp-151 (`33.62341`): **+0.00003**
