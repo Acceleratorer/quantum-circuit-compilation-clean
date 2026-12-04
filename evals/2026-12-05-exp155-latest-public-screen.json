@@ -1,0 +1,51 @@
+{
+  "experiment": "exp-155",
+  "date": "2026-12-05",
+  "leaderboard": {
+    "snapshot": "evals/leaderboard-2026-12-04T195849Z.csv",
+    "rank1_score": 35.26648,
+    "baseline_score": 33.62344,
+    "gap": 1.64304
+  },
+  "candidates": [
+    {
+      "kernel": "mzishran/google-quantum-ai-chemistry-refit-frontier",
+      "result": "no_new_candidate",
+      "evidence": "verification.json",
+      "new_candidate": false,
+      "local_projection": [33.62341, 33.62341]
+    },
+    {
+      "kernel": "mizeroluckygall/quantum-circuits-33-62344-one-norm-kink-refit",
+      "result": "worse_chemistry",
+      "chemistry_cost": 244296642.6406359,
+      "baseline_chemistry_cost": 244296642.57,
+      "local_gm": 33.57213390028914
+    },
+    {
+      "kernel": "thomasgamet/quantum-attempt-reset",
+      "result": "no_public_gain",
+      "local_gm": 33.572112097668025,
+      "invsqrt_artifact": "19ac00a3"
+    },
+    {
+      "kernel": "danielvking/vqcc-loader-cost-decoded-words-gauge",
+      "result": "static_only",
+      "mean_toffoli_forward_reverse": 6450.0,
+      "portfolio_score": null
+    },
+    {
+      "kernel": "znidhal/verifiable-quantum-circuit-compilation",
+      "result": "starter_inspection_only",
+      "portfolio_score": null
+    },
+    {
+      "artifact": "tmp/new_top_candidates/dennis6886_quantum-circuits-21-37712-fused-dqi-reproduction/submission.zip",
+      "result": "worse_chemistry",
+      "chemistry_cost": 244297345.78578603,
+      "baseline_chemistry_cost": 244296642.57,
+      "official_verifier": "PASS"
+    }
+  ],
+  "decision": "no_submission"
+}

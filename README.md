@@ -2,11 +2,11 @@
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
-## Current status (2026-12-04)
+## Current status (2026-12-05)
 
 | Item | Value |
 |---|---:|
-| Live rank 1 (2026-12-04 snapshot) | **35.26648**, Entangled Team |
+| Live rank 1 (2026-12-04T19:58:49Z snapshot) | **35.26648**, Entangled Team |
 | Latest completed submission | exp-154 59352707: **33.62344** public archive |
 | Previous completed submission | exp-151 59309388: **33.62341** public archive |
 | Gap to public rank 1 | **1.64304** score points |
@@ -16,6 +16,8 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 | Best eligible source-owned submission | **28.71611**, exp-065 (58832495) |
 
 The two 33.62 submissions are terminal Kaggle results, but both were assembled from public compiled circuits and do not establish a prize-eligible source-owned result. Exp-154 is the current measured baseline; its chemistry micro-uplift improved exp-151 by only `0.00003`. The latest refreshed public-circuit manifest still has no DQI near the source-owned gate. See [exp-154](experiments/exp-154/README.md), [the exp-154 evaluation](evals/2026-12-04-exp154-public-62344.json), and the [live leaderboard snapshot](evals/leaderboard-2026-12-04-live.csv).
+
+Exp-155 screened the latest public kernels and staged archives after exp-154. Mzishran explicitly selected the scored baseline, Mizerolucky and Thomas provided no measured improvement, Daniel's notebook was a static loader audit, and a Dennis amplitude-refit archive was worse on the official chemistry verifier. See [exp-155](experiments/exp-155/README.md) and the [latest lead evaluation](evals/2026-12-05-exp155-latest-public-screen.json).
 
 Exp-151 submitted the public 33.62341 archive once as a baseline uplift. Its 18-member zip and verifier receipt are recorded in [the exp-151 receipt](evals/2026-12-03-exp151-public-62341.json); it remains public compiled-circuit evidence, not a source-owned Top-1 result.
 
