@@ -9,7 +9,7 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 | Live rank 1 (2026-12-03 snapshot) | **35.26648**, Entangled Team |
 | Accelra live rank | **375 / 4,124**, score **33.62285** |
 | Terminal submissions | exp-137 59272114: **33.62285**; exp-136 59271837: **33.62172** |
-| Latest pending submission | exp-151 59309388: public 33.62341 archive |
+| Latest completed submission | exp-151 59309388: **33.62341** public archive |
 | Gap to public rank 1 | **1.64363** score points |
 | Best public DQI in refreshed manifest | **305.028B**, artifact **3bfc0146**, Q=900 |
 | Source-owned DQI score-equivalent gate | **253.390B** |

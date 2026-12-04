@@ -3,7 +3,7 @@ id: exp-151
 title: Public 33.62341 archive submission
 task: portfolio
 date: 2026-12-03
-status: pending_score
+status: complete
 ---
 
 # exp-151 — public 33.62341 archive submission
@@ -14,7 +14,7 @@ status: pending_score
   `ozertuu/google-quantum-ai-vqcc-33-62341-sota-apex`.
 - Archive SHA-256: `DB278FF49EC157BACAF9AD31E3E9C0F3A44401EFB34341B51D0FB9BA72C8DB38`.
 - Archive layout: 18 competition members; local zip inspection passed.
-- Submission: `59309388`, submitted 2026-12-03 15:59 UTC, currently `PENDING`.
+- Submission: `59309388`, submitted 2026-12-03 15:59 UTC, terminal status `COMPLETE` with public score `33.62341`.
 
 ## Verification
 

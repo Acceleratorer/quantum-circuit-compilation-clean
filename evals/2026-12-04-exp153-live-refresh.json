@@ -1,0 +1,27 @@
+{
+  "experiment": "exp-153",
+  "date": "2026-12-04",
+  "leaderboard_csv": "leaderboard-2026-12-04-live.csv",
+  "rank1": {
+    "team_id": 17180610,
+    "team_name": "Entangled Team",
+    "score": 35.26648,
+    "members": [
+      "jackvd",
+      "jsday96",
+      "maciejsypetkowski",
+      "tonylica",
+      "yeoyunsianggeremie"
+    ]
+  },
+  "submission_59309388": {
+    "status": "COMPLETE",
+    "public_score": 33.62341
+  },
+  "score_gap": 1.64307,
+  "candidate_search": {
+    "public_rank1_archive_found": false,
+    "method": "Kaggle CLI kernel/dataset search for rank-1 team members"
+  },
+  "decision": "no_new_submission"
+}

@@ -1,16 +1,34 @@
 {
   "experiment": "exp-151",
   "date": "2026-12-03",
-  "status": "pending_score",
+  "status": "complete",
   "submission_ref": 59309388,
   "archive_sha256": "DB278FF49EC157BACAF9AD31E3E9C0F3A44401EFB34341B51D0FB9BA72C8DB38",
   "archive_members": 18,
   "public_kernel_score": 33.62341,
   "local_default_salt_geometric_mean": 33.572112097668025,
   "verifier": {
-    "invsqrt": {"status": "PASS", "score": 60127.786384860774, "qubits": 36},
-    "dqi": {"status": "PASS", "score": 306423123329.58777, "qubits": 900, "value_errors": 1, "phase_errors": 0},
-    "dfthcsos": {"status": "PASS", "score": 244297118.5991264, "qubits": 405, "toffoli_count": 12872.0}
+    "invsqrt": {
+      "status": "PASS",
+      "score": 60127.786384860774,
+      "qubits": 36
+    },
+    "dqi": {
+      "status": "PASS",
+      "score": 306423123329.58777,
+      "qubits": 900,
+      "value_errors": 1,
+      "phase_errors": 0
+    },
+    "dfthcsos": {
+      "status": "PASS",
+      "score": 244297118.5991264,
+      "qubits": 405,
+      "toffoli_count": 12872.0
+    }
   },
-  "provenance": "public compiled circuits; not source-owned Top-1 evidence"
+  "provenance": "public compiled circuits; not source-owned Top-1 evidence",
+  "public_score": 33.62341,
+  "kaggle_status": "SubmissionStatus.COMPLETE",
+  "completed_at": "2026-12-03T16:01:02Z"
 }
