@@ -17,6 +17,7 @@ status: closed_no_go_latest_public_screen
 ## Candidates screened
 
 - `mzishran/google-quantum-ai-chemistry-refit-frontier`: its `verification.json` explicitly says `new_candidate: false` and projects only `33.62341`.
+- `alexchilton/33-62-lb-which-circuits-survive-private-salt`: the latest output has the same 18 member hashes as exp-154 (`19ac00a3`, `3fb3bafb`, and `738527f3` chemistry); it is a repackaged baseline.
 - `mizeroluckygall/quantum-circuits-33-62344-one-norm-kink-refit`: same DQI/invsqrt; chemistry cost `244,296,642.64`, slightly worse than exp-154's `244,296,642.57`.
 - `thomasgamet/quantum-attempt-reset`: exact phase refit remains the same `19ac00a3` inverse and its receipt reports GM `33.572112`; no measured public improvement.
 - `danielvking/vqcc-loader-cost-decoded-words-gauge`: reuses the Aaron bundle and reports the existing 6,450 mean Toffoli chemistry loader cost; no new portfolio score or archive improvement.

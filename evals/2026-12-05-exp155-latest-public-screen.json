@@ -9,6 +9,14 @@
   },
   "candidates": [
     {
+      "kernel": "alexchilton/33-62-lb-which-circuits-survive-private-salt",
+      "result": "same_member_hashes_as_exp154",
+      "member_count": 18,
+      "invsqrt_artifact": "19ac00a3",
+      "dqi_artifact": "3fb3bafb",
+      "chemistry_artifact": "738527f3"
+    },
+    {
       "kernel": "mzishran/google-quantum-ai-chemistry-refit-frontier",
       "result": "no_new_candidate",
       "evidence": "verification.json",
