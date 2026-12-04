@@ -1,0 +1,44 @@
+{
+  "experiment": "exp-156",
+  "date": "2026-12-05",
+  "submission": {
+    "ref": 59364524,
+    "status": "COMPLETE",
+    "public_score": 33.62309,
+    "delta_vs_exp154": -0.00035,
+    "description": "Arsen 6faebf1c DQI replacement; official DQI verifier PASS"
+  },
+  "leaderboard": {
+    "rank1_score": 35.26648,
+    "rank1_gap_for_candidate": 1.64339,
+    "accelra_team_row": {
+      "rank": 175,
+      "score": 33.62344,
+      "note": "exp-154 remains team best"
+    }
+  },
+  "archive": {
+    "path": "tmp/nicks037_305032/submission.zip",
+    "sha256": "5b779fffaae9f4dd44d0e21a3fbc820836e3450fd997522275d2b1a230a38509",
+    "member_count": 18,
+    "zip_crc": "PASS"
+  },
+  "local_verifier": {
+    "geometric_mean": 33.6230728311,
+    "invsqrt": {"artifact": "19ac00a3", "status": "PASS"},
+    "dqi": {
+      "artifact": "6faebf1c",
+      "cost": 305032539778.14545,
+      "qubits": 900,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "status": "PASS"
+    },
+    "dfthcsos": {"artifact": "738527f3", "status": "PASS"}
+  },
+  "provenance": {
+    "classification": "public_compiled_portfolio",
+    "source_owned_top1_evidence": false
+  },
+  "decision": "close_candidate_retain_exp154_baseline"
+}

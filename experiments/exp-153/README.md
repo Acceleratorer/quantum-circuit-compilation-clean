@@ -6,7 +6,7 @@ date: 2026-12-04
 status: closed_no_go_no_new_candidate
 ---
 
-# exp-153 — live leaderboard refresh
+# exp-153 â€” live leaderboard refresh
 
 ## Evidence
 

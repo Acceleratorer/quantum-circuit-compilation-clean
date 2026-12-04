@@ -1,0 +1,15 @@
+{
+  "experiment": "exp-157",
+  "date": "2026-12-05",
+  "kernel_count": 6,
+  "leaderboard": {"rank1_score": 35.26648, "retained_baseline": 33.62344, "dqi_tie_gate": 253390000000.0},
+  "candidates": [
+    {"kernel": "avazaku/gauge-prox-sign-copy-qrom", "result": "historical_score_22.70105", "dqi_cost": 414781422722.8263, "chemistry_cost": 341880855.4426008},
+    {"kernel": "ranjeet258/qcc-final-verified-v31", "result": "no_new_component", "chemistry_cost": 244297118.5991264},
+    {"kernel": "mos3santos/quantum-ai-vqcc-33-62344", "result": "invsqrt_micro_redraw", "invsqrt_artifact": "648b715b", "invsqrt_cost": 60127.7627607106, "dqi_chemistry": "unchanged"},
+    {"kernel": "kozykappa/vqcc-33-62344-where-the-frontier-is-tight", "result": "same_archive_no_safe_delete", "archive_sha256": "9654da5bdfbd885c0e3f1c941094978d4e29a02df697899f792c91b3aa7b0364"},
+    {"kernel": "jinusun/vqcc-lb-33-62344-slack-step-kink-audit", "result": "same_hashes_and_score", "public_score": 33.62344, "dqi_artifact": "3fb3bafb"},
+    {"kernel": "lestep/vqcc-hybrid-v36", "result": "known_dqi_hash", "dqi_artifact": "3fb3bafb", "reported_dqi_cost": 305022456419.9024}
+  ],
+  "decision": "no_submission"
+}

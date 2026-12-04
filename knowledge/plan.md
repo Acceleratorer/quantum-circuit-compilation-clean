@@ -3,7 +3,7 @@ id: plan
 updated: 2026-12-05
 direction: source_owned_dqi_near_rank1_gate
 status: no_active_build_waiting_for_new_quantified_source_lead
-latest_audit: exp-155 latest public lead screen; no complete measured candidate clears the exp-154 baseline
+latest_audit: exp-156 terminal score plus exp-157 late public screen; no complete measured candidate clears the exp-154 baseline
 ---
 
 ## Objective
@@ -20,6 +20,8 @@ The retained source-owned decoder baseline is approximately Q=890 and 359,300.73
 - Exp-148 refreshed the live leaderboard and rechecked the current public-kernel index. The newest archive/refit notebooks reuse known DQI hashes; no public kernel from rank 1's members exposed a new VQCC decoder.
 - Exp-154 terminalized the Goodpjw public archive at 33.62344; the chemistry micro-uplift was only +0.00003 over exp-151.
 - Exp-155 screened the latest public kernels and staged archives. None provided a complete measured candidate above 33.62344; no submission was made.
+- Exp-156 submitted the Arsen DQI `6faebf1c` replacement. It passed the official DQI verifier with zero observed errors but scored 33.62309, so exp-154 remains the baseline.
+- Exp-157 screened six late 2026-12-04 public kernels. They were baseline reproductions, historical low-score artifacts, or micro changes with no material portfolio gain; no submission was made.
 - The best public DQI remains about 20.38% above the source-owned common-R gate.
 - Exp-145's newest public 33.62335 lead keeps the exact same DQI hash `3fb3bafb` and measured cost `306.423B`; its gain is chemistry weights only. See [exp-145](../experiments/exp-145/README.md).
 - Exp-147 screened eight DQI-related notebooks; the only published source-built point was about Q=892 and 0.40M mean Toffolis, above the gate. See [exp-147](../experiments/exp-147/README.md).
