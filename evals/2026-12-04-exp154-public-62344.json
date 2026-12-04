@@ -1,0 +1,47 @@
+{
+  "experiment": "exp-154",
+  "date": "2026-12-04",
+  "submission": {
+    "ref": 59352707,
+    "status": "COMPLETE",
+    "public_score": 33.62344,
+    "description": "exp-154 measured 33.62344 chemistry micro-uplift; 18-member verifier-pass archive"
+  },
+  "comparison": {
+    "previous_submission_ref": 59309388,
+    "previous_public_score": 33.62341,
+    "delta": 0.00003,
+    "rank1_score": 35.26648,
+    "gap_to_rank1": 1.64304
+  },
+  "archive": {
+    "path": "tmp/goodpjw_3362344/submission.zip",
+    "sha256": "ca988e389a52ba5ec025bc71ed685b0aee5162b3dc7cdf59a3a62fc095c7e790",
+    "member_count": 18,
+    "zip_crc": "PASS",
+    "official_verifier_receipts": "PASS"
+  },
+  "local_verifier": {
+    "geometric_mean": 33.5721339,
+    "invsqrt": {
+      "artifact": "19ac00a3",
+      "cost": 60127.7864,
+      "status": "PASS"
+    },
+    "dqi": {
+      "artifact": "3fb3bafb",
+      "cost": 306423123329.59,
+      "failed_shots": "1 + 0",
+      "status": "PASS"
+    },
+    "dfthcsos": {
+      "cost": 244296642.57,
+      "status": "PASS"
+    }
+  },
+  "provenance": {
+    "classification": "public_compiled_portfolio",
+    "source_owned_top1_evidence": false
+  },
+  "decision": "retain_baseline_no_more_chemistry_micro_variants"
+}

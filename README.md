@@ -2,21 +2,20 @@
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
-## Current status (2026-12-03)
+## Current status (2026-12-04)
 
 | Item | Value |
 |---|---:|
-| Live rank 1 (2026-12-03 snapshot) | **35.26648**, Entangled Team |
-| Accelra live rank | **375 / 4,124**, score **33.62285** |
-| Terminal submissions | exp-137 59272114: **33.62285**; exp-136 59271837: **33.62172** |
-| Latest completed submission | exp-151 59309388: **33.62341** public archive |
-| Gap to public rank 1 | **1.64363** score points |
+| Live rank 1 (2026-12-04 snapshot) | **35.26648**, Entangled Team |
+| Latest completed submission | exp-154 59352707: **33.62344** public archive |
+| Previous completed submission | exp-151 59309388: **33.62341** public archive |
+| Gap to public rank 1 | **1.64304** score points |
 | Best public DQI in refreshed manifest | **305.028B**, artifact **3bfc0146**, Q=900 |
 | Source-owned DQI score-equivalent gate | **253.390B** |
 | Best public DQI gap to gate | **20.3785%** |
 | Best eligible source-owned submission | **28.71611**, exp-065 (58832495) |
 
-The two 33.62 submissions are terminal Kaggle results, but both were assembled from public compiled circuits and do not establish a prize-eligible source-owned result. The latest refreshed public-circuit manifest still has no DQI near the source-owned gate. Exp-148 records the live leaderboard refresh and keeps the build queue closed. See the [live leaderboard snapshot](evals/leaderboard-2026-12-03-live.csv), [exp-148](experiments/exp-148/README.md), and terminal receipts for [exp-136](experiments/exp-136/README.md) and [exp-137](experiments/exp-137/README.md).
+The two 33.62 submissions are terminal Kaggle results, but both were assembled from public compiled circuits and do not establish a prize-eligible source-owned result. Exp-154 is the current measured baseline; its chemistry micro-uplift improved exp-151 by only `0.00003`. The latest refreshed public-circuit manifest still has no DQI near the source-owned gate. See [exp-154](experiments/exp-154/README.md), [the exp-154 evaluation](evals/2026-12-04-exp154-public-62344.json), and the [live leaderboard snapshot](evals/leaderboard-2026-12-04-live.csv).
 
 Exp-151 submitted the public 33.62341 archive once as a baseline uplift. Its 18-member zip and verifier receipt are recorded in [the exp-151 receipt](evals/2026-12-03-exp151-public-62341.json); it remains public compiled-circuit evidence, not a source-owned Top-1 result.
 
