@@ -1,14 +1,14 @@
 ---
 id: plan
-updated: 2026-12-03
+updated: 2026-12-05
 direction: source_owned_dqi_near_rank1_gate
 status: no_active_build_waiting_for_new_quantified_source_lead
-latest_audit: exp-148 live leaderboard refresh; no screened lead clears the resource gate
+latest_audit: exp-155 latest public lead screen; no complete measured candidate clears the exp-154 baseline
 ---
 
 ## Objective
 
-Continue toward a prize-eligible Top-1 result. A leaderboard score from public compiled circuits is useful as a reference, but does not satisfy the source-owned generator requirement. The latest public leaderboard snapshot places Accelra at rank 375 of 4,124 with 33.62285, 1.64363 points behind rank 1 at 35.26648. The best eligible source-owned submission remains exp-065 at 28.71611.
+Continue toward a prize-eligible Top-1 result. A leaderboard score from public compiled circuits is useful as a reference, but does not satisfy the source-owned generator requirement. The latest public leaderboard snapshot places Accelra at rank 170 of 4,124 with 33.62344, 1.64304 points behind rank 1 at 35.26648. The best eligible source-owned submission remains exp-065 at 28.71611.
 
 ## Current engineering gate
 
@@ -18,6 +18,8 @@ The retained source-owned decoder baseline is approximately Q=890 and 359,300.73
 
 - Exp-136 (59271837) completed at 33.62172; exp-137 (59272114) completed at 33.62285. Both are public compiled-circuit archives, not eligible source-owned submissions.
 - Exp-148 refreshed the live leaderboard and rechecked the current public-kernel index. The newest archive/refit notebooks reuse known DQI hashes; no public kernel from rank 1's members exposed a new VQCC decoder.
+- Exp-154 terminalized the Goodpjw public archive at 33.62344; the chemistry micro-uplift was only +0.00003 over exp-151.
+- Exp-155 screened the latest public kernels and staged archives. None provided a complete measured candidate above 33.62344; no submission was made.
 - The best public DQI remains about 20.38% above the source-owned common-R gate.
 - Exp-145's newest public 33.62335 lead keeps the exact same DQI hash `3fb3bafb` and measured cost `306.423B`; its gain is chemistry weights only. See [exp-145](../experiments/exp-145/README.md).
 - Exp-147 screened eight DQI-related notebooks; the only published source-built point was about Q=892 and 0.40M mean Toffolis, above the gate. See [exp-147](../experiments/exp-147/README.md).
