@@ -2,26 +2,26 @@
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
-## Current status (2026-12-05)
+## Current status (2026-12-07)
 
 | Item | Value |
 |---|---:|
-| Live rank 1 (2026-12-04T19:58:49Z snapshot) | **35.26648**, Entangled Team |
-| Latest completed baseline | exp-154 59352707: **33.62344** public archive |
-| Latest attempted submission | exp-156 59364524: **33.62309** (worse; rejected) |
-| Previous completed submission | exp-151 59309388: **33.62341** public archive |
-| Accelra current public rank | **175 / 4,124**, score **33.62344** |
-| Gap to public rank 1 | **1.64304** score points |
-| Best public DQI in refreshed manifest | **305.028B**, artifact **3bfc0146**, Q=900 |
+| Live rank 1 (2026-12-06T11:58:18Z snapshot) | **35.36103**, team ID 17182480 |
+| Latest completed baseline | exp-160 59457888: **33.62521** public archive |
+| Previous completed submission | exp-159 59446241: **33.62516** |
+| Earlier attempted submission | exp-156 59364524: **33.62309** (worse; rejected) |
+| 33.62521 frontier in downloaded snapshot | **around rank 127 / 4,302** |
+| Gap to public rank 1 | **1.73582** score points |
+| Best measured public DQI in current Atlas | **305.0268B**, artifact **0af13d330e75**, Q=900 |
 | Source-owned DQI score-equivalent gate | **253.390B** |
 | Best public DQI gap to gate | **20.3785%** |
 | Best eligible source-owned submission | **28.71611**, exp-065 (58832495) |
 
-The two 33.62 submissions are terminal Kaggle results, but both were assembled from public compiled circuits and do not establish a prize-eligible source-owned result. Exp-154 is the current measured baseline; its chemistry micro-uplift improved exp-151 by only `0.00003`. The latest refreshed public-circuit manifest still has no DQI near the source-owned gate. See [exp-154](experiments/exp-154/README.md), [the exp-154 evaluation](evals/2026-12-04-exp154-public-62344.json), and the [live leaderboard snapshot](evals/leaderboard-2026-12-04-live.csv).
+The 33.62521 result is a terminal Kaggle measurement from public compiled circuits and does not establish a prize-eligible source-owned result. The latest Atlas screen still has no DQI near the source-owned gate. See [exp-158](experiments/exp-158/README.md), [the exp-158 evaluation](evals/2026-12-07-exp158-atlas-screen.json), and the [live leaderboard snapshot](evals/leaderboard-2026-12-06-live.csv).
 
 Exp-155 screened the latest public kernels and staged archives after exp-154. Mzishran explicitly selected the scored baseline, Mizerolucky and Thomas provided no measured improvement, Daniel's notebook was a static loader audit, and a Dennis amplitude-refit archive was worse on the official chemistry verifier. See [exp-155](experiments/exp-155/README.md) and the [latest lead evaluation](evals/2026-12-05-exp155-latest-public-screen.json).
 
-Exp-156 tested the Arsen DQI `6faebf1c` replacement. It passed the official DQI verifier with zero observed errors, but Kaggle scored the complete archive at **33.62309**, below exp-154; the baseline is unchanged. Exp-157 screened six later public kernels and found no new complete portfolio or source-owned DQI near the tie gate. See [exp-156](experiments/exp-156/README.md) and [exp-157](experiments/exp-157/README.md).
+Exp-156 tested the Arsen DQI `6faebf1c` replacement. It passed the official DQI verifier with zero observed errors, but Kaggle scored the complete archive at **33.62309**. Exp-157 screened six later public kernels. Exp-158 screened the December Circuit Atlas and rejected its lower-static-count DQI rows after verifier-cost comparison. See [exp-156](experiments/exp-156/README.md), [exp-157](experiments/exp-157/README.md), and [exp-158](experiments/exp-158/README.md).
 
 Exp-151 submitted the public 33.62341 archive once as a baseline uplift. Its 18-member zip and verifier receipt are recorded in [the exp-151 receipt](evals/2026-12-03-exp151-public-62341.json); it remains public compiled-circuit evidence, not a source-owned Top-1 result.
 

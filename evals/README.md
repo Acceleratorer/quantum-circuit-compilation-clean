@@ -2,6 +2,12 @@
 
 This directory separates local verifier estimates from Kaggle results.
 
+## 2026-12-07 exp-158 Atlas screen — queue closed
+
+- The live snapshot has rank 1 at `35.36103`; our completed best is submission `59457888` at `33.62521`.
+- The downloaded Atlas contains 117 DQI rows; the best 900-qubit public candidate is still around `305.03B` verifier cost.
+- No candidate reaches the derived `253.390B` source-owned tie gate, so no new archive was submitted. See [the receipt](2026-12-07-exp158-atlas-screen.json), [experiment](../experiments/exp-158/README.md), and [live snapshot](leaderboard-2026-12-06-live.csv).
+
 ## 2026-12-03 exp-148 live refresh — queue closed
 
 - Kaggle CLI currently reports rank 1 at `35.26648`, rank 2 at `35.03188`, and Accelra's terminal best at `33.62285`.

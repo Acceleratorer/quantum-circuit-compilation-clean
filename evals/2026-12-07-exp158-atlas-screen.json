@@ -1,0 +1,41 @@
+{
+  "experiment": "exp-158",
+  "date": "2026-12-07",
+  "source": "asteriospanoras/qcc-circuit-atlas",
+  "source_archive": "tmp/atlas_download",
+  "atlas_counts": {
+    "dqi_rows": 117,
+    "dqi_measured_rows": 107,
+    "lowest_900_qubit_static_toffoli": 318951,
+    "lowest_900_qubit_hash": "bb9223cf385f"
+  },
+  "leaderboard_snapshot": {
+    "path": "evals/leaderboard-2026-12-06-live.csv",
+    "rank1_score": 35.36103,
+    "rank1_team_id": 17182480,
+    "rank1_submission": 59396763,
+    "snapshot_utc": "2026-12-06T11:58:18Z"
+  },
+  "our_submissions": [
+    {"ref": 59457888, "score": 33.62521, "status": "COMPLETE", "description": "exp-160 best verified goodpjw"},
+    {"ref": 59446241, "score": 33.62516, "status": "COMPLETE", "description": "exp-159 maoxin 3224-CCX chemistry loader"},
+    {"ref": 59364524, "score": 33.62309, "status": "COMPLETE", "description": "exp-156 Arsen DQI replacement"}
+  ],
+  "current_best_archive": {
+    "sha256": "ec54d42bbca967f03ec09c78cf4d4bdaad9bf4a7a2012ff59a3d1e7f73015f2c",
+    "invsqrt_sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+    "dqi_sha256": "0af13d330e757dbf0acff8f1fd1a44a04483191877a1f359dff1463cb06e84c44",
+    "dqi_verifier_cost": 305026837208.251,
+    "chemistry_verifier_cost": 244258684.73074841,
+    "public_score": 33.62521,
+    "submission_ref": 59457888
+  },
+  "candidate_results": [
+    {"hash": "bb9223cf385f", "qubits": 900, "static_toffoli": 318951, "verifier_cost": 305033025263.43475, "decision": "reject_worse_than_current"},
+    {"hash": "b183c793b6b7", "qubits": 900, "static_toffoli": 318959, "verifier_cost": 306435642981.16064, "decision": "reject_worse_than_current"},
+    {"hash": "6faebf1cc1f0", "qubits": 900, "static_toffoli": 318961, "verifier_cost": 305032539778.14545, "decision": "known_exp156_worse"},
+    {"hash": "3fb3bafb43fe", "qubits": 900, "static_toffoli": 318962, "verifier_cost": 306423123329.58777, "decision": "known_frontier_worse"}
+  ],
+  "source_owned_dqi_tie_gate": 253390000000.0,
+  "decision": "no_submission"
+}

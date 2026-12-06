@@ -1,18 +1,18 @@
 ---
 id: plan
-updated: 2026-12-05
+updated: 2026-12-07
 direction: source_owned_dqi_near_rank1_gate
 status: no_active_build_waiting_for_new_quantified_source_lead
-latest_audit: exp-156 terminal score plus exp-157 late public screen; no complete measured candidate clears the exp-154 baseline
+latest_audit: exp-158 Atlas screen; no candidate clears 33.62521 or the source-owned DQI gate
 ---
 
 ## Objective
 
-Continue toward a prize-eligible Top-1 result. A leaderboard score from public compiled circuits is useful as a reference, but does not satisfy the source-owned generator requirement. The latest public leaderboard snapshot places Accelra at rank 170 of 4,124 with 33.62344, 1.64304 points behind rank 1 at 35.26648. The best eligible source-owned submission remains exp-065 at 28.71611.
+Continue toward a prize-eligible Top-1 result. A leaderboard score from public compiled circuits is useful as a reference, but does not satisfy the source-owned generator requirement. The latest public leaderboard snapshot places the 33.62521 frontier around rank 127 of 4,302, 1.73582 points behind rank 1 at 35.36103. The best eligible source-owned submission remains exp-065 at 28.71611.
 
 ## Current engineering gate
 
-The retained source-owned decoder baseline is approximately Q=890 and 359,300.734 mean Toffolis. Exp-120 derived a 257.362B tie gate at leader score 35.08412. Re-scaling that fixed-component gate to the 2026-12-03 leader score 35.26648 gives a current common-R DQI target of 253.390B, or about 266,620 mean Toffolis at Q=890 and fixed repetition factor. This is a derived tie target, not a measured leader component cost. The cheapest circuit in the refreshed public manifest is 305.028B and is not a source generator. Do not launch a large build, private verifier job, or submission until a source-owned algorithm has an explicit resource screen close to that gate.
+The retained source-owned decoder baseline is approximately Q=890 and 359,300.734 mean Toffolis. Re-scaling the fixed-component gate to the 2026-12-06 leader score 35.36103 gives the current common-R DQI target of about 253.390B, or about 266,620 mean Toffolis at Q=890 and fixed repetition factor. This is a derived tie target, not a measured leader component cost. The best current public DQI is 305.0268B and is not a source generator. Do not launch a large build until a source-owned algorithm has an explicit resource screen close to that gate.
 
 ## Latest evidence
 
@@ -22,6 +22,8 @@ The retained source-owned decoder baseline is approximately Q=890 and 359,300.73
 - Exp-155 screened the latest public kernels and staged archives. None provided a complete measured candidate above 33.62344; no submission was made.
 - Exp-156 submitted the Arsen DQI `6faebf1c` replacement. It passed the official DQI verifier with zero observed errors but scored 33.62309, so exp-154 remains the baseline.
 - Exp-157 screened six late 2026-12-04 public kernels. They were baseline reproductions, historical low-score artifacts, or micro changes with no material portfolio gain; no submission was made.
+- Exp-158 screened the December QCC Circuit Atlas. The best 900-qubit static row is `bb9223cf385f`, but its public verifier cost is about 305.033B; no Atlas candidate clears the current baseline or source-owned gate.
+- Submissions 59446241 and 59457888 are complete at 33.62516 and 33.62521 respectively; they are public compiled-circuit references, not source-owned eligibility evidence.
 - The best public DQI remains about 20.38% above the source-owned common-R gate.
 - Exp-145's newest public 33.62335 lead keeps the exact same DQI hash `3fb3bafb` and measured cost `306.423B`; its gain is chemistry weights only. See [exp-145](../experiments/exp-145/README.md).
 - Exp-147 screened eight DQI-related notebooks; the only published source-built point was about Q=892 and 0.40M mean Toffolis, above the gate. See [exp-147](../experiments/exp-147/README.md).

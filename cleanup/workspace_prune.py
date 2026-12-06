@@ -37,8 +37,25 @@ def main() -> int:
     root = args.root.resolve()
     manifest = (args.manifest or here.with_name("2026-12-01-workspace-prune-manifest.json")).resolve()
 
+    # Keep the evidence repository, the measured baseline/submission receipts,
+    # and the small source-owned research packets that are still active.  The
+    # large public lead trees are deliberately not listed here: their hashes,
+    # scores and no-go decisions live in Git and the downloads are reproducible.
+    retained_work = [
+        "tmp/github_publish",
+        "tmp/goodpjw_3362344",       # exp-154 measured best baseline
+        "tmp/nicks037_305032",       # exp-156 terminal submission receipt
+        "tmp/tony_ready_input",      # retained DQI source/input packet
+        "tmp/tony_task_generators",  # retained generator and attribution files
+        "tmp/rank1_outputs",         # compact rank-1 evidence/visual outputs
+        "tmp/private_dqi_full",      # private-candidate compliance notes
+        "tmp/private_dqi_read",
+        "tmp/private_dqi_probe",
+        "tmp/dqi_v156_build_20261203",
+    ]
     protected = [
-        root / "tmp/github_publish",
+        root / rel for rel in retained_work
+    ] + [
         root / "kaggle/staging/source-dqi_source",
         root / "kaggle/staging/source-chemistry_source",
         root / "kaggle/staging/source-isr_source",

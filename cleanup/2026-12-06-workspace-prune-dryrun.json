@@ -1,0 +1,1424 @@
+{
+  "mode": "dry-run",
+  "root": "D:\\Code\\Kaggle\\competitions\\Google Quantum AI",
+  "protected_roots": [
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\github_publish",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\goodpjw_3362344",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\nicks037_305032",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\tony_ready_input",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\tony_task_generators",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\rank1_outputs",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\private_dqi_full",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\private_dqi_read",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\private_dqi_probe",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\dqi_v156_build_20261203",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\source-dqi_source",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\source-chemistry_source",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\source-isr_source",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\dqi-v156-src",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\output-dziya-31",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\kaggle\\staging\\official_dfthcsos"
+  ],
+  "entry_count": 233,
+  "total_bytes": 8207496615,
+  "entries": [
+    {
+      "kind": "file",
+      "path": "tmp/areeb_latest_output/submission.zip",
+      "bytes": 151402586,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dqi.kmb",
+      "bytes": 1014609960,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/invsqrt.kmb",
+      "bytes": 300783,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/dqi_dual_moment_dataset/dqi-c19-paired-and-batched.tar.xz",
+      "bytes": 276484,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/dqi_dual_moment_dataset/dqi-dual-moments.tar.xz",
+      "bytes": 572528,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/google-verifiable-quantum-circuit-compilation.zip",
+      "bytes": 139441,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/leaderboard_20261204/google-verifiable-quantum-circuit-compilation.zip",
+      "bytes": 138588,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/leaderboard_20261205/google-verifiable-quantum-circuit-compilation.zip",
+      "bytes": 139630,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/live_cli/google-verifiable-quantum-circuit-compilation.zip",
+      "bytes": 136814,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_data/verifiers/dfthcsos/FeMoCo76o113e.fixed_shifts.npz",
+      "bytes": 61028,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_0.kmb",
+      "bytes": 408314,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_1.kmb",
+      "bytes": 406293,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_10.kmb",
+      "bytes": 327237,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_11.kmb",
+      "bytes": 422904,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_12.kmb",
+      "bytes": 341666,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_13.kmb",
+      "bytes": 326757,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_14.kmb",
+      "bytes": 326605,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_2.kmb",
+      "bytes": 337876,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_3.kmb",
+      "bytes": 330913,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_4.kmb",
+      "bytes": 334041,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_5.kmb",
+      "bytes": 414805,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_6.kmb",
+      "bytes": 341278,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_7.kmb",
+      "bytes": 416588,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_8.kmb",
+      "bytes": 338912,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/angle_k_9.kmb",
+      "bytes": 330782,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/chem_screen_exp155_dennis/dfthcsos/submission.npz",
+      "bytes": 1179551,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/competition_data_20261203/verifiers/dfthcsos/FeMoCo76o113e.fixed_shifts.npz",
+      "bytes": 61028,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/dqi_dual_moment_dataset/extract/dqi_c19_replay_20261202/c19_batched_source.zip",
+      "bytes": 135727,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/dqi_dual_moment_dataset/extract/dqi_c19_replay_20261202/c19_paired_source.zip",
+      "bytes": 134390,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/dqi_dual_moment_dataset/extract/dqi_dual_moments/cold_source.zip",
+      "bytes": 558424,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/kozykappa_vqcc-33-62344-where-the-frontier-is-tight/submission_redraw.zip",
+      "bytes": 151341065,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/mos3santos_quantum-ai-vqcc-33-62344/submission_redraw.zip",
+      "bytes": 151341065,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dqi.kmb",
+      "bytes": 1014609960,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/invsqrt.kmb",
+      "bytes": 300783,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dqi.kmb",
+      "bytes": 544210944,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_0.kmb",
+      "bytes": 408314,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_1.kmb",
+      "bytes": 406293,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_10.kmb",
+      "bytes": 327237,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_11.kmb",
+      "bytes": 422904,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_12.kmb",
+      "bytes": 341666,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_13.kmb",
+      "bytes": 326757,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_14.kmb",
+      "bytes": 326605,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_2.kmb",
+      "bytes": 337876,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_3.kmb",
+      "bytes": 330913,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_4.kmb",
+      "bytes": 334041,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_5.kmb",
+      "bytes": 414805,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_6.kmb",
+      "bytes": 341278,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_7.kmb",
+      "bytes": 416588,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_8.kmb",
+      "bytes": 338912,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/angle_k_9.kmb",
+      "bytes": 330782,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/alexchilton/dfthcsos/submission.npz",
+      "bytes": 1855560,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_0.kmb",
+      "bytes": 408314,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_1.kmb",
+      "bytes": 406293,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_10.kmb",
+      "bytes": 327237,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_11.kmb",
+      "bytes": 422904,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_12.kmb",
+      "bytes": 341666,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_13.kmb",
+      "bytes": 326757,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_14.kmb",
+      "bytes": 326605,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_2.kmb",
+      "bytes": 337876,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_3.kmb",
+      "bytes": 330913,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_4.kmb",
+      "bytes": 334041,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_5.kmb",
+      "bytes": 414805,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_6.kmb",
+      "bytes": 341278,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_7.kmb",
+      "bytes": 416588,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_8.kmb",
+      "bytes": 338912,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/angle_k_9.kmb",
+      "bytes": 330782,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_dec4_kernels/lestep_vqcc-hybrid-v36/portfolios/goodpjw2008/dfthcsos/submission.npz",
+      "bytes": 1855560,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/alexchilton_latest/submission.zip",
+      "bytes": 151340888,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/mzishran/submission.zip",
+      "bytes": 151402831,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/znidhal/submission.zip",
+      "bytes": 74173276,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dqi.kmb",
+      "bytes": 617641621,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/invsqrt.kmb",
+      "bytes": 300783,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_0.kmb",
+      "bytes": 408314,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_1.kmb",
+      "bytes": 406293,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_10.kmb",
+      "bytes": 327237,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_11.kmb",
+      "bytes": 422904,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_12.kmb",
+      "bytes": 341666,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_13.kmb",
+      "bytes": 326757,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_14.kmb",
+      "bytes": 326605,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_2.kmb",
+      "bytes": 337876,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_3.kmb",
+      "bytes": 330913,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_4.kmb",
+      "bytes": 334041,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_5.kmb",
+      "bytes": 414805,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_6.kmb",
+      "bytes": 341278,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_7.kmb",
+      "bytes": 416588,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_8.kmb",
+      "bytes": 338912,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/angle_k_9.kmb",
+      "bytes": 330782,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/danielvking/bundle/dfthcsos/submission.npz",
+      "bytes": 1179306,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/nicks037/dataset/dqi.kmb",
+      "bytes": 617641532,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/latest_leads/nicks037/dataset/dqi.kmb.xz",
+      "bytes": 43176692,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/alexchilton_33-62-lb-which-circuits-survive-private-salt/submission.zip",
+      "bytes": 151402586,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/areebbb_qai-trim-the-loader-tune-the-circuit-33-62340/submission.zip",
+      "bytes": 151402586,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/dennis6886_quantum-circuits-21-37712-fused-dqi-reproduction/submission.zip",
+      "bytes": 151411216,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/evgendvorkin_google-quantum-ai-deep-eda-with-analogies/submission.zip",
+      "bytes": 200854791,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/jinusun_vqcc-lb-33-62340-slack-step-kink-audit/submission.zip",
+      "bytes": 151402586,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission.zip",
+      "bytes": 151402586,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dqi.kmb",
+      "bytes": 1014609960,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/invsqrt.kmb",
+      "bytes": 300783,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_0.kmb",
+      "bytes": 408314,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_1.kmb",
+      "bytes": 406293,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_10.kmb",
+      "bytes": 327237,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_11.kmb",
+      "bytes": 422904,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_12.kmb",
+      "bytes": 341666,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_13.kmb",
+      "bytes": 326757,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_14.kmb",
+      "bytes": 326605,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_2.kmb",
+      "bytes": 337876,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_3.kmb",
+      "bytes": 330913,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_4.kmb",
+      "bytes": 334041,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_5.kmb",
+      "bytes": 414805,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_6.kmb",
+      "bytes": 341278,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_7.kmb",
+      "bytes": 416588,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_8.kmb",
+      "bytes": 338912,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/angle_k_9.kmb",
+      "bytes": 330782,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/new_top_candidates/ozertuu_google-quantum-ai-vqcc-33-62340-sota-apex/submission/dfthcsos/submission.npz",
+      "bytes": 1855560,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/submission.zip",
+      "bytes": 151402831,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission.zip",
+      "bytes": 151402831,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dqi.kmb",
+      "bytes": 1014609960,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/invsqrt.kmb",
+      "bytes": 300783,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_0.kmb",
+      "bytes": 408314,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_1.kmb",
+      "bytes": 406293,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_10.kmb",
+      "bytes": 327237,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_11.kmb",
+      "bytes": 422904,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_12.kmb",
+      "bytes": 341666,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_13.kmb",
+      "bytes": 326757,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_14.kmb",
+      "bytes": 326605,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_2.kmb",
+      "bytes": 337876,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_3.kmb",
+      "bytes": 330913,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_4.kmb",
+      "bytes": 334041,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_5.kmb",
+      "bytes": 414805,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_6.kmb",
+      "bytes": 341278,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_7.kmb",
+      "bytes": 416588,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_8.kmb",
+      "bytes": 338912,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/angle_k_9.kmb",
+      "bytes": 330782,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/goodpjw_3362341/unzipped/dfthcsos/submission.npz",
+      "bytes": 1855560,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dqi.kmb",
+      "bytes": 176160768,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_0.kmb",
+      "bytes": 408314,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_1.kmb",
+      "bytes": 406293,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_10.kmb",
+      "bytes": 327237,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_11.kmb",
+      "bytes": 422904,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_12.kmb",
+      "bytes": 341666,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_13.kmb",
+      "bytes": 326757,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_14.kmb",
+      "bytes": 326605,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_2.kmb",
+      "bytes": 337876,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_3.kmb",
+      "bytes": 330913,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_4.kmb",
+      "bytes": 334041,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_5.kmb",
+      "bytes": 414805,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_6.kmb",
+      "bytes": 341278,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_7.kmb",
+      "bytes": 416588,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_8.kmb",
+      "bytes": 338912,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/angle_k_9.kmb",
+      "bytes": 330782,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "file",
+      "path": "tmp/public_outputs/ozertuu_3362341/submission/dfthcsos/submission.npz",
+      "bytes": 1855560,
+      "reason": "reproducible build/download artifact outside protected roots"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/__pycache__",
+      "bytes": 41409,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/bleach/__pycache__",
+      "bytes": 61689,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/certifi/__pycache__",
+      "bytes": 2373,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/charset_normalizer/__pycache__",
+      "bytes": 115128,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/colorama/__pycache__",
+      "bytes": 41597,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/dateutil/__pycache__",
+      "bytes": 31718,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/dotenv/__pycache__",
+      "bytes": 36959,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/idna/__pycache__",
+      "bytes": 59966,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kaggle/__pycache__",
+      "bytes": 141595,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/__pycache__",
+      "bytes": 70058,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/packaging/__pycache__",
+      "bytes": 42872,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/requests/__pycache__",
+      "bytes": 238828,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/slugify/__pycache__",
+      "bytes": 22485,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/tqdm/__pycache__",
+      "bytes": 113187,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/urllib3/__pycache__",
+      "bytes": 246668,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/webencodings/__pycache__",
+      "bytes": 24115,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/bleach/_vendor/__pycache__",
+      "bytes": 43618,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/bleach/_vendor/html5lib/__pycache__",
+      "bytes": 419640,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/bleach/_vendor/html5lib/filters/__pycache__",
+      "bytes": 29815,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/bleach/_vendor/html5lib/treebuilders/__pycache__",
+      "bytes": 19787,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/bleach/_vendor/html5lib/treewalkers/__pycache__",
+      "bytes": 5642,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/bleach/_vendor/html5lib/_trie/__pycache__",
+      "bytes": 6007,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/google/protobuf/__pycache__",
+      "bytes": 248161,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/google/protobuf/internal/__pycache__",
+      "bytes": 278484,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/google/protobuf/pyext/__pycache__",
+      "bytes": 1882,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kaggle/api/__pycache__",
+      "bytes": 527140,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kaggle/models/__pycache__",
+      "bytes": 22443,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/abuse/__pycache__",
+      "bytes": 194,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/admin/__pycache__",
+      "bytes": 194,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/agents/__pycache__",
+      "bytes": 195,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/benchmarks/__pycache__",
+      "bytes": 199,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/blobs/__pycache__",
+      "bytes": 194,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/common/__pycache__",
+      "bytes": 195,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/community/__pycache__",
+      "bytes": 198,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/competitions/__pycache__",
+      "bytes": 201,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/datasets/__pycache__",
+      "bytes": 197,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/discussions/__pycache__",
+      "bytes": 200,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/education/__pycache__",
+      "bytes": 198,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/kernels/__pycache__",
+      "bytes": 196,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/licenses/__pycache__",
+      "bytes": 197,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/models/__pycache__",
+      "bytes": 195,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/search/__pycache__",
+      "bytes": 195,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/security/__pycache__",
+      "bytes": 197,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/tags/__pycache__",
+      "bytes": 193,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/users/__pycache__",
+      "bytes": 194,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/abuse/types/__pycache__",
+      "bytes": 786,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/admin/services/__pycache__",
+      "bytes": 1626,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/admin/types/__pycache__",
+      "bytes": 3697,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/agents/services/__pycache__",
+      "bytes": 13630,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/agents/types/__pycache__",
+      "bytes": 120153,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/benchmarks/services/__pycache__",
+      "bytes": 30103,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/benchmarks/types/__pycache__",
+      "bytes": 406930,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/blobs/services/__pycache__",
+      "bytes": 1710,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/blobs/types/__pycache__",
+      "bytes": 8530,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/common/services/__pycache__",
+      "bytes": 2850,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/common/types/__pycache__",
+      "bytes": 28030,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/community/types/__pycache__",
+      "bytes": 19955,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/competitions/services/__pycache__",
+      "bytes": 29648,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/competitions/types/__pycache__",
+      "bytes": 380290,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/datasets/databundles/__pycache__",
+      "bytes": 209,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/datasets/services/__pycache__",
+      "bytes": 9773,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/datasets/types/__pycache__",
+      "bytes": 172153,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/datasets/databundles/types/__pycache__",
+      "bytes": 24109,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/discussions/services/__pycache__",
+      "bytes": 7100,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/discussions/types/__pycache__",
+      "bytes": 176140,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/education/services/__pycache__",
+      "bytes": 1638,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/education/types/__pycache__",
+      "bytes": 19624,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/kernels/services/__pycache__",
+      "bytes": 9474,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/kernels/types/__pycache__",
+      "bytes": 123884,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/licenses/types/__pycache__",
+      "bytes": 8140,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/models/services/__pycache__",
+      "bytes": 17288,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/models/types/__pycache__",
+      "bytes": 261203,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/search/services/__pycache__",
+      "bytes": 1506,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/search/types/__pycache__",
+      "bytes": 137872,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/security/services/__pycache__",
+      "bytes": 5013,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/security/types/__pycache__",
+      "bytes": 92836,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/tags/types/__pycache__",
+      "bytes": 10357,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/users/services/__pycache__",
+      "bytes": 4153,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/kagglesdk/users/types/__pycache__",
+      "bytes": 57138,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/urllib3/contrib/__pycache__",
+      "bytes": 8228,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/urllib3/http2/__pycache__",
+      "bytes": 5442,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "kind": "directory",
+      "path": ".venv/Lib/site-packages/urllib3/util/__pycache__",
+      "bytes": 114027,
+      "reason": "Python bytecode cache"
+    }
+  ]
+}
