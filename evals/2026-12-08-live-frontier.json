@@ -1,0 +1,53 @@
+{
+  "schema": "vqcc-live-frontier-v1",
+  "date_utc": "2026-12-08",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "leaderboard_archive_sha256": "f2903c3dfdcfb943f813d8a50db2bdf5b04f2e5563e8d2f5db75dc71a596c328",
+  "leaderboard_csv": "google-verifiable-quantum-circuit-compilation-publicleaderboard-2026-12-07T19:09:44.csv",
+  "leaderboard": {
+    "rank_1": {
+      "team": "Entangled Team",
+      "score": 35.49916,
+      "submission_count": 139
+    },
+    "rank_2": {
+      "team": "Z³C¹oherence",
+      "score": 35.4396
+    },
+    "rank_3": {
+      "team": "Cat with 2 Qubits",
+      "score": 35.03188
+    },
+    "our_team": {
+      "team": "Accelra",
+      "rank": 283,
+      "score": 33.62521,
+      "submission_count": 40
+    }
+  },
+  "best_submission": {
+    "ref": 59457888,
+    "score": 33.62521,
+    "status": "COMPLETE",
+    "archive_sha256": "ec54d42bbca967f03ec09c78cf4d4bdaad9bf4a7a2012ff59a3d1e7f73015f2c",
+    "components": {
+      "invsqrt": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+      "dqi": "0af13d330e757dbf0acf8f1fd1a44a04483191877a1f359dff1463cb06e84c44",
+      "chemistry_submission": "738527f3287ca96d8083c56514931e71eed9496be7dadbdc3b400f6dbb3ca137"
+    }
+  },
+  "top1_gate_if_other_components_fixed": {
+    "derived_dqi_cost": 259226166571.3868,
+    "current_dqi_cost": 305026837208.251,
+    "required_product_reduction_fraction": 0.15015292115295
+  },
+  "screen": {
+    "prvsiyan_frontier": "reuses current three components; no improvement",
+    "areeb_trim_loader": "same current archive; chemistry PASS 244258684.73074841, Q=405, T=12870",
+    "goodpjw_past_one_norm": "same current chemistry lineage; no DQI reduction",
+    "markbarney_private_salt_odds": "candidate B zero-failure cost 305023057237.7 but 0.2629% expected salt penalty; no stable improvement",
+    "pablo_atlas": "same public frontier components"
+  },
+  "decision": "closed_no_go_public_screen_no_submission",
+  "next_trigger": "source-owned DQI decoder with measured cost <=259.2B or complete portfolio score above 33.62521"
+}
