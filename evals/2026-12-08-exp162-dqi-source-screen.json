@@ -1,0 +1,32 @@
+{
+  "experiment": "exp-162",
+  "date": "2026-12-08",
+  "baseline_submission_score": 33.62521,
+  "live_rank_1_score": 35.49916,
+  "dqi_gate_cost": 259226166571,
+  "retained_dqi_cost": 305026837208.251,
+  "new_public_artifacts": {
+    "b05204047elias/vqcc-dqi-889q-source-tree": {
+      "claim": "Q=889, T=384003, sha12=3c03fa53dd86",
+      "gate_status": "same_known_line"
+    },
+    "manwithacat/vqcc-private-dqi-candidates": {
+      "claim": "Q=889, local_task_score=317508715032.3, sha12=3c03fa53dd86",
+      "gate_status": "above_gate"
+    },
+    "codrin18/vqcc-private-circuits/dqi.kmb": {
+      "sha256": "c8d6272154acbc1b40d546e5d3b69091f1bcefc7d494dda5a8a8b57da3d1fd14",
+      "gate_status": "no_verified_cost_published"
+    },
+    "darkgobelin/qc-chem-kink": {
+      "chemistry_score": 244258787.43249878,
+      "gate_status": "worse_than_retained_244258684.73074841"
+    }
+  },
+  "local_checks": {
+    "direct_bezout_cauchy": {"shots": 300, "exact": 300, "wrong_diagonal_detected": 300},
+    "direct_bezout_triangular": {"shots": 300, "exact": 300, "unit_products": 10500, "field_products_cross": 44100},
+    "engineering64_candidate": {"Q": 889, "static_T": 342128, "expected_T": 340823.11943149567, "status": "BUILT_UNVERIFIED_POST_C5_FIXED_CANDIDATE"}
+  },
+  "decision": "no_submission"
+}

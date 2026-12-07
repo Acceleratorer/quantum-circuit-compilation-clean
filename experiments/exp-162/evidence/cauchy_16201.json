@@ -1,0 +1,28 @@
+{
+ "mode": "cauchy",
+ "seed": 16201,
+ "shots": 300,
+ "counts": {
+  "physical_weight_35": 10,
+  "wrong_diagonal_detected": 300,
+  "exact": 300,
+  "dirty_forced_double_root": 29,
+  "dirty": 200,
+  "physical_weight_34": 10,
+  "physical_weight_33": 10,
+  "physical_weight_32": 10,
+  "physical_weight_31": 10,
+  "physical_weight_29": 10,
+  "physical_weight_27": 10,
+  "physical_weight_25": 10,
+  "physical_weight_21": 10,
+  "physical_weight_19": 10
+ },
+ "source_sha256": "63c4f8a07a02735ecfe09fd5255b354dba8d9ace92b4d35d2681ed37b8d39646",
+ "pid": 2492,
+ "affinity": [
+  0
+ ],
+ "seconds": 1.7969999999986612,
+ "evidence": "diagnostic source-level map, variable width and mask return separately required"
+}

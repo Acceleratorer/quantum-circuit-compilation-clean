@@ -1,0 +1,19 @@
+{
+ "mode": "triangular",
+ "seed": 16202,
+ "shots": 300,
+ "counts": {
+  "dirty": 300,
+  "unit_products": 10500,
+  "field_products_cross": 44100,
+  "disjoint_blocks": 10200,
+  "exact": 300
+ },
+ "source_sha256": "63c4f8a07a02735ecfe09fd5255b354dba8d9ace92b4d35d2681ed37b8d39646",
+ "pid": 36076,
+ "affinity": [
+  0
+ ],
+ "seconds": 0.7340000000003783,
+ "evidence": "diagnostic source-level map, variable width and mask return separately required"
+}
