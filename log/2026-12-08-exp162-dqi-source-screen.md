@@ -17,5 +17,13 @@ T=342,128, but marks itself `BUILT_UNVERIFIED_POST_C5_FIXED_CANDIDATE` and
 requires external equivalence and official verifier gates. It is above the
 approximately 319k-Toffoli frontier and far above the 259.226B cost gate.
 
+The notebook titled `rishabhbafnaiiitd/quantum-circuit-compilation-rank-1-breakthrough`
+was audited as a negative control. Its DQI archive hashes to
+`4e9b50b1ee34b3eaf2b7f394873c2dd3dad4cddbdd1f12a348b4323b5eb41771`, with
+Q=892, mean T=`395,308.2494140625`, and cost
+`374,690,183,327.0319`. It has zero observed value/phase errors, but is a
+large cost regression; the notebook's execution log does not establish its
+rank-1 title.
+
 Decision: retain submission `59457888`; no Kaggle submission spent.
 

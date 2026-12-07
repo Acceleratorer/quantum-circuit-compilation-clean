@@ -32,6 +32,14 @@ Kaggle submission is worth spending.
 | `codrin18/vqcc-private-circuits/dqi.kmb` | downloaded for provenance; SHA-256 `c8d6272154acbc1b40d546e5d3b69091f1bcefc7d494dda5a8a8b57da3d1fd14`; no verified cost evidence was published |
 | `darkgobelin/qc-chem-kink` | all five chemistry checks PASS at `244,258,787.4325`, which is 102.7017 above the retained chemistry result; rejected |
 
+The notebook titled `rishabhbafnaiiitd/quantum-circuit-compilation-rank-1-breakthrough`
+was also audited. Its DQI archive has SHA-256
+`4e9b50b1ee34b3eaf2b7f394873c2dd3dad4cddbdd1f12a348b4323b5eb41771`,
+Q=892, mean T=`395,308.2494140625`, and verified DQI cost
+`374,690,183,327.0319`. The audit found zero observed value/phase errors, but
+the cost is far above the retained DQI and the title's rank-1 claim is not
+supported by its own execution log. It is rejected.
+
 ## Local source measurements
 
 The qv2 direct-Bezout source map passed 300/300 exact checks in both modes.

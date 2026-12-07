@@ -21,6 +21,14 @@
     "darkgobelin/qc-chem-kink": {
       "chemistry_score": 244258787.43249878,
       "gate_status": "worse_than_retained_244258684.73074841"
+    },
+    "rishabhbafnaiiitd/quantum-circuit-compilation-rank-1-breakthrough": {
+      "dqi_sha256": "4e9b50b1ee34b3eaf2b7f394873c2dd3dad4cddbdd1f12a348b4323b5eb41771",
+      "Q": 892,
+      "mean_T": 395308.2494140625,
+      "dqi_cost": 374690183327.0319,
+      "observed_value_phase_errors": 0,
+      "gate_status": "rejected_cost_regression_title_not_supported_by_execution_log"
     }
   },
   "local_checks": {

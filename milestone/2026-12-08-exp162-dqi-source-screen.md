@@ -11,6 +11,8 @@ the direct-Bezout work is a verified algebraic probe, not a full circuit.
 - `evals/2026-12-08-exp162-dqi-source-screen.json`
 - `experiments/exp-162/evidence/cauchy_16201.json`
 - `experiments/exp-162/evidence/triangular_16202.json`
+- Audited and rejected `rishabhbafnaiiitd/quantum-circuit-compilation-rank-1-breakthrough`:
+  Q=892, cost `374,690,183,327.0319`, zero observed value/phase errors.
 
 ## Next reopening gate
 
