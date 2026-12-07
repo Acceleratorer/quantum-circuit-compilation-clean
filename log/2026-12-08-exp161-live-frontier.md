@@ -7,3 +7,5 @@
 - No weaker candidate was submitted.
 
 Evidence is in `evals/2026-12-08-live-frontier.json` and `experiments/exp-161/README.md`.
+
+The date-sorted Dec 7 kernel sweep also found only the retained `33.62521` archive or weaker analysis portfolios.

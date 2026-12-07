@@ -36,3 +36,7 @@ Holding inverse and chemistry fixed, matching the live rank-1 score would requir
 ## Decision
 
 No submission was made. Reopen only for a source-owned DQI decoder measured at or below the gate, or a complete archive with a score above `33.62521`.
+
+### Additional Dec 7 kernel sweep
+
+A second date-sorted sweep checked the newest public notebooks: `qiuqiuh/qcc-33-62521-verified-frontier-portfolio` (33.62521, same archive), `ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc` (33.62521, analysis of the same frontier), `forgottenl5/vqcc-notes-salt-checks-femoco-frontier-map` (33.62343), `zhurunda/vqcc-verified-sota-portfolio` (33.62347), and `varianceofx/vqcc-36-qubit-chemistry-v74` (33.62112). None adds a lower DQI circuit or a complete better portfolio.
