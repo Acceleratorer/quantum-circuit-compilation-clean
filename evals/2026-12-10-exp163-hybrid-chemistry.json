@@ -1,0 +1,55 @@
+{
+  "experiment": "exp-163",
+  "date": "2026-12-10",
+  "status": "COMPLETE",
+  "submission": {
+    "ref": 59650937,
+    "file": "submission.zip",
+    "description": "verified hybrid chemistry refit",
+    "public_score": 33.63197,
+    "status": "SubmissionStatus.COMPLETE"
+  },
+  "archive": {
+    "path": "tmp/public_scan/hybrid_0af13_topchem.zip",
+    "bytes": 151416673,
+    "sha256": "8c4fd25c6c4e90de0680aaaf467abeae136cac03139a714453505fcca18fe383",
+    "members": 18,
+    "testzip": "PASS"
+  },
+  "components": {
+    "invsqrt": {
+      "sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+      "qubits": 36,
+      "score": 60127.786384860774,
+      "verification": "official receipt, PASS"
+    },
+    "dqi": {
+      "sha256": "0af13d330e757dbf0acf8f1fd1a44a04483191877a1f359dff1463cb06e84c44",
+      "qubits": 900,
+      "score": 305026837208.251,
+      "toffoli_count": 316115.8734,
+      "verified_shots": 102400,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "verification": "official receipt, PASS"
+    },
+    "chemistry": {
+      "npz_sha256": "29874860b2c1f10fdc15852c5be38464c5ee863e0f0c884b8b7929bfa7cc95f1",
+      "qubits": 405,
+      "score": 244111283.61454204,
+      "toffoli_count": 12862.0,
+      "error_1_mHa": 0.01999999996000004,
+      "error_2_mHa": 0.019999999962014122,
+      "E_gap": 3.914898000017274,
+      "verification": "official receipt, PASS"
+    }
+  },
+  "derived_local_geometric_mean": 33.63179050489415,
+  "provenance": {
+    "dqi": "goodpjw2008 / public 0af13d33 lineage",
+    "invsqrt": "ozertuu / public 19ac00a3 lineage",
+    "chemistry": "yiyanghhh/vqcc-kink-33-63200 public kernel output",
+    "source_owned": false
+  },
+  "decision": "retain public uplift; do not claim Top-1"
+}

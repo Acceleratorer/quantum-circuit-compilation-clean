@@ -2,22 +2,22 @@
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
-## Current status (2026-12-07)
+## Current status (2026-12-10)
 
 | Item | Value |
 |---|---:|
-| Live rank 1 (2026-12-06T11:58:18Z snapshot) | **35.36103**, team ID 17182480 |
-| Latest completed baseline | exp-160 59457888: **33.62521** public archive |
+| Live rank 1 (2026-12-10 snapshot) | **35.66331**, submission 59624360 |
+| Latest completed public archive | exp-163 59650937: **33.63197** |
 | Previous completed submission | exp-159 59446241: **33.62516** |
 | Earlier attempted submission | exp-156 59364524: **33.62309** (worse; rejected) |
-| 33.62521 frontier in downloaded snapshot | **around rank 127 / 4,302** |
-| Gap to public rank 1 | **1.73582** score points |
+| 33.63197 frontier in downloaded snapshot | **around rank 190 / 4,500** |
+| Gap to public rank 1 | **2.03134** score points |
 | Best measured public DQI in current Atlas | **305.0268B**, artifact **0af13d330e75**, Q=900 |
 | Source-owned DQI score-equivalent gate | **253.390B** |
 | Best public DQI gap to gate | **20.3785%** |
 | Best eligible source-owned submission | **28.71611**, exp-065 (58832495) |
 
-The 33.62521 result is a terminal Kaggle measurement from public compiled circuits and does not establish a prize-eligible source-owned result. The latest Atlas screen still has no DQI near the source-owned gate. See [exp-158](experiments/exp-158/README.md), [the exp-158 evaluation](evals/2026-12-07-exp158-atlas-screen.json), and the [live leaderboard snapshot](evals/leaderboard-2026-12-06-live.csv).
+The 33.63197 result is a Kaggle measurement from public compiled circuits and does not establish a prize-eligible source-owned result. Exp-163 records the exact archive and receipt. The latest DQI screens still have no candidate near the source-owned gate. See [exp-163](experiments/exp-163/README.md), [the exp-163 evaluation](evals/2026-12-10-exp163-hybrid-chemistry.json), and [exp-158](experiments/exp-158/README.md).
 
 Exp-155 screened the latest public kernels and staged archives after exp-154. Mzishran explicitly selected the scored baseline, Mizerolucky and Thomas provided no measured improvement, Daniel's notebook was a static loader audit, and a Dennis amplitude-refit archive was worse on the official chemistry verifier. See [exp-155](experiments/exp-155/README.md) and the [latest lead evaluation](evals/2026-12-05-exp155-latest-public-screen.json).
 
