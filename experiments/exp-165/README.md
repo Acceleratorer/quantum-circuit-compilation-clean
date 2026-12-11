@@ -3,7 +3,7 @@ id: exp-165
 title: Resubmission of best verified hybrid archive
 task: portfolio
 date: 2026-12-11
-status: submitted
+status: completed
 ---
 
 # exp-165 - best hybrid resubmission
@@ -22,5 +22,5 @@ and chemistry components.
 
 Derived local geometric mean: `33.6318005902521`.
 
-Kaggle accepted submission `59701981`; the receipt was still `PENDING` when
-this record was written. Current leaderboard Top 1 is `35.69941`.
+Kaggle submission `59701981` completed with public score `33.63198`.
+Current leaderboard Top 1 is `35.69941`.

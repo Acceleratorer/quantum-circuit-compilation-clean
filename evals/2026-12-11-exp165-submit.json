@@ -3,8 +3,8 @@
   "date": "2026-12-11",
   "submission": {
     "ref": 59701981,
-    "status": "SubmissionStatus.PENDING",
-    "public_score": null,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": 33.63198,
     "description": "exp-165 resubmit best verified hybrid (DQI+invsqrt+chemistry)"
   },
   "archive": {
