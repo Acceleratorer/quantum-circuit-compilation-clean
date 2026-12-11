@@ -7,7 +7,7 @@ direction: none
 status: done
 date: 2026-12-11
 commit: <filled at commit>
-result: Prediction held. Width lever from Q=900 to the 840-bit syndrome floor is worth +1.58 portfolio points at unchanged T (33.632 -> 35.215), reducing the residual T requirement from -16.14% to -3.73%; pure width ties only below the payload floor (Q<=824.2), so 840 + a small T cut is the realistic route. Arithmetic only, no build.
+result: Arithmetic held; strategic reading withdrawn after checking sources. Exchange rate is exact (702.5 T/qubit at Q=900, matching the community's ~700). But the Q^2 lever is already spent: public 889->900 gained 3.93% via 17,120 fewer Toffolis (1,557 T/qubit), so any further narrowing must beat 780 T/qubit removed. No free gain; no build.
 ---
 
 # exp-164 — DQI width headroom screen
@@ -96,40 +96,86 @@ Width sweep at the current mean T (316,116):
 | 850 | 272.08B | 34.938 |
 | 840 | 265.71B | 35.215 |
 
+## Correction (2026-12-11, after checking the verifier source and public record)
+
+Three claims in the Prediction section were wrong or overstated, found after
+this README was committed. They are recorded here rather than edited away.
+
+1. **The novelty claim is false.** Kaggle discussion
+   [766353](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/766353)
+   ("Has anyone moved the DQI below 900 qubits without losing Toffolis?",
+   2026-12-09) states the exchange rate outright: "Q² means one qubit is worth
+   about 700 Toffolis per shot". My `width_gate.py` independently reproduces
+   that number exactly (702.5 T per qubit at Q=900), which corroborates the
+   model but not the novelty. The community has done this arithmetic.
+2. **"840 qubits" is the syndrome floor, not a reachable width.** Confirmed
+   from `verifiers/dqi/verify_submission_dqi.py`: `S0..S{n-1}` are 70 × 12 =
+   840 *quantum* qubits and `E0..E{m-1}` are classical bits that do not count
+   in `num_qubits` (the sample circuit is Q=1893, bits=49154). So 840 is a hard
+   floor, but the current 900 is 840 + 60 workspace, and a decoder cannot run
+   with zero workspace. `Q=840` was used as a sweep endpoint, not a target.
+3. **The trade rate refutes the "free +1.58 points" reading.** Measured on the
+   two public decoders:
+
+   | decoder | Q | mean T | R | cost |
+   |---|---:|---:|---:|---:|
+   | QV2 `3c03fa53` | 889 | 333,238 | 1.205584 | 317.51B |
+   | frontier `0af13d33` | 900 | 316,116 | 1.191260 | 305.03B |
+
+   Going **up** 889→900 was worth −3.93%: the 11 extra qubits bought 1,557 T
+   per qubit. Break-even at Q=900 is **700 T per qubit removed**; the measured
+   historical rate is **2.2× worse than break-even**. Reaching Q=840 is only a
+   win if the narrowing costs **≤ 780 T per qubit removed** (≤ 46,785 T total,
+   +14.8%). Every sub-900 public decoder on record instead paid 1,000–1,600 T
+   per qubit and lost.
+
+So the honest result is narrower than the header claims: the Q² lever is real
+and the exchange rate is exactly quantified, but the width lever has been a
+*losing* trade at every rate actually achieved in public. It is a constrained
+target ("narrow, but add ≤780 T per qubit"), not a free gain.
+
 ## Conclusion
 
-Prediction held on every figure. The screen confirms two things:
+Prediction held on the arithmetic, but the strategic reading above was
+overstated and is corrected above. What survives:
 
-1. **The width lever is real and large.** Moving from Q=900 to the 840-bit
-   syndrome floor is worth `+1.58` portfolio points with *no* change in Toffoli
-   count — versus the standing plan's demand for a ~15–20% T reduction, which
-   no source-owned screen has reached. Down to 840, the residual T requirement
-   falls to **−3.73%**, a margin well inside what a re-synthesised decoder could
-   plausibly absorb.
-2. **Pure narrowing cannot finish alone.** Q=824.2 is needed to tie on width
-   alone, which is *below* the 840-bit payload floor, so 840 + a small T cut is
-   the realistic route. The floor at today's T already clears our entry by 1.58
-   points and leaves only 1.12 points to the leader.
+1. **The exchange rate is now exact.** At Q=900, one qubit is worth 702.5 mean
+   Toffolis per shot; two qubits ≈ 1,405 T. This is the correct way to price any
+   future width change, and it matches the community's independent figure.
+2. **The Q² lever is real but already spent.** The public record shows 889→900
+   *gained* 3.93% because the 11 qubits came with 17,120 fewer Toffolis. Width
+   was already traded for T, profitably, by whoever built the current frontier.
+   Any further narrowing now has to beat 780 T per qubit removed.
+3. **The tie is still a 19.6% cost cut, and no lever reaches it alone.** At the
+   Q=840 extreme with zero workspace (unreachable), T would still have to fall
+   −3.73%. Realistically the workspace cannot go to zero, so the honest target is
+   "narrow the 60-qubit workspace *and* cut T", with the 780 T/qubit budget as
+   the constraint that makes a narrowing worth doing.
 
-This is score-equivalence arithmetic, not a measured leader component, and it
-does not establish that a 840-qubit build is reachable. It does overturn the
-framing in `knowledge/plan.md`: the objective has been stated as a T-only gate
-(~266,620 mean T at Q=890), which hides the cheaper lever. Next step: a width
-ledger of the retained DQI builder (see below), which this experiment does not
-attempt.
+This is score-equivalence arithmetic, not a measured leader component. It
+corrects the framing in `knowledge/plan.md` — the objective was stated as a
+T-only gate (~266,620 mean T at Q=890), which ignores that Q is a priced lever
+— and it also corrects this experiment's own original headline: the width lever
+is not free, and every public attempt at it has lost. Next step: a width ledger
+of the retained DQI builder (see below) to find *where* the 60 workspace qubits
+are, which this experiment does not attempt.
 
 ## Next step (separate experiment)
 
-If the arithmetic holds, the concrete engineering question is whether the
+The concrete engineering question is whether the
 retained DQI generator can be re-synthesised at a smaller peak width. That
 needs its own source screen: a width ledger of the current builder (peak-live
 per stage, as in exp-010 for invsqrt) and a specific compaction plan (register
 re-use / reordering / narrower intermediates), with an explicit T-regression
-budget of ≤3.7%. This experiment does not attempt it.
+budget of **≤780 T per qubit removed** (≤46,785 T total for a 60-qubit cut). This experiment does not attempt it.
 
 ## Status
 
 - 2026-12-11: README + `width_gate.py` + `width_gate.json` + `report.json` +
-  test written; arithmetic run locally (7/7 tests pass). No build, no kernel,
-  no submission. Next: width ledger of the retained DQI builder; the
-  fresh-receipt re-run and any kernel work still need Kaggle auth.
+  test written; arithmetic run locally (7/7 tests pass). Kaggle auth now works
+  (`KGAT` token, rank 525/4596, 4 submissions left today).
+- 2026-12-11: **correction added after checking the verifier source and the
+  public record.** Novelty claim withdrawn; Q=840 confirmed as the syndrome
+  floor only; the free-gain reading withdrawn (889→900 was already a profitable
+  T-for-Q trade; break-even is 780 T/qubit removed). No build, no kernel, no
+  submission.
