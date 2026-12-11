@@ -1,20 +1,38 @@
 ---
 id: plan
-updated: 2026-12-07
+updated: 2026-12-11
 direction: source_owned_dqi_near_rank1_gate
 status: no_active_build_waiting_for_new_quantified_source_lead
-latest_audit: exp-158 Atlas screen; no candidate clears 33.62521 or the source-owned DQI gate
+latest_audit: exp-165 refuted the chemistry lambda_eff lever; exp-164 priced and refuted the free width lever
 ---
 
 ## Objective
 
-Continue toward a prize-eligible Top-1 result. A leaderboard score from public compiled circuits is useful as a reference, but does not satisfy the source-owned generator requirement. The latest public leaderboard snapshot places the 33.62521 frontier around rank 127 of 4,302, 1.73582 points behind rank 1 at 35.36103. The best eligible source-owned submission remains exp-065 at 28.71611.
+Continue toward a prize-eligible Top-1 result. A leaderboard score from public compiled circuits is useful as a reference, but does not satisfy the source-owned generator requirement. The 2026-12-11 live leaderboard puts rank 1 at **35.69941**; our retained hybrid (exp-163, 33.63197) is 2.06744 points behind. The best eligible source-owned submission remains exp-065 at 28.71611.
+
+**Tie price (2026-12-11).** With invsqrt/DQI/chemistry components held at the exp-163 values, the cost product must fall **16.39%** (factor 1.19603). No single lever supplies it — see the refutations below. A distributed path needs ~**5.79% on each of the three** tasks simultaneously.
 
 ## Current engineering gate
 
 The retained source-owned decoder baseline is approximately Q=890 and 359,300.734 mean Toffolis. Re-scaling the fixed-component gate to the 2026-12-06 leader score 35.36103 gives the current common-R DQI target of about 253.390B, or about 266,620 mean Toffolis at Q=890 and fixed repetition factor. This is a derived tie target, not a measured leader component cost. The best current public DQI is 305.0268B and is not a source generator. Do not launch a large build until a source-owned algorithm has an explicit resource screen close to that gate.
 
+## Lever map (2026-12-11, after exp-164 and exp-165)
+
+Priced against the exp-163 portfolio (GM 33.63158) and the live rank 1 at
+35.69941. Each row was tested, not assumed.
+
+| lever | unit value | verdict |
+|---|---:|---|
+| invsqrt Q 36→35 | +0.317/point | **best remaining.** Cost = Q·C, so Q is the only knob; Q=34 gives −5.56%. |
+| chemistry lambda_eff | +0.231/unit | **refuted (exp-165).** V-shaped minimum at the retained point; the submitted refit saturates E_gap, error_1 and error_2 to 1e-9. Zero remaining value. |
+| DQI T | +0.036/1000 T | alive, but needs −16.4% alone; no source screen within 18–20%. |
+| DQI Q 900→899 | +0.025/qubit | **refuted (exp-164).** Break-even is ~700 T/qubit; public narrowing paid 1,000–1,600 T/qubit and lost. |
+| chemistry T·Q | — | Q=405, T=12,862; a 5.79% cut here is part of the distributed path. |
+
 ## Latest evidence
+
+- Exp-164 priced the DQI Q² lever exactly (702.5 mean T per qubit at Q=900, matching the community's ~700) and refuted the free-width reading: the public 889→900 step already traded width for Toffolis profitably, so further narrowing must beat 780 T per qubit removed.
+- Exp-165 screened the chemistry lambda_eff lever — the largest row in the unit-price table — and refuted it. The official evaluator shows lambda_eff is minimised at the retained point; a 0.5% W perturbation multiplies error_1 by ~20. The submitted refit binds E_gap, error_1 and error_2 to ~1e-9 simultaneously.
 
 - Exp-136 (59271837) completed at 33.62172; exp-137 (59272114) completed at 33.62285. Both are public compiled-circuit archives, not eligible source-owned submissions.
 - Exp-148 refreshed the live leaderboard and rechecked the current public-kernel index. The newest archive/refit notebooks reuse known DQI hashes; no public kernel from rank 1's members exposed a new VQCC decoder.
@@ -32,6 +50,7 @@ The retained source-owned decoder baseline is approximately Q=890 and 359,300.73
 ## Reopen conditions
 
 1. A source-owned DQI design has a defensible resource estimate near 253.390B, including width, Toffolis, cleanup, and phase correctness; or
-2. New primary evidence supplies a materially better source-level construction or a verified Top-1 candidate that can be independently attributed and rebuilt.
+2. New primary evidence supplies a materially better source-level construction or a verified Top-1 candidate that can be independently attributed and rebuilt; or
+3. A published result shows a chemistry refit (or invsqrt reconstruction) that clears one of the two ~6% distributed-path legs without regressing the other two constraints — exp-165 establishes that the current point cannot be improved by local perturbation, so only a *different factorization* would reopen it.
 
 Then rebuild from source, run the official verifiers, record exact hashes and salts, compare the complete portfolio score, and only submit a distinct candidate with evidence of improvement.
