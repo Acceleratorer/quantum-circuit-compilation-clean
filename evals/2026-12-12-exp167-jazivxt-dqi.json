@@ -1,0 +1,46 @@
+{
+  "experiment": "exp-167",
+  "date": "2026-12-12",
+  "submission": {
+    "ref": 59715160,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": 33.58068,
+    "description": "Hybrid with verified Jazivxt DQI and exp-166 invsqrt/Kaliden chemistry"
+  },
+  "archive": {
+    "path": "tmp/submit_hybrid_dqi5753/submission.zip",
+    "sha256": "412043d716ac09470baa602b388e5eb739a41a86e55b937ee824957042a8a819",
+    "members": 18,
+    "testzip": "PASS"
+  },
+  "local_geometric_mean": 33.63194852702584,
+  "previous_local_geometric_mean": 33.6318018156627,
+  "leaderboard": {
+    "top1_score": 35.69941,
+    "best_account_submission_ref": 59708689,
+    "best_account_public_score": 33.63199
+  },
+  "components": {
+    "dqi": {
+      "sha256": "57537566e6b86a5217632d77c1840798c93be430b8ff8a487b06dd46c2752d21",
+      "score": 305022845950.2083,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "verified_shots": 102400
+    },
+    "invsqrt": {
+      "sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+      "score": 60127.786384860774,
+      "verified_shots": 200540928
+    },
+    "chemistry": {
+      "sha256": "45604eb24820bfee3559fe2a4f167729bf3c7e89aa0285296a13c6ff3698b707",
+      "score": 244111036.885797,
+      "status": "PASS",
+      "verified_shots": 78016,
+      "toffoli_count": 12862.0,
+      "num_qubits": 405
+    }
+  },
+  "decision": "Local default-salt projection improved, but the private Kaggle draw scored below exp-166; retain exp-166 as account best."
+}
