@@ -1,0 +1,22 @@
+{
+  "experiment": "exp-166",
+  "date": "2026-12-11",
+  "submission": {
+    "ref": 59708689,
+    "status": "SubmissionStatus.PENDING",
+    "public_score": null,
+    "description": "exp-166 best hybrid with Kaliden chemistry refit (official local PASS)"
+  },
+  "archive": {
+    "sha256": "06d1f5f109dca3978d1818ed97d8f77ec8c1d7c3b46319b3c6f34a17a1c8b79b",
+    "members": 18,
+    "testzip": "PASS"
+  },
+  "local_geometric_mean": 33.6318018156627,
+  "previous_local_geometric_mean": 33.6318005902521,
+  "components": {
+    "dqi": {"sha256": "0af13d330e757dbf0acf8f1fd1a44a04483191877a1f359dff1463cb06e84c44", "score": 305026837208.251, "value_errors": 0, "phase_errors": 0},
+    "invsqrt": {"sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1", "score": 60127.786384860774},
+    "chemistry": {"sha256": "45604eb24820bfee3559fe2a4f167729bf3c7e89aa0285296a13c6ff3698b707", "score": 244111036.885797, "status": "PASS", "verified_shots": 78016, "toffoli_count": 12862.0, "num_qubits": 405}
+  }
+}
