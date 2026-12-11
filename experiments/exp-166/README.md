@@ -3,7 +3,7 @@ id: exp-166
 title: Kaliden chemistry refit hybrid
 task: portfolio
 date: 2026-12-11
-status: submitted
+status: completed
 ---
 
 # exp-166 - Kaliden chemistry refit
@@ -21,5 +21,5 @@ The unchanged local chemistry verifier returned `PASS` with score
 `PASS`.
 
 The resulting local GM projection is `33.6318018156627`, a tiny improvement
-over exp-165's `33.6318005902521`. Kaggle submission `59708689` was accepted;
-its public score was pending when this record was created.
+over exp-165's `33.6318005902521`. Kaggle submission `59708689` completed with
+public score `33.63199`.

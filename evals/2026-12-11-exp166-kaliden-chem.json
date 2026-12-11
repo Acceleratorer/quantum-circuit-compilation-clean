@@ -3,8 +3,8 @@
   "date": "2026-12-11",
   "submission": {
     "ref": 59708689,
-    "status": "SubmissionStatus.PENDING",
-    "public_score": null,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": 33.63199,
     "description": "exp-166 best hybrid with Kaliden chemistry refit (official local PASS)"
   },
   "archive": {

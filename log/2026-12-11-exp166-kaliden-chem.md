@@ -6,5 +6,5 @@ chemistry verifier returned `PASS` at `244111036.885797` with 78,016 shots.
 
 The 18-member hybrid archive has SHA-256
 `06d1f5f109dca3978d1818ed97d8f77ec8c1d7c3b46319b3c6f34a17a1c8b79b` and local
-GM projection `33.6318018156627`. Kaggle accepted submission `59708689`; the
-score was pending at log time.
+GM projection `33.6318018156627`. Kaggle submission `59708689` completed with
+public score `33.63199`.
