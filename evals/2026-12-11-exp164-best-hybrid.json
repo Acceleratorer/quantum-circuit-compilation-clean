@@ -1,0 +1,44 @@
+{
+  "experiment": "exp-164",
+  "date": "2026-12-11",
+  "status": "SUBMITTED_PENDING",
+  "submission": {
+    "ref": 59692539,
+    "file": "submission.zip",
+    "description": "exp164 verified hybrid chemistry",
+    "status": "SubmissionStatus.PENDING",
+    "public_score": null
+  },
+  "archive": {
+    "path": "tmp/submit_best_chem_refit.zip",
+    "bytes": 146887037,
+    "sha256": "6c908696216ad2f58448059984d6067baf2af8539c73ab752c6366d140bb02d9",
+    "members": 18,
+    "testzip": "PASS"
+  },
+  "components": {
+    "invsqrt": {
+      "sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+      "score": 60127.786384860774,
+      "verification": "official receipt, PASS"
+    },
+    "dqi": {
+      "sha256": "0af13d330e757dbf0acf8f1fd1a44a04483191877a1f359dff1463cb06e84c44",
+      "score": 305026837208.251,
+      "verified_shots": 102400,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "verification": "official receipt, PASS"
+    },
+    "chemistry": {
+      "npz_sha256": "acbd480e57bab0fcf06b037e78e20b2447b5781193b0ffa9d17a14326640f11c",
+      "score": 244111063.5691387,
+      "verification": "official verifier, PASS"
+    }
+  },
+  "derived_local_geometric_mean": 33.6318005902521,
+  "provenance": {
+    "source_owned": false,
+    "chemistry_source": "ozertuu/google-quantum-ai-vqcc-33-63202-sota-apex"
+  }
+}
