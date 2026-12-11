@@ -135,10 +135,18 @@ Tie price against the live leader **35.69941**: the cost product must fall
 
 | lever | now | required alone | plausible? |
 |---|---:|---:|---|
-| invsqrt Q | 36 | −16.39% cheaper cost | **no** — Q=34 only gives −5.56% |
+| invsqrt Q | 36 (C=1670 T) | ≤30.1 qubits, or −16.39% on cost | **no** — break-even is only **47.72 extra T per qubit**; k=3 at zero cost still gives −8.33% |
 | DQI T | 316,116 | ≤264,305 (−16.39%) | no source screen within 18–20% |
 | DQI Q | 900 | ≤822.9 (−77.1 qubits) | pays ~1,000–1,600 T/qubit (exp-164) |
 | chemistry `lambda_eff` | 46.862 | ≤39.18 | **refuted here** — saturated at the retained point; only a different factorization reopens it |
+
+The invsqrt row is worth spelling out, because its arithmetic differs from
+DQI's. `cost = Q * C` with `Q=36`, `C=1670.2163`, so removing one qubit is
+worth at most `C/(Q-1) = 47.72` additional Toffolis — a **2.86%** allowance on
+`C`. Unlike DQI (where a qubit is worth ~700 T), the invsqrt qubit is cheap to
+lose because `C` is small; but it is also cheap to keep, so the same remover
+must cost almost nothing. At zero added Toffoli, removing 3 qubits gives
+−8.33%, still only half the 16.39% a solo tie needs.
 
 A realistic path is a distributed cut of ~**5.79% on each of the three**
 (equal thirds of the 16.39%): invsqrt 36→34 (−5.56%, essentially the whole

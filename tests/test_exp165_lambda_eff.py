@@ -92,12 +92,21 @@ class Exp165Tests(unittest.TestCase):
         self.assertAlmostEqual((1 - 1 / need) * 100, 16.390, places=2)
         self.assertAlmostEqual(need ** (1.0 / 3.0), 1.0615, places=4)
 
+    def test_invsqrt_exchange_rate(self):
+        # cost = Q * C; break-even for removing one qubit is C/(Q-1).
+        q, cost = 36, CUR["invsqrt"]
+        c = cost / q
+        self.assertAlmostEqual(c, 1670.2163, places=3)
+        self.assertAlmostEqual(c / (q - 1), 47.72, places=1)
+        # At zero added Toffoli, removing 3 qubits is -8.33%, under half the
+        # 16.39% a solo tie needs.
+        self.assertAlmostEqual(((q - 3) * c / cost - 1) * 100, -8.333, places=2)
+        self.assertGreater((1 - 1 / ((LEADER / gm(CUR)) ** 3)) * 100, 8.33)
+
     def test_no_single_lever_reaches_it(self):
         need = (LEADER / gm(CUR)) ** 3
-        # invsqrt: cost = Q * C, so only Q can move it; Q=34 is the best
-        # "small" step and covers under 6% of the required 16.39%.
-        self.assertGreater((1 - 34 / 36) * 100, 0)
-        self.assertLess((1 - 34 / 36) * 100, (1 - 1 / need) * 100)
+        # invsqrt would need Q <= 30.1 at fixed C -- 6 fewer qubits.
+        self.assertAlmostEqual(36 / need, 30.10, places=1)
         # DQI Q bound at fixed T is well above the syndrome floor of 840.
         r = 1.1912604648
         t_now = CUR["dqi"] / (r * 900 * 900)
