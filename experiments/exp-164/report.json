@@ -1,0 +1,117 @@
+{
+  "portfolio_score_local": 33.63157783358892,
+  "leader_score": 35.66331,
+  "product_improvement_factor_needed": 1.1924034323789874,
+  "product_reduction_pct_needed": 16.135766398719564,
+  "dqi": {
+    "Q": 900,
+    "R": 1.1912604648,
+    "mean_T_now": 316115.8733624487,
+    "cost_now": 305026837208.251,
+    "cost_needed": 255808419302.925,
+    "T_bound_at_same_Q": 265108.1544874118,
+    "T_change_pct_at_same_Q": -16.135766398719575,
+    "Q_bound_at_same_T": 824.1967557388051,
+    "syndrome_floor_Q": 840,
+    "T_bound_at_floor": 304333.3406105493,
+    "T_change_pct_at_floor": -3.727282855672953,
+    "floor_reaches_leader_at_current_T": false
+  },
+  "width_sweep_at_current_T": [
+    {
+      "Q": 900,
+      "dqi_cost": 305026837208.251,
+      "portfolio_score": 33.63157783358892,
+      "meets_leader": false
+    },
+    {
+      "Q": 895,
+      "dqi_cost": 301647064536.71515,
+      "portfolio_score": 33.756718768464616,
+      "meets_leader": false
+    },
+    {
+      "Q": 890,
+      "dqi_cost": 298286120682.2909,
+      "portfolio_score": 33.88303034155865,
+      "meets_leader": false
+    },
+    {
+      "Q": 885,
+      "dqi_cost": 294944005644.9782,
+      "portfolio_score": 34.01053017307028,
+      "meets_leader": false
+    },
+    {
+      "Q": 880,
+      "dqi_cost": 291620719424.7772,
+      "portfolio_score": 34.13923624994048,
+      "meets_leader": false
+    },
+    {
+      "Q": 875,
+      "dqi_cost": 288316262021.6878,
+      "portfolio_score": 34.269166935622465,
+      "meets_leader": false
+    },
+    {
+      "Q": 870,
+      "dqi_cost": 285030633435.71,
+      "portfolio_score": 34.40034098017009,
+      "meets_leader": false
+    },
+    {
+      "Q": 865,
+      "dqi_cost": 281763833666.84393,
+      "portfolio_score": 34.532777530656396,
+      "meets_leader": false
+    },
+    {
+      "Q": 860,
+      "dqi_cost": 278515862715.0894,
+      "portfolio_score": 34.66649614193513,
+      "meets_leader": false
+    },
+    {
+      "Q": 855,
+      "dqi_cost": 275286720580.4465,
+      "portfolio_score": 34.80151678775842,
+      "meets_leader": false
+    },
+    {
+      "Q": 850,
+      "dqi_cost": 272076407262.9152,
+      "portfolio_score": 34.93785987226477,
+      "meets_leader": false
+    },
+    {
+      "Q": 845,
+      "dqi_cost": 268884922762.49554,
+      "portfolio_score": 35.07554624185186,
+      "meets_leader": false
+    },
+    {
+      "Q": 840,
+      "dqi_cost": 265712267079.1875,
+      "portfolio_score": 35.214597197449436,
+      "meets_leader": false
+    }
+  ],
+  "single_lever": {
+    "invsqrt": {
+      "current": 60127.786384860774,
+      "needed": 50425.70723307853,
+      "reduction_pct": 16.135766398719564
+    },
+    "dqi": {
+      "current": 305026837208.251,
+      "needed": 255808419302.925,
+      "reduction_pct": 16.135766398719564
+    },
+    "dfthcsos": {
+      "current": 244111283.61454204,
+      "needed": 204722057.13758376,
+      "reduction_pct": 16.135766398719564
+    }
+  }
+}
