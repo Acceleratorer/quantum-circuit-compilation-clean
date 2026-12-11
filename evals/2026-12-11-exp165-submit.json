@@ -1,0 +1,22 @@
+{
+  "experiment": "exp-165",
+  "date": "2026-12-11",
+  "submission": {
+    "ref": 59701981,
+    "status": "SubmissionStatus.PENDING",
+    "public_score": null,
+    "description": "exp-165 resubmit best verified hybrid (DQI+invsqrt+chemistry)"
+  },
+  "archive": {
+    "sha256": "6c908696216ad2f58448059984d6067baf2af8539c73ab752c6366d140bb02d9",
+    "members": 18,
+    "testzip": "PASS"
+  },
+  "local_geometric_mean": 33.6318005902521,
+  "leaderboard_top1_at_submit": 35.69941,
+  "components": {
+    "dqi": {"sha256": "0af13d330e757dbf0acf8f1fd1a44a04483191877a1f359dff1463cb06e84c44", "score": 305026837208.251, "value_errors": 0, "phase_errors": 0},
+    "invsqrt": {"sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1", "score": 60127.786384860774},
+    "chemistry": {"sha256": "acbd480e57bab0fcf06b037e78e20b2447b5781193b0ffa9d17a14326640f11c", "score": 244111063.5691387}
+  }
+}
