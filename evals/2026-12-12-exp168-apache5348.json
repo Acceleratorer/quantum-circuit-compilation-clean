@@ -37,13 +37,15 @@
   },
   "submission": {
     "ref": 59718230,
-    "status": "SubmissionStatus.PENDING",
-    "public_score": null,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": 33.49827,
     "private_score": null,
     "description": "exp-168 Apache 5348a553 DQI + exp-166 invsqrt + Kaliden chemistry; official DQI PASS zero errors"
   },
   "leaderboard_context": {
     "previous_best_ref": 59708689,
-    "previous_best_public_score": 33.63199
+    "previous_best_public_score": 33.63199,
+    "result": "REGRESSION",
+    "delta_vs_previous_best": -0.13372000000000384
   }
 }
