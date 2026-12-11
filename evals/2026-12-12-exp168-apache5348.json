@@ -1,0 +1,49 @@
+{
+  "experiment": "exp-168-apache5348-dqi",
+  "created_utc": "2026-12-12T04:00:00Z",
+  "objective": "Replace only DQI in exp-166 best hybrid with Apache/Jazivxt artifact 5348a553.",
+  "archive": {
+    "path": "tmp/submit_apache5348_hybrid/submission.zip",
+    "members": 18,
+    "testzip": "PASS",
+    "sha256": "785b597535eef072422fa7bc134a327a5fe48e45c38780569212e3a5007ad33b"
+  },
+  "components": {
+    "dqi": {
+      "sha256": "5348a553dae0cd3af06f83ef6e21cb17b1e82d54ae701295dea5c21f72d29351",
+      "source": "Jazivxt quantum-ready-payments v9 Apache-2.0",
+      "score": 305022187165.4885,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "verified_shots": 102400,
+      "toffoli_count": 316111.0542675781,
+      "max_toffoli_count": 318962
+    },
+    "invsqrt": {
+      "sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1"
+    },
+    "chemistry": {
+      "sha256": "45604eb24820...",
+      "score": 244111036.885797
+    }
+  },
+  "local_projection": {
+    "gm": 33.63197273968836,
+    "references": {
+      "invsqrt": 2076774.233715282,
+      "dqi": 24439463583672.93,
+      "chemistry": 3355599588.3155375
+    }
+  },
+  "submission": {
+    "ref": 59718230,
+    "status": "SubmissionStatus.PENDING",
+    "public_score": null,
+    "private_score": null,
+    "description": "exp-168 Apache 5348a553 DQI + exp-166 invsqrt + Kaliden chemistry; official DQI PASS zero errors"
+  },
+  "leaderboard_context": {
+    "previous_best_ref": 59708689,
+    "previous_best_public_score": 33.63199
+  }
+}
