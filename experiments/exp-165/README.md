@@ -7,7 +7,7 @@ direction: none
 status: done
 date: 2026-12-11
 commit: <filled at commit>
-result: Refuted. lambda_eff has a measured minimum at the retained point; every perturbation (W scale 0.98..1.02) raises it and blows error_1 out of budget. The submitted chemistry sits at a fully saturated corner (E_gap, error_1, error_2 all within 1e-9 of their walls), so lambda_eff cannot fall at all. Lever value is zero, not the +0.2305/unit the independent-lever arithmetic implied.
+result: Refuted at the retained point. lambda_eff is minimised there; any W-scale perturbation (0.98..1.02) raises it, and a 0.5% move blows error_1 from 3.19 to 62 mHa. The submitted refit binds E_gap, error_1 and error_2 to ~1e-9 at once. The naive Lambda->49 floor (lambda_eff 19.19) is unreachable because Lambda and E_gap cannot be set independently. Local value is zero, not +0.2305/unit; only a different global factorization could reopen it.
 ---
 
 # exp-165 — chemistry `lambda_eff` screen
@@ -48,10 +48,12 @@ of the scoring surface using the official code.
 
 ### The lever is coupled, and points the wrong way
 
-`Lambda = sum|lambda_j| + lambda_h2(w, W)` and
-`E_SOS = ecore - eta*beta_1 - (...) - 0.5*sum(W^2)`. So shrinking `W` cuts
-`Lambda` **but raises `E_SOS`, which lowers `E_gap`** — into a floor that is
-already nearly touching. Measured with the full evaluator on the sample:
+`Lambda = sum|lambda_j| + lambda_h2(w, W)`, and `W` also drives
+`h1_prime` (through `X`) and the `-0.5*sum(W^2)` term of `E_SOS`. The angle
+words in a real submission were encoded *against a particular* `W`, so moving
+`W` alone makes the encoded one-body rows inconsistent with `h1_prime` — which
+is exactly what `error_1` measures. Measured with the full evaluator on the
+sample (angle words held fixed):
 
 | W scale | Lambda | E_gap | lambda_eff | error_1 (mHa) | error_2 (mHa) |
 |---:|---:|---:|---:|---:|---:|
@@ -66,6 +68,13 @@ directions are worse, and the `error_1` budget (20 mHa; currently 3.19) is
 consumed many times over by a 0.5% move. `error_2` is flat because the two-body
 block depends only on `w`, not `W`.
 
+Note the direction: shrinking `W` cuts the `-0.5*sum(W^2)` term, so `E_SOS`
+falls and `E_gap` moves *up* (3.97 → 4.73 → 10.27) — harmless against the
+`3.914898` floor on its own, but `Lambda` rises too, and `lambda_eff` nearly
+doubles. The blocker in this direction is `error_1` (the encoded rows no longer
+match `h1_prime`). Going the other way (grow `W`) would need `E_gap` to fall,
+and that is where the floor binds — which is why the retained refit sits on it.
+
 ### The submitted chemistry is a saturated corner
 
 Inverting exp-163's official receipt (`score = lambda_eff * T * Q` with
@@ -78,20 +87,43 @@ T=12,862, Q=405, score 244,111,283.61454204) gives `lambda_eff = 46.86238`,
 | `error_1` | 0.01999999996000004 | 0.020 (limit) | **0.999999998000** |
 | `error_2` | 0.019999999962014122 | 0.020 (limit) | **0.999999998101** |
 
-All three bind to ~1e-9 simultaneously. The refit that produced exp-163 already
-descended `Lambda` onto the wall: the value 282.435 is *below* the floor value
-49.0 by a wide margin only because the floor is on the raw `Lambda`, not on
-`lambda_eff`, and `E_gap` was pushed to its own floor in the same move. There
-is no direction that lowers `lambda_eff` further while keeping three
-independent constraints satisfied.
+All three bind to ~1e-9 simultaneously. The exp-163 refit is a genuine
+optimiser output: it was driven until the accuracy budgets (both 20 mHa) and
+the gap floor were all exactly spent, which is what a constrained minimum looks
+like. `Lambda` = 282.4 is *not* near its own floor of 49.0 — that flat number
+is irrelevant here, because `Lambda` cannot be lowered independently of the
+other two: it is set by the same `(w, W)` that set the residuals.
+
+There is therefore no feasible direction that lowers `lambda_eff` further:
+
+- **`E_gap` is the lever that would work, and it is pinned.** At the submitted
+  point `d(lambda_eff)/d(E_gap) = +5.94`, so *lowering* the gap does lower
+  `lambda_eff` (3.9149 → 3.9000 would give 46.862 → 46.774). But `E_gap` is
+  exactly `3.914898000017274` against a strict floor of `3.914898` where
+  equality is rejected — there is no room to move in the one direction that
+  pays.
+- **`Lambda` would also work, and it is coupled.** Lowering `Lambda` by 1%
+  alone would give `lambda_eff` 46.626. But `Lambda` is not free: it is set by
+  the same `(w, W)` that set the residuals, both of which are already at 100%
+  of their budgets. On the sample, a 0.5% `W` move re-spent the entire
+  `error_1` allowance twice over.
+
+So both levers point the right way and both are blocked — one by a hard floor
+at equality, the other by a budget with nothing left in it.
+
+**Caveat on scope.** This refutes *local* improvement of the retained point.
+It does not prove no different factorization exists that scores better — a
+different global optimum could. What it does establish is that the naive
+"Λ → 49 gives λ_eff 19.19" reading is unreachable, because 19.19 assumes `Λ`
+and `E_gap` can be set independently and they cannot.
 
 ## Conclusion
 
-The largest row in the unit-price table is worth **nothing** in practice. The
-independent-lever arithmetic that produced `+0.2305/unit` and the `19.192` floor
-treated `Lambda` and `E_gap` as separable; the verifier renders them jointly
-determined by the same tensors, and the retained solution already sits at the
-optimum of that joint surface, saturated to 1e-9.
+The largest row in the unit-price table is worth **nothing further** at the
+retained point. The independent-lever arithmetic that produced `+0.2305/unit`
+and the `19.192` floor treated `Lambda` and `E_gap` as separable; the verifier
+renders them jointly determined by the same tensors, and the retained solution
+already sits at the optimum of that joint surface, saturated to 1e-9.
 
 This is the same class of error exp-164 corrected in its own header: a lever
 that is real in the cost formula but already spent in the solution.
@@ -106,7 +138,7 @@ Tie price against the live leader **35.69941**: the cost product must fall
 | invsqrt Q | 36 | −16.39% cheaper cost | **no** — Q=34 only gives −5.56% |
 | DQI T | 316,116 | ≤264,305 (−16.39%) | no source screen within 18–20% |
 | DQI Q | 900 | ≤822.9 (−77.1 qubits) | pays ~1,000–1,600 T/qubit (exp-164) |
-| chemistry `lambda_eff` | 46.862 | ≤39.18 | **refuted here** — saturated |
+| chemistry `lambda_eff` | 46.862 | ≤39.18 | **refuted here** — saturated at the retained point; only a different factorization reopens it |
 
 A realistic path is a distributed cut of ~**5.79% on each of the three**
 (equal thirds of the 16.39%): invsqrt 36→34 (−5.56%, essentially the whole

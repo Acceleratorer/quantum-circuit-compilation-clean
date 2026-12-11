@@ -67,16 +67,25 @@ class Exp165Tests(unittest.TestCase):
         retained = CHEM_SCORE / (CHEM_T * CHEM_Q)
         self.assertAlmostEqual(retained / floor_lam_eff, 2.4418, places=3)
 
-    def test_lambda_eff_is_v_shaped_about_the_submitted_point(self):
-        # d(lambda_eff)/dLambda > 0, so raising Lambda raises lambda_eff...
-        up = lambda_eff(E_GAP_SUB, 300.0)
+    def test_lambda_eff_rises_away_from_retained_point(self):
         at = lambda_eff(E_GAP_SUB, 282.435)
-        self.assertGreater(up, at)
-        # ...and lowering E_gap (which is what shrinking W does) also raises it
-        # only via the 2*Lambda - E_gap > 0 branch: check the measured pair.
-        # Shrink W -> Lambda down, E_gap down. Take the README's 0.995 row.
-        shrunk = lambda_eff(4.7314, 308.154)
-        self.assertGreater(shrunk, at)  # 53.79 > 46.86: shrinking lost.
+        # Raising Lambda at fixed gap raises lambda_eff (monotone in Lambda).
+        self.assertGreater(lambda_eff(E_GAP_SUB, 300.0), at)
+        # The two measured neighbours in the README's sweep, both worse than
+        # the retained point. Note shrinking W RAISES E_gap and Lambda, so the
+        # blocker there is error_1, not the gap floor.
+        self.assertGreater(lambda_eff(4.7314, 308.154), at)  # W*0.995 -> 53.79
+        self.assertGreater(lambda_eff(4.6751, 310.224), at)  # W*1.005 -> 53.65
+        # At the submitted point d(lambda_eff)/d(E_gap) > 0, so LOWERING the
+        # gap would help -- which is why the floor at equality is the binding
+        # constraint. Pin the derivative's sign and magnitude.
+        eg = E_GAP_SUB
+        h = 1e-6
+        d = (
+            lambda_eff(eg + h, 282.435) - lambda_eff(eg - h, 282.435)
+        ) / (2 * h)
+        self.assertAlmostEqual(d, 5.9434, places=3)
+        self.assertLess(lambda_eff(3.9000, 282.435), at)  # would help, if allowed
 
     def test_gap_needed_is_16_39_percent(self):
         need = (LEADER / gm(CUR)) ** 3
