@@ -12,7 +12,8 @@ RECEIPT = ROOT / "evals" / "2026-12-11-exp164-best-hybrid.json"
 def main() -> None:
     data = json.loads(RECEIPT.read_text(encoding="utf-8"))
     assert data["submission"]["ref"] == 59692539
-    assert data["submission"]["status"] == "SubmissionStatus.PENDING"
+    assert data["submission"]["status"] == "SubmissionStatus.COMPLETE"
+    assert data["submission"]["public_score"] == 33.63198
     assert data["archive"]["members"] == 18
     assert data["archive"]["testzip"] == "PASS"
     assert len(data["archive"]["sha256"]) == hashlib.sha256().digest_size * 2

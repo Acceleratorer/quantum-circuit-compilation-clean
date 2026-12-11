@@ -1,13 +1,13 @@
 {
   "experiment": "exp-164",
   "date": "2026-12-11",
-  "status": "SUBMITTED_PENDING",
+  "status": "COMPLETE",
   "submission": {
     "ref": 59692539,
     "file": "submission.zip",
     "description": "exp164 verified hybrid chemistry",
-    "status": "SubmissionStatus.PENDING",
-    "public_score": null
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": 33.63198
   },
   "archive": {
     "path": "tmp/submit_best_chem_refit.zip",

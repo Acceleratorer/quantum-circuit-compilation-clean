@@ -3,7 +3,7 @@ id: exp-164
 title: Best verified chemistry refit hybrid submission
 task: portfolio
 date: 2026-12-11
-status: submitted_pending
+status: completed
 ---
 
 # exp-164 - best verified hybrid
@@ -23,6 +23,6 @@ improving exp-163's chemistry cost.
 
 Derived local geometric mean: `33.6318005902521`.
 
-Kaggle accepted submission `59692539` and currently reports `PENDING`; do not
-claim a leaderboard score until Kaggle completes scoring.
+Kaggle submission `59692539` completed with public score `33.63198`.
+This is a measured incremental uplift, not Top-1 evidence.
 
