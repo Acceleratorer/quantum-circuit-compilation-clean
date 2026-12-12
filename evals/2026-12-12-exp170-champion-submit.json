@@ -1,0 +1,24 @@
+{
+  "experiment": "exp-170-champion-fallback-submit",
+  "created_utc": "2026-12-12T00:42:00Z",
+  "objective": "Submit the retained exp-166 champion after the Thomas v55 salt-stability rejection.",
+  "archive": {
+    "path": "tmp/submit_kaliden_chem/submission.zip",
+    "members": 18,
+    "testzip": "PASS",
+    "bytes": 151447462,
+    "sha256": "06d1f5f109dca3978d1818ed97d8f77ec8ec1d7c3b46319b3c6f34a17a1c8b79b"
+  },
+  "submission": {
+    "competition": "google-verifiable-quantum-circuit-compilation",
+    "ref": 59724935,
+    "status_at_receipt": "SubmissionStatus.PENDING",
+    "public_score": null,
+    "private_score": null,
+    "description": "exp-166 Kaliden chemistry champion fallback after exp-170 salt screen"
+  },
+  "baseline": {
+    "previous_ref": 59708689,
+    "previous_public_score": 33.63199
+  }
+}
