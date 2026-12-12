@@ -16,4 +16,4 @@ The default salt, `sweep-1`, and `sweep-2` had zero value and phase errors. `swe
 
 `closed_no_go_salt_failure`. Keep exp-166 Kaliden chemistry archive as the submission fallback.
 
-After the quota reset, the fallback archive was submitted as Kaggle ref `59724935`. The initial API status was `PENDING`; its terminal score is recorded when Kaggle completes evaluation.
+After the quota reset, the fallback archive was submitted as Kaggle ref `59724935`. Kaggle completed it at public score `33.63199`, matching the prior champion.
