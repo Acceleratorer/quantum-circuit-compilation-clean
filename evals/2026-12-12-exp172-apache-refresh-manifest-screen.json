@@ -1,0 +1,23 @@
+{
+  "experiment": "exp-172-apache-refresh-manifest-screen",
+  "created_utc": "2026-12-12T06:20:00Z",
+  "dataset": "manwithacat/vqcc-apache-public-circuits",
+  "manifest": "tmp/apache_refresh_20261212/manifest.csv",
+  "counts": {"dqi": 173, "invsqrt": 166, "chemistry": 585},
+  "incumbent": {
+    "dqi": {"sha12": "0af13d330e75", "default_cost": 305026837208.251, "status": "account champion"},
+    "invsqrt": {"sha12": "19ac00a3612d", "default_cost": 60127.786384860774, "status": "account champion"},
+    "chemistry": {"sha12": "7afadbb0d624", "full_sha256": "45604eb24820bfee3559fe2a4f167729bf3c7e89aa0285296a13c6ff3698b707", "default_cost": 244111036.885797, "status": "account champion"}
+  },
+  "screened_frontier": {
+    "dqi_default_best": {"sha12": "5348a553dae0", "cost": 305022187165.4885, "qubits": 900, "public_ref": 59718230, "public_score": 33.49827, "decision": "reject_private_salt_regression"},
+    "dqi_next": [
+      {"sha12": "57537566e6b8", "cost": 305022845950.2083},
+      {"sha12": "11b43e52bb6c", "cost": 305023072923.3681},
+      {"sha12": "3fb3bafb43fe", "cost": 306423123329.58777}
+    ],
+    "invsqrt_default_best": {"sha12": "1e3077c34b08", "cost": 60127.72656482887, "decision": "byte_variant_requires_private_salt_gate"},
+    "chemistry_default_best": {"sha12": "7afadbb0d624", "cost": 244111036.885797, "decision": "same_as_incumbent"}
+  },
+  "conclusion": "No legally accessible Apache manifest artifact both beats the submitted champion under the required private-salt stability gate and projects above 33.63199. No new submission made."
+}
