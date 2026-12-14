@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-14",
+  "type": "lead-audit",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "decision": "no-submit",
+  "champion": {"experiment":"exp-179","score":33.63509,"dqi":"de246c6a","invsqrt":"db223fc4","chemistry":"2cd1e4fe"},
+  "audits": [
+    {"source":"alexchilton/33-64-lb-which-circuits-survive-private-salt","archive_sha256":"729b6505b619e3ad4a1be919e92e209824263535019cd3be7cffeb15e2d90eb4","members":18,"zip_test":"PASS","dqi":"de246c6a","invsqrt":"e7528f5d","chemistry":"9114b43b","reason":"InvSqrt is older and weaker than champion"},
+    {"source":"latest public kernel scan","reason":"All inspected archives use e7528f5d or repeat exp-179/exp-180 components; no verified upside"}
+  ],
+  "remaining_submission_slot": "preserved"
+}
