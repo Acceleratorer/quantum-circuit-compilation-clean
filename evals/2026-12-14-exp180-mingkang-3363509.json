@@ -1,0 +1,20 @@
+{
+  "experiment": "exp-180",
+  "title": "Mingkang one-norm refit",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "kaggle_ref": "59869559",
+  "status": "COMPLETE",
+  "public_score": 33.63509,
+  "delta_vs_exp179": 0.0,
+  "archive": "tmp/exp180_mingkang_download/submission.zip",
+  "archive_sha256": "7853502968b5b9fcaca1a6e9b86c00903aa712bef78c1f799379008f30d941a4",
+  "archive_members": 18,
+  "zip_test": "PASS",
+  "components": {
+    "dqi": "de246c6a",
+    "invsqrt": "db223fc4",
+    "chemistry": "0713afc3"
+  },
+  "chemistry_verified_cost": 244110468.29752713,
+  "decision": "record as tie/hedge; exp-179 remains champion because public score ties"
+}
