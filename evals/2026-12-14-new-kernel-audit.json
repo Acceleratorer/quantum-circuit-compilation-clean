@@ -1,0 +1,13 @@
+{
+  "date":"2026-12-14",
+  "competition":"google-verifiable-quantum-circuit-compilation",
+  "current_champion":{"experiment":"exp-179/180","score":33.63509,"refs":["59866081","59869559"]},
+  "live_top1":{"team_id":"17180610","score":36.40105},
+  "audited_candidates":[
+    {"source":"dionysuscamus/qcc-33-63550-ozertuu-apex-copy","archive_sha256":"45a67031187211a263e1e9ebd15ae2d16c367b4f26b7a7e5d0599eb5599f7e9c","members":18,"zip_test":"PASS","dqi":"de246c6a","invsqrt":"e7528f5d","chemistry":"2cd1e4fe","decision":"reject: older InvSqrt"},
+    {"source":"dionysuscamus/qcc-kink-v20-copy","archive_sha256":"4f1072a147d12e0d7e29536ba7ad8e981111bcc9985c26f3349d7336e54562","members":18,"zip_test":"PASS","dqi":"de246c6a","invsqrt":"db223fc4","chemistry":"0713afc3","decision":"reject: exact exp-180 component tie"},
+    {"source":"kalidenaiarys/vqcc-33-63550-lb-seven-controls-for-invsqrt","archive_sha256":"8724b379e0daf8d9a7ec791ac15a9c8e4db773871dca32d2755150e7e475d562","members":18,"zip_test":"PASS","dqi":"de246c6a","invsqrt":"e7528f5d","chemistry":"2cd1e4fe","decision":"reject: older InvSqrt"},
+    {"source":"kalidenaiarys/vqcc-204-800-clean-dqi-tests-and-a-0-051-lb-drop","archive_sha256":"bf7f59cd","members":18,"zip_test":"PASS","dqi":"312e31d5","invsqrt":"4b5b3f86","chemistry":"2cd1e4fe","decision":"reject: older DQI and InvSqrt"}
+  ],
+  "action":"preserve remaining submission slot"
+}
