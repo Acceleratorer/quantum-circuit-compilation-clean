@@ -4,7 +4,7 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 
 ## Latest submitted candidate (2026-12-15)
 
-Exp-184 (59928377) is pending Kaggle scoring with a projected public score of **33.63898**. Its 18-member archive passed zip.testzip() and the local InvSqrt, DQI, and chemistry verifiers. See [the exp-184 receipt](evals/2026-12-15-exp184-past-one-norm-kink.json) and [experiment notes](experiments/exp-184/README.md).
+Exp-184 (59928377) completed Kaggle scoring at **33.63898** and sits at rank **282 / 4,921** in the 2026-12-15 18:16 UTC snapshot. Its 18-member archive passed zip.testzip() and the local InvSqrt, DQI, and chemistry verifiers. See [the exp-184 receipt](evals/2026-12-15-exp184-past-one-norm-kink.json) and [experiment notes](experiments/exp-184/README.md).
 
 ## Current status (2026-12-10)
 
@@ -176,4 +176,3 @@ python experiments/exp-014/package_candidate.py `
 ## Reproducibility rule
 
 Every candidate that is submitted must have a receipt containing member hashes, the archive SHA-256, verifier status, and the exact salt/shot settings. Do not commit credentials or generated circuit binaries.
-

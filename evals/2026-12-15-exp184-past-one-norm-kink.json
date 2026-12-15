@@ -2,7 +2,7 @@
   "experiment": "exp-184",
   "competition": "google-verifiable-quantum-circuit-compilation",
   "kaggle_ref": "59928377",
-  "status_at_receipt": "PENDING",
+  "status_at_receipt": "COMPLETE",
   "public_score_projection": 33.63898,
   "local_verifier_score": 33.639053,
   "archive": "tmp/exp184_kink6389/submission.zip",
@@ -19,6 +19,15 @@
     "dqi": 305001573287.28,
     "chemistry": 244110463.54
   },
-  "dqi_failed_shots": {"default": 0, "alternate": 0},
-  "decision": "submitted; await Kaggle completion before promotion"
+  "dqi_failed_shots": {
+    "default": 0,
+    "alternate": 0
+  },
+  "decision": "submitted; await Kaggle completion before promotion",
+  "status": "COMPLETE",
+  "public_score": 33.63898,
+  "delta_vs_exp183": 0.00348,
+  "leaderboard_snapshot": "2026-12-15T18:16:15",
+  "leaderboard_rank_snapshot": 282,
+  "leaderboard_total_teams": 4921
 }
