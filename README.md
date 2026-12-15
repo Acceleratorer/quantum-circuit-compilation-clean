@@ -2,6 +2,10 @@
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
+## Latest submitted candidate (2026-12-15)
+
+Exp-184 (59928377) is pending Kaggle scoring with a projected public score of **33.63898**. Its 18-member archive passed zip.testzip() and the local InvSqrt, DQI, and chemistry verifiers. See [the exp-184 receipt](evals/2026-12-15-exp184-past-one-norm-kink.json) and [experiment notes](experiments/exp-184/README.md).
+
 ## Current status (2026-12-10)
 
 | Item | Value |

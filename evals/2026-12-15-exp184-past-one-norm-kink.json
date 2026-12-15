@@ -1,0 +1,24 @@
+{
+  "experiment": "exp-184",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "kaggle_ref": "59928377",
+  "status_at_receipt": "PENDING",
+  "public_score_projection": 33.63898,
+  "local_verifier_score": 33.639053,
+  "archive": "tmp/exp184_kink6389/submission.zip",
+  "archive_sha256": "59271f5362d5119ad44256a625b66e4d9fc32f5d291afbbd5dc970a003e6f278",
+  "archive_members": 18,
+  "zip_test": "PASS",
+  "components": {
+    "invsqrt": "eea0b104",
+    "dqi": "ecf0e293",
+    "chemistry": "6deee374"
+  },
+  "verified_costs": {
+    "invsqrt": 60094.0316,
+    "dqi": 305001573287.28,
+    "chemistry": 244110463.54
+  },
+  "dqi_failed_shots": {"default": 0, "alternate": 0},
+  "decision": "submitted; await Kaggle completion before promotion"
+}
