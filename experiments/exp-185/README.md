@@ -12,6 +12,7 @@ This submission keeps the exp-184 InvSqrt and DQI circuits and replaces only the
 - InvSqrt: `eea0b104`, verified cost `60094.0316478`
 - DQI: `ecf0e293`, verified cost `305001573287.28`, failed shots `0 + 0`
 - Chemistry: verified cost `244110463.5413599`
+- Leaderboard snapshot (2026-12-16 02:46 UTC): rank **317 / 4,947**; rank 1 **36.40105**
 
 The chemistry refinement improved the local cost by about `0.00149` versus exp-184, below Kaggle's displayed five-decimal score resolution. Kaggle confirmed the same public score, so exp-185 is a verifier-level tie with exp-184 rather than a leaderboard improvement.
 

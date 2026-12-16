@@ -26,5 +26,9 @@
   "delta_local_vs_exp184": 0.000000000000000,
   "chemistry_cost_delta_vs_exp184": -0.0014862,
   "decision": "submitted and completed; public score ties exp-184",
-  "status": "COMPLETE"
+  "status": "COMPLETE",
+  "leaderboard_snapshot": "2026-12-16T02:46:38Z",
+  "leaderboard_rank_snapshot": 317,
+  "leaderboard_total_teams": 4947,
+  "leaderboard_rank_1_score": 36.40105
 }
