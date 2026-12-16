@@ -1,0 +1,24 @@
+{
+  "experiment": "exp-188",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "source_kernel": "areebbb/qai-beyond-the-quantum-frontier-33-63900",
+  "source_portfolio_public_score": 33.63900,
+  "source_portfolio_leaderboard_rank_snapshot": 286,
+  "kaggle_ref": 59977771,
+  "status_at_initial_receipt": "PENDING",
+  "public_score": null,
+  "archive_sha256": "76a9bc044ad3c42c3f79ccc9e0f40f5560284d27fb561a09e3a89f3ed03abd98",
+  "archive_members": 18,
+  "zip_crc": "PASS",
+  "local_default_salt_gm": 33.638930069247756,
+  "verified_costs": {
+    "invsqrt": 60094.03164783273,
+    "dqi": 305004909445.0215,
+    "chemistry": 244110463.54284614
+  },
+  "dqi_sha256": "e671ea68c53703144ef2a4a1a06d999fa43b43d7b806bae379d7c7a47c6de320",
+  "dqi_value_errors": 0,
+  "dqi_phase_errors": 0,
+  "decision": "submitted public-score probe; await terminal result",
+  "evidence": "tmp/research_public_refresh/areebbb_3363900_evidence.json"
+}
