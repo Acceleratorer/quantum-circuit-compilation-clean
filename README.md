@@ -15,7 +15,7 @@ and completed public score **33.63898**.
 
 Exp-186 (59958690) completed Kaggle scoring at **33.63898**, tying exp-185 while lowering the verified chemistry cost by about `0.8274`. Its 18-member archive passed zip.testzip() and all component checks. See [the exp-186 receipt](evals/2026-12-16-exp186-positive-spectrum.json), [experiment notes](experiments/exp-186/README.md), and the [exp-185 baseline](experiments/exp-185/README.md).
 
-## Current status (2026-12-10)
+## Historical status (2026-12-10)
 
 | Item | Value |
 |---|---:|
