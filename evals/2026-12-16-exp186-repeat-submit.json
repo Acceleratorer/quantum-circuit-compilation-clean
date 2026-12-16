@@ -1,0 +1,10 @@
+{
+  "experiment": "exp-186",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "kaggle_ref": 59970531,
+  "status": "COMPLETE",
+  "public_score": 33.63898,
+  "archive_sha256": "b2f310cb2a741fe598cc968686d31418862150d447a78855cf62598b8ec2000b",
+  "archive_members": 18,
+  "decision": "repeat verification of retained champion; no score change"
+}

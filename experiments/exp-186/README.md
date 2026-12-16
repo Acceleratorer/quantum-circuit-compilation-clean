@@ -3,7 +3,7 @@
 This submission keeps the exp-185 InvSqrt and DQI circuits and replaces only the chemistry weights with the verified `varianceofx/vqcc-positive-spectrum-refit` result.
 
 - Competition: `google-verifiable-quantum-circuit-compilation`
-- Kaggle ref: `59958690`
+- Kaggle refs: `59958690` and repeat verification `59970531`
 - Kaggle status: `COMPLETE`
 - Public score: **33.63898**
 - Predicted local verifier geometric mean: **33.6390527563**
@@ -15,5 +15,7 @@ This submission keeps the exp-185 InvSqrt and DQI circuits and replaces only the
 - Leaderboard snapshot (2026-12-16 12:10 UTC): rank **341 / 4,980**; rank 1 **36.40105**
 
 The chemistry leg improves by about `0.8274` over exp-185. Kaggle still displays **33.63898** because the change is below the five-decimal public score resolution. Exp-186 is the current strict local champion and the completed submission to retain.
+
+The repeat submission `59970531` also completed at **33.63898**, confirming the archive is accepted by Kaggle without changing the displayed score.
 
 The 151 MiB submission ZIP remains outside Git. Source run evidence is retained locally at `tmp/new_variance/vqcc-positive-spectrum-refit.log`.
