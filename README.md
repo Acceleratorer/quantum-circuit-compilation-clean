@@ -4,7 +4,7 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 
 ## Latest submitted candidate (2026-12-15)
 
-Exp-184 (59928377) completed Kaggle scoring at **33.63898** and sits at rank **282 / 4,921** in the 2026-12-15 18:16 UTC snapshot. Its 18-member archive passed zip.testzip() and the local InvSqrt, DQI, and chemistry verifiers. See [the exp-184 receipt](evals/2026-12-15-exp184-past-one-norm-kink.json) and [experiment notes](experiments/exp-184/README.md).
+Exp-185 (59938226) completed Kaggle scoring at **33.63898**, tying exp-184. Its chemistry-only L1-kink refinement lowers the local chemistry cost by about `0.00149`, below the displayed score resolution; the 18-member archive passed zip.testzip() and all three local verifiers. See [the exp-185 receipt](evals/2026-12-15-exp185-kozy-l1-kink.json), [experiment notes](experiments/exp-185/README.md), and the [exp-184 champion](experiments/exp-184/README.md).
 
 ## Current status (2026-12-10)
 

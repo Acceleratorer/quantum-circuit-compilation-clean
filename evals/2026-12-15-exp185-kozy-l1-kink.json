@@ -1,0 +1,30 @@
+{
+  "experiment": "exp-185",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "kaggle_ref": "59938226",
+  "status_at_receipt": "COMPLETE",
+  "public_score": 33.63898,
+  "local_verifier_score": 33.63905271826552,
+  "archive": "tmp/lead_kozy63898/submission.zip",
+  "archive_sha256": "c66b92db3b7675c01110b1dd6dd6a5b8fdad7a30509f710446fc1e71c730ead6",
+  "archive_members": 18,
+  "zip_test": "PASS",
+  "components": {
+    "invsqrt": "eea0b104",
+    "dqi": "ecf0e293",
+    "chemistry": "kozy-l1-kink-refinement"
+  },
+  "verified_costs": {
+    "invsqrt": 60094.03164783273,
+    "dqi": 305001573287.28357,
+    "chemistry": 244110463.5413599
+  },
+  "dqi_failed_shots": {
+    "default": 0,
+    "alternate": 0
+  },
+  "delta_local_vs_exp184": 0.000000000000000,
+  "chemistry_cost_delta_vs_exp184": -0.0014862,
+  "decision": "submitted and completed; public score ties exp-184",
+  "status": "COMPLETE"
+}
