@@ -4,7 +4,7 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 
 ## Latest submitted candidate (2026-12-15)
 
-Exp-185 (59938226) completed Kaggle scoring at **33.63898**, tying exp-184. Its chemistry-only L1-kink refinement lowers the local chemistry cost by about `0.00149`, below the displayed score resolution; the 18-member archive passed zip.testzip() and all three local verifiers. See [the exp-185 receipt](evals/2026-12-15-exp185-kozy-l1-kink.json), [experiment notes](experiments/exp-185/README.md), and the [exp-184 champion](experiments/exp-184/README.md).
+Exp-186 (59958690) completed Kaggle scoring at **33.63898**, tying exp-185 while lowering the verified chemistry cost by about `0.8274`. Its 18-member archive passed zip.testzip() and all component checks. See [the exp-186 receipt](evals/2026-12-16-exp186-positive-spectrum.json), [experiment notes](experiments/exp-186/README.md), and the [exp-185 baseline](experiments/exp-185/README.md).
 
 ## Current status (2026-12-10)
 
