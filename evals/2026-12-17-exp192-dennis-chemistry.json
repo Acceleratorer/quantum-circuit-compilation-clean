@@ -1,0 +1,25 @@
+{
+  "experiment": "exp-192",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "source_kernel": "dennis6886/qcc-verified-circuit-refit-lab",
+  "base_experiment": "exp-191",
+  "changed_member": "dfthcsos/submission.npz",
+  "archive_sha256": "8f9b34b7789504883c69eed7713995464e1a301bfcb4fcad7daf1108dd76135d",
+  "archive_members": 18,
+  "zip_crc": "PASS",
+  "official_chemistry_verifier": {
+    "status": "PASS",
+    "cost": 244110440.08199355,
+    "lambda_eff": 46.86221640203289,
+    "toffolis": 12862,
+    "qubits": 405,
+    "shots": 78016
+  },
+  "invsqrt_sha256": "339c232546dc31bb70d689ee07b884105f74f724380a2f524885ec743a977678",
+  "dqi_sha256": "e671ea68c53703144ef2a4a1a06d999fa43b43d7b806bae379d7c7a47c6de320",
+  "projected_local_gm": 33.63893298254587,
+  "kaggle_ref": 60016021,
+  "status": "PENDING",
+  "public_score": null,
+  "local_evidence": "tmp/exp192_dennis_hybrid/build-receipt.json"
+}
