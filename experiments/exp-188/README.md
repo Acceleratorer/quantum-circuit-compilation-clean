@@ -8,7 +8,7 @@ public result.
 
 - Competition: `google-verifiable-quantum-circuit-compilation`
 - Kaggle ref: `59977771`
-- Status: `PENDING` at initial receipt
+- Status: `COMPLETE`; our public score **33.63900**
 - ZIP SHA-256: `76a9bc044ad3c42c3f79ccc9e0f40f5560284d27fb561a09e3a89f3ed03abd98`
 - ZIP: 18 members, CRC PASS
 - InvSqrt: `eea0b104`, verifier PASS, cost `60094.03164783273`
@@ -16,11 +16,12 @@ public result.
 - Chemistry: verifier PASS, cost `244110463.54284614`
 - Local default-salt geometric mean: `33.638930069247756`
 - Source portfolio public score: `33.63900`
+- Our leaderboard snapshot (2026-12-17 06:16 UTC): rank **504 / 5,038**; rank 1 **36.40105**
 
 The V25 DQI differs by a commuting CX redraw. Its measured default-salt DQI
 cost is above exp-186's `305001573287.28357`. The earlier public improvement
-could come from a different verifier draw, so this submission tests the exact
-archive on our Kaggle account. This is a public compiled-circuit portfolio,
+could come from a different verifier draw. Our terminal Kaggle result confirmed
+the same five-decimal public score. This is a public compiled-circuit portfolio,
 not a source-owned Top-1 result.
 
 Large archive stays in local staging at

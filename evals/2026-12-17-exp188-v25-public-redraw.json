@@ -6,7 +6,14 @@
   "source_portfolio_leaderboard_rank_snapshot": 286,
   "kaggle_ref": 59977771,
   "status_at_initial_receipt": "PENDING",
-  "public_score": null,
+  "terminal_status": "COMPLETE",
+  "public_score": 33.63900,
+  "our_leaderboard_snapshot": {
+    "timestamp_utc": "2026-12-17T06:16:15",
+    "rank": 504,
+    "teams": 5038,
+    "rank_1_score": 36.40105
+  },
   "archive_sha256": "76a9bc044ad3c42c3f79ccc9e0f40f5560284d27fb561a09e3a89f3ed03abd98",
   "archive_members": 18,
   "zip_crc": "PASS",
@@ -19,6 +26,6 @@
   "dqi_sha256": "e671ea68c53703144ef2a4a1a06d999fa43b43d7b806bae379d7c7a47c6de320",
   "dqi_value_errors": 0,
   "dqi_phase_errors": 0,
-  "decision": "submitted public-score probe; await terminal result",
+  "decision": "completed; best displayed public score, below rank 1",
   "evidence": "tmp/research_public_refresh/areebbb_3363900_evidence.json"
 }

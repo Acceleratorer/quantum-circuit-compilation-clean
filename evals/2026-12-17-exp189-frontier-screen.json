@@ -2,6 +2,7 @@
   "experiment": "exp-189",
   "competition": "google-verifiable-quantum-circuit-compilation",
   "archive_count_screened": 8,
+  "scope_note": "This screen predates the Avazaku V27 chemistry evidence evaluated in exp-190.",
   "all_archives_member_count": 18,
   "all_archives_crc": "PASS",
   "baseline": {

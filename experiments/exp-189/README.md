@@ -8,7 +8,7 @@ decoder artifacts.
 - Status: `closed_no_go_local_cost_gate`
 - Exp-186 baseline: InvSqrt `60094.03164783273`, DQI
   `305001573287.28357`, chemistry `244110462.7139651`
-- Distinct local component beating the baseline: none
+- Distinct local component beating the baseline among these eight archives: none
 - New complete source decoder beating DQI `ecf0e293`: none
 - Submission from this screen: none
 
@@ -22,3 +22,7 @@ exp-188.
 
 Detailed local evidence remains under `tmp/research_frontier_local/` and
 `tmp/research_dqi_engineering/`.
+
+Subsequent Avazaku V27 chemistry evidence was found after this screen. Exp-190
+verifies a lower chemistry cost; the conclusion here applies only to the eight
+archives inspected for exp-189.
