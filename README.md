@@ -6,7 +6,8 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 
 Exp-188 completed Kaggle scoring at **33.63900** (ref `59977771`), our best
 displayed public score. The 2026-12-17 06:16 UTC leaderboard snapshot puts
-Accelra at **504 / 5,038**; rank 1 is **36.40105**. Its exact 18-member archive
+Accelra at **504 / 5,038** in the archived 06:16 UTC snapshot; the latest
+terminal leaderboard poll shows rank 1 at **36.41418**. Its exact 18-member archive
 passed ZIP CRC and the official source verifier receipts. See [exp-188](experiments/exp-188/README.md)
 and [the terminal receipt](evals/2026-12-17-exp188-v25-public-redraw.json).
 

@@ -8,4 +8,5 @@ from exp-188. DQI `e671ea68` is byte-identical to exp-188.
 
 The local GM projection rises only about `0.00000291`, below one five-decimal
 display step. Kaggle accepted the exact archive as ref `59997928`; the terminal
-CLI poll currently reports `PENDING`.
+CLI poll completed at **33.63900**. The top leaderboard score at the same
+poll was **36.41418**, so this ties exp-188 and does not improve our score.

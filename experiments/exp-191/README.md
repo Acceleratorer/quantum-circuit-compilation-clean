@@ -11,7 +11,8 @@ assignment-aware chemistry weights embedded in Kozykappa's public notebook.
 - InvSqrt: `339c2325`, source-reported verifier cost approximately `60094.02181`; independent local run in progress
 - DQI: unchanged `e671ea68` from Kaggle-completed exp-188
 - Predicted local default-salt GM: approximately `33.63893298`, up `0.00000291` from exp-188 with the source-reported InvSqrt cost
-- Kaggle ref: `59997928`; status `PENDING` at terminal CLI poll
+- Kaggle ref: `59997928`; status `COMPLETE`; public score **33.63900**
+- Top score at terminal leaderboard poll: **36.41418**
 
 `build.py` reconstructs the chemistry table from literal notebook data,
 without running its code, then packages the three public components. It needs
