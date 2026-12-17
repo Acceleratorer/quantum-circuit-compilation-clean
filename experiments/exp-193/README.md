@@ -14,7 +14,7 @@ The public notebook and component hashes identify the expected score as 33.64305
 - Source: [Kozykappa public notebook](https://www.kaggle.com/code/kozykappa/vqcc-33-64305-lb-chemistry-refit-5-815e-6)
 - Supporting public portfolio: [Goodpjw public notebook](https://www.kaggle.com/code/goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6430)
 - ZIP SHA-256: `928493f4e1f9370f1bc0ea4d505e2d36cd7e5cb4335eff33f84a3c65369364ae`
-- Kaggle ref: `60017012`; terminal status and score are recorded in the submission log
+- Kaggle ref: `60017012`; initial and latest poll status: `PENDING` (no terminal score yet)
 - Staging archive: `tmp/research_20261217_breakthrough/kozy_output/submission.zip` (kept outside Git)
 
 This is a public compiled-circuit portfolio. The Kaggle measurement is recorded

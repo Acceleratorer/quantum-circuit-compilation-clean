@@ -8,3 +8,5 @@ component hashes exactly match the public 33.64305 receipt.
 The official chemistry verifier passes at `244110304.1264238` with 405 qubits,
 12,862 Toffolis, and 78,016 shots. Submitted as Kaggle ref `60017012`; the
 initial status was `PENDING`.
+
+Latest leaderboard snapshot puts rank 1 at `36.64949`; exp-193 remains `PENDING`, so no terminal score or rank is claimed.
