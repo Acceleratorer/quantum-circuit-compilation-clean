@@ -1,0 +1,31 @@
+{
+  "experiment": "exp-199",
+  "kind": "top1_artifact_access_audit",
+  "leaderboard_snapshot": "tmp/lb_after_exp198/extracted_py/google-verifiable-quantum-circuit-compilation-publicleaderboard-2026-12-18T05:47:51.csv",
+  "leader": {
+    "rank": 1,
+    "score": 36.64949,
+    "team_id": 17180610,
+    "submission_ref": 60001642,
+    "members": [
+      "jackvd",
+      "jsday96",
+      "maciejsypetkowski",
+      "tonylica",
+      "yeoyunsianggeremie"
+    ]
+  },
+  "artifact_access": {
+    "status": "FORBIDDEN",
+    "http_status": 403,
+    "endpoint": "Kaggle CompetitionApiService/GetSubmission",
+    "submission_ref": 60001642
+  },
+  "best_verified_public": {
+    "experiment": "exp-198",
+    "submission_ref": 60044059,
+    "public_score": 33.6434,
+    "rank": 309
+  },
+  "submission_made": false
+}
