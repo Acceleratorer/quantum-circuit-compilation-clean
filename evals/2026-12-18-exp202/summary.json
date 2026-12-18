@@ -26,5 +26,15 @@
   },
   "local_projected_gm": 33.592177649186084,
   "source_chemistry_projection": 33.64356056673477,
-  "submission_status": "READY_NEXT_QUOTA"
+  "submission_status": "REJECTED_QUOTA_EXHAUSTED",
+  "submission_attempt": {
+    "timestamp_utc": "2026-12-18T13:50:35Z",
+    "status": "HTTP_400_CREATE_SUBMISSION",
+    "submission_ref": null,
+    "submission_limits": {
+      "submissions_today": 5,
+      "remaining_today": 0,
+      "lifetime_submissions": 71
+    }
+  }
 }

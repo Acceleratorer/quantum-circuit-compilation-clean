@@ -12,4 +12,4 @@ This staged archive keeps exp-201's DQI and InvSqrt members and replaces only `d
 - InvSqrt: `f926b359206ae809acbf7fd62ea7c4f178004359bb5292421210dd84182d5452`
 - Chemistry table: `0dcd8740fc245032e37ae88d4412994bc8d9c2b4135a646e22fb4536bbc965e6`
 
-It is ready for the next Kaggle quota. No submission ref is claimed yet.
+It is ready for the next Kaggle quota. A submission attempt on 2026-12-18 was rejected before a ref was created because the account had `0` submissions remaining for the day (`5` used; `71` lifetime). No score is claimed.

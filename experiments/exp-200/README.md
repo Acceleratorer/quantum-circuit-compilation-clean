@@ -25,4 +25,5 @@ The 18-member archive passed ZIP CRC. The source notebook records official verif
 
 - Submission ref: `60063233`
 - Source public score: `33.64356`
-- Current status: `PENDING`
+- Current status: `COMPLETE`
+- Kaggle public score: `33.64356`
