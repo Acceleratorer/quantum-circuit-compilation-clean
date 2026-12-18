@@ -1,0 +1,37 @@
+{
+  "experiment": "exp-201",
+  "date": "2026-12-18",
+  "source_kernel": "youichwada/vqcc-33-64372-two-window-dqi-coset-dfthc",
+  "archive_path": "tmp/cand_youichwada_64372/submission.zip",
+  "archive_sha256": "9226b42da5efdd8a81f43146937c54551d4e99230788ad26140c63c92891c2ed",
+  "archive_bytes": 184190195,
+  "members": 18,
+  "zip_testzip": null,
+  "component_sha256": {
+    "dqi": "52c16613d889092c5937286a5695a327f1a294c956f85ae341ce6ffb4e54c340",
+    "invsqrt": "f926b359206ae809acbf7fd62ea7c4f178004359bb5292421210dd84182d5452",
+    "chemistry": "e86f18d56c022ab66a7337d111bc3a48b8f98313a418b6b9ea0a73d85983d794"
+  },
+  "official_source_receipt": {
+    "dqi_status": "PASS",
+    "dqi_score": 306372445182.55273,
+    "dqi_verified_shots": 102400,
+    "dqi_value_errors": 1,
+    "dqi_phase_errors": 0,
+    "invsqrt_status": "PASS",
+    "invsqrt_score": 60076.02695518964,
+    "invsqrt_verified_shots": 200540928,
+    "chemistry_status": "PASS",
+    "chemistry_score": 244110083.57923684,
+    "chemistry_verified_shots": 78016
+  },
+  "independent_local_gate": {
+    "zip_crc": "PASS",
+    "source_kernel_official_log": "PASS for all three tasks",
+    "note": "source receipt includes full official verifier runs; local CRC independently confirmed"
+  },
+  "source_local_gm": 33.59217734220802,
+  "source_public_score": 33.64372,
+  "submission_ref": 60063405,
+  "submission_status": "PENDING"
+}

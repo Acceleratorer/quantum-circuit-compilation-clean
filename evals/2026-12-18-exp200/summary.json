@@ -1,0 +1,38 @@
+{
+  "experiment": "exp-200",
+  "date": "2026-12-18",
+  "source_kernel": "fhjzwh/qai-beyond-the-quantum-frontier-33-64356",
+  "archive_path": "tmp/cand_fhjzwh_64356/submission.zip",
+  "archive_sha256": "f4c6fcd09d3a62b27de35229118c2fd656e5b25794e2e9e163260a613e0404af",
+  "archive_bytes": 151366902,
+  "members": 18,
+  "zip_testzip": null,
+  "component_sha256": {
+    "dqi": "3792b58e1a6c5f75b97228c1a017dbc7936af6e1a56071ec7e25803474ca215f",
+    "invsqrt": "f926b359206ae809acbf7fd62ea7c4f178004359bb5292421210dd84182d5452",
+    "chemistry": "d0911166d9b66be378e72072ec42b1cf3c6673b69fd52d84d7bf1c4c19f9c329"
+  },
+  "official_source_receipt": {
+    "dqi_status": "PASS",
+    "dqi_score": 306372258213.0068,
+    "dqi_verified_shots": 102400,
+    "dqi_value_errors": 1,
+    "dqi_phase_errors": 0,
+    "invsqrt_status": "PASS",
+    "invsqrt_score": 60076.02695518964,
+    "invsqrt_verified_shots": 200540928,
+    "chemistry_status": "PASS",
+    "chemistry_score": 244110089.223224,
+    "chemistry_verified_shots": 78016
+  },
+  "independent_local_gate": {
+    "zip_crc": "PASS",
+    "dqi_shots": 1024,
+    "dqi_value_errors": 0,
+    "dqi_phase_errors": 0,
+    "note": "zero-error smoke gate; CP confidence threshold is not claimed at 1024 shots"
+  },
+  "source_public_score": 33.64356,
+  "submission_ref": 60063233,
+  "submission_status": "PENDING"
+}
