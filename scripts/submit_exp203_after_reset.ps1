@@ -4,9 +4,10 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $repo = Split-Path $PSScriptRoot -Parent
-$workspace = Split-Path $repo -Parent
+$tmp = Split-Path $repo -Parent
+$workspace = Split-Path $tmp -Parent
 $kaggle = Join-Path $workspace '.venv\Scripts\kaggle.exe'
-$archive = Join-Path $workspace 'cand_exp203_dqi198_chem202\submission.zip'
+$archive = Join-Path $tmp 'cand_exp203_dqi198_chem202\submission.zip'
 $log = Join-Path $repo 'log\2026-12-18-exp203-submit-result.txt'
 $competition = 'google-verifiable-quantum-circuit-compilation'
 $message = 'exp-203: zero-failure exp-198 DQI plus exp-202 constrained chemistry; 18-member CRC PASS'
