@@ -19,6 +19,4 @@ Official report values:
 - Chemistry cost: `244110089.223224`
 - Projected portfolio: `33.6433348275` default, `33.6434372056` alternate
 
-This is strictly above exp-196's verified 33.64318 estimate. Submission status
-and the final public score are recorded in the corresponding eval JSON after
-Kaggle finishes processing.
+Kaggle submission `60044059` completed at public score `33.64340`, rank `309` in the 2026-12-18 05:47 UTC leaderboard snapshot. It improves exp-196's completed `33.64318` by `0.00022` and moves the team from rank 336 to 309.
