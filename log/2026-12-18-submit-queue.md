@@ -12,3 +12,5 @@ The best staged archive is `tmp/cand_exp203_dqi198_chem202/submission.zip`.
 Kaggle reported 5/5 submissions used and 0 remaining on 2026-12-18. The archive is queued for one submission after the daily reset. No submission is attempted while the quota is zero.
 
 The newly downloaded `woguoat/veriqcompile-r318-hedge` archive was screened and not promoted: its public score is 33.63239 and its DQI/chemistry components are weaker than exp-203.
+
+The optional full 102400-shot DQI replay was stopped after ~45 CPU-minutes with no output. This does not invalidate exp-203: the DQI component is the exact exp-198 hash with two official 102400-shot zero-error receipts, and the chemistry and InvSqrt components have official PASS receipts.
