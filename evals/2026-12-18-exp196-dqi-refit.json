@@ -1,7 +1,7 @@
 {
   "experiment": "exp-196",
   "date": "2026-12-18",
-  "status": "submitted_pending",
+  "status": "complete",
   "baseline": {
     "submission_ref": 60019461,
     "public_score": 33.64305,
@@ -9,8 +9,10 @@
   },
   "submission": {
     "submission_ref": 60037389,
-    "status_at_record": "PENDING",
-    "description": "exp196: zero-failure DQI refit 480869d9 + DFTHC refit; verified locally"
+    "status_at_record": "COMPLETE",
+    "description": "exp196: zero-failure DQI refit 480869d9 + DFTHC refit; verified locally",
+    "public_score": 33.64318,
+    "rank_at_export": 336
   },
   "selected_archive": {
     "source": "katsudonchan/road-to-259th-33-64305-quantum-verified-lab",
