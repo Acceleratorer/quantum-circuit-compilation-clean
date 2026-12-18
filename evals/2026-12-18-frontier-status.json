@@ -21,5 +21,13 @@
     "sha256": "002d33b0f41b9de18aec07bcac32f89228d4d86b4059485fca3d002dc48aedf7",
     "chemistry_score": 244110076.88692507,
     "zip_crc": "PASS"
+  },
+  "exp203": {
+    "status": "STAGED_QUOTA_EXHAUSTED",
+    "sha256": "72cd2b877f49b94a4ced046f18586edb9587405818506d08ac83e1a0c1d1a938",
+    "projected_local_gm": 33.643335394272746,
+    "dqi_sha256": "16df213c902d7e8d36fea9ea3435459aa7a181e3c83b9402dd0f7e82dff274d6",
+    "dqi_zero_error_receipts": 2,
+    "zip_crc": "PASS"
   }
 }
