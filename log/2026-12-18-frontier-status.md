@@ -4,7 +4,7 @@
 
 - CLI leaderboard top row: Entangled Team, score `36.81243`, team id `17180610`, public submission ref `60062363`.
 - The top archive and its details return HTTP 403 for this account. No public kernel or model exposes the 36.x artifact.
-- Publicly accessible frontier remains the 33.64 family. Exp-200 completed at `33.64356`; exp-201 ref `60063405` remains `PENDING`.
+- Publicly accessible frontier remains the 33.64 family. Exp-200 completed at `33.64356`; exp-201 ref `60063405` completed at `33.64372`.
 - The account reports `5` submissions today, `0` remaining, `71` lifetime submissions.
 
 ## Exp-202

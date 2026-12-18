@@ -9,7 +9,7 @@
   },
   "own_submissions": {
     "60063233": {"status": "COMPLETE", "public_score": 33.64356},
-    "60063405": {"status": "PENDING", "public_score": null}
+    "60063405": {"status": "COMPLETE", "public_score": 33.64372}
   },
   "quota": {
     "submissions_today": 5,
