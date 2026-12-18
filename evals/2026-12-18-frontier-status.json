@@ -8,8 +8,14 @@
     "archive_access": "HTTP_403"
   },
   "own_submissions": {
-    "60063233": {"status": "COMPLETE", "public_score": 33.64356},
-    "60063405": {"status": "COMPLETE", "public_score": 33.64372}
+    "60063233": {
+      "status": "COMPLETE",
+      "public_score": 33.64356
+    },
+    "60063405": {
+      "status": "COMPLETE",
+      "public_score": 33.64372
+    }
   },
   "quota": {
     "submissions_today": 5,
@@ -29,5 +35,11 @@
     "dqi_sha256": "16df213c902d7e8d36fea9ea3435459aa7a181e3c83b9402dd0f7e82dff274d6",
     "dqi_zero_error_receipts": 2,
     "zip_crc": "PASS"
+  },
+  "latest_screen": {
+    "kernel": "woguoat/veriqcompile-r318-hedge",
+    "public_score": 33.63239,
+    "status": "not_promoted",
+    "dqi_sha256": "0af13d330e757dbf0acf8f1fd1a44a04483191877a1f359dff1463cb06e84c44"
   }
 }

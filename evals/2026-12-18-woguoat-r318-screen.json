@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-18T15:20:00Z",
+  "kernel": "woguoat/veriqcompile-r318-hedge",
+  "archive": "tmp/latest_woguoat/submission.zip",
+  "archive_sha256": "1c6812fe6e3d374b9b534b6a18c3082378645e4a9dd9f027aa8164056432699c",
+  "archive_members": 18,
+  "zip_crc": "PASS",
+  "components": {
+    "dqi_sha256": "0af13d330e757dbf0acf8f1fd1a44a04483191877a1f359dff1463cb06e84c44",
+    "invsqrt_sha256": "f926b359206ae809acbf7fd62ea7c4f178004359bb5292421210dd84182d5452",
+    "chemistry_family": "dfthcsos",
+    "chemistry_receipt_sha256": "e48948750a2fbe5f970a2cc22d51a624d89cc240807e15579d037192ba3ccd56"
+  },
+  "screen_result": "NO_PROMOTION",
+  "reason": "The DQI and chemistry are older public frontier components; the known public score is 33.63239, below exp-203 projected 33.643335394272746.",
+  "submission": "not submitted"
+}
