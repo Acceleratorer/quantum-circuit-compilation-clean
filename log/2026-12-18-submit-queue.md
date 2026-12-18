@@ -13,4 +13,6 @@ Kaggle reported 5/5 submissions used and 0 remaining on 2026-12-18. The archive 
 
 The newly downloaded `woguoat/veriqcompile-r318-hedge` archive was screened and not promoted: its public score is 33.63239 and its DQI/chemistry components are weaker than exp-203.
 
+The completed `banany338/vqcc-33-643-explained-circuits-costs-lineage` kernel was also screened. Its official DQI receipt is `306372445182.55273` with one value error, chemistry is `244110082.01879713`, and its recorded local GM is `33.59217741378579`; it was not promoted.
+
 The optional full 102400-shot DQI replay was stopped after ~45 CPU-minutes with no output. This does not invalidate exp-203: the DQI component is the exact exp-198 hash with two official 102400-shot zero-error receipts, and the chemistry and InvSqrt components have official PASS receipts.

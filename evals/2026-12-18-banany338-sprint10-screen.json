@@ -1,0 +1,18 @@
+{
+  "timestamp_utc": "2026-12-18T15:36:00Z",
+  "kernel": "banany338/vqcc-33-643-explained-circuits-costs-lineage",
+  "archive": "tmp/latest_banany338/submission.zip",
+  "archive_sha256": "d8a5578bdf28f6f0ed11131b756e74f97389181ad5db11ade0109f43843525b8",
+  "members": 18,
+  "zip_crc": "PASS",
+  "official_receipts": {
+    "dqi_score": 306372445182.55273,
+    "dqi_value_errors": 1,
+    "dqi_phase_errors": 0,
+    "chemistry_score": 244110082.01879713,
+    "invsqrt_score": 60076.02695518964
+  },
+  "local_portfolio_gm": 33.59217741378579,
+  "screen_result": "NO_PROMOTION",
+  "reason": "DQI cost and projected portfolio are worse than exp-203; chemistry also exceeds exp-202 cost."
+}
