@@ -1,0 +1,13 @@
+# Exp-229 • Spectral grouping across all inherited chemistry leaves
+
+Run `python test_pursuit.py`, then `python spectral.py submission.zip verifiers/dfthcsos fit.npz` using exp-208 and two OpenBLAS threads. Audit the result with `python ../exp-228/audit.py submission.zip verifiers/dfthcsos fit.npz`.
+
+The driver supplies a group-selection callback to exp-228. It keeps the positive parts of the top 418 eigenpairs of the target matrix projected into the incumbent leaf span. Divide those factor columns among 22 groups by striding, giving 19 columns per group. For each group, greedily select 63 leaf dyads that maximize the reduction in squared factor residual. The greedy gain is the squared residual correlation divided by the squared norm of the candidate after projection away from the selected span. Penalize previously used leaves by a factor of 1 + 0.02*usage. Update correlations through the shared Gram matrix. No source code from the public notebooks was incorporated.
+
+All 22 groups mix leaves from at least eight of the nine original groups. They collectively use 679 distinct leaves. The selector tests agree with direct least-squares evaluation at every step on 25 seeded instances. This checks the greedy update, and does not establish an optimal subset.
+
+After 100 covariance sweeps the two-body error is 1.161522 Ha. The official word evaluator agrees within 1e-9 Ha. The projection floor for the 679 selected leaves is 0.510153 Ha, already above the 0.020 Ha gate even before rank and group constraints. These selected vectors therefore cannot produce a passing factorization by weight optimization alone. This does not exclude other selections, penalties, factorizations or newly trained vectors. As in exp-228, offsets are zero during the audit and the one-body error is not optimized.
+
+The shared training record labels its default strategy as `overlap`, but its `third_subgroups` list is empty because the spectral callback replaced the inherited selector. The selection record identifies the actual algorithm. [Records](../../evals/2026-12-20-exp229/summary.json) include the selector diagnostics, training measurements and official audit. No loaders or submission were created.
+
+During this run, the source of [Past the One-Norm Kink, version 30](https://www.kaggle.com/code/goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6488) was inspected. Its description attributes the displayed 33.6488 to the 33.64876 carry-reuse portfolio. The title alone supplied no evidence of a new improvement. Kaggle reported its latest run as RUNNING and returned no output files. No external candidate was scored locally.

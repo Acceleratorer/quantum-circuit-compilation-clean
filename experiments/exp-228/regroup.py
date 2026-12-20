@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 
 
-def fit(archive,verifier_dir,output,sweeps=100,strategy='overlap'):
+def fit(archive,verifier_dir,output,sweeps=100,strategy='overlap',groups_override=None):
     assert strategy in ('overlap','coverage') and sweeps>0
     sys.path.insert(0,verifier_dir)
     import verify
@@ -56,6 +56,9 @@ def fit(archive,verifier_dir,output,sweeps=100,strategy='overlap'):
             selected = np.argsort(score)[-63:]
             used.update(selected.tolist())
             groups.append(127*k+selected)
+    if groups_override is not None:
+        groups = groups_override(coords,reduced)
+        priority = np.array([],dtype=int)
     assert len(groups)==22
     blocks = np.array([np.linalg.qr(coords[:,g],mode='reduced')[0].T for g in groups])
     flat = blocks.reshape(1386,-1)
