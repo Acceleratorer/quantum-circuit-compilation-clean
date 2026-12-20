@@ -1,0 +1,67 @@
+{
+  "shape": [
+    22,
+    63,
+    19
+  ],
+  "initial_error": 0.6444166027525444,
+  "iterations": [
+    {
+      "iteration": 10,
+      "error": 0.41865234732976164,
+      "seconds": 40.21393790000002
+    },
+    {
+      "iteration": 20,
+      "error": 0.34663513605831175,
+      "seconds": 49.009200899999996
+    },
+    {
+      "iteration": 30,
+      "error": 0.30248035709575616,
+      "seconds": 57.202059300001565
+    },
+    {
+      "iteration": 40,
+      "error": 0.27216400691926784,
+      "seconds": 65.3627069000031
+    },
+    {
+      "iteration": 50,
+      "error": 0.2515201627894472,
+      "seconds": 74.19743760000347
+    },
+    {
+      "iteration": 60,
+      "error": 0.23563525196539695,
+      "seconds": 82.22123940000165
+    },
+    {
+      "iteration": 70,
+      "error": 0.22305539604021368,
+      "seconds": 90.18740430000253
+    },
+    {
+      "iteration": 80,
+      "error": 0.21232055269275363,
+      "seconds": 98.88098100000207
+    },
+    {
+      "iteration": 90,
+      "error": 0.20382316205740267,
+      "seconds": 106.71087050000278
+    },
+    {
+      "iteration": 100,
+      "error": 0.19585674213090412,
+      "seconds": 115.16898370000126
+    }
+  ],
+  "evaluations": 104,
+  "parameters": 131670,
+  "weight_scale": 0.04013963303157989,
+  "iteration_count": 100,
+  "reason": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+  "final_error": 0.195856742130883,
+  "seconds": 115.59016740000152
+}

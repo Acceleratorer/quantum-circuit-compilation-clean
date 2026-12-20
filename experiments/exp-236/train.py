@@ -1,0 +1,81 @@
+"""Jointly train continuous chemistry vectors and weights from exp-228."""
+import io
+import json
+from pathlib import Path
+import sys
+import time
+import zipfile
+import numpy as np
+from scipy.optimize import minimize
+from continuous import Model
+
+
+def initialize(archive,verifier_dir,previous):
+    sys.path.insert(0,verifier_dir)
+    import verify
+    from scoreinfra.dfthc_math import reconstruct_u_vectors
+    with zipfile.ZipFile(archive) as z:
+        p = dict(np.load(io.BytesIO(z.read('dfthcsos/submission.npz'))))
+    inputs = verify.load_inputs(p)
+    data = np.load(previous)
+    groups = data['groups']
+    all_vectors = reconstruct_u_vectors(p['angle_words']/64,p['tree_edges'])
+    vec = all_vectors[76:]
+    i,j = np.tril_indices(76)
+    scale = np.where(i==j,1.,np.sqrt(2.))
+    leaves = vec[:,i]*vec[:,j]*scale
+    root = np.linalg.qr(leaves.T,mode='reduced')[0]
+    transform = data['blocks']@(root.T@leaves.T)[:,groups].transpose(1,0,2)
+    d,v = np.linalg.eigh(data['covariances'])
+    w = np.linalg.solve(transform,v[:,:,-19:]*np.sqrt(np.maximum(d[:,None,-19:],0)))
+    target = inputs.ref['tei'][i[:,None],j[:,None],i,j]*scale[:,None]*scale
+    shift = np.outer(inputs.S[i,j]*scale,i==j)
+    target += (shift+shift.T)/2
+    return inputs,all_vectors[:76],vec[groups],w,target,float(data['error_2'])
+
+
+def run(archive,verifier_dir,previous,output,maxiter=100):
+    started = time.perf_counter()
+    inputs,one_body,u,w,target,initial = initialize(archive,verifier_dir,previous)
+    model = Model(target,76,w.shape,float(np.sqrt(np.mean(w*w))))
+    y = model.pack(u,w)
+    np.testing.assert_allclose(model.direct_error(y),initial,atol=1e-9)
+    best = dict(value=np.inf,y=y.copy())
+    last = {}
+    report = dict(shape=list(w.shape),initial_error=initial,iterations=[],evaluations=0,
+                  parameters=len(y),weight_scale=model.weight_scale)
+    output = Path(output)
+    output.mkdir(parents=True,exist_ok=True)
+    def objective(z):
+        value,gradient = model.evaluate(z)
+        report['evaluations'] += 1
+        last.update(x=z.copy(),value=value)
+        if value<best['value']:
+            best.update(value=value,y=z.copy())
+        return value,gradient
+    iteration = 0
+    def checkpoint():
+        a,b,_ = model.unpack(best['y'])
+        np.savez(output/'best.npz',U=a,W=b,one_body=one_body)
+        (output/'summary.json').write_text(json.dumps(report,indent=2))
+    def callback(z):
+        nonlocal iteration
+        iteration += 1
+        if iteration%10==0:
+            if not np.array_equal(z,last['x']): objective(z)
+            error = float(np.sqrt(max(0,4*last['value'])))
+            report['iterations'].append(dict(iteration=iteration,error=error,
+                seconds=time.perf_counter()-started))
+            checkpoint()
+            print(iteration,error,flush=True)
+    print('initial',initial,'parameters',len(y),'weight_scale',model.weight_scale,flush=True)
+    result = minimize(objective,y,jac=True,method='L-BFGS-B',callback=callback,
+                      options=dict(maxiter=int(maxiter),maxcor=15,maxls=40,ftol=1e-14,gtol=1e-8))
+    report.update(iteration_count=result.nit,reason=result.message,
+                  final_error=model.direct_error(best['y']),seconds=time.perf_counter()-started)
+    checkpoint()
+    print(json.dumps({k:v for k,v in report.items() if k!='iterations'}),flush=True)
+
+
+if __name__=='__main__':
+    run(*sys.argv[1:5],maxiter=int(sys.argv[5]) if len(sys.argv)>5 else 100)
