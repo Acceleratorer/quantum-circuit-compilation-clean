@@ -1,0 +1,28 @@
+{
+  "sha256": "25090d7b9d851fea509636d12b3aa514a6856923ec01f1d42b2f7fe68f9376d2",
+  "inputs": 65536,
+  "violations": {
+    "30629": {
+      "count": 63,
+      "first": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "last": 63,
+      "initial_interval": true
+    },
+    "35327": {
+      "count": 3,
+      "first": [
+        1,
+        2,
+        3
+      ],
+      "last": 3,
+      "initial_interval": true
+    }
+  }
+}
