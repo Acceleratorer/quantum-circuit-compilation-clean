@@ -1,0 +1,23 @@
+{
+  "experiment": "exp-208",
+  "archive_path": "tmp/exp208_hybrid/submission.zip",
+  "archive_sha256": "6aa634e2ee34715dfac8a511b2e6032d41d7664775bb52e9c2539492c2898844",
+  "archive_bytes": 151367419,
+  "members": 18,
+  "zip_crc": "PASS",
+  "unchanged_members_from_exp205": 17,
+  "donor": "areebbb/qai-hidden-costs-of-quantum-circuits-33-64823",
+  "invsqrt_sha256": "25090d7b9d851fea509636d12b3aa514a6856923ec01f1d42b2f7fe68f9376d2",
+  "donor_full_pass_costs": [
+    60049.04091136321,
+    60048.991256671274
+  ],
+  "shots_per_run": 200540928,
+  "projected_score": 33.64875775537946,
+  "submission": {
+    "ref": 60166101,
+    "submitted_utc": "2026-12-20T12:25:59.510Z",
+    "status": "PENDING",
+    "public_score": null
+  }
+}
