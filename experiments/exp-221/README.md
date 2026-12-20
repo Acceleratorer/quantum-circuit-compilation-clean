@@ -1,0 +1,9 @@
+# Exp-221 • Reachable inverse-routing subspaces
+
+Run `python route.py submission.zip`, `python bounds.py submission.zip` and `python test_route.py submission.zip` with exp-208. The Kickmix test checks all 36 wires at KMX boundaries 34839 and 35327 for 1,024 inputs per magnitude class, including each endpoint. The control-space test compares the two representations for all 105 codes.
+
+For class j the legal values span the low min(22, 2j+2) bits. Reverse propagation from the exp-220 flags gives the linear forms on that domain. The fixed-layout test enumerates switch activations within each of six bands, preserves the data at band boundaries and ignores phase. To check whether a control is an affine combination of the seven flags, accumulate its parities against the orthogonal complement of the flag space. A constant activation costs zero. Only the parent code survives and still needs 28 switches in this model. See [fixed-layout results](../../evals/2026-12-20-exp221/route.json).
+
+For a redesigned flag-controlled linear network, compare two maps on the smaller common domain of the low 20 data bits. A switch active on only one of the two classes can contribute at most one rank to the difference. The last three classes require ranks 18, 16 and 18. Each switch separates at most two pairs, so at least 26 switches are necessary. At equality, every switch must separate these classes and all three distances are tight. Exactly 8 switches isolate class 8, 10 isolate class 9 and 8 isolate class 10.
+
+The [integer programs](../../evals/2026-12-20-exp221/bounds.json) attain 26 for all 105 codes on pair constraints alone. This does not construct a circuit. A search at equality must still order and realize the switches, reproduce phases and check the encoding upstream. No archive submitted.
