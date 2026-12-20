@@ -1,0 +1,3 @@
+{"path": "tmp/competition_data_refresh/sample_submission/invsqrt.kmb", "before": 260, "after": 259, "lifetimes": 6919, "pinned": 22, "samples": 128, "phase_matches": true, "input_restored": true, "scratch_zero": true, "executed_toffoli": 990080}
+{"path": "tmp/refresh_jazivxt/invsqrt.kmb", "before": 259, "after": 258, "lifetimes": 6738, "pinned": 22, "samples": 128, "phase_matches": true, "input_restored": true, "scratch_zero": true, "executed_toffoli": 966272}
+{"path": "tmp/exp208_hybrid/submission.zip", "before": 36, "after": 36, "lifetimes": 977, "pinned": 22, "samples": 128, "phase_matches": true, "input_restored": true, "scratch_zero": true, "executed_toffoli": 183205}
