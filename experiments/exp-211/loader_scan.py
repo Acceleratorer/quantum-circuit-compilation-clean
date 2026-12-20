@@ -74,7 +74,7 @@ def terminal_effects(gates):
     return len(terminal), len(set(terminal))
 
 
-def scan(source, k, words, unused):
+def trace_loader(source, k, words, unused):
     raw = source.read(f"dfthcsos/angle_k_{k}.kmb")
     circuit = km.Circuit.from_file(io.BytesIO(raw), format="kmb")
     buf = io.BytesIO()
@@ -115,6 +115,12 @@ def scan(source, k, words, unused):
         gates.append(gate)
         apply(q, [gate], full)
     assert q == target
+    return gates, trials, full, target, care
+
+
+def scan(source, k, words, unused):
+    gates, trials, full, target, care = trace_loader(source, k, words, unused)
+    n = len(words)
     best = 2 * n
     survivors = []
     for index, pos, state in trials:
