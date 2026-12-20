@@ -1,0 +1,18 @@
+{
+  "windows": 26,
+  "ccx": 81,
+  "deficient": [
+    {
+      "start": 9276,
+      "stop": 9432,
+      "gates": [
+        9333,
+        9389
+      ],
+      "rank": 1,
+      "cost": 2,
+      "condition": ""
+    }
+  ],
+  "candidates": []
+}
