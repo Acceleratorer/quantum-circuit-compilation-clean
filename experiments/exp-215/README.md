@@ -1,5 +1,7 @@
 # Exp-215 • Chemistry column rotations
 
+**Numerical caveat:** The event sweep can misreport gains after nearly-zero crossings. [Exp-242](../exp-242/README.md) reruns the pairwise search with direct endpoint evaluation. The NPZ's `H2_I` already stores the augmented row `w_B`, as `verify.native_inputs` confirms, so stacking it here uses the correct official norm. The plain-language description below uses "identity offset" loosely for that stored coordinate.
+
 Use exp-208 as input. Run `python rotation.py submission.zip verifiers/dfthcsos` with the official data including the fixed shifts, then `python joint.py submission.zip` and `python test_rotation.py`.
 
 Stack W and H2_I in each group. Right multiplication by an orthogonal matrix preserves all row inner products including those involving the identity offset. Thus the reconstructed terms and energy gap stay fixed in exact arithmetic. The variable cost is proportional to the sum of squared column L1 norms.
