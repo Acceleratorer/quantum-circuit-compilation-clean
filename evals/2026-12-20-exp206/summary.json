@@ -1,0 +1,10 @@
+{
+  "parent_sha256": "6b4fea0dd9f213401097b9ac8caee5293ed24acb5604a502c2dee14a98b92d42",
+  "inputs": 3133452,
+  "worst_ratio": 0.998823411833655,
+  "constraints_inputs": 512,
+  "margin_upper_turns": 3.187732869270416e-12,
+  "deletions": 33,
+  "parity_merges": 528,
+  "survivors": []
+}

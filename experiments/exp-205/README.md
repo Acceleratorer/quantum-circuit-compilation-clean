@@ -2,7 +2,7 @@
 
 Date: 2026-12-20
 
-This is the unchanged output of [KozyKappa's public chemistry refinement kernel](https://www.kaggle.com/code/kozykappa/vqcc-33-6470800742-lb-chemistry-refinement). Its notebook estimates `33.6470800742`; this is a source projection until Kaggle returns our terminal score. Public provenance is retained.
+This is the unchanged output of [KozyKappa's public chemistry refinement kernel](https://www.kaggle.com/code/kozykappa/vqcc-33-6470800742-lb-chemistry-refinement). Its notebook estimates `33.6470800742`; Kaggle confirmed the rounded score below. Public provenance is retained.
 
 ## Archive
 
@@ -14,5 +14,4 @@ This is the unchanged output of [KozyKappa's public chemistry refinement kernel]
 - Chemistry NPZ: `1c5364527d422b65eb8f27e00b7be2fdb1f258fb432b0a6333e5052a39a54294`
 
 KozyKappa's source log records official chemistry PASS at cost `244110051.09578738` for default and salt `777`. Other component receipts are recorded in exp-204 and the earlier banany338 screen.
-
-Kaggle accepted the archive as submission `60160102` at 2026-12-20 09:46:08 UTC. Initial status: `PENDING`.
+Kaggle completed submission `60160102` on 2026-12-20 with a public score of **33.64708**.

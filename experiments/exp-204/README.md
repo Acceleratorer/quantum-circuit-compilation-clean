@@ -22,5 +22,4 @@ This hybrid combines exp-203's `16df213c…` DQI with the InvSqrt and chemistry 
 - Cost-ratio projection anchored to exp-203 local GM: `33.64669786075`.
 
 ## Kaggle
-
-Submitted as ref `60160007` on 2026-12-20 09:42:29 UTC. Initial status: `PENDING`. The previous own terminal best is `33.64372`; no public score is attributed to this hybrid until Kaggle returns a terminal result.
+Kaggle completed submission `60160007` on 2026-12-20 with a public score of **33.64676**.

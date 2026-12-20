@@ -21,5 +21,4 @@ This hybrid keeps the verified exp-198 DQI decoder (`16df213c…`) and exp-202's
 - Projected local geometric mean: `33.643335394272746` using the recorded exp-201 baseline and the verified component costs.
 
 ## Kaggle
-
-Submitted on 2026-12-20 as ref `60159784` after the daily quota reopened. Kaggle initially reported `PENDING`; the public score will be recorded after terminal status.
+Kaggle completed submission `60159784` on 2026-12-20 with a public score of **33.64340**.

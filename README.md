@@ -2,10 +2,22 @@
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
-## Latest submitted candidate (2026-12-17)
+## Public results on 2026-12-20
 
-Exp-188 completed Kaggle scoring at **33.63900** (ref `59977771`), our best
-displayed public score. The 2026-12-17 06:16 UTC leaderboard snapshot puts
+Accelra ranked **598 of 5,292** at **33.64708** in the [Kaggle leaderboard](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) download. Entangled Team led at **36.97325**, a gap of **3.32617**.
+
+| Experiment | Submission | Kaggle score | Change from exp-201 |
+|---|---:|---:|---:|
+| [203](experiments/exp-203/README.md) | 60159784 | 33.64340 | −0.00032 |
+| [204](experiments/exp-204/README.md) | 60160007 | 33.64676 | +0.00304 |
+| [205](experiments/exp-205/README.md) | 60160102 | 33.64708 | +0.00336 |
+
+Exp-205 reproduces [KozyKappa's public archive](https://www.kaggle.com/code/kozykappa/vqcc-33-6470800742-lb-chemistry-refinement) unchanged. See the [score receipts](log/2026-12-20-terminal.md).
+
+## Historical results (2026-12-17)
+
+Exp-188 completed Kaggle scoring at **33.63900** (ref `59977771`), the best
+displayed public score at that time. The 2026-12-17 06:16 UTC leaderboard snapshot puts
 Accelra at **504 / 5,038** in the archived 06:16 UTC snapshot; the latest
 terminal leaderboard poll shows rank 1 at **36.41418**. Its exact 18-member archive
 passed ZIP CRC and the official source verifier receipts. See [exp-188](experiments/exp-188/README.md)
