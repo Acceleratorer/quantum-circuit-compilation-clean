@@ -1,0 +1,16 @@
+{
+  "experiment": "exp-205",
+  "kind": "exact_public_archive_reproduction",
+  "source_kernel": "kozykappa/vqcc-33-6470800742-lb-chemistry-refinement",
+  "archive_path": "tmp/dec20_kozy/submission.zip",
+  "archive_sha256": "e2bb97cfcc023db83d5d2ca4b89eec9164c86723377a88fc112eec4ec3e20b14",
+  "members": 18,
+  "zip_crc": "PASS",
+  "source_projected_score": 33.64708007422361,
+  "submission": {
+    "ref": 60160102,
+    "submitted_utc": "2026-12-20T09:46:08.510Z",
+    "status": "PENDING",
+    "public_score": null
+  }
+}

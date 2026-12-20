@@ -22,4 +22,4 @@ This hybrid keeps the verified exp-198 DQI decoder (`16df213c…`) and exp-202's
 
 ## Kaggle
 
-No submission ref yet. The 2026-12-18 account limit was exhausted (`0` remaining), so this archive is staged for the next quota window. A public score is not claimed until Kaggle measures it.
+Submitted on 2026-12-20 as ref `60159784` after the daily quota reopened. Kaggle initially reported `PENDING`; the public score will be recorded after terminal status.

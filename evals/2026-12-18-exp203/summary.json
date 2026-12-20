@@ -36,6 +36,11 @@
     }
   },
   "projected_local_gm": 33.643335394272746,
-  "submission_status": "STAGED_QUOTA_EXHAUSTED",
-  "submission_attempt": null
+  "submission_status": "PENDING",
+  "submission_attempt": {
+    "ref": 60159784,
+    "submitted_utc": "2026-12-20T09:35:20.170Z",
+    "cli_result": "Successfully submitted",
+    "public_score": null
+  }
 }
