@@ -8,7 +8,7 @@ import zipfile
 import numpy as np
 
 
-def analyze(archive, verifier_dir):
+def prepare(archive, verifier_dir):
     sys.path.insert(0, verifier_dir)
     import verify
     from scoreinfra.dfthc_math import reconstruct_u_vectors
@@ -42,6 +42,13 @@ def analyze(archive, verifier_dir):
         diff = reduced - sum(blocks.transpose(0, 2, 1) @ b @ blocks)
         return float(np.sqrt(outside + np.linalg.norm(diff) ** 2))
 
+    return (verify, params, inputs, spectrum, tail, outside, gram, rhs, transform, initial, residual)
+
+
+def analyze(archive, verifier_dir):
+    (verify, params, inputs, spectrum, tail, outside, gram, rhs, transform,
+     initial, residual) = prepare(archive, verifier_dir)
+    words, tree = params["angle_words"], params["tree_edges"]
     report = dict(min_rank_spectral=int(np.count_nonzero(tail > 0.02**2)),
                   fixed_span_floor=float(np.sqrt(outside)), sweeps=41, trials={})
     for columns in (45, 44, 43, 42, 40):
