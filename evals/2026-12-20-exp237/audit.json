@@ -1,0 +1,25 @@
+{
+  "quantization": {
+    "reference_chart": true,
+    "changed_entries": 31846,
+    "changed_live_entries": 29602
+  },
+  "continuous": {
+    "error_1": 13.66780926866931,
+    "error_2": 0.01765910472662846,
+    "Lambda": 540.2178048911563,
+    "E_SOS": -22314.927370812344,
+    "E_gap": 174.65402081234424,
+    "lambda_eff": 397.7416202654672,
+    "gap_in_domain": true
+  },
+  "quantized": {
+    "error_1": 13.853089314159604,
+    "error_2": 0.047988546787233397,
+    "Lambda": 540.2178048911562,
+    "E_SOS": -22314.927370812344,
+    "E_gap": 174.65402081234424,
+    "lambda_eff": 397.74162026546713,
+    "gap_in_domain": true
+  }
+}

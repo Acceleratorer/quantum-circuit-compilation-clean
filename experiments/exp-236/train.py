@@ -18,20 +18,26 @@ def initialize(archive,verifier_dir,previous):
         p = dict(np.load(io.BytesIO(z.read('dfthcsos/submission.npz'))))
     inputs = verify.load_inputs(p)
     data = np.load(previous)
-    groups = data['groups']
-    all_vectors = reconstruct_u_vectors(p['angle_words']/64,p['tree_edges'])
+    words = data['angle_words'] if 'angle_words' in data.files else p['angle_words']
+    all_vectors = reconstruct_u_vectors(words/64,p['tree_edges'])
     vec = all_vectors[76:]
     i,j = np.tril_indices(76)
     scale = np.where(i==j,1.,np.sqrt(2.))
     leaves = vec[:,i]*vec[:,j]*scale
-    root = np.linalg.qr(leaves.T,mode='reduced')[0]
-    transform = data['blocks']@(root.T@leaves.T)[:,groups].transpose(1,0,2)
-    d,v = np.linalg.eigh(data['covariances'])
-    w = np.linalg.solve(transform,v[:,:,-19:]*np.sqrt(np.maximum(d[:,None,-19:],0)))
+    if 'groups' in data.files:
+        groups = data['groups']
+        root = np.linalg.qr(leaves.T,mode='reduced')[0]
+        transform = data['blocks']@(root.T@leaves.T)[:,groups].transpose(1,0,2)
+        d,v = np.linalg.eigh(data['covariances'])
+        w = np.linalg.solve(transform,v[:,:,-19:]*np.sqrt(np.maximum(d[:,None,-19:],0)))
+        initial_u = vec[groups]
+    else:
+        w = data['W']
+        initial_u = vec.reshape(*w.shape[:2],76)
     target = inputs.ref['tei'][i[:,None],j[:,None],i,j]*scale[:,None]*scale
     shift = np.outer(inputs.S[i,j]*scale,i==j)
     target += (shift+shift.T)/2
-    return inputs,all_vectors[:76],vec[groups],w,target,float(data['error_2'])
+    return inputs,all_vectors[:76],initial_u,w,target,float(data['error_2'])
 
 
 def run(archive,verifier_dir,previous,output,maxiter=100):
