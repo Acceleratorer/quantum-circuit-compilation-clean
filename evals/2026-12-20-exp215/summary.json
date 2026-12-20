@@ -1,0 +1,25 @@
+{
+  "input": "exp-208",
+  "pairs": 8910,
+  "accepted": 0,
+  "joint_derivatives": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "word_metrics_before_and_after": {
+    "error_1": 0.019999999970001348,
+    "error_2": 0.019999999970000026,
+    "Lambda": 282.4322311394326,
+    "E_SOS": -22144.18824800004,
+    "E_gap": 3.914898000039102,
+    "lambda_eff": 46.86214172781673,
+    "gap_in_domain": true
+  }
+}
