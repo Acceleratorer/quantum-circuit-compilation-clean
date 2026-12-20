@@ -10,7 +10,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'exp-226'))
 from windows import multiply
 
 
-def discover(lines):
+def discover(lines,allow_cubic=False):
     last = {}
     for i,s in enumerate(lines):
         for b in re.findall(r'b\d+',s):
@@ -21,7 +21,7 @@ def discover(lines):
             continue
         for k in range(i+1,min(i+150,len(lines))):
             q = lines[k].split()
-            if q[0] in ('CCX','CCZ','CSWAP','Z_POW','PUSH_CONDITION','POP_CONDITION'):
+            if q[0] in ('CCX','CSWAP','Z_POW','PUSH_CONDITION','POP_CONDITION') or (q[0]=='CCZ' and not allow_cubic):
                 break
             if q[0]=='HMR':
                 if q[1]!=p[3] or 'if' in q:
@@ -30,7 +30,8 @@ def discover(lines):
                 part = lines[i+1:end+1]
                 if any(q[2] in re.findall(r'b\d+',x) for x in lines[i+1:k]):
                     break
-                if end>=k+100 or any(x.split()[0] not in ('CX','CZ','SWAP','X','Z','NEG','BIT_INVERT','HMR') for x in part):
+                allowed = ('CX','CZ','SWAP','X','Z','NEG','BIT_INVERT','HMR')+(('CCZ',) if allow_cubic else ())
+                if end>=k+100 or any(x.split()[0] not in allowed for x in part):
                     break
                 if sum(x.startswith('HMR') for x in part)!=1:
                     break
@@ -92,13 +93,44 @@ def inverse(rows):
     return b,list(reversed(ops))
 
 
-def rewrite(lines,start,end):
+def complete(rows,free,direction):
+    n = len(rows)
+    cols = [sum(((row>>j)&1)<<i for i,row in enumerate(rows)) for j in range(n)]
+    piv = {}
+    def reduce(x):
+        while x and x.bit_length() in piv:
+            x ^= piv[x.bit_length()]
+        return x
+    for j,x in enumerate(cols):
+        if j in free: continue
+        v = reduce(x)
+        if not v: return None
+        piv[v.bit_length()] = v
+    pending = list(free)
+    if direction and reduce(direction):
+        if not pending: return None
+        j = pending.pop()
+        cols[j] = direction
+        v = reduce(direction)
+        piv[v.bit_length()] = v
+    for j in pending:
+        x = next((1<<i for i in range(n) if reduce(1<<i)),None)
+        if x is None: return None
+        cols[j] = x
+        v = reduce(x)
+        piv[v.bit_length()] = v
+    return [sum(((col>>i)&1)<<j for j,col in enumerate(cols)) for i in range(n)]
+
+
+def rewrite(lines,start,end,known_zero=None):
     a,b,t = map(int,re.findall(r'q(\d+)',lines[start]))
-    q = [{1<<i} if i!=t else set() for i in range(36)]
-    q[t] = {1<<a|1<<b}
+    zeros = {t} if known_zero is None else set(known_zero)|{t}
+    q = [{1<<i} if i not in zeros else set() for i in range(36)]
+    q[t] = multiply(q[a],q[b])
     measured = None
     bit = {1<<36}
     phase = set()
+    before = 1
     for line in lines[start+1:end+1]:
         parts = line.split()
         op = parts[0]
@@ -119,6 +151,8 @@ def rewrite(lines,start,end):
             q[w[0]] ^= delta
             q[w[1]] ^= delta
         else:
+            if op=='CCZ':
+                before += 1 if condition=={0} else 0.5 if condition else 0
             p = {0}
             for wire in w:
                 p = multiply(p,q[wire])
@@ -131,10 +165,13 @@ def rewrite(lines,start,end):
     wires = [i for i in range(36) if i!=t]
     order = {wire:i for i,wire in enumerate(wires)}
     rows = [sum((1<<order[k]) for k in wires if 1<<k in q[j]) for j in wires]
+    direction = sum((product in q[wire])<<i for i,wire in enumerate(wires))
+    if known_zero is not None:
+        rows = complete(rows,{order[k] for k in zeros if k!=t},direction)
+        if rows is None: return None,'no_invertible_completion'
     inv = inverse(rows)
     if inv is None: return None,'singular_linear_part'
     invrows,linear = inv
-    direction = sum((product in q[wire])<<i for i,wire in enumerate(wires))
     u = sum(((row&direction).bit_count()%2)<<i for i,row in enumerate(invrows))
     if u>>order[a]&1 or u>>order[b]&1:
         return None,'control_changed'
@@ -150,18 +187,20 @@ def rewrite(lines,start,end):
         out += fanout+[f'CCX q{a} q{b} q{wires[r]}']+fanout
     out += [f'{op} q{wires[i]} q{wires[j]}' for op,i,j in linear]
     out += [f'X q{wire}' for wire in wires if 0 in q[wire]]
-    return out,dict(temporary=t,before=1,after=int(bool(u))+sum(s.startswith('CCZ ') for s in out))
+    status = dict(temporary=t,before=before,after=int(bool(u))+sum(s.startswith('CCZ ') for s in out))
+    if known_zero is not None: status['known_zero'] = sorted(zeros)
+    return out,status
 
 
-def screen(lines):
+def screen(lines,allow_cubic=False,contextual=False):
     zero = zero_before(lines)
     records = []
-    for start,end in discover(lines):
+    for start,end in discover(lines,allow_cubic):
         target = int(re.findall(r'q(\d+)',lines[start])[-1])
         if target not in zero[start]:
             records.append(dict(start=start,end=end,status='not_known_zero'))
             continue
-        replacement,status = rewrite(lines,start,end)
+        replacement,status = rewrite(lines,start,end,zero[start] if contextual else None)
         records.append(dict(start=start,end=end,status=status,
                             replacement=replacement))
     return records

@@ -1,0 +1,12 @@
+{
+  "samples": 16384,
+  "small_inputs": 64,
+  "repetitions_per_small_input": 64,
+  "phases_match": true,
+  "input_restored": true,
+  "scratch_zero": true,
+  "executed_toffoli": [
+    23444747,
+    23446687
+  ]
+}
