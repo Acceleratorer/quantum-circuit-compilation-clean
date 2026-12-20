@@ -1,0 +1,64 @@
+{
+  "metrics": {
+    "error_1": 13.667775156602803,
+    "error_2": 0.020539380393492155,
+    "Lambda": 540.2643876951022,
+    "E_SOS": -22314.92244535946,
+    "E_gap": 174.64909535946208,
+    "lambda_eff": 397.7575475360438,
+    "gap_in_domain": true
+  },
+  "table_rank": {
+    "slots": [
+      30,
+      30,
+      24,
+      23,
+      24,
+      30,
+      24,
+      30,
+      24,
+      23,
+      23,
+      30,
+      24,
+      23,
+      23
+    ],
+    "total": 385,
+    "joint": 385,
+    "partial_bank": true
+  },
+  "parent_table_rank": {
+    "slots": [
+      30,
+      30,
+      24,
+      23,
+      24,
+      30,
+      24,
+      30,
+      24,
+      23,
+      23,
+      30,
+      24,
+      23,
+      23
+    ],
+    "total": 385,
+    "joint": 385,
+    "partial_bank": true
+  },
+  "mixed_rank_matches": true,
+  "preserved_bits": [
+    0,
+    1,
+    5,
+    6
+  ],
+  "accuracy_pass": false,
+  "changed_entries": 264
+}
