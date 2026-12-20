@@ -1,0 +1,127 @@
+{
+  "addresses": 1219,
+  "unused_angles": 2315,
+  "tested": 3220,
+  "slots": [
+    {
+      "slot": 0,
+      "tested": 244,
+      "min_wrong_rows": 304,
+      "affine_survivors": [],
+      "terminal_products": 97,
+      "distinct_effects": 97
+    },
+    {
+      "slot": 1,
+      "tested": 239,
+      "min_wrong_rows": 304,
+      "affine_survivors": [],
+      "terminal_products": 95,
+      "distinct_effects": 95
+    },
+    {
+      "slot": 2,
+      "tested": 205,
+      "min_wrong_rows": 22,
+      "affine_survivors": [],
+      "terminal_products": 123,
+      "distinct_effects": 123
+    },
+    {
+      "slot": 3,
+      "tested": 200,
+      "min_wrong_rows": 22,
+      "affine_survivors": [],
+      "terminal_products": 118,
+      "distinct_effects": 118
+    },
+    {
+      "slot": 4,
+      "tested": 205,
+      "min_wrong_rows": 22,
+      "affine_survivors": [],
+      "terminal_products": 123,
+      "distinct_effects": 123
+    },
+    {
+      "slot": 5,
+      "tested": 239,
+      "min_wrong_rows": 304,
+      "affine_survivors": [],
+      "terminal_products": 95,
+      "distinct_effects": 95
+    },
+    {
+      "slot": 6,
+      "tested": 205,
+      "min_wrong_rows": 22,
+      "affine_survivors": [],
+      "terminal_products": 123,
+      "distinct_effects": 123
+    },
+    {
+      "slot": 7,
+      "tested": 239,
+      "min_wrong_rows": 304,
+      "affine_survivors": [],
+      "terminal_products": 95,
+      "distinct_effects": 95
+    },
+    {
+      "slot": 8,
+      "tested": 205,
+      "min_wrong_rows": 22,
+      "affine_survivors": [],
+      "terminal_products": 123,
+      "distinct_effects": 123
+    },
+    {
+      "slot": 9,
+      "tested": 199,
+      "min_wrong_rows": 22,
+      "affine_survivors": [],
+      "terminal_products": 117,
+      "distinct_effects": 117
+    },
+    {
+      "slot": 10,
+      "tested": 199,
+      "min_wrong_rows": 22,
+      "affine_survivors": [],
+      "terminal_products": 117,
+      "distinct_effects": 117
+    },
+    {
+      "slot": 11,
+      "tested": 238,
+      "min_wrong_rows": 304,
+      "affine_survivors": [],
+      "terminal_products": 94,
+      "distinct_effects": 94
+    },
+    {
+      "slot": 12,
+      "tested": 205,
+      "min_wrong_rows": 22,
+      "affine_survivors": [],
+      "terminal_products": 123,
+      "distinct_effects": 123
+    },
+    {
+      "slot": 13,
+      "tested": 199,
+      "min_wrong_rows": 22,
+      "affine_survivors": [],
+      "terminal_products": 117,
+      "distinct_effects": 117
+    },
+    {
+      "slot": 14,
+      "tested": 199,
+      "min_wrong_rows": 22,
+      "affine_survivors": [],
+      "terminal_products": 117,
+      "distinct_effects": 117
+    }
+  ]
+}
