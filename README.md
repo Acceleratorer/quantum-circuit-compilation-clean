@@ -4,15 +4,16 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 
 ## Public results on 2026-12-20
 
-Accelra ranked **598 of 5,292** at **33.64708** in the [Kaggle leaderboard](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) download. Entangled Team led at **36.97325**, a gap of **3.32617**.
+Accelra ranked **377 of 5,296** at **33.64876** in the [Kaggle leaderboard](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) download at 13:55 UTC. Entangled Team led at **36.97325**, a gap of **3.32449**.
 
 | Experiment | Submission | Kaggle score | Change from exp-201 |
 |---|---:|---:|---:|
 | [203](experiments/exp-203/README.md) | 60159784 | 33.64340 | −0.00032 |
 | [204](experiments/exp-204/README.md) | 60160007 | 33.64676 | +0.00304 |
 | [205](experiments/exp-205/README.md) | 60160102 | 33.64708 | +0.00336 |
+| [208](experiments/exp-208/README.md) | 60166101 | 33.64876 | +0.00504 |
 
-Exp-205 reproduces [KozyKappa's public archive](https://www.kaggle.com/code/kozykappa/vqcc-33-6470800742-lb-chemistry-refinement) unchanged. See the [score receipts](log/2026-12-20-terminal.md).
+Exp-205 reproduces [KozyKappa's public archive](https://www.kaggle.com/code/kozykappa/vqcc-33-6470800742-lb-chemistry-refinement) unchanged. Exp-208 swaps in Areeb Ali’s InvSqrt and gains 0.00168. See the [score receipts](log/2026-12-20-terminal.md).
 
 ## Historical results (2026-12-17)
 

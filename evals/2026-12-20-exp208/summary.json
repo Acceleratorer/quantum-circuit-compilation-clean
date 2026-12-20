@@ -17,7 +17,21 @@
   "submission": {
     "ref": 60166101,
     "submitted_utc": "2026-12-20T12:25:59.510Z",
-    "status": "PENDING",
-    "public_score": null
-  }
+    "status": "COMPLETE",
+    "public_score": 33.64876
+  },
+  "leaderboard": [
+    {
+      "utc": "2026-12-20T13:01Z",
+      "rank": 361,
+      "teams": 5293,
+      "leader": 36.97325
+    },
+    {
+      "utc": "2026-12-20T13:55Z",
+      "rank": 377,
+      "teams": 5296,
+      "leader": 36.97325
+    }
+  ]
 }
