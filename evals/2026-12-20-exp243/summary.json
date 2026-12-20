@@ -1,0 +1,114 @@
+{
+  "seed": 243,
+  "trials_per_group": 100,
+  "restarts": 2,
+  "descent_limit": 30,
+  "groups": [
+    {
+      "group": 0,
+      "attempts": 200,
+      "unique_triples": 100,
+      "initial_norm": 32.70492406107447,
+      "final_norm": 32.70492406107447,
+      "best_local_delta": -2.220446049250313e-15,
+      "accepted": []
+    },
+    {
+      "group": 1,
+      "attempts": 200,
+      "unique_triples": 99,
+      "initial_norm": 31.284382743946576,
+      "final_norm": 31.284382743946576,
+      "best_local_delta": -1.7763568394002505e-15,
+      "accepted": []
+    },
+    {
+      "group": 2,
+      "attempts": 200,
+      "unique_triples": 100,
+      "initial_norm": 47.42171014704176,
+      "final_norm": 47.42171014704176,
+      "best_local_delta": -2.6645352591003757e-15,
+      "accepted": []
+    },
+    {
+      "group": 3,
+      "attempts": 200,
+      "unique_triples": 99,
+      "initial_norm": 24.317085954292846,
+      "final_norm": 24.317085954292846,
+      "best_local_delta": -1.3322676295501878e-15,
+      "accepted": []
+    },
+    {
+      "group": 4,
+      "attempts": 200,
+      "unique_triples": 100,
+      "initial_norm": 27.937958008326017,
+      "final_norm": 27.937958008326017,
+      "best_local_delta": -1.7763568394002505e-15,
+      "accepted": []
+    },
+    {
+      "group": 5,
+      "attempts": 200,
+      "unique_triples": 99,
+      "initial_norm": 21.70004432722174,
+      "final_norm": 21.70004432722174,
+      "best_local_delta": -1.3322676295501878e-15,
+      "accepted": []
+    },
+    {
+      "group": 6,
+      "attempts": 200,
+      "unique_triples": 99,
+      "initial_norm": 25.110270756565594,
+      "final_norm": 25.110270756565594,
+      "best_local_delta": -8.881784197001252e-16,
+      "accepted": []
+    },
+    {
+      "group": 7,
+      "attempts": 200,
+      "unique_triples": 99,
+      "initial_norm": 29.79598883818712,
+      "final_norm": 29.79598883818712,
+      "best_local_delta": -5.329070518200751e-15,
+      "accepted": []
+    },
+    {
+      "group": 8,
+      "attempts": 200,
+      "unique_triples": 100,
+      "initial_norm": 28.269855875700646,
+      "final_norm": 28.269855875700646,
+      "best_local_delta": -3.552713678800501e-15,
+      "accepted": []
+    }
+  ],
+  "initial_norm": 268.54222071235677,
+  "final_norm": 268.54222071235677,
+  "before": {
+    "error_1": 0.019999999957999705,
+    "error_2": 0.019999999958000027,
+    "Lambda": 282.43222203280953,
+    "E_SOS": -22144.18824800002,
+    "E_gap": 3.914898000020912,
+    "lambda_eff": 46.86214096693458,
+    "gap_in_domain": true
+  },
+  "after": {
+    "error_1": 0.019999999957999705,
+    "error_2": 0.019999999958000027,
+    "Lambda": 282.43222203280953,
+    "E_SOS": -22144.18824800002,
+    "E_gap": 3.914898000020912,
+    "lambda_eff": 46.86214096693458,
+    "gap_in_domain": true
+  },
+  "identical_parameter_arrays": true,
+  "after_metrics_reused": true,
+  "accuracy_pass": true,
+  "improves": false,
+  "seconds": 38.25226549999934
+}
