@@ -1,0 +1,4054 @@
+{
+  "source_npz_sha256": "bd0ab88237b77ce3c8e614d4fed14f5415bfae9e0a9852bfb5a0830d27533783",
+  "baseline": {
+    "slots": [
+      30,
+      30,
+      24,
+      23,
+      24,
+      30,
+      24,
+      30,
+      24,
+      23,
+      23,
+      30,
+      24,
+      23,
+      23
+    ],
+    "total": 385,
+    "joint": 385,
+    "partial_bank": true
+  },
+  "first_angle_msb_count": 624,
+  "variants": [
+    {
+      "name": "first_msb_zero",
+      "folded_angles": [
+        0
+      ],
+      "word_sha256": "0a2157078eccad63f0045870b5e630cc63b14b762fe63aadd2250c07cf7bc5b9",
+      "changed_entries": 624,
+      "affected_slots": [
+        0,
+        1
+      ],
+      "max_vector_difference": 5.551115123125783e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          24,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 386,
+        "joint": 385,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_3",
+      "folded_angles": [
+        3
+      ],
+      "word_sha256": "1a83a297bdaa78ca8365617098609d5cd70428288455ba7c7e51414f963cdc5c",
+      "changed_entries": 1224,
+      "affected_slots": [
+        0,
+        1
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          24,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 386,
+        "joint": 385,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_4",
+      "folded_angles": [
+        4
+      ],
+      "word_sha256": "0ac21b540036fa5df350e00e284895514204b9f8be87e8356bfb5f57026ab78b",
+      "changed_entries": 1232,
+      "affected_slots": [
+        0,
+        1
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          24,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 386,
+        "joint": 385,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_1",
+      "folded_angles": [
+        1
+      ],
+      "word_sha256": "416878fbab26410a65b86919577d30fc37052770b8a26cfa696b71d2fc4f91e6",
+      "changed_entries": 1246,
+      "affected_slots": [
+        0,
+        1
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          24,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 386,
+        "joint": 385,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_8",
+      "folded_angles": [
+        8
+      ],
+      "word_sha256": "5a6df072b21ccaff927275330f85ae5ce2aa4dc32db5d4b07db510ce10ac9182",
+      "changed_entries": 1773,
+      "affected_slots": [
+        0,
+        1,
+        2
+      ],
+      "max_vector_difference": 7.771561172376096e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          25,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 387,
+        "joint": 385,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_5",
+      "folded_angles": [
+        5
+      ],
+      "word_sha256": "4baf2c93160b57c815f81ce420fbe8197ec9b663575d37f43c5eeeea50446f8a",
+      "changed_entries": 1803,
+      "affected_slots": [
+        0,
+        1,
+        2
+      ],
+      "max_vector_difference": 6.522560269672795e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          25,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 387,
+        "joint": 385,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_2",
+      "folded_angles": [
+        2
+      ],
+      "word_sha256": "6e59131438ebfbf4c0a800b581eda00c1d8634d6ae1297003c4affd5544e6991",
+      "changed_entries": 1221,
+      "affected_slots": [
+        0,
+        1
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          31,
+          32,
+          24,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 388,
+        "joint": 386,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_10",
+      "folded_angles": [
+        10
+      ],
+      "word_sha256": "1429643f5079fbf47961eabd8a4a7d31c3abae1daa7eae66e68905b198fa0dca",
+      "changed_entries": 1215,
+      "affected_slots": [
+        1,
+        2,
+        3
+      ],
+      "max_vector_difference": 6.106226635438361e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          26,
+          24,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 388,
+        "joint": 386,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_9",
+      "folded_angles": [
+        9
+      ],
+      "word_sha256": "0d8845f76dee1e25b6722d2467db56dd4e1b289a5bd590305b0525b125347104",
+      "changed_entries": 1268,
+      "affected_slots": [
+        0,
+        1,
+        2
+      ],
+      "max_vector_difference": 6.106226635438361e-16,
+      "ranks": {
+        "slots": [
+          31,
+          31,
+          25,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 388,
+        "joint": 386,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_29",
+      "folded_angles": [
+        29
+      ],
+      "word_sha256": "c3dbfb68c598def85f9c1b7c6978e51e78a1bb0d4ae53a4c737c45331a1da750",
+      "changed_entries": 1309,
+      "affected_slots": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "max_vector_difference": 6.106226635438361e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          23,
+          24,
+          31,
+          25,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 388,
+        "joint": 386,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_73",
+      "folded_angles": [
+        73
+      ],
+      "word_sha256": "7f871de143fcd7ff2cfbdd100758cfcd2fb7e15a3aa0daf45e4f08762abcc74e",
+      "changed_entries": 1156,
+      "affected_slots": [
+        7,
+        8,
+        14
+      ],
+      "max_vector_difference": 6.106226635438361e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          30,
+          24,
+          31,
+          26,
+          23,
+          23,
+          30,
+          24,
+          23,
+          24
+        ],
+        "total": 389,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_71",
+      "folded_angles": [
+        71
+      ],
+      "word_sha256": "f295f533017bc5e4cd1c7ae9c983ab5434b0901458090f3994aab6645ea92f97",
+      "changed_entries": 1190,
+      "affected_slots": [
+        10,
+        11,
+        14
+      ],
+      "max_vector_difference": 5.551115123125783e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          25,
+          31,
+          24,
+          23,
+          24
+        ],
+        "total": 389,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_72",
+      "folded_angles": [
+        72
+      ],
+      "word_sha256": "46162766c481430ebd2537f11fb98c2bd19f974f643a8e95eccb43c4b1a1b50a",
+      "changed_entries": 1232,
+      "affected_slots": [
+        5,
+        6,
+        14
+      ],
+      "max_vector_difference": 4.440892098500626e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          31,
+          26,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          24
+        ],
+        "total": 389,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_6",
+      "folded_angles": [
+        6
+      ],
+      "word_sha256": "a4f7a425e4785a4b09bc3380d33fbfc87b62a39448f608f619ae93a08e6873ec",
+      "changed_entries": 1887,
+      "affected_slots": [
+        0,
+        1,
+        2
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          31,
+          32,
+          25,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 389,
+        "joint": 386,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_24",
+      "folded_angles": [
+        24
+      ],
+      "word_sha256": "1ad328d94bbfe645ffd7d6c9a5c80b9b0378e1446a265839c62a62d05bb6647a",
+      "changed_entries": 1224,
+      "affected_slots": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          31,
+          31,
+          24,
+          23,
+          25,
+          31,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 389,
+        "joint": 386,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_7",
+      "folded_angles": [
+        7
+      ],
+      "word_sha256": "9fb7f7cf7266b5815818d31d471e65618ff917fcf72fcb487e5c1c7321bb7a46",
+      "changed_entries": 1137,
+      "affected_slots": [
+        1,
+        2
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          32,
+          27,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_23",
+      "folded_angles": [
+        23
+      ],
+      "word_sha256": "419c5cc1d9f2484c101e198af0ce190bff13c9bb06c6c5375fa0673b8c5b7ff8",
+      "changed_entries": 1161,
+      "affected_slots": [
+        4,
+        5
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          27,
+          32,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_5",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "word_sha256": "283c893a6708eb3e4365bb687979bc6576ff5b68e5546ec1b78a14c627541d4f",
+      "changed_entries": 3981,
+      "affected_slots": [
+        0,
+        1
+      ],
+      "max_vector_difference": 7.771561172376096e-16,
+      "ranks": {
+        "slots": [
+          30,
+          35,
+          24,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 385,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_58",
+      "folded_angles": [
+        58
+      ],
+      "word_sha256": "b2ca101c0712e4444ceeed28874e4e3f9979b8f88ccbbc97c79f3dfd82ae5334",
+      "changed_entries": 1033,
+      "affected_slots": [
+        10,
+        11,
+        12
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          25,
+          32,
+          25,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_11",
+      "folded_angles": [
+        11
+      ],
+      "word_sha256": "1c6650f93d6ea326d274f4ae0a1caa26db192f67bc27539fb44d3ed1fc463111",
+      "changed_entries": 1193,
+      "affected_slots": [
+        1,
+        2,
+        3
+      ],
+      "max_vector_difference": 6.106226635438361e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          27,
+          24,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_30",
+      "folded_angles": [
+        30
+      ],
+      "word_sha256": "e2693be3dff1bc4a87aa5bb82fa7abb06fdad406c21ebdf0b9d8ffa8060e2497",
+      "changed_entries": 1241,
+      "affected_slots": [
+        5,
+        6,
+        7
+      ],
+      "max_vector_difference": 5.551115123125783e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          31,
+          27,
+          31,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_41",
+      "folded_angles": [
+        41
+      ],
+      "word_sha256": "e8e5bff579c0ab1153e4ff6ab7178408b505c09df0d333cdb7d80e47387bf59e",
+      "changed_entries": 1004,
+      "affected_slots": [
+        5,
+        6,
+        8,
+        9
+      ],
+      "max_vector_difference": 5.551115123125783e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          31,
+          26,
+          30,
+          25,
+          24,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_44",
+      "folded_angles": [
+        44
+      ],
+      "word_sha256": "37ce92ba4d54684718d8aee5daa1a3c0b59eef5cad37d3b51ca306719027d855",
+      "changed_entries": 1108,
+      "affected_slots": [
+        5,
+        6,
+        8,
+        9
+      ],
+      "max_vector_difference": 4.440892098500626e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          31,
+          26,
+          30,
+          25,
+          24,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_59",
+      "folded_angles": [
+        59
+      ],
+      "word_sha256": "c5bc6fe10d31c16071851c9de2dfdd59e3d91ff1592f7a694813fb9dcdfb1bd8",
+      "changed_entries": 1128,
+      "affected_slots": [
+        7,
+        8,
+        11,
+        12
+      ],
+      "max_vector_difference": 5.551115123125783e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          30,
+          24,
+          31,
+          26,
+          23,
+          23,
+          31,
+          25,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_68",
+      "folded_angles": [
+        68
+      ],
+      "word_sha256": "421eafcecdf8004ec6e39ceb6919b77521bf5c46cb43a15496ff4b4a860cfe36",
+      "changed_entries": 1136,
+      "affected_slots": [
+        10,
+        11,
+        13,
+        14
+      ],
+      "max_vector_difference": 5.551115123125783e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          25,
+          31,
+          24,
+          24,
+          24
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_52",
+      "folded_angles": [
+        52
+      ],
+      "word_sha256": "b2fae33d0400196ccfec44e0af19e94bd2186eea6c4f245e9f883932bbedd520",
+      "changed_entries": 1161,
+      "affected_slots": [
+        4,
+        5,
+        10,
+        11
+      ],
+      "max_vector_difference": 6.800116025829084e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          26,
+          31,
+          24,
+          30,
+          24,
+          23,
+          24,
+          31,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_57",
+      "folded_angles": [
+        57
+      ],
+      "word_sha256": "463b0421cbc621003f7bbcc0affbd9650e95f8ef1623081d86694e07c4c1f806",
+      "changed_entries": 1175,
+      "affected_slots": [
+        7,
+        8,
+        11,
+        12
+      ],
+      "max_vector_difference": 6.38378239159465e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          30,
+          24,
+          31,
+          26,
+          23,
+          23,
+          31,
+          25,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_48",
+      "folded_angles": [
+        48
+      ],
+      "word_sha256": "9e84e0ea68aaac1dd1b7bd0175e943c9fa1a6ebf9a8a19a2b61ba88e86e74d5c",
+      "changed_entries": 1197,
+      "affected_slots": [
+        6,
+        7,
+        9,
+        10
+      ],
+      "max_vector_difference": 5.551115123125783e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          30,
+          26,
+          31,
+          24,
+          24,
+          24,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_37",
+      "folded_angles": [
+        37
+      ],
+      "word_sha256": "70485fc56494eab32e97747b5902a531e511a004063241c7271841aaff7778be",
+      "changed_entries": 1202,
+      "affected_slots": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "max_vector_difference": 5.412337245047638e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          31,
+          26,
+          31,
+          25,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_15",
+      "folded_angles": [
+        15
+      ],
+      "word_sha256": "ab1a0169ffd00c218b8044910daa19f89147c8f5e26b85699357b8666fbbb744",
+      "changed_entries": 1225,
+      "affected_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "max_vector_difference": 6.522560269672795e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          26,
+          24,
+          25,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_56",
+      "folded_angles": [
+        56
+      ],
+      "word_sha256": "c07a40ab53ba66466eecb57f002e5ffcc696613f2c2c730e158c8b99aaf04d8c",
+      "changed_entries": 1227,
+      "affected_slots": [
+        6,
+        7,
+        11,
+        12
+      ],
+      "max_vector_difference": 6.106226635438361e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          30,
+          26,
+          31,
+          24,
+          23,
+          23,
+          31,
+          25,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_32",
+      "folded_angles": [
+        32
+      ],
+      "word_sha256": "7cee5748deaf79508053d323a6ecde5600b699ab4dcf7755acbb2121572bbca3",
+      "changed_entries": 1230,
+      "affected_slots": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "max_vector_difference": 6.38378239159465e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          26,
+          31,
+          25,
+          31,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_43",
+      "folded_angles": [
+        43
+      ],
+      "word_sha256": "8faf7bebd33b223fe4b84334dc46cd3214414dbef8d9c6daa77bc86ad95052ea",
+      "changed_entries": 1235,
+      "affected_slots": [
+        4,
+        5,
+        8,
+        9
+      ],
+      "max_vector_difference": 4.440892098500626e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          26,
+          31,
+          24,
+          30,
+          25,
+          24,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_46",
+      "folded_angles": [
+        46
+      ],
+      "word_sha256": "934b82000ae104a22c4c84b94a8a7692bdeae39f3fd85975484fce578e2689d2",
+      "changed_entries": 1699,
+      "affected_slots": [
+        1,
+        2,
+        9,
+        10
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          26,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          24,
+          24,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_27",
+      "folded_angles": [
+        27
+      ],
+      "word_sha256": "88c64cf44549a5c78bb87f959928e65ef79038fe08204c69c8ef29806c852645",
+      "changed_entries": 2391,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "max_vector_difference": 7.771561172376096e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          26,
+          23,
+          24,
+          31,
+          25,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_53",
+      "folded_angles": [
+        53
+      ],
+      "word_sha256": "b13540206a486582aa33315ce70d83224138a7b76181513bade1d87a4b14b1d3",
+      "changed_entries": 2553,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        10,
+        11
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          31,
+          31,
+          25,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          24,
+          31,
+          24,
+          23,
+          23
+        ],
+        "total": 390,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_17",
+      "folded_angles": [
+        17
+      ],
+      "word_sha256": "ff09c403cbcd0f4c414ad81627c2a66300c8614640300c4c0cda15db826b4e22",
+      "changed_entries": 1110,
+      "affected_slots": [
+        3,
+        4
+      ],
+      "max_vector_difference": 5.551115123125783e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          26,
+          27,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 391,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_14",
+      "folded_angles": [
+        14
+      ],
+      "word_sha256": "dcad376536c2f1cc16c8826b89be08ebeed369c4e0a427e2b97d439aa0455bdf",
+      "changed_entries": 1192,
+      "affected_slots": [
+        2,
+        3
+      ],
+      "max_vector_difference": 6.38378239159465e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          27,
+          26,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 391,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_10",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "word_sha256": "503732cd7120dba8d7ac0c59d280fc05d12e3d83c9657da915b6791153112a76",
+      "changed_entries": 7551,
+      "affected_slots": [
+        0,
+        1,
+        2
+      ],
+      "max_vector_difference": 7.771561172376096e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          30,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 391,
+        "joint": 386,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_26",
+      "folded_angles": [
+        26
+      ],
+      "word_sha256": "d7033af48121dca36ec2d899e327b2fbb4d49e3576c651c53eeb6066b4e19e08",
+      "changed_entries": 1178,
+      "affected_slots": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "max_vector_difference": 6.106226635438361e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          25,
+          26,
+          31,
+          25,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 391,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_50",
+      "folded_angles": [
+        50
+      ],
+      "word_sha256": "a417a8eff87d7f3055986f5ff7e80b39320f1411f10eb51e04a973d3235f769c",
+      "changed_entries": 1273,
+      "affected_slots": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "max_vector_difference": 5.273559366969494e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          26,
+          25,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          24,
+          31,
+          24,
+          23,
+          23
+        ],
+        "total": 391,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_22",
+      "folded_angles": [
+        22
+      ],
+      "word_sha256": "292c0f8851d2fb9d3f8ddfa7ecf613fbe7acb7d49bb0b903e4252ef17361151d",
+      "changed_entries": 1795,
+      "affected_slots": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          32,
+          32,
+          24,
+          23,
+          25,
+          31,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 391,
+        "joint": 387,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_35",
+      "folded_angles": [
+        35
+      ],
+      "word_sha256": "c690777deeadf14aae9e82bad95af97a1ee70f7d499a2730a41da3bbcb15aaad",
+      "changed_entries": 1813,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        7,
+        8
+      ],
+      "max_vector_difference": 6.106226635438361e-16,
+      "ranks": {
+        "slots": [
+          31,
+          31,
+          26,
+          23,
+          24,
+          30,
+          24,
+          31,
+          25,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 391,
+        "joint": 388,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_28",
+      "folded_angles": [
+        28
+      ],
+      "word_sha256": "462cd53527a285cff1c561d4b83c0c3bb86ed5106b6df95f42bf99f050bd8572",
+      "changed_entries": 2799,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "max_vector_difference": 7.216449660063518e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          26,
+          23,
+          24,
+          31,
+          26,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 391,
+        "joint": 388,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_34",
+      "folded_angles": [
+        34
+      ],
+      "word_sha256": "e69a1eb3266a72f54693f0a50934a8a618dc8f9611b730f22cd9ae1993c58750",
+      "changed_entries": 1638,
+      "affected_slots": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "max_vector_difference": 6.522560269672795e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          27,
+          32,
+          25,
+          31,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 392,
+        "joint": 388,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_21",
+      "folded_angles": [
+        21
+      ],
+      "word_sha256": "1dfd2425693a81c38e26ed1b0aa6e1dd79b7c8fac53df5261cdadd5a5db93795",
+      "changed_entries": 2441,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          31,
+          32,
+          26,
+          23,
+          25,
+          31,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 392,
+        "joint": 388,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_36",
+      "folded_angles": [
+        36
+      ],
+      "word_sha256": "ec8edeb0ec2e1b8ca1b986f040dc0d734c97538c8ba7a75e8fc2eeb4c9d25c23",
+      "changed_entries": 1867,
+      "affected_slots": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8
+      ],
+      "max_vector_difference": 6.245004513516506e-16,
+      "ranks": {
+        "slots": [
+          31,
+          31,
+          24,
+          23,
+          26,
+          31,
+          24,
+          31,
+          25,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 392,
+        "joint": 388,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_67",
+      "folded_angles": [
+        67
+      ],
+      "word_sha256": "eaa02b567d1c96bc7781f2f2dde18d08e345a9e150756063c471f2f9a54f9145",
+      "changed_entries": 2347,
+      "affected_slots": [
+        1,
+        2,
+        9,
+        10,
+        13,
+        14
+      ],
+      "max_vector_difference": 7.771561172376096e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          25,
+          25,
+          30,
+          24,
+          24,
+          24
+        ],
+        "total": 392,
+        "joint": 388,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_31",
+      "folded_angles": [
+        31
+      ],
+      "word_sha256": "3d3879247a4c96071c3e97465fb659df78ba070f66cd486e7a62ddc0ad893f31",
+      "changed_entries": 2558,
+      "affected_slots": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "max_vector_difference": 6.800116025829084e-16,
+      "ranks": {
+        "slots": [
+          31,
+          31,
+          24,
+          23,
+          26,
+          31,
+          25,
+          31,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 392,
+        "joint": 388,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_12",
+      "folded_angles": [
+        12
+      ],
+      "word_sha256": "30f18e16101d8556dbeb05cc97827c798f90fadfb55e8669daeb4920be8165f5",
+      "changed_entries": 1875,
+      "affected_slots": [
+        1,
+        2,
+        3
+      ],
+      "max_vector_difference": 6.106226635438361e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          28,
+          26,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 393,
+        "joint": 389,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_54",
+      "folded_angles": [
+        54
+      ],
+      "word_sha256": "073cb2a0ae7583a0e3550b5ce9e3b6f3f7f78eb15afcc95e934d214d63186767",
+      "changed_entries": 1643,
+      "affected_slots": [
+        4,
+        5,
+        10,
+        11
+      ],
+      "max_vector_difference": 6.800116025829084e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          26,
+          31,
+          24,
+          30,
+          24,
+          23,
+          26,
+          32,
+          24,
+          23,
+          23
+        ],
+        "total": 393,
+        "joint": 389,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_15",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "word_sha256": "54945820691a6cafb8bdab0741c49c4fc9e597a99112cf7e9275c90a021e1c56",
+      "changed_entries": 11937,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_vector_difference": 7.771561172376096e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          30,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 393,
+        "joint": 388,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_74",
+      "folded_angles": [
+        74
+      ],
+      "word_sha256": "7b55135d62d3438d9e764aacf18aa4ee3daec90e47dfcf26ff288acf5e1be642",
+      "changed_entries": 1737,
+      "affected_slots": [
+        2,
+        3,
+        10,
+        11,
+        14
+      ],
+      "max_vector_difference": 6.106226635438361e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          26,
+          25,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          25,
+          31,
+          24,
+          23,
+          24
+        ],
+        "total": 393,
+        "joint": 389,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_45",
+      "folded_angles": [
+        45
+      ],
+      "word_sha256": "462fa764c20a817836161666b01a0b5ffc8e0d1fe6133362762d3bbba48feb0e",
+      "changed_entries": 1591,
+      "affected_slots": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "max_vector_difference": 5.689893001203927e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          31,
+          26,
+          31,
+          26,
+          24,
+          24,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 393,
+        "joint": 389,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_51",
+      "folded_angles": [
+        51
+      ],
+      "word_sha256": "9eb35073fe37cefdade354a18ef1be5c1d92c63e936dd655cfef93781401e586",
+      "changed_entries": 1802,
+      "affected_slots": [
+        4,
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "max_vector_difference": 6.38378239159465e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          26,
+          31,
+          26,
+          31,
+          24,
+          23,
+          24,
+          31,
+          24,
+          23,
+          23
+        ],
+        "total": 393,
+        "joint": 389,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_39",
+      "folded_angles": [
+        39
+      ],
+      "word_sha256": "b891a7cd837ff49bd1acd707983ce1f355606c4ca36ce3f27a100d26fc002ced",
+      "changed_entries": 1805,
+      "affected_slots": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "max_vector_difference": 6.106226635438361e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          26,
+          23,
+          24,
+          31,
+          26,
+          31,
+          25,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 393,
+        "joint": 389,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_55",
+      "folded_angles": [
+        55
+      ],
+      "word_sha256": "9159887d023035a0f8362deb1aee68a3e386338b03a622455ecdf284115669be",
+      "changed_entries": 2988,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        10,
+        11,
+        12
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          31,
+          31,
+          25,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          25,
+          32,
+          25,
+          23,
+          23
+        ],
+        "total": 393,
+        "joint": 389,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_61",
+      "folded_angles": [
+        61
+      ],
+      "word_sha256": "a53ef8629d762e4ff5595240b1ff3bd94f13612b652852e1d1ad8fddf73469fd",
+      "changed_entries": 3463,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        12,
+        13
+      ],
+      "max_vector_difference": 7.771561172376096e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          23,
+          24,
+          32,
+          27,
+          30,
+          24,
+          23,
+          23,
+          30,
+          25,
+          24,
+          23
+        ],
+        "total": 393,
+        "joint": 389,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_16",
+      "folded_angles": [
+        16
+      ],
+      "word_sha256": "ede1fed458dabc0833045bfc744cd951152ec569539f8e78ecfae140802b7078",
+      "changed_entries": 1778,
+      "affected_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "max_vector_difference": 6.800116025829084e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          26,
+          26,
+          27,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 394,
+        "joint": 389,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_38",
+      "folded_angles": [
+        38
+      ],
+      "word_sha256": "d767eeaafaa75b7e59f863e1c92567fccca27f0dbeba475b678fd77f6844ad1d",
+      "changed_entries": 2377,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        7,
+        8
+      ],
+      "max_vector_difference": 6.106226635438361e-16,
+      "ranks": {
+        "slots": [
+          31,
+          31,
+          26,
+          23,
+          24,
+          30,
+          24,
+          32,
+          27,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 394,
+        "joint": 390,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_20",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "word_sha256": "23bebd3ef0c6869b1a0c050dd286677c557d083e90290d548a00dad44e6cf8bd",
+      "changed_entries": 16033,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          25,
+          30,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 394,
+        "joint": 389,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_40",
+      "folded_angles": [
+        40
+      ],
+      "word_sha256": "43b9bb569b34851ed25284501e6d43e6caecf283ce54e873fdc7bb6a7e1bbbad",
+      "changed_entries": 1818,
+      "affected_slots": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "max_vector_difference": 4.996003610813204e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          25,
+          26,
+          31,
+          26,
+          30,
+          25,
+          24,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 394,
+        "joint": 389,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_25",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "word_sha256": "e2db831b673f7e28c229c3928de53ad18944831989de5bde01c80f355727d4c5",
+      "changed_entries": 19999,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          25,
+          25,
+          35,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 394,
+        "joint": 389,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_69",
+      "folded_angles": [
+        69
+      ],
+      "word_sha256": "0f3d0726687d25dd1e86f061cd32849a0fc23459eaee335203d806fe163f34cc",
+      "changed_entries": 2160,
+      "affected_slots": [
+        4,
+        5,
+        10,
+        11,
+        13,
+        14
+      ],
+      "max_vector_difference": 6.800116025829084e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          26,
+          31,
+          24,
+          30,
+          24,
+          23,
+          26,
+          32,
+          24,
+          24,
+          24
+        ],
+        "total": 395,
+        "joint": 390,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_47",
+      "folded_angles": [
+        47
+      ],
+      "word_sha256": "dbea38d0c706d8e40289d579c0eebf36a5bce03f56281da5d7afea128e7396ec",
+      "changed_entries": 2423,
+      "affected_slots": [
+        4,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "max_vector_difference": 6.38378239159465e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          27,
+          32,
+          26,
+          31,
+          24,
+          24,
+          24,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 395,
+        "joint": 390,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_33",
+      "folded_angles": [
+        33
+      ],
+      "word_sha256": "68959ec1b19ee65f526d0fdebbd59f9ef9de4600b8ddd732ff45ff72c1267e35",
+      "changed_entries": 2760,
+      "affected_slots": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "max_vector_difference": 6.522560269672795e-16,
+      "ranks": {
+        "slots": [
+          32,
+          32,
+          24,
+          23,
+          25,
+          30,
+          27,
+          32,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 395,
+        "joint": 390,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_25",
+      "folded_angles": [
+        25
+      ],
+      "word_sha256": "4a00c89d7e81e03520f7adf790430f437355b66c33d30a36485f159045dee2fa",
+      "changed_entries": 2902,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "max_vector_difference": 6.800116025829084e-16,
+      "ranks": {
+        "slots": [
+          31,
+          32,
+          26,
+          23,
+          26,
+          32,
+          25,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 395,
+        "joint": 390,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_70",
+      "folded_angles": [
+        70
+      ],
+      "word_sha256": "7dc69c475f3a700dea02b73ea4c901dafd37bc70400bda72796ec41a8107baeb",
+      "changed_entries": 3538,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        10,
+        11,
+        12,
+        14
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          31,
+          31,
+          25,
+          23,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          25,
+          32,
+          26,
+          23,
+          24
+        ],
+        "total": 395,
+        "joint": 391,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_30",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "word_sha256": "9503c420606092edcc73fa4e921013312ea93baaa07e35eb2e972c1b92891e96",
+      "changed_entries": 23455,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          25,
+          25,
+          30,
+          30,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 395,
+        "joint": 390,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_60",
+      "folded_angles": [
+        60
+      ],
+      "word_sha256": "0dc1cb1291a078ebf67266852d7737669e9fcd4920d7ac68de9eefcb8a8e4da6",
+      "changed_entries": 2312,
+      "affected_slots": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          24,
+          23,
+          24,
+          31,
+          26,
+          31,
+          26,
+          24,
+          24,
+          30,
+          25,
+          24,
+          23
+        ],
+        "total": 395,
+        "joint": 390,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_65",
+      "folded_angles": [
+        65
+      ],
+      "word_sha256": "797b6944207e3b2158f353f09e8e3af580dbd8abae2ddf90089fac7a1be79fea",
+      "changed_entries": 2413,
+      "affected_slots": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8,
+        13,
+        14
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          31,
+          31,
+          24,
+          23,
+          26,
+          31,
+          24,
+          31,
+          26,
+          23,
+          23,
+          30,
+          24,
+          24,
+          24
+        ],
+        "total": 395,
+        "joint": 390,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_35",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "word_sha256": "8228eadaed075f1ac06d65c9cec0ccccae32fa75e63d37bc6a24b992f612ec81",
+      "changed_entries": 27846,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "max_vector_difference": 7.771561172376096e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          25,
+          25,
+          30,
+          25,
+          35,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 395,
+        "joint": 390,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_13",
+      "folded_angles": [
+        13
+      ],
+      "word_sha256": "5b2493f66f4965771b0d2c795e61f3b464a8d4048ce46f8dcc15f2153e38aaeb",
+      "changed_entries": 2406,
+      "affected_slots": [
+        1,
+        2,
+        3
+      ],
+      "max_vector_difference": 6.38378239159465e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          29,
+          28,
+          24,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 396,
+        "joint": 391,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_49",
+      "folded_angles": [
+        49
+      ],
+      "word_sha256": "b27b5d69e5cdfe20634fd04e5ad8df8b27e0f02b60c7baa084bfabadeaf89ace",
+      "changed_entries": 3504,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "max_vector_difference": 6.106226635438361e-16,
+      "ranks": {
+        "slots": [
+          31,
+          31,
+          26,
+          23,
+          24,
+          30,
+          24,
+          32,
+          27,
+          24,
+          24,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 396,
+        "joint": 391,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_40",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "word_sha256": "2c7999d84d107d5a2b987d1c110261dbf934c6a0625bfcef2b9f7786bb2ed2ba",
+      "changed_entries": 31331,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "max_vector_difference": 7.771561172376096e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          25,
+          25,
+          30,
+          25,
+          30,
+          30,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 396,
+        "joint": 391,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_45",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "word_sha256": "b7ca3b6cd54b5895e20997aaaf40839aa4b692a5e9c1f7cdd4f935573d5145ce",
+      "changed_entries": 35143,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "max_vector_difference": 7.216449660063518e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          25,
+          25,
+          30,
+          25,
+          30,
+          25,
+          28,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 396,
+        "joint": 391,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_50",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "word_sha256": "b1bdfbe524d78918628ab587b466be21d3c990d6f82df27f8fee25a10dd98492",
+      "changed_entries": 39436,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          25,
+          25,
+          30,
+          25,
+          30,
+          25,
+          23,
+          28,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 396,
+        "joint": 391,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_18",
+      "folded_angles": [
+        18
+      ],
+      "word_sha256": "71d7411c9fc305e018022d944035ed75d36a88a85eea446f089c2f28e0e6de6b",
+      "changed_entries": 2271,
+      "affected_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "max_vector_difference": 6.800116025829084e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          26,
+          28,
+          28,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 397,
+        "joint": 391,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_66",
+      "folded_angles": [
+        66
+      ],
+      "word_sha256": "6087226f8da5762eca30b6fb5c989c1f584d9c7a3f566794ba0dae20423be50d",
+      "changed_entries": 2860,
+      "affected_slots": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8,
+        13,
+        14
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          31,
+          31,
+          24,
+          23,
+          26,
+          31,
+          24,
+          31,
+          26,
+          23,
+          23,
+          30,
+          24,
+          25,
+          25
+        ],
+        "total": 397,
+        "joint": 391,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_55",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "word_sha256": "400094aab9b2ca4dac5b89152fefacf850e327cd91cd2c433cb4f991977dc96f",
+      "changed_entries": 42601,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          25,
+          25,
+          30,
+          25,
+          30,
+          25,
+          23,
+          24,
+          35,
+          24,
+          23,
+          23
+        ],
+        "total": 397,
+        "joint": 392,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_20",
+      "folded_angles": [
+        20
+      ],
+      "word_sha256": "af1fc9eeb53cc5b7b4600d5caa6fff6574b0dd2d9af2294cbab3322c13c0a1cc",
+      "changed_entries": 3217,
+      "affected_slots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          29,
+          28,
+          25,
+          31,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 398,
+        "joint": 392,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_63",
+      "folded_angles": [
+        63
+      ],
+      "word_sha256": "d76c12c8b023b4c2b8787f33c89deea2cf90f76497141b9d55b3fd2a7bb95596",
+      "changed_entries": 3622,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        12,
+        13
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          31,
+          32,
+          26,
+          23,
+          26,
+          32,
+          26,
+          30,
+          24,
+          23,
+          23,
+          30,
+          25,
+          24,
+          23
+        ],
+        "total": 398,
+        "joint": 392,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_60",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "word_sha256": "fee5858d6e4a67eb7668d4acf6a8798a54905127c1ee99afaf21f0fe364f7805",
+      "changed_entries": 45920,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          25,
+          25,
+          30,
+          25,
+          30,
+          25,
+          23,
+          25,
+          30,
+          29,
+          23,
+          23
+        ],
+        "total": 398,
+        "joint": 393,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_19",
+      "folded_angles": [
+        19
+      ],
+      "word_sha256": "84f692c0eaeee11490a71838dc12afeaf40a61f518fea76249a93d30783d605f",
+      "changed_entries": 2861,
+      "affected_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "max_vector_difference": 6.800116025829084e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          26,
+          29,
+          29,
+          30,
+          24,
+          30,
+          24,
+          23,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 399,
+        "joint": 392,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_62",
+      "folded_angles": [
+        62
+      ],
+      "word_sha256": "4702cfca07dcff74e9337a0abfe5ed5a07415a125cf72b34552b9e7ca212f2ee",
+      "changed_entries": 4102,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        12,
+        13
+      ],
+      "max_vector_difference": 7.771561172376096e-16,
+      "ranks": {
+        "slots": [
+          30,
+          31,
+          26,
+          23,
+          24,
+          32,
+          27,
+          30,
+          24,
+          23,
+          23,
+          30,
+          27,
+          26,
+          23
+        ],
+        "total": 399,
+        "joint": 392,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_42",
+      "folded_angles": [
+        42
+      ],
+      "word_sha256": "59ffc13266d9ab7ba7e37f73e4d195e7f6fffae7a5125c4b078b4ce82bbca937",
+      "changed_entries": 3570,
+      "affected_slots": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "max_vector_difference": 6.800116025829084e-16,
+      "ranks": {
+        "slots": [
+          32,
+          32,
+          24,
+          23,
+          26,
+          31,
+          27,
+          32,
+          25,
+          24,
+          23,
+          30,
+          24,
+          23,
+          23
+        ],
+        "total": 399,
+        "joint": 392,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_75",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "word_sha256": "1b3d54e967c0e194abdda96443c93b91b1769ac59f39762c8f65ac8202edffcc",
+      "changed_entries": 57705,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          25,
+          25,
+          30,
+          25,
+          30,
+          25,
+          25,
+          25,
+          30,
+          25,
+          25,
+          24
+        ],
+        "total": 399,
+        "joint": 399,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "single_64",
+      "folded_angles": [
+        64
+      ],
+      "word_sha256": "4434e4aed6dd3b003e8dcb0f86e7296e7ab34157f009cc760035ed8aa0dc7c14",
+      "changed_entries": 4503,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        12,
+        13
+      ],
+      "max_vector_difference": 7.216449660063518e-16,
+      "ranks": {
+        "slots": [
+          31,
+          32,
+          26,
+          23,
+          26,
+          32,
+          26,
+          30,
+          24,
+          23,
+          23,
+          30,
+          27,
+          26,
+          23
+        ],
+        "total": 402,
+        "joint": 394,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_65",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "word_sha256": "b95c4dfdc7afbb6756b266cbc6d48f151aadfeffc80c1c23625e50ca67cf5112",
+      "changed_entries": 50092,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          25,
+          25,
+          30,
+          25,
+          30,
+          25,
+          24,
+          25,
+          30,
+          25,
+          30,
+          23
+        ],
+        "total": 402,
+        "joint": 396,
+        "partial_bank": true
+      }
+    },
+    {
+      "name": "prefix_70",
+      "folded_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "word_sha256": "c54bb5f29efe9618a95e92bc4339acfe7ae1f6ea871b760d990b6e3bd5ec3ea5",
+      "changed_entries": 54364,
+      "affected_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "max_vector_difference": 6.661338147750939e-16,
+      "ranks": {
+        "slots": [
+          30,
+          30,
+          25,
+          25,
+          25,
+          30,
+          25,
+          30,
+          25,
+          25,
+          25,
+          30,
+          25,
+          25,
+          29
+        ],
+        "total": 404,
+        "joint": 398,
+        "partial_bank": true
+      }
+    }
+  ]
+}

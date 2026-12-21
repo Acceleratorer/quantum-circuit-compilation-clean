@@ -1,0 +1,151 @@
+{
+  "encoding": "prefix_75",
+  "npz_sha256": "dd1f8dfb8aa2bc68fb7f9365271e0c1fe9727f6fa04cd95863c705f97165e981",
+  "source_npz_sha256": "bd0ab88237b77ce3c8e614d4fed14f5415bfae9e0a9852bfb5a0830d27533783",
+  "compiler_sha256": "b183352b347455bd121c2e3cd5587f72b82ebfb1c94b0ccce494c5c16465f04f",
+  "seed": 0,
+  "effort": 1,
+  "low_bits": 4,
+  "slots": [
+    {
+      "slot": 0,
+      "reused_parent": false,
+      "parent_replay_reason": "word q12 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 244,
+      "selected_toffoli": 269,
+      "sha256": "9ff8b6b3a3c9369d8bdbcee946553b16d26ab83eb9e1bd92539d80a5ccd26528"
+    },
+    {
+      "slot": 1,
+      "reused_parent": false,
+      "parent_replay_reason": "word q11 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 239,
+      "selected_toffoli": 269,
+      "sha256": "522936f04dc3f1bea14a544b901e56e9f8781e8f391d88e3b8269690df110ed5"
+    },
+    {
+      "slot": 2,
+      "reused_parent": false,
+      "parent_replay_reason": "word q11 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 205,
+      "selected_toffoli": 240,
+      "sha256": "5f9d07f6eb76ab6426b2a10187fdbb0ed05f09b88c02d8a81eb594c1fabd5849"
+    },
+    {
+      "slot": 3,
+      "reused_parent": false,
+      "parent_replay_reason": "word q12 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 200,
+      "selected_toffoli": 240,
+      "sha256": "b060139ab2c8ab535461054792864cdc75342c7b6eb1e15ea43eda4037fdc766"
+    },
+    {
+      "slot": 4,
+      "reused_parent": false,
+      "parent_replay_reason": "word q11 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 205,
+      "selected_toffoli": 240,
+      "sha256": "fe3ba0486e26649e568fff793ffd33c98575e5dc0b4b27eca6eb6a54215fd273"
+    },
+    {
+      "slot": 5,
+      "reused_parent": false,
+      "parent_replay_reason": "word q11 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 239,
+      "selected_toffoli": 269,
+      "sha256": "0b86b42f832b766d52ca47d18a9eebd3018544f28a30cf727c0188bec2b547ce"
+    },
+    {
+      "slot": 6,
+      "reused_parent": false,
+      "parent_replay_reason": "word q11 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 205,
+      "selected_toffoli": 240,
+      "sha256": "fff6ebb0973875bb45cbd1e4a517ab3e050bf7622577db3cc35c66fa22935ba4"
+    },
+    {
+      "slot": 7,
+      "reused_parent": false,
+      "parent_replay_reason": "word q11 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 239,
+      "selected_toffoli": 269,
+      "sha256": "b85e7639ba447539d12ce6ee92e918553c41cfc39d2e5963fa5a3f49f8c7d00a"
+    },
+    {
+      "slot": 8,
+      "reused_parent": false,
+      "parent_replay_reason": "word q11 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 205,
+      "selected_toffoli": 240,
+      "sha256": "d0afe1108f1185bfcde8bbd03a7a92ec47fcb043bc8df6d21a4586b4d8e981ce"
+    },
+    {
+      "slot": 9,
+      "reused_parent": false,
+      "parent_replay_reason": "word q11 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 199,
+      "selected_toffoli": 240,
+      "sha256": "79cb5e7f195000dadcca663899a25599b0f9fda83203088095ca8743c387b18e"
+    },
+    {
+      "slot": 10,
+      "reused_parent": false,
+      "parent_replay_reason": "word q11 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 199,
+      "selected_toffoli": 240,
+      "sha256": "a50396b52b5f3fb3410bfae6b636a6aed683e8b15e748ebfa8cb1525610d8c14"
+    },
+    {
+      "slot": 11,
+      "reused_parent": false,
+      "parent_replay_reason": "word q11 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 238,
+      "selected_toffoli": 269,
+      "sha256": "d3c6614ec4810a4f908619331c9424ee94999501fbe1c5d756f396e1eae87b14"
+    },
+    {
+      "slot": 12,
+      "reused_parent": false,
+      "parent_replay_reason": "word q11 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 205,
+      "selected_toffoli": 240,
+      "sha256": "5fc4f8ef29a678c25b4da5c69df5b741c0ca0f36cd9122e04a3e2cc0598afa1e"
+    },
+    {
+      "slot": 13,
+      "reused_parent": false,
+      "parent_replay_reason": "word q11 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 199,
+      "selected_toffoli": 240,
+      "sha256": "7fc28de11e373f2c6aaeea231fcc4d03f1ef85fbeefa814a65e343701f2c2e2c"
+    },
+    {
+      "slot": 14,
+      "reused_parent": false,
+      "parent_replay_reason": "word q12 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 199,
+      "selected_toffoli": 235,
+      "sha256": "4bdb32a7fd9d8dcd19ffc2e188285d3c017f8b36688a044fd100c0a65c06f4fa"
+    }
+  ],
+  "status": "complete",
+  "parent_loader": 3220,
+  "selected_loader": 3740,
+  "improves": false,
+  "seconds": 11.75425770000038
+}
