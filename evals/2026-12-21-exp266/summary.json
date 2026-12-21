@@ -1,0 +1,257 @@
+{
+  "source_contracts_sha256": "9fec10c85687c14a0123aab93190b6a6c908c0fa60028ca858b948453c0559d4",
+  "source_contracts": "tmp\\exp265\\contracts_full.json",
+  "target_switches_per_lane": 13,
+  "baseline_switches_per_lane": 14,
+  "constraints": 1931,
+  "trial_limit": 64,
+  "nodes_per_trial": 10000,
+  "seconds_limit": 300.0,
+  "trials": [
+    {
+      "trial": 0,
+      "nodes": 10000,
+      "deepest": 4,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 1,
+      "nodes": 10000,
+      "deepest": 3,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 2,
+      "nodes": 1469,
+      "deepest": 2,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 3,
+      "nodes": 10000,
+      "deepest": 3,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 4,
+      "nodes": 10000,
+      "deepest": 4,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 5,
+      "nodes": 10000,
+      "deepest": 4,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 6,
+      "nodes": 10000,
+      "deepest": 4,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 7,
+      "nodes": 289,
+      "deepest": 1,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 8,
+      "nodes": 2315,
+      "deepest": 3,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 9,
+      "nodes": 7756,
+      "deepest": 4,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 10,
+      "nodes": 10000,
+      "deepest": 4,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 11,
+      "nodes": 10000,
+      "deepest": 4,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 12,
+      "nodes": 3909,
+      "deepest": 3,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 13,
+      "nodes": 10000,
+      "deepest": 4,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 14,
+      "nodes": 605,
+      "deepest": 2,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 15,
+      "nodes": 10000,
+      "deepest": 4,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 16,
+      "nodes": 10000,
+      "deepest": 4,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 17,
+      "nodes": 73,
+      "deepest": 2,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 18,
+      "nodes": 10000,
+      "deepest": 5,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 19,
+      "nodes": 6452,
+      "deepest": 3,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 20,
+      "nodes": 7752,
+      "deepest": 3,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 21,
+      "nodes": 1927,
+      "deepest": 2,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 22,
+      "nodes": 1911,
+      "deepest": 3,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 23,
+      "nodes": 1720,
+      "deepest": 3,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 24,
+      "nodes": 2005,
+      "deepest": 3,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 25,
+      "nodes": 7075,
+      "deepest": 3,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 26,
+      "nodes": 3391,
+      "deepest": 3,
+      "solution": false,
+      "milp_status": 0
+    },
+    {
+      "trial": 27,
+      "nodes": 8606,
+      "deepest": 3,
+      "solution": false,
+      "milp_status": 0
+    }
+  ],
+  "best": [
+    [
+      685,
+      144,
+      409
+    ],
+    [
+      583,
+      544,
+      877
+    ],
+    [
+      685,
+      576,
+      614
+    ],
+    [
+      414,
+      845,
+      680
+    ],
+    [
+      780,
+      801,
+      4
+    ]
+  ],
+  "solution": false,
+  "scope": "Necessary partial-domain routing search; not a phase-verified circuit or submission",
+  "integer_bound_status": 0,
+  "integer_bound": 13.0,
+  "integer_dual_bound": 13.0,
+  "elapsed_seconds": 300.0,
+  "best_profile": [
+    372,
+    414,
+    414,
+    481,
+    583,
+    685,
+    685,
+    716,
+    755,
+    780,
+    810,
+    810,
+    850
+  ],
+  "status": "no_solution_in_budget"
+}
