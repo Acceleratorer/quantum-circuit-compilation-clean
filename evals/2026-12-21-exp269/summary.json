@@ -1,0 +1,132 @@
+{
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "mapping_npz_sha256": "24cf4f9eae9a7ec8dcd6edb7dd86acaeec1976ae3c3121238bcfbdad8de78897",
+  "candidate_npz_sha256": "0d837130a02f44fcc7a367a8229431cacd42ea3702fe13154673ce86743e9955",
+  "source": "tmp/exp258/submission.zip:dfthcsos/submission.npz",
+  "mapping": "tmp\\exp268\\b126_mapping.npz",
+  "target_to_source_groups": [
+    0,
+    3,
+    4,
+    7,
+    8,
+    6,
+    2,
+    5,
+    1
+  ],
+  "W_shape": [
+    9,
+    126,
+    45
+  ],
+  "source_span_screen_floor_Ha": 0.01944015516405124,
+  "official_metrics": {
+    "error_1": 1.1185467396411668,
+    "error_2": 0.19165555820422892,
+    "Lambda": 286.4727854607416,
+    "E_SOS": -22148.280383503537,
+    "E_gap": 8.007033503537968,
+    "lambda_eff": 67.25683457125548,
+    "gap_in_domain": true
+  },
+  "official_accuracy_pass": false,
+  "groups": [
+    {
+      "target_group": 0,
+      "source_group": 0,
+      "unique_vectors": 126,
+      "copies": 0,
+      "group_X_projection_residual": 0.04819616425952941,
+      "selected_condition_number": 76.2962379578381
+    },
+    {
+      "target_group": 1,
+      "source_group": 3,
+      "unique_vectors": 126,
+      "copies": 0,
+      "group_X_projection_residual": 0.06903318051800303,
+      "selected_condition_number": 47.488523856697064
+    },
+    {
+      "target_group": 2,
+      "source_group": 4,
+      "unique_vectors": 126,
+      "copies": 0,
+      "group_X_projection_residual": 0.033921584999608276,
+      "selected_condition_number": 41.0873696804039
+    },
+    {
+      "target_group": 3,
+      "source_group": 7,
+      "unique_vectors": 126,
+      "copies": 0,
+      "group_X_projection_residual": 0.08016862637036239,
+      "selected_condition_number": 41.47901669446991
+    },
+    {
+      "target_group": 4,
+      "source_group": 8,
+      "unique_vectors": 126,
+      "copies": 0,
+      "group_X_projection_residual": 0.11257189394820301,
+      "selected_condition_number": 6.798648931117293
+    },
+    {
+      "target_group": 5,
+      "source_group": 6,
+      "unique_vectors": 125,
+      "copies": 1,
+      "group_X_projection_residual": 0.04459277728869602,
+      "selected_condition_number": 46.934825474103036
+    },
+    {
+      "target_group": 6,
+      "source_group": 2,
+      "unique_vectors": 125,
+      "copies": 1,
+      "group_X_projection_residual": 0.029617184872361972,
+      "selected_condition_number": 117.08018173170481
+    },
+    {
+      "target_group": 7,
+      "source_group": 5,
+      "unique_vectors": 125,
+      "copies": 1,
+      "group_X_projection_residual": 0.030824662773370017,
+      "selected_condition_number": 38.1285830523733
+    },
+    {
+      "target_group": 8,
+      "source_group": 1,
+      "unique_vectors": 126,
+      "copies": 0,
+      "group_X_projection_residual": 0.030303804435220343,
+      "selected_condition_number": 30.827749366292025
+    }
+  ],
+  "native_offset_max_error": 0.0,
+  "resource_heuristic": {
+    "outer_state_prep_toffoli": 335,
+    "inner_state_prep_toffoli": 4135,
+    "givens_rotations_toffoli": 1950,
+    "outer_state_prep_persistent_qubits": 40,
+    "outer_state_prep_temporary_qubits": 90,
+    "outer_state_prep_qubits": 130,
+    "inner_state_prep_persistent_qubits": 43,
+    "inner_state_prep_temporary_qubits": 287,
+    "inner_state_prep_qubits": 330,
+    "persistent_qubits": 83,
+    "temporary_qubits": 287,
+    "toffoli": 6420,
+    "qubits": 370
+  },
+  "conditional_total_qubits_assuming35_angle_qubits": 405,
+  "resource_scope": "Model only; no loader circuit, measured Toffoli count or score",
+  "official_metric_seconds": 41.9424925000003,
+  "elapsed_seconds": 44.59421339999972,
+  "optimizer_run": false,
+  "compile_run": false,
+  "native_run": false,
+  "scope": "One groupwise least-squares projection of original X factors, rank45 retained; actual official angle-word accuracy only"
+}
