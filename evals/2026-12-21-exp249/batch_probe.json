@@ -1,0 +1,18 @@
+{
+  "scope": "Throughput probe only, not full validation",
+  "max_x": 19600,
+  "shots_per_x": 64,
+  "runs": [
+    {
+      "batch_size": 256,
+      "seconds": 40.27011279999897,
+      "verified_shots": 1254400
+    },
+    {
+      "batch_size": 12544,
+      "seconds": 39.40203509999992,
+      "verified_shots": 1254400
+    }
+  ],
+  "speedup": 1.0220312909674822
+}

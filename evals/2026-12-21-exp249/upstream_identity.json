@@ -1,0 +1,16 @@
+{
+  "task": "invsqrt",
+  "sha256": "56938053beb580577bfbd63c43619f4cb80f5b9ed845e6838626166d17e809e5",
+  "sha12": "56938053beb5",
+  "author": "Atakan Aldemir",
+  "notebook": "https://www.kaggle.com/code/atakanaldemir/qcc-cost-surface-and-phase-checks",
+  "version": "29",
+  "release": "2026-12-20 22:35",
+  "first_seen": "2026-12-21",
+  "disclosure": "live",
+  "qubits": "36",
+  "static_toffoli": 1780,
+  "cost": "60004.05626249892",
+  "cost_tier": "local official verifier, default salt",
+  "licence": "Apache-2.0"
+}
