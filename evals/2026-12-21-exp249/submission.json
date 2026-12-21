@@ -1,11 +1,11 @@
 [
   {
-    "ref": 60210108,
+    "ref": "60210108",
     "fileName": "submission.zip",
-    "date": "2026-12-21T08:54:03.660000",
+    "date": "2026-12-21 08:54:03.660000",
     "description": "exp249: public Atakan v29 InvSqrt56938053; two upstream full PASS receipts, local1254400shots PASS;18members CRC/SHA verified, other17 unchanged",
-    "status": "SubmissionStatus.PENDING",
-    "publicScore": "",
-    "privateScore": ""
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.65717",
+    "privateScore": null
   }
 ]

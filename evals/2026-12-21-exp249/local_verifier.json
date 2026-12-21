@@ -6,7 +6,7 @@
     "",
     "exp249-independent"
   ],
-  "status": "full local checks running; upstream-backed submission pending",
+  "status": "full local checks running without complete receipts; Kaggle submission 60210108 COMPLETE at 33.65717",
   "requested_workers_per_run": 4,
   "available_start_methods": [
     "spawn"
