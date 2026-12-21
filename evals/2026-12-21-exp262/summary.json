@@ -1,0 +1,55 @@
+{
+  "source_kmx_sha256": "be09b25a3bbfb4b0904558130dd88d1497859db68a11faa6261cfaf553a556b0",
+  "scope": "Structural prefilter only: target-zero and complete phase-correction proofs not performed; no rewrite",
+  "preprocessed_kmx_sha256": "c9d89d534994836eb642528e82e18c0ce010ac95b8c13e9d2310f2fd37ac669b",
+  "window": 500,
+  "minimum_target": 0,
+  "cancelled_clifford_gates": {
+    "X": 2834,
+    "CX": 1838
+  },
+  "counts": {
+    "other_target_use": 1255,
+    "target_in_control_form": 25,
+    "nonlinear_or_measurement_control_change": 19,
+    "measurement_shared": 1,
+    "guard_boundary": 14,
+    "affine_phase_candidate": 1
+  },
+  "candidate_count": 1,
+  "candidates": [
+    {
+      "start": 12830,
+      "finish": 12874,
+      "target": 22,
+      "original_controls": [
+        21,
+        15
+      ],
+      "fanouts": 2,
+      "measurement": "b3001",
+      "fixups": [
+        12875,
+        12876,
+        12877,
+        12878,
+        12879,
+        12880,
+        12881,
+        12882,
+        12883,
+        12884,
+        12885,
+        12886,
+        12887,
+        12888,
+        12889,
+        12890,
+        12891,
+        12892
+      ],
+      "transported_A": 3932160,
+      "transported_B": 1075675136
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "before": {
+    "error_1": 0.019999999979999645,
+    "error_2": 0.019999999981000056,
+    "Lambda": 282.4318159396873,
+    "E_SOS": -22144.188248000042,
+    "E_gap": 3.91489800004274,
+    "lambda_eff": 46.86210704173153,
+    "gap_in_domain": true
+  },
+  "baseline_cost": 244109870.41215408,
+  "baseline_loader": 3220,
+  "variants": [
+    {
+      "parts": 2,
+      "shape": [
+        18,
+        127,
+        23
+      ],
+      "selection_bits": 12,
+      "metrics": {
+        "error_1": 0.01999999997999997,
+        "error_2": 0.019999999981000056,
+        "Lambda": 282.4318159396872,
+        "E_SOS": -22144.188248000042,
+        "E_gap": 3.91489800004274,
+        "lambda_eff": 46.86210704173152,
+        "gap_in_domain": true
+      },
+      "total_qubits": 406,
+      "heuristic_toffoli": 6500,
+      "cost_if_original3220_oracle_could_be_reused_for_free": 246196640.03872237,
+      "max_integer_loader_for_strict_improvement": 3165,
+      "oracle_wrapper_is_optimistic_not_implemented": true
+    },
+    {
+      "parts": 3,
+      "shape": [
+        27,
+        127,
+        15
+      ],
+      "selection_bits": 12,
+      "metrics": {
+        "error_1": 0.019999999979999645,
+        "error_2": 0.019999999981000056,
+        "Lambda": 282.4318159396873,
+        "E_SOS": -22144.188248000042,
+        "E_gap": 3.91489800004274,
+        "lambda_eff": 46.86210704173153,
+        "gap_in_domain": true
+      },
+      "total_qubits": 406,
+      "heuristic_toffoli": 6422,
+      "cost_if_original3220_oracle_could_be_reused_for_free": 244712610.83292484,
+      "max_integer_loader_for_strict_improvement": 3204,
+      "oracle_wrapper_is_optimistic_not_implemented": true
+    }
+  ]
+}
