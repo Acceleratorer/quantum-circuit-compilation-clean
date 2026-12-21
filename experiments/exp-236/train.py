@@ -1,5 +1,6 @@
 """Jointly train continuous chemistry vectors and weights from exp-228."""
 import io
+import hashlib
 import json
 from pathlib import Path
 import sys
@@ -40,9 +41,22 @@ def initialize(archive,verifier_dir,previous):
     return inputs,all_vectors[:76],initial_u,w,target,float(data['error_2'])
 
 
-def run(archive,verifier_dir,previous,output,maxiter=100):
+def run(archive,verifier_dir,previous,output,maxiter=100,warm_start=None):
     started = time.perf_counter()
     inputs,one_body,u,w,target,initial = initialize(archive,verifier_dir,previous)
+    provenance = None
+    if warm_start is not None:
+        source = Path(warm_start)
+        assert source.resolve()!=Path(output).resolve(),'Use a separate output for the new run'
+        with np.load(source/'best.npz') as data:
+            assert data['U'].shape==u.shape and data['W'].shape==w.shape
+            assert data['one_body'].shape==one_body.shape
+            u,w,one_body = data['U'].copy(),data['W'].copy(),data['one_body'].copy()
+        prior = json.loads((source/'summary.json').read_text())
+        initial = prior['final_error'] if 'final_error' in prior else prior['checkpoint_error']
+        with (source/'best.npz').open('rb') as stream:
+            digest = hashlib.file_digest(stream,'sha256').hexdigest()
+        provenance = dict(directory=str(source),npz_sha256=digest,optimizer_history_reset=True)
     model = Model(target,76,w.shape,float(np.sqrt(np.mean(w*w))))
     y = model.pack(u,w)
     np.testing.assert_allclose(model.direct_error(y),initial,atol=1e-9)
@@ -50,6 +64,7 @@ def run(archive,verifier_dir,previous,output,maxiter=100):
     last = {}
     report = dict(shape=list(w.shape),initial_error=initial,iterations=[],evaluations=0,
                   parameters=len(y),weight_scale=model.weight_scale)
+    if provenance is not None: report['warm_start'] = provenance
     output = Path(output)
     output.mkdir(parents=True,exist_ok=True)
     def objective(z):
@@ -63,6 +78,7 @@ def run(archive,verifier_dir,previous,output,maxiter=100):
     def checkpoint():
         a,b,_ = model.unpack(best['y'])
         np.savez(output/'best.npz',U=a,W=b,one_body=one_body)
+        report['checkpoint_error'] = float(np.sqrt(max(0,4*best['value'])))
         (output/'summary.json').write_text(json.dumps(report,indent=2))
     def callback(z):
         nonlocal iteration
@@ -84,4 +100,5 @@ def run(archive,verifier_dir,previous,output,maxiter=100):
 
 
 if __name__=='__main__':
-    run(*sys.argv[1:5],maxiter=int(sys.argv[5]) if len(sys.argv)>5 else 100)
+    run(*sys.argv[1:5],maxiter=int(sys.argv[5]) if len(sys.argv)>5 else 100,
+        warm_start=sys.argv[6] if len(sys.argv)>6 else None)
