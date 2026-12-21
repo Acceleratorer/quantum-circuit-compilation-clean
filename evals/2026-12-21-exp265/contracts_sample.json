@@ -1,0 +1,1068 @@
+{
+  "scope": "Stratified sample",
+  "source_kmb_sha256": "41ac27107e5494356d00fc8f5533ee6ef4729b0d3546183e10b5016c8806f18b",
+  "source_kmx_sha256": "be09b25a3bbfb4b0904558130dd88d1497859db68a11faa6261cfaf553a556b0",
+  "boundary_observations_zero_based": {
+    "input_after_line": 30886,
+    "output_after_line": 31362
+  },
+  "selected_register": "r0 / x",
+  "selected_physical_bits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "flag_profile_wire_order": [
+    25,
+    26,
+    28,
+    29,
+    31,
+    32,
+    33
+  ],
+  "class_flag_profiles": [
+    75,
+    50,
+    2,
+    117,
+    69,
+    60,
+    4,
+    112,
+    64,
+    40,
+    0
+  ],
+  "exp221_expected_class_flag_profiles": [
+    111,
+    127,
+    123,
+    115,
+    119,
+    103,
+    102,
+    100,
+    96,
+    32,
+    0
+  ],
+  "exp221_flag_mapping_matches": false,
+  "runs": [
+    {
+      "measurement_pattern": 0,
+      "inputs": 1060,
+      "elapsed_seconds": 0.0340117999994618,
+      "class_profiles_constant": true,
+      "selected_output_equals_x": true,
+      "selected_input_equals_inverse_route_x": true,
+      "scratch_boundaries_zero": true
+    },
+    {
+      "measurement_pattern": 1,
+      "inputs": 1060,
+      "elapsed_seconds": 0.03721190000032948,
+      "class_profiles_constant": true,
+      "selected_output_equals_x": true,
+      "selected_input_equals_inverse_route_x": true,
+      "scratch_boundaries_zero": true
+    },
+    {
+      "measurement_pattern": 265,
+      "inputs": 1060,
+      "elapsed_seconds": 0.03691430000071705,
+      "class_profiles_constant": true,
+      "selected_output_equals_x": true,
+      "selected_input_equals_inverse_route_x": true,
+      "scratch_boundaries_zero": true
+    }
+  ],
+  "full_legal_x_checked": false,
+  "phase_claim": false,
+  "partial_domain_lane_maps": [
+    {
+      "magnitude_class": 0,
+      "flag_profile": 75,
+      "legal_x_inclusive": [
+        1,
+        3
+      ],
+      "selected_domain_bit_count": 2,
+      "lane_domain_bit_count": 1,
+      "inverse_lane_columns": [
+        397
+      ]
+    },
+    {
+      "magnitude_class": 1,
+      "flag_profile": 50,
+      "legal_x_inclusive": [
+        4,
+        15
+      ],
+      "selected_domain_bit_count": 4,
+      "lane_domain_bit_count": 2,
+      "inverse_lane_columns": [
+        512,
+        397
+      ]
+    },
+    {
+      "magnitude_class": 2,
+      "flag_profile": 2,
+      "legal_x_inclusive": [
+        16,
+        63
+      ],
+      "selected_domain_bit_count": 6,
+      "lane_domain_bit_count": 3,
+      "inverse_lane_columns": [
+        256,
+        512,
+        397
+      ]
+    },
+    {
+      "magnitude_class": 3,
+      "flag_profile": 117,
+      "legal_x_inclusive": [
+        64,
+        255
+      ],
+      "selected_domain_bit_count": 8,
+      "lane_domain_bit_count": 4,
+      "inverse_lane_columns": [
+        128,
+        256,
+        512,
+        397
+      ]
+    },
+    {
+      "magnitude_class": 4,
+      "flag_profile": 69,
+      "legal_x_inclusive": [
+        256,
+        1023
+      ],
+      "selected_domain_bit_count": 10,
+      "lane_domain_bit_count": 5,
+      "inverse_lane_columns": [
+        64,
+        128,
+        256,
+        512,
+        397
+      ]
+    },
+    {
+      "magnitude_class": 5,
+      "flag_profile": 60,
+      "legal_x_inclusive": [
+        1024,
+        4095
+      ],
+      "selected_domain_bit_count": 12,
+      "lane_domain_bit_count": 6,
+      "inverse_lane_columns": [
+        32,
+        64,
+        128,
+        256,
+        512,
+        397
+      ]
+    },
+    {
+      "magnitude_class": 6,
+      "flag_profile": 4,
+      "legal_x_inclusive": [
+        4096,
+        16383
+      ],
+      "selected_domain_bit_count": 14,
+      "lane_domain_bit_count": 7,
+      "inverse_lane_columns": [
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        397
+      ]
+    },
+    {
+      "magnitude_class": 7,
+      "flag_profile": 112,
+      "legal_x_inclusive": [
+        16384,
+        65535
+      ],
+      "selected_domain_bit_count": 16,
+      "lane_domain_bit_count": 8,
+      "inverse_lane_columns": [
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        397
+      ]
+    },
+    {
+      "magnitude_class": 8,
+      "flag_profile": 64,
+      "legal_x_inclusive": [
+        65536,
+        262143
+      ],
+      "selected_domain_bit_count": 18,
+      "lane_domain_bit_count": 9,
+      "inverse_lane_columns": [
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        397
+      ]
+    },
+    {
+      "magnitude_class": 9,
+      "flag_profile": 40,
+      "legal_x_inclusive": [
+        262144,
+        1048575
+      ],
+      "selected_domain_bit_count": 20,
+      "lane_domain_bit_count": 10,
+      "inverse_lane_columns": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        397
+      ]
+    },
+    {
+      "magnitude_class": 10,
+      "flag_profile": 0,
+      "legal_x_inclusive": [
+        1048576,
+        3133452
+      ],
+      "selected_domain_bit_count": 22,
+      "lane_domain_bit_count": 10,
+      "inverse_lane_columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512
+      ]
+    }
+  ],
+  "partial_domain_orientation": "Output x columns -> input of current route; identical lanes",
+  "domain_span_reason": "Each class contains its leading power of4 and XOR with every lower basis bit; last class also contains bit21.",
+  "achievable_parity_cuts": [
+    {
+      "cut": 7,
+      "flag_control_masks": [
+        2
+      ]
+    },
+    {
+      "cut": 25,
+      "flag_control_masks": [
+        1
+      ]
+    },
+    {
+      "cut": 30,
+      "flag_control_masks": [
+        3
+      ]
+    },
+    {
+      "cut": 33,
+      "flag_control_masks": [
+        56
+      ]
+    },
+    {
+      "cut": 38,
+      "flag_control_masks": [
+        58
+      ]
+    },
+    {
+      "cut": 56,
+      "flag_control_masks": [
+        57
+      ]
+    },
+    {
+      "cut": 63,
+      "flag_control_masks": [
+        59
+      ]
+    },
+    {
+      "cut": 64,
+      "flag_control_masks": [
+        61
+      ]
+    },
+    {
+      "cut": 71,
+      "flag_control_masks": [
+        63
+      ]
+    },
+    {
+      "cut": 89,
+      "flag_control_masks": [
+        60
+      ]
+    },
+    {
+      "cut": 94,
+      "flag_control_masks": [
+        62
+      ]
+    },
+    {
+      "cut": 97,
+      "flag_control_masks": [
+        5
+      ]
+    },
+    {
+      "cut": 102,
+      "flag_control_masks": [
+        7
+      ]
+    },
+    {
+      "cut": 120,
+      "flag_control_masks": [
+        4
+      ]
+    },
+    {
+      "cut": 127,
+      "flag_control_masks": [
+        6
+      ]
+    },
+    {
+      "cut": 139,
+      "flag_control_masks": [
+        40
+      ]
+    },
+    {
+      "cut": 140,
+      "flag_control_masks": [
+        42
+      ]
+    },
+    {
+      "cut": 146,
+      "flag_control_masks": [
+        41
+      ]
+    },
+    {
+      "cut": 149,
+      "flag_control_masks": [
+        43
+      ]
+    },
+    {
+      "cut": 170,
+      "flag_control_masks": [
+        16
+      ]
+    },
+    {
+      "cut": 173,
+      "flag_control_masks": [
+        18
+      ]
+    },
+    {
+      "cut": 179,
+      "flag_control_masks": [
+        17
+      ]
+    },
+    {
+      "cut": 180,
+      "flag_control_masks": [
+        19
+      ]
+    },
+    {
+      "cut": 203,
+      "flag_control_masks": [
+        21
+      ]
+    },
+    {
+      "cut": 204,
+      "flag_control_masks": [
+        23
+      ]
+    },
+    {
+      "cut": 210,
+      "flag_control_masks": [
+        20
+      ]
+    },
+    {
+      "cut": 213,
+      "flag_control_masks": [
+        22
+      ]
+    },
+    {
+      "cut": 234,
+      "flag_control_masks": [
+        45
+      ]
+    },
+    {
+      "cut": 237,
+      "flag_control_masks": [
+        47
+      ]
+    },
+    {
+      "cut": 243,
+      "flag_control_masks": [
+        44
+      ]
+    },
+    {
+      "cut": 244,
+      "flag_control_masks": [
+        46
+      ]
+    },
+    {
+      "cut": 267,
+      "flag_control_masks": [
+        105
+      ]
+    },
+    {
+      "cut": 268,
+      "flag_control_masks": [
+        107
+      ]
+    },
+    {
+      "cut": 274,
+      "flag_control_masks": [
+        104
+      ]
+    },
+    {
+      "cut": 277,
+      "flag_control_masks": [
+        106
+      ]
+    },
+    {
+      "cut": 298,
+      "flag_control_masks": [
+        81
+      ]
+    },
+    {
+      "cut": 301,
+      "flag_control_masks": [
+        83
+      ]
+    },
+    {
+      "cut": 307,
+      "flag_control_masks": [
+        80
+      ]
+    },
+    {
+      "cut": 308,
+      "flag_control_masks": [
+        82
+      ]
+    },
+    {
+      "cut": 331,
+      "flag_control_masks": [
+        84
+      ]
+    },
+    {
+      "cut": 332,
+      "flag_control_masks": [
+        86
+      ]
+    },
+    {
+      "cut": 338,
+      "flag_control_masks": [
+        85
+      ]
+    },
+    {
+      "cut": 341,
+      "flag_control_masks": [
+        87
+      ]
+    },
+    {
+      "cut": 362,
+      "flag_control_masks": [
+        108
+      ]
+    },
+    {
+      "cut": 365,
+      "flag_control_masks": [
+        110
+      ]
+    },
+    {
+      "cut": 371,
+      "flag_control_masks": [
+        109
+      ]
+    },
+    {
+      "cut": 372,
+      "flag_control_masks": [
+        111
+      ]
+    },
+    {
+      "cut": 384,
+      "flag_control_masks": [
+        65
+      ]
+    },
+    {
+      "cut": 391,
+      "flag_control_masks": [
+        67
+      ]
+    },
+    {
+      "cut": 409,
+      "flag_control_masks": [
+        64
+      ]
+    },
+    {
+      "cut": 414,
+      "flag_control_masks": [
+        66
+      ]
+    },
+    {
+      "cut": 417,
+      "flag_control_masks": [
+        121
+      ]
+    },
+    {
+      "cut": 422,
+      "flag_control_masks": [
+        123
+      ]
+    },
+    {
+      "cut": 440,
+      "flag_control_masks": [
+        120
+      ]
+    },
+    {
+      "cut": 447,
+      "flag_control_masks": [
+        122
+      ]
+    },
+    {
+      "cut": 448,
+      "flag_control_masks": [
+        124
+      ]
+    },
+    {
+      "cut": 455,
+      "flag_control_masks": [
+        126
+      ]
+    },
+    {
+      "cut": 473,
+      "flag_control_masks": [
+        125
+      ]
+    },
+    {
+      "cut": 478,
+      "flag_control_masks": [
+        127
+      ]
+    },
+    {
+      "cut": 481,
+      "flag_control_masks": [
+        68
+      ]
+    },
+    {
+      "cut": 486,
+      "flag_control_masks": [
+        70
+      ]
+    },
+    {
+      "cut": 504,
+      "flag_control_masks": [
+        69
+      ]
+    },
+    {
+      "cut": 511,
+      "flag_control_masks": [
+        71
+      ]
+    },
+    {
+      "cut": 512,
+      "flag_control_masks": [
+        48
+      ]
+    },
+    {
+      "cut": 519,
+      "flag_control_masks": [
+        50
+      ]
+    },
+    {
+      "cut": 537,
+      "flag_control_masks": [
+        49
+      ]
+    },
+    {
+      "cut": 542,
+      "flag_control_masks": [
+        51
+      ]
+    },
+    {
+      "cut": 545,
+      "flag_control_masks": [
+        8
+      ]
+    },
+    {
+      "cut": 550,
+      "flag_control_masks": [
+        10
+      ]
+    },
+    {
+      "cut": 568,
+      "flag_control_masks": [
+        9
+      ]
+    },
+    {
+      "cut": 575,
+      "flag_control_masks": [
+        11
+      ]
+    },
+    {
+      "cut": 576,
+      "flag_control_masks": [
+        13
+      ]
+    },
+    {
+      "cut": 583,
+      "flag_control_masks": [
+        15
+      ]
+    },
+    {
+      "cut": 601,
+      "flag_control_masks": [
+        12
+      ]
+    },
+    {
+      "cut": 606,
+      "flag_control_masks": [
+        14
+      ]
+    },
+    {
+      "cut": 609,
+      "flag_control_masks": [
+        53
+      ]
+    },
+    {
+      "cut": 614,
+      "flag_control_masks": [
+        55
+      ]
+    },
+    {
+      "cut": 632,
+      "flag_control_masks": [
+        52
+      ]
+    },
+    {
+      "cut": 639,
+      "flag_control_masks": [
+        54
+      ]
+    },
+    {
+      "cut": 651,
+      "flag_control_masks": [
+        24
+      ]
+    },
+    {
+      "cut": 652,
+      "flag_control_masks": [
+        26
+      ]
+    },
+    {
+      "cut": 658,
+      "flag_control_masks": [
+        25
+      ]
+    },
+    {
+      "cut": 661,
+      "flag_control_masks": [
+        27
+      ]
+    },
+    {
+      "cut": 682,
+      "flag_control_masks": [
+        32
+      ]
+    },
+    {
+      "cut": 685,
+      "flag_control_masks": [
+        34
+      ]
+    },
+    {
+      "cut": 691,
+      "flag_control_masks": [
+        33
+      ]
+    },
+    {
+      "cut": 692,
+      "flag_control_masks": [
+        35
+      ]
+    },
+    {
+      "cut": 715,
+      "flag_control_masks": [
+        37
+      ]
+    },
+    {
+      "cut": 716,
+      "flag_control_masks": [
+        39
+      ]
+    },
+    {
+      "cut": 722,
+      "flag_control_masks": [
+        36
+      ]
+    },
+    {
+      "cut": 725,
+      "flag_control_masks": [
+        38
+      ]
+    },
+    {
+      "cut": 746,
+      "flag_control_masks": [
+        29
+      ]
+    },
+    {
+      "cut": 749,
+      "flag_control_masks": [
+        31
+      ]
+    },
+    {
+      "cut": 755,
+      "flag_control_masks": [
+        28
+      ]
+    },
+    {
+      "cut": 756,
+      "flag_control_masks": [
+        30
+      ]
+    },
+    {
+      "cut": 779,
+      "flag_control_masks": [
+        89
+      ]
+    },
+    {
+      "cut": 780,
+      "flag_control_masks": [
+        91
+      ]
+    },
+    {
+      "cut": 786,
+      "flag_control_masks": [
+        88
+      ]
+    },
+    {
+      "cut": 789,
+      "flag_control_masks": [
+        90
+      ]
+    },
+    {
+      "cut": 810,
+      "flag_control_masks": [
+        97
+      ]
+    },
+    {
+      "cut": 813,
+      "flag_control_masks": [
+        99
+      ]
+    },
+    {
+      "cut": 819,
+      "flag_control_masks": [
+        96
+      ]
+    },
+    {
+      "cut": 820,
+      "flag_control_masks": [
+        98
+      ]
+    },
+    {
+      "cut": 843,
+      "flag_control_masks": [
+        100
+      ]
+    },
+    {
+      "cut": 844,
+      "flag_control_masks": [
+        102
+      ]
+    },
+    {
+      "cut": 850,
+      "flag_control_masks": [
+        101
+      ]
+    },
+    {
+      "cut": 853,
+      "flag_control_masks": [
+        103
+      ]
+    },
+    {
+      "cut": 874,
+      "flag_control_masks": [
+        92
+      ]
+    },
+    {
+      "cut": 877,
+      "flag_control_masks": [
+        94
+      ]
+    },
+    {
+      "cut": 883,
+      "flag_control_masks": [
+        93
+      ]
+    },
+    {
+      "cut": 884,
+      "flag_control_masks": [
+        95
+      ]
+    },
+    {
+      "cut": 896,
+      "flag_control_masks": [
+        113
+      ]
+    },
+    {
+      "cut": 903,
+      "flag_control_masks": [
+        115
+      ]
+    },
+    {
+      "cut": 921,
+      "flag_control_masks": [
+        112
+      ]
+    },
+    {
+      "cut": 926,
+      "flag_control_masks": [
+        114
+      ]
+    },
+    {
+      "cut": 929,
+      "flag_control_masks": [
+        73
+      ]
+    },
+    {
+      "cut": 934,
+      "flag_control_masks": [
+        75
+      ]
+    },
+    {
+      "cut": 952,
+      "flag_control_masks": [
+        72
+      ]
+    },
+    {
+      "cut": 959,
+      "flag_control_masks": [
+        74
+      ]
+    },
+    {
+      "cut": 960,
+      "flag_control_masks": [
+        76
+      ]
+    },
+    {
+      "cut": 967,
+      "flag_control_masks": [
+        78
+      ]
+    },
+    {
+      "cut": 985,
+      "flag_control_masks": [
+        77
+      ]
+    },
+    {
+      "cut": 990,
+      "flag_control_masks": [
+        79
+      ]
+    },
+    {
+      "cut": 993,
+      "flag_control_masks": [
+        116
+      ]
+    },
+    {
+      "cut": 998,
+      "flag_control_masks": [
+        118
+      ]
+    },
+    {
+      "cut": 1016,
+      "flag_control_masks": [
+        117
+      ]
+    },
+    {
+      "cut": 1023,
+      "flag_control_masks": [
+        119
+      ]
+    }
+  ],
+  "parity_cut_count": 127,
+  "limitations": "Three measurement histories only; no route-phase or upstream-change certification."
+}

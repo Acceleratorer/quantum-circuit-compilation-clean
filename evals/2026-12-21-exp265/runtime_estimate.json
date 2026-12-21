@@ -1,0 +1,20 @@
+{
+  "scope": "timing only, no all-x trace run",
+  "runs": [
+    {
+      "inputs": 32768,
+      "seconds": 0.060309099999358295
+    },
+    {
+      "inputs": 65536,
+      "seconds": 0.08409589999973832
+    },
+    {
+      "inputs": 131072,
+      "seconds": 0.138925800000834
+    }
+  ],
+  "estimated_all_x_seconds_per_measurement_pattern": 2.6508306334555702,
+  "estimated_feature_array_megabytes": 103.403916,
+  "warning": "Python big-int and unpack/phase allocations may scale nonlinearly; budget 30seconds and several hundred MB per branch"
+}
