@@ -1,0 +1,16 @@
+{
+  "four_bits": {
+    "checked_members": 16,
+    "changed_members": [],
+    "exact_replay_trials": 60,
+    "best_rebuilt_loader": 3608,
+    "selected_loader": 3220
+  },
+  "five_bits": {
+    "checked_members": 16,
+    "changed_members": [],
+    "exact_replay_trials": 30,
+    "best_rebuilt_loader": 5481,
+    "selected_loader": 3220
+  }
+}

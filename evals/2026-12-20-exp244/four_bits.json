@@ -1,0 +1,576 @@
+{
+  "source_sha256": "b183352b347455bd121c2e3cd5587f72b82ebfb1c94b0ccce494c5c16465f04f",
+  "credit": "ThemBones, chem/tools/chem_loaders_core.py, Kaggle dataset danishlynxthembones/vqcc-thembones-milestone-generators v2 (Apache-2.0), unmodified",
+  "npz_sha256": "bd0ab88237b77ce3c8e614d4fed14f5415bfae9e0a9852bfb5a0830d27533783",
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "effort": 4,
+  "low_bits": 4,
+  "batch": 5,
+  "slots": [
+    {
+      "slot": 0,
+      "parent_toffoli": 244,
+      "selected_toffoli": 244,
+      "selected_seed": null,
+      "sha256": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true,
+          "seconds": 1.2844760000007227
+        },
+        {
+          "seed": 1,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true,
+          "seconds": 1.26860139999917
+        },
+        {
+          "seed": 2,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true,
+          "seconds": 1.272616400001425
+        },
+        {
+          "seed": 3,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true,
+          "seconds": 1.2567355999999563
+        }
+      ]
+    },
+    {
+      "slot": 1,
+      "parent_toffoli": 239,
+      "selected_toffoli": 239,
+      "selected_seed": null,
+      "sha256": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 1.2610505000011472
+        },
+        {
+          "seed": 1,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 1.2591482999996515
+        },
+        {
+          "seed": 2,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 1.260211500000878
+        },
+        {
+          "seed": 3,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 1.2850766999981715
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "selected_seed": null,
+      "sha256": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 231,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.7884384999997565
+        },
+        {
+          "seed": 1,
+          "toffoli": 231,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.8055475000001024
+        },
+        {
+          "seed": 2,
+          "toffoli": 231,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.798244599998725
+        },
+        {
+          "seed": 3,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.7883427000015217
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "parent_toffoli": 200,
+      "selected_toffoli": 200,
+      "selected_seed": null,
+      "sha256": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 226,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.693543999997928
+        },
+        {
+          "seed": 1,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.695757900000899
+        },
+        {
+          "seed": 2,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.7096234999989974
+        },
+        {
+          "seed": 3,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.0152965000015683
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "selected_seed": null,
+      "sha256": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.7668148999982805
+        },
+        {
+          "seed": 1,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.831368300001486
+        },
+        {
+          "seed": 2,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.8701776000016253
+        },
+        {
+          "seed": 3,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.8570381000026828
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "parent_toffoli": 239,
+      "selected_toffoli": 239,
+      "selected_seed": null,
+      "sha256": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 1.2829584999999497
+        },
+        {
+          "seed": 1,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 1.853103599998576
+        },
+        {
+          "seed": 2,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 1.2963455999997677
+        },
+        {
+          "seed": 3,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 1.289435599999706
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "selected_seed": null,
+      "sha256": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.9411301000000094
+        },
+        {
+          "seed": 1,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.9869550000003073
+        },
+        {
+          "seed": 2,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 3.5888012000032177
+        },
+        {
+          "seed": 3,
+          "toffoli": 231,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 3.573484799999278
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "parent_toffoli": 239,
+      "selected_toffoli": 239,
+      "selected_seed": null,
+      "sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 1.2813991000002716
+        },
+        {
+          "seed": 1,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 1.313921199998731
+        },
+        {
+          "seed": 2,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 1.2967433000012534
+        },
+        {
+          "seed": 3,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 1.3116092000018398
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "selected_seed": null,
+      "sha256": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 3.5667054999976244
+        },
+        {
+          "seed": 1,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 8.497319800000696
+        },
+        {
+          "seed": 2,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 8.86327220000021
+        },
+        {
+          "seed": 3,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 8.14032539999971
+        }
+      ]
+    },
+    {
+      "slot": 9,
+      "parent_toffoli": 199,
+      "selected_toffoli": 199,
+      "selected_seed": null,
+      "sha256": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 5.215082599999732
+        },
+        {
+          "seed": 1,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 3.630663400002959
+        },
+        {
+          "seed": 2,
+          "toffoli": 226,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 6.502954200001113
+        },
+        {
+          "seed": 3,
+          "toffoli": 226,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 10.234498100002384
+        }
+      ]
+    },
+    {
+      "slot": 10,
+      "parent_toffoli": 199,
+      "selected_toffoli": 199,
+      "selected_seed": null,
+      "sha256": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 10.326526699998794
+        },
+        {
+          "seed": 1,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 7.113179900003161
+        },
+        {
+          "seed": 2,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 9.770363499999803
+        },
+        {
+          "seed": 3,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 11.687027500000113
+        }
+      ]
+    },
+    {
+      "slot": 11,
+      "parent_toffoli": 238,
+      "selected_toffoli": 238,
+      "selected_seed": null,
+      "sha256": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 7.256491200001619
+        },
+        {
+          "seed": 1,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 6.0205377000020235
+        },
+        {
+          "seed": 2,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.21025390000068
+        },
+        {
+          "seed": 3,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 2.905900300000212
+        }
+      ]
+    },
+    {
+      "slot": 12,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "selected_seed": null,
+      "sha256": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 9.573695300001418
+        },
+        {
+          "seed": 1,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 5.05041010000059
+        },
+        {
+          "seed": 2,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 6.122049400000833
+        },
+        {
+          "seed": 3,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 8.242690300001414
+        }
+      ]
+    },
+    {
+      "slot": 13,
+      "parent_toffoli": 199,
+      "selected_toffoli": 199,
+      "selected_seed": null,
+      "sha256": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 7.629823999999644
+        },
+        {
+          "seed": 1,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 7.516080699999293
+        },
+        {
+          "seed": 2,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 8.856598100002884
+        },
+        {
+          "seed": 3,
+          "toffoli": 226,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 8.372992299999169
+        }
+      ]
+    },
+    {
+      "slot": 14,
+      "parent_toffoli": 199,
+      "selected_toffoli": 199,
+      "selected_seed": null,
+      "sha256": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 226,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 5.288555499999347
+        },
+        {
+          "seed": 1,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 5.332779899999878
+        },
+        {
+          "seed": 2,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 6.3538824999995995
+        },
+        {
+          "seed": 3,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true,
+          "seconds": 6.635217799997918
+        }
+      ]
+    }
+  ],
+  "status": "complete",
+  "parent_loader": 3220,
+  "selected_loader": 3220,
+  "seconds": 263.7952962999989,
+  "improves": false
+}

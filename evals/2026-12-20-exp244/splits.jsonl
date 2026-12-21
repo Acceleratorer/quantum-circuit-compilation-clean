@@ -1,0 +1,3 @@
+{"low_bits": 3, "error": "caches do not fit: 144 high monomials, 82 slots (lb=3)"}
+{"low_bits": 5, "infra": 58, "mixed_columns": 30}
+{"low_bits": 4, "infra": 80, "mixed_columns": 30}
