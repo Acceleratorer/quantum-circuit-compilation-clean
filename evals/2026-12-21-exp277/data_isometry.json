@@ -1,0 +1,4386 @@
+{
+  "source_sha256": "be09b25a3bbfb4b0904558130dd88d1497859db68a11faa6261cfaf553a556b0",
+  "pressure_json_sha256": "db8e1e7d0a1ceaccb255f7e146175cd56c395321150bdb0c0ec10b9daf7307c5",
+  "distinct_static_regions": 211,
+  "relation_variant_rows": 211,
+  "pattern_interval_observations": 593,
+  "counts": {
+    "control_changes_along_v": 168,
+    "generic_data_isometry": 5,
+    "M_singular": 11,
+    "excluded": 27
+  },
+  "exclusion_reasons": {
+    "other_toffoli": 3,
+    "condition_stack": 22,
+    "conditional_data": 2
+  },
+  "scope": "Exact generic 35-coordinate data algebra conditional on sampled entry dependencies. No phase or all-domain entry-relation proof; no 35-qubit full-circuit claim.",
+  "witnesses": {
+    "control_changes_along_v": [
+      {
+        "start_1based": 342,
+        "stop_1based": 401,
+        "patterns": [
+          0,
+          1,
+          276
+        ],
+        "sampled_dependency_mask": 8388608,
+        "status": "control_changes_along_v",
+        "M_rank": 35,
+        "v": 19327353168,
+        "control_shifts": [
+          0,
+          1
+        ],
+        "nonlinear_output_mask": 64,
+        "entry_target": 22,
+        "measured_wire": 22,
+        "output_constant": 0
+      },
+      {
+        "start_1based": 6139,
+        "stop_1based": 6145,
+        "patterns": [
+          0,
+          1,
+          276
+        ],
+        "sampled_dependency_mask": 68719476736,
+        "status": "control_changes_along_v",
+        "M_rank": 35,
+        "v": 25165824,
+        "control_shifts": [
+          1,
+          0
+        ],
+        "nonlinear_output_mask": 17179869184,
+        "entry_target": 35,
+        "measured_wire": 24,
+        "output_constant": 0
+      },
+      {
+        "start_1based": 6148,
+        "stop_1based": 6154,
+        "patterns": [
+          0,
+          1,
+          276
+        ],
+        "sampled_dependency_mask": 33554432,
+        "status": "control_changes_along_v",
+        "M_rank": 35,
+        "v": 17179870208,
+        "control_shifts": [
+          1,
+          0
+        ],
+        "nonlinear_output_mask": 16777216,
+        "entry_target": 24,
+        "measured_wire": 35,
+        "output_constant": 0
+      },
+      {
+        "start_1based": 6157,
+        "stop_1based": 6163,
+        "patterns": [
+          0,
+          1,
+          276
+        ],
+        "sampled_dependency_mask": 68719476736,
+        "status": "control_changes_along_v",
+        "M_rank": 35,
+        "v": 16779264,
+        "control_shifts": [
+          1,
+          0
+        ],
+        "nonlinear_output_mask": 17179869184,
+        "entry_target": 35,
+        "measured_wire": 24,
+        "output_constant": 0
+      }
+    ],
+    "generic_data_isometry": [
+      {
+        "start_1based": 1707,
+        "stop_1based": 1713,
+        "patterns": [
+          0,
+          1,
+          276
+        ],
+        "sampled_dependency_mask": 68719476736,
+        "status": "generic_data_isometry",
+        "M_rank": 35,
+        "v": 16384,
+        "control_shifts": [
+          0,
+          0
+        ],
+        "nonlinear_output_mask": 16384,
+        "entry_target": 35,
+        "measured_wire": 35,
+        "output_constant": 0
+      },
+      {
+        "start_1based": 10536,
+        "stop_1based": 10543,
+        "patterns": [
+          0,
+          1,
+          276
+        ],
+        "sampled_dependency_mask": 1572864,
+        "status": "generic_data_isometry",
+        "M_rank": 35,
+        "v": 0,
+        "control_shifts": [
+          0,
+          0
+        ],
+        "nonlinear_output_mask": 0,
+        "entry_target": 19,
+        "measured_wire": 19,
+        "output_constant": 0
+      },
+      {
+        "start_1based": 10568,
+        "stop_1based": 10575,
+        "patterns": [
+          0,
+          1,
+          276
+        ],
+        "sampled_dependency_mask": 1572864,
+        "status": "generic_data_isometry",
+        "M_rank": 35,
+        "v": 0,
+        "control_shifts": [
+          0,
+          0
+        ],
+        "nonlinear_output_mask": 0,
+        "entry_target": 19,
+        "measured_wire": 19,
+        "output_constant": 0
+      },
+      {
+        "start_1based": 10791,
+        "stop_1based": 10798,
+        "patterns": [
+          0,
+          1,
+          276
+        ],
+        "sampled_dependency_mask": 1572864,
+        "status": "generic_data_isometry",
+        "M_rank": 35,
+        "v": 0,
+        "control_shifts": [
+          0,
+          0
+        ],
+        "nonlinear_output_mask": 0,
+        "entry_target": 19,
+        "measured_wire": 19,
+        "output_constant": 0
+      }
+    ],
+    "M_singular": [
+      {
+        "start_1based": 6197,
+        "stop_1based": 6207,
+        "patterns": [
+          0,
+          1,
+          276
+        ],
+        "sampled_dependency_mask": 68719476736,
+        "status": "M_singular",
+        "M_rank": 34,
+        "entry_target": 35,
+        "measured_wire": 34,
+        "output_constant": 4096
+      },
+      {
+        "start_1based": 9135,
+        "stop_1based": 9140,
+        "patterns": [
+          0,
+          1,
+          276
+        ],
+        "sampled_dependency_mask": 268435456,
+        "status": "M_singular",
+        "M_rank": 34,
+        "entry_target": 27,
+        "measured_wire": 18,
+        "output_constant": 67108864
+      },
+      {
+        "start_1based": 9226,
+        "stop_1based": 9246,
+        "patterns": [
+          0,
+          1,
+          276
+        ],
+        "sampled_dependency_mask": 524288,
+        "status": "M_singular",
+        "M_rank": 34,
+        "entry_target": 18,
+        "measured_wire": 19,
+        "output_constant": 524288
+      },
+      {
+        "start_1based": 9434,
+        "stop_1based": 9436,
+        "patterns": [
+          0,
+          1,
+          276
+        ],
+        "sampled_dependency_mask": 2097152,
+        "status": "M_singular",
+        "M_rank": 34,
+        "entry_target": 20,
+        "measured_wire": 19,
+        "output_constant": 0
+      }
+    ],
+    "excluded": [
+      {
+        "start_1based": 10633,
+        "stop_1based": 10730,
+        "patterns": [
+          0,
+          276
+        ],
+        "sampled_dependency_mask": 524288,
+        "status": "excluded",
+        "reason": "other_toffoli"
+      },
+      {
+        "start_1based": 11312,
+        "stop_1based": 11327,
+        "patterns": [
+          0,
+          1,
+          276
+        ],
+        "sampled_dependency_mask": 524288,
+        "status": "excluded",
+        "reason": "condition_stack"
+      },
+      {
+        "start_1based": 11351,
+        "stop_1based": 11377,
+        "patterns": [
+          0,
+          1,
+          276
+        ],
+        "sampled_dependency_mask": 1048576,
+        "status": "excluded",
+        "reason": "condition_stack"
+      },
+      {
+        "start_1based": 16301,
+        "stop_1based": 16317,
+        "patterns": [
+          0
+        ],
+        "sampled_dependency_mask": 34359738368,
+        "status": "excluded",
+        "reason": "condition_stack"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "start_1based": 342,
+      "stop_1based": 401,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 19327353168,
+      "control_shifts": [
+        0,
+        1
+      ],
+      "nonlinear_output_mask": 64,
+      "entry_target": 22,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 1707,
+      "stop_1based": 1713,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "generic_data_isometry",
+      "M_rank": 35,
+      "v": 16384,
+      "control_shifts": [
+        0,
+        0
+      ],
+      "nonlinear_output_mask": 16384,
+      "entry_target": 35,
+      "measured_wire": 35,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6139,
+      "stop_1based": 6145,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 25165824,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 24,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6148,
+      "stop_1based": 6154,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 33554432,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 17179870208,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 16777216,
+      "entry_target": 24,
+      "measured_wire": 35,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6157,
+      "stop_1based": 6163,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 16779264,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 24,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6166,
+      "stop_1based": 6172,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 33554432,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 25769803776,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 16777216,
+      "entry_target": 24,
+      "measured_wire": 35,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6197,
+      "stop_1based": 6207,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "M_singular",
+      "M_rank": 34,
+      "entry_target": 35,
+      "measured_wire": 34,
+      "output_constant": 4096
+    },
+    {
+      "start_1based": 6213,
+      "stop_1based": 6219,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 17188257792,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 34,
+      "measured_wire": 35,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6223,
+      "stop_1based": 6231,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 17246978048,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 34,
+      "output_constant": 67108864
+    },
+    {
+      "start_1based": 6234,
+      "stop_1based": 6240,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 17179869184,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 34,
+      "measured_wire": 35,
+      "output_constant": 17179869185
+    },
+    {
+      "start_1based": 6242,
+      "stop_1based": 6246,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 17179869184,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 34,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6249,
+      "stop_1based": 6255,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 17196646400,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 34,
+      "measured_wire": 35,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6587,
+      "stop_1based": 6593,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67174400,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6596,
+      "stop_1based": 6602,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4325376,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6605,
+      "stop_1based": 6611,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67371008,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6699,
+      "stop_1based": 6705,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67174400,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6708,
+      "stop_1based": 6714,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4325376,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6717,
+      "stop_1based": 6723,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67371008,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6726,
+      "stop_1based": 6732,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4718592,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6815,
+      "stop_1based": 6821,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6824,
+      "stop_1based": 6830,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6833,
+      "stop_1based": 6839,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6842,
+      "stop_1based": 6848,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6851,
+      "stop_1based": 6857,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6860,
+      "stop_1based": 6866,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 6997,
+      "stop_1based": 7003,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7006,
+      "stop_1based": 7012,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7015,
+      "stop_1based": 7021,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7024,
+      "stop_1based": 7030,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7033,
+      "stop_1based": 7039,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7042,
+      "stop_1based": 7048,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7109,
+      "stop_1based": 7115,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7118,
+      "stop_1based": 7124,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7127,
+      "stop_1based": 7133,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7136,
+      "stop_1based": 7142,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7145,
+      "stop_1based": 7151,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7154,
+      "stop_1based": 7160,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7221,
+      "stop_1based": 7227,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7230,
+      "stop_1based": 7236,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7239,
+      "stop_1based": 7245,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7248,
+      "stop_1based": 7254,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7257,
+      "stop_1based": 7263,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7266,
+      "stop_1based": 7272,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7333,
+      "stop_1based": 7339,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7342,
+      "stop_1based": 7348,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7351,
+      "stop_1based": 7357,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7360,
+      "stop_1based": 7366,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7369,
+      "stop_1based": 7375,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7378,
+      "stop_1based": 7384,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7445,
+      "stop_1based": 7451,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7454,
+      "stop_1based": 7460,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7463,
+      "stop_1based": 7469,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7472,
+      "stop_1based": 7478,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7481,
+      "stop_1based": 7487,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7490,
+      "stop_1based": 7496,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7557,
+      "stop_1based": 7563,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7566,
+      "stop_1based": 7572,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7575,
+      "stop_1based": 7581,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7584,
+      "stop_1based": 7590,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7593,
+      "stop_1based": 7599,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7602,
+      "stop_1based": 7608,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7669,
+      "stop_1based": 7675,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7678,
+      "stop_1based": 7684,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7687,
+      "stop_1based": 7693,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7696,
+      "stop_1based": 7702,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7705,
+      "stop_1based": 7711,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7714,
+      "stop_1based": 7720,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7781,
+      "stop_1based": 7787,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7790,
+      "stop_1based": 7796,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7799,
+      "stop_1based": 7805,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7808,
+      "stop_1based": 7814,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7817,
+      "stop_1based": 7823,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7826,
+      "stop_1based": 7832,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7893,
+      "stop_1based": 7899,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7902,
+      "stop_1based": 7908,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7911,
+      "stop_1based": 7917,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7920,
+      "stop_1based": 7926,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7929,
+      "stop_1based": 7935,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 7938,
+      "stop_1based": 7944,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8005,
+      "stop_1based": 8011,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8014,
+      "stop_1based": 8020,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8023,
+      "stop_1based": 8029,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8032,
+      "stop_1based": 8038,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8041,
+      "stop_1based": 8047,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8050,
+      "stop_1based": 8056,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8117,
+      "stop_1based": 8123,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8126,
+      "stop_1based": 8132,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8135,
+      "stop_1based": 8141,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8144,
+      "stop_1based": 8150,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8153,
+      "stop_1based": 8159,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8162,
+      "stop_1based": 8168,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8229,
+      "stop_1based": 8235,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8238,
+      "stop_1based": 8244,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8247,
+      "stop_1based": 8253,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8256,
+      "stop_1based": 8262,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8265,
+      "stop_1based": 8271,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8274,
+      "stop_1based": 8280,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8341,
+      "stop_1based": 8347,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8350,
+      "stop_1based": 8356,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8359,
+      "stop_1based": 8365,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8368,
+      "stop_1based": 8374,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8377,
+      "stop_1based": 8383,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8386,
+      "stop_1based": 8392,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8453,
+      "stop_1based": 8459,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8462,
+      "stop_1based": 8468,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8471,
+      "stop_1based": 8477,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8480,
+      "stop_1based": 8486,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8489,
+      "stop_1based": 8495,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8498,
+      "stop_1based": 8504,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8562,
+      "stop_1based": 8568,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4259840,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8571,
+      "stop_1based": 8577,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8580,
+      "stop_1based": 8586,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8589,
+      "stop_1based": 8595,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8598,
+      "stop_1based": 8604,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8607,
+      "stop_1based": 8613,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8668,
+      "stop_1based": 8674,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4325376,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8677,
+      "stop_1based": 8683,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67371008,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8686,
+      "stop_1based": 8692,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4718592,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8695,
+      "stop_1based": 8701,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 68157440,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8704,
+      "stop_1based": 8710,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 6291456,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8761,
+      "stop_1based": 8771,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67239936,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 8
+    },
+    {
+      "start_1based": 8778,
+      "stop_1based": 8784,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8787,
+      "stop_1based": 8793,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8796,
+      "stop_1based": 8802,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8805,
+      "stop_1based": 8811,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8855,
+      "stop_1based": 8865,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 4
+    },
+    {
+      "start_1based": 8872,
+      "stop_1based": 8879,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67633152,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8882,
+      "stop_1based": 8888,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5242880,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8891,
+      "stop_1based": 8897,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8939,
+      "stop_1based": 8950,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4718592,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 262146
+    },
+    {
+      "start_1based": 8958,
+      "stop_1based": 8964,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 68157440,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 8967,
+      "stop_1based": 8974,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 6291456,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67108864,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 9010,
+      "stop_1based": 9017,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 69206016,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 9125,
+      "stop_1based": 9133,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 67108864,
+      "control_shifts": [
+        0,
+        1
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 9135,
+      "stop_1based": 9140,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "M_singular",
+      "M_rank": 34,
+      "entry_target": 27,
+      "measured_wire": 18,
+      "output_constant": 67108864
+    },
+    {
+      "start_1based": 9226,
+      "stop_1based": 9246,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 524288,
+      "status": "M_singular",
+      "M_rank": 34,
+      "entry_target": 18,
+      "measured_wire": 19,
+      "output_constant": 524288
+    },
+    {
+      "start_1based": 9434,
+      "stop_1based": 9436,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 2097152,
+      "status": "M_singular",
+      "M_rank": 34,
+      "entry_target": 20,
+      "measured_wire": 19,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 10073,
+      "stop_1based": 10097,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 1048576,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 5377130505,
+      "control_shifts": [
+        0,
+        1
+      ],
+      "nonlinear_output_mask": 5377097737,
+      "entry_target": 19,
+      "measured_wire": 19,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 10238,
+      "stop_1based": 10249,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 1048576,
+      "status": "M_singular",
+      "M_rank": 34,
+      "entry_target": 19,
+      "measured_wire": 18,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 10536,
+      "stop_1based": 10543,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 1572864,
+      "status": "generic_data_isometry",
+      "M_rank": 35,
+      "v": 0,
+      "control_shifts": [
+        0,
+        0
+      ],
+      "nonlinear_output_mask": 0,
+      "entry_target": 19,
+      "measured_wire": 19,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 10568,
+      "stop_1based": 10575,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 1572864,
+      "status": "generic_data_isometry",
+      "M_rank": 35,
+      "v": 0,
+      "control_shifts": [
+        0,
+        0
+      ],
+      "nonlinear_output_mask": 0,
+      "entry_target": 19,
+      "measured_wire": 19,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 10595,
+      "stop_1based": 10598,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 524288,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 262144,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 262144,
+      "entry_target": 18,
+      "measured_wire": 19,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 10633,
+      "stop_1based": 10730,
+      "patterns": [
+        0,
+        276
+      ],
+      "sampled_dependency_mask": 524288,
+      "status": "excluded",
+      "reason": "other_toffoli"
+    },
+    {
+      "start_1based": 10732,
+      "stop_1based": 10737,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 524288,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 262144,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 262144,
+      "entry_target": 18,
+      "measured_wire": 19,
+      "output_constant": 2147483648
+    },
+    {
+      "start_1based": 10791,
+      "stop_1based": 10798,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 1572864,
+      "status": "generic_data_isometry",
+      "M_rank": 35,
+      "v": 0,
+      "control_shifts": [
+        0,
+        0
+      ],
+      "nonlinear_output_mask": 0,
+      "entry_target": 19,
+      "measured_wire": 19,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 10823,
+      "stop_1based": 10830,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 1572864,
+      "status": "generic_data_isometry",
+      "M_rank": 35,
+      "v": 0,
+      "control_shifts": [
+        0,
+        0
+      ],
+      "nonlinear_output_mask": 0,
+      "entry_target": 19,
+      "measured_wire": 19,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 11008,
+      "stop_1based": 11015,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 524288,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 262144,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 262144,
+      "entry_target": 18,
+      "measured_wire": 19,
+      "output_constant": 6442713088
+    },
+    {
+      "start_1based": 11312,
+      "stop_1based": 11327,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 524288,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 11351,
+      "stop_1based": 11377,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 1048576,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 11718,
+      "stop_1based": 11765,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 280494080,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 17246978048,
+      "control_shifts": [
+        1,
+        1
+      ],
+      "nonlinear_output_mask": 8589934592,
+      "entry_target": 20,
+      "measured_wire": 20,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 11774,
+      "stop_1based": 11810,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 36521902080,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 8589934592,
+      "control_shifts": [
+        0,
+        1
+      ],
+      "nonlinear_output_mask": 524288,
+      "entry_target": 20,
+      "measured_wire": 20,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 12472,
+      "stop_1based": 12482,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 8589934592,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 4194305,
+      "entry_target": 22,
+      "measured_wire": 34,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 12655,
+      "stop_1based": 12663,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4194304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 12857,
+      "stop_1based": 12865,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4194304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 13087,
+      "stop_1based": 13095,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4194304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 13326,
+      "stop_1based": 13334,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4194304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 13565,
+      "stop_1based": 13573,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4194304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 13804,
+      "stop_1based": 13812,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4194304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 14043,
+      "stop_1based": 14051,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4194304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 14282,
+      "stop_1based": 14290,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4194304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 14521,
+      "stop_1based": 14529,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4194304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 14760,
+      "stop_1based": 14768,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4194304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 14999,
+      "stop_1based": 15007,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4194304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 15238,
+      "stop_1based": 15246,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4194304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 15477,
+      "stop_1based": 15485,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4194304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 15716,
+      "stop_1based": 15724,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4194304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869184,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 15901,
+      "stop_1based": 15907,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "M_singular",
+      "M_rank": 34,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 2228224
+    },
+    {
+      "start_1based": 15937,
+      "stop_1based": 15950,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 17179901952,
+      "control_shifts": [
+        0,
+        1
+      ],
+      "nonlinear_output_mask": 4194304,
+      "entry_target": 22,
+      "measured_wire": 35,
+      "output_constant": 294912
+    },
+    {
+      "start_1based": 15992,
+      "stop_1based": 16013,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "M_singular",
+      "M_rank": 34,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 32768
+    },
+    {
+      "start_1based": 16273,
+      "stop_1based": 16283,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 4456448,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 67117056,
+      "entry_target": 27,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 16289,
+      "stop_1based": 16296,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "M_singular",
+      "M_rank": 34,
+      "entry_target": 22,
+      "measured_wire": 34,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 16301,
+      "stop_1based": 16317,
+      "patterns": [
+        0
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 16518,
+      "stop_1based": 16534,
+      "patterns": [
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 16571,
+      "stop_1based": 16583,
+      "patterns": [
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "excluded",
+      "reason": "conditional_data"
+    },
+    {
+      "start_1based": 16623,
+      "stop_1based": 16637,
+      "patterns": [
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 16665,
+      "stop_1based": 16679,
+      "patterns": [
+        1
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 16714,
+      "stop_1based": 16728,
+      "patterns": [
+        1
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 17126,
+      "stop_1based": 17142,
+      "patterns": [
+        0
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 17149,
+      "stop_1based": 17191,
+      "patterns": [
+        0
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "excluded",
+      "reason": "other_toffoli"
+    },
+    {
+      "start_1based": 17433,
+      "stop_1based": 17449,
+      "patterns": [
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 17456,
+      "stop_1based": 17468,
+      "patterns": [
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 17480,
+      "stop_1based": 17496,
+      "patterns": [
+        276
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 17503,
+      "stop_1based": 17527,
+      "patterns": [
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 17687,
+      "stop_1based": 17703,
+      "patterns": [
+        1
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 17710,
+      "stop_1based": 17734,
+      "patterns": [
+        1
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 17741,
+      "stop_1based": 17751,
+      "patterns": [
+        1
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "excluded",
+      "reason": "conditional_data"
+    },
+    {
+      "start_1based": 17827,
+      "stop_1based": 17841,
+      "patterns": [
+        1
+      ],
+      "sampled_dependency_mask": 8388608,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 17873,
+      "stop_1based": 17887,
+      "patterns": [
+        1
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 18101,
+      "stop_1based": 18134,
+      "patterns": [
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 18393,
+      "stop_1based": 18445,
+      "patterns": [
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "excluded",
+      "reason": "other_toffoli"
+    },
+    {
+      "start_1based": 19125,
+      "stop_1based": 19165,
+      "patterns": [
+        0
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 19248,
+      "stop_1based": 19264,
+      "patterns": [
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 19271,
+      "stop_1based": 19298,
+      "patterns": [
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 19439,
+      "stop_1based": 19445,
+      "patterns": [
+        1
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 19654,
+      "stop_1based": 19681,
+      "patterns": [
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "excluded",
+      "reason": "condition_stack"
+    },
+    {
+      "start_1based": 20033,
+      "stop_1based": 20046,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "M_singular",
+      "M_rank": 34,
+      "entry_target": 27,
+      "measured_wire": 35,
+      "output_constant": 8192
+    },
+    {
+      "start_1based": 26177,
+      "stop_1based": 26193,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 9437184,
+      "control_shifts": [
+        0,
+        1
+      ],
+      "nonlinear_output_mask": 8594128896,
+      "entry_target": 34,
+      "measured_wire": 23,
+      "output_constant": 37748736
+    },
+    {
+      "start_1based": 26265,
+      "stop_1based": 26276,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 16777216,
+      "status": "M_singular",
+      "M_rank": 34,
+      "entry_target": 23,
+      "measured_wire": 34,
+      "output_constant": 67108864
+    },
+    {
+      "start_1based": 26708,
+      "stop_1based": 26718,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 17180917760,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869185,
+      "entry_target": 34,
+      "measured_wire": 35,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 26894,
+      "stop_1based": 26904,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 17180131328,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 19327352832,
+      "entry_target": 35,
+      "measured_wire": 34,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 26926,
+      "stop_1based": 26936,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 135266304,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 8589934594,
+      "entry_target": 34,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 27148,
+      "stop_1based": 27158,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 8590196736,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 134217729,
+      "entry_target": 27,
+      "measured_wire": 34,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 27180,
+      "stop_1based": 27190,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 1074790400,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 8589934596,
+      "entry_target": 34,
+      "measured_wire": 30,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 27441,
+      "stop_1based": 27451,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 2147483648,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 134479872,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 536870914,
+      "entry_target": 30,
+      "measured_wire": 27,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 27473,
+      "stop_1based": 27483,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 17180917760,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 134217736,
+      "entry_target": 27,
+      "measured_wire": 35,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 27725,
+      "stop_1based": 27732,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "M_singular",
+      "M_rank": 34,
+      "entry_target": 35,
+      "measured_wire": 22,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 27822,
+      "stop_1based": 27832,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 268435456,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 537133056,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 134217732,
+      "entry_target": 27,
+      "measured_wire": 30,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 27854,
+      "stop_1based": 27864,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 2147483648,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 8590983168,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 1073741840,
+      "entry_target": 30,
+      "measured_wire": 34,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 28174,
+      "stop_1based": 28184,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 34359738368,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 1074003968,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 8589934600,
+      "entry_target": 34,
+      "measured_wire": 30,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 28206,
+      "stop_1based": 28216,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 2147483648,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 17180917760,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 1073741856,
+      "entry_target": 30,
+      "measured_wire": 35,
+      "output_constant": 0
+    },
+    {
+      "start_1based": 28507,
+      "stop_1based": 28517,
+      "patterns": [
+        0,
+        1,
+        276
+      ],
+      "sampled_dependency_mask": 68719476736,
+      "status": "control_changes_along_v",
+      "M_rank": 35,
+      "v": 1074790400,
+      "control_shifts": [
+        1,
+        0
+      ],
+      "nonlinear_output_mask": 17179869248,
+      "entry_target": 35,
+      "measured_wire": 30,
+      "output_constant": 0
+    }
+  ]
+}
