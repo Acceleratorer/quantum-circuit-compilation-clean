@@ -6,10 +6,14 @@
     "",
     "exp249-independent"
   ],
-  "status": "full local checks running without complete receipts; Kaggle submission 60210108 COMPLETE at 33.65717",
+  "status": "both full local checks PASS,200540928shots each; Kaggle60210108 COMPLETE33.65717",
   "requested_workers_per_run": 4,
   "available_start_methods": [
     "spawn"
   ],
-  "parallelism": "Official sequential fallback on Windows"
+  "parallelism": "Official sequential fallback on Windows",
+  "results": {
+    "default": "local_full_default.json",
+    "exp249-independent": "local_full_alternate.json"
+  }
 }
