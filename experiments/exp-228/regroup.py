@@ -1,4 +1,4 @@
-"""Fit a 22*63*19 chemistry factorization using subsets of the incumbent leaves."""
+"""Fit regrouped Chemistry factors using subsets of the incumbent leaves."""
 import io
 import json
 import sys
@@ -7,8 +7,10 @@ from pathlib import Path
 import numpy as np
 
 
-def fit(archive,verifier_dir,output,sweeps=100,strategy='overlap',groups_override=None):
+def fit(archive,verifier_dir,output,sweeps=100,strategy='overlap',groups_override=None,shape=(22,63,19)):
     assert strategy in ('overlap','coverage') and sweeps>0
+    rank_r,bases,copies = shape
+    assert 18<=rank_r<=27 and 1<=copies<=bases<=63
     sys.path.insert(0,verifier_dir)
     import verify
     from scoreinfra.dfthc_math import reconstruct_u_vectors
@@ -27,10 +29,11 @@ def fit(archive,verifier_dir,output,sweeps=100,strategy='overlap',groups_overrid
     outside = np.linalg.norm(target-root@reduced@root.T)**2
     coords = root.T@leaves.T
     w = p['W']
-    # Give a third subgroup to the four groups with the greatest rank
-    # tail after 38 columns. Cluster columns by coefficient overlap.
-    priority = np.argsort([np.linalg.norm(np.linalg.svd(coords[:,127*k:127*k+127]@w[k],compute_uv=False)[38:])
-                          for k in range(9)])[-4:]
+    # Allocate any third subgroups by the rank tail after two C-column fits.
+    # Cluster columns by coefficient overlap.
+    extra = rank_r-18
+    priority = (np.argsort([np.linalg.norm(np.linalg.svd(coords[:,127*k:127*k+127]@w[k],compute_uv=False)[2*copies:])
+                           for k in range(9)])[-extra:] if extra else np.array([],dtype=int))
     groups = []
     for k in range(9):
         n = 3 if k in priority else 2
@@ -53,36 +56,37 @@ def fit(archive,verifier_dir,output,sweeps=100,strategy='overlap',groups_overrid
             score = (weights[:,assignment==h]**2).sum(1)
             if strategy=='coverage' and h==1:
                 score[list(used)] = -np.inf
-            selected = np.argsort(score)[-63:]
+            selected = np.argsort(score)[-bases:]
             used.update(selected.tolist())
             groups.append(127*k+selected)
     if groups_override is not None:
         groups = groups_override(coords,reduced)
         priority = np.array([],dtype=int)
-    assert len(groups)==22
+    assert len(groups)==rank_r
     blocks = np.array([np.linalg.qr(coords[:,g],mode='reduced')[0].T for g in groups])
-    flat = blocks.reshape(1386,-1)
-    gram = (flat@flat.T).reshape(22,63,22,63).transpose(0,2,1,3).copy()
+    flat = blocks.reshape(rank_r*bases,-1)
+    gram = (flat@flat.T).reshape(rank_r,bases,rank_r,bases).transpose(0,2,1,3).copy()
     rhs = blocks@reduced@blocks.transpose(0,2,1)
-    b = np.zeros((22,63,63))
-    record = dict(shape=[22,63,19],source='exp-208',strategy=strategy,third_subgroups=priority.tolist(),
+    b = np.zeros((rank_r,bases,bases))
+    record = dict(shape=list(shape),source='exp-208',strategy=strategy,third_subgroups=priority.tolist(),
                   distinct_leaves=len(set(np.concatenate(groups).tolist())),sweeps={})
     print(json.dumps({k:v for k,v in record.items() if k!='sweeps'}),flush=True)
     for step in range(1,sweeps+1):
-        for k in range(22):
+        for k in range(rank_r):
             local = rhs[k]-sum(gram[k]@b@gram[k].transpose(0,2,1))+b[k]
             d,u = np.linalg.eigh(local)
-            x = u[:,-19:]*np.sqrt(np.maximum(d[-19:],0))
+            x = u[:,-copies:]*np.sqrt(np.maximum(d[-copies:],0))
             b[k] = x@x.T
         if step==1 or step%10==0:
             delta = reduced-sum(blocks.transpose(0,2,1)@b@blocks)
             error = float(np.sqrt(outside+np.linalg.norm(delta)**2))
             record['sweeps'][step] = error
             print(step,error,flush=True)
-    np.savez(output,groups=groups,covariances=b,blocks=blocks,error_2=error)
+    np.savez(output,groups=groups,covariances=b,blocks=blocks,error_2=error,columns=copies)
     Path(str(output)+'.json').write_text(json.dumps(record,indent=2))
     return record
 
 
 if __name__=='__main__':
-    fit(*sys.argv[1:4],strategy=sys.argv[4] if len(sys.argv)>4 else 'overlap')
+    fit(*sys.argv[1:4],strategy=sys.argv[4] if len(sys.argv)>4 else 'overlap',
+        shape=tuple(map(int,sys.argv[5].split(','))) if len(sys.argv)>5 else (22,63,19))

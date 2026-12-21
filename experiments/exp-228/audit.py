@@ -23,9 +23,10 @@ def audit(archive,verifier_dir,path):
     root = np.linalg.qr(leaves.T,mode='reduced')[0]
     transform = data['blocks']@(root.T@leaves.T)[:,groups].transpose(1,0,2)
     eigenvalues,vectors = np.linalg.eigh(data['covariances'])
-    w = np.linalg.solve(transform,vectors[:,:,-19:]*np.sqrt(np.maximum(eigenvalues[:,None,-19:],0)))
-    updated = dict(p,W=w,U=vec[groups],H2_I=np.zeros((22,19)))
-    newwords = np.concatenate([words[:76],words[76:][groups].reshape(1386,75)])
+    columns = int(data['columns']) if 'columns' in data.files else 19
+    w = np.linalg.solve(transform,vectors[:,:,-columns:]*np.sqrt(np.maximum(eigenvalues[:,None,-columns:],0)))
+    updated = dict(p,W=w,U=vec[groups],H2_I=np.zeros((len(groups),columns)))
+    newwords = np.concatenate([words[:76],words[76:][groups].reshape(-1,75)])
     inputs = verify.load_inputs(updated)
     metrics = verify.evaluate_words(inputs,newwords,p['tree_edges'],7)
     assert abs(metrics['error_2']-data['error_2'])<1e-9

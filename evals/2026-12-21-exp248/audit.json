@@ -1,0 +1,18 @@
+{
+  "metrics": {
+    "error_1": 14.70343488308264,
+    "error_2": 0.7483992722419363,
+    "Lambda": 591.1520246172798,
+    "E_SOS": -22328.080125968474,
+    "E_gap": 187.80677596847454,
+    "lambda_eff": 432.17279715588586,
+    "gap_in_domain": true
+  },
+  "span_floor": 0.018084624694549904,
+  "error_2_matches": true,
+  "new_words": [
+    1210,
+    75
+  ],
+  "distinct_leaves": 1134
+}

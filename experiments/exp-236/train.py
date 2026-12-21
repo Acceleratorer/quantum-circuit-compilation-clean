@@ -30,7 +30,8 @@ def initialize(archive,verifier_dir,previous):
         root = np.linalg.qr(leaves.T,mode='reduced')[0]
         transform = data['blocks']@(root.T@leaves.T)[:,groups].transpose(1,0,2)
         d,v = np.linalg.eigh(data['covariances'])
-        w = np.linalg.solve(transform,v[:,:,-19:]*np.sqrt(np.maximum(d[:,None,-19:],0)))
+        columns = int(data['columns']) if 'columns' in data.files else 19
+        w = np.linalg.solve(transform,v[:,:,-columns:]*np.sqrt(np.maximum(d[:,None,-columns:],0)))
         initial_u = vec[groups]
     else:
         w = data['W']

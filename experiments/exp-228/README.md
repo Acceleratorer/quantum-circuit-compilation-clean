@@ -1,5 +1,7 @@
 # Exp-228 • Fit 22*63*19 with inherited chemistry leaves
 
+The fitter now accepts an optional shape argument and saves its column count; defaults remain 22×63×19. The audit and shared trainer keep a 19-column fallback for older NPZs. [Exp-248](../exp-248/README.md) documents and checks the 18×63×23 use and legacy initialization compatibility.
+
 Run with NumPy, SciPy, Kickmix and the official verifier data available.
 
 ```
