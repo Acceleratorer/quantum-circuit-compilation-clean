@@ -2,6 +2,8 @@
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
+Latest confirmed result: **33.67782**, submission **60222171** ([exp-258](experiments/exp-258/README.md)). The [2026-12-21 15:22:08 UTC leaderboard snapshot](evals/2026-12-21-exp258/leaderboard_latest.json) places Accelra **378 of 5,355** competing teams; leader **36.97325**. The CSV's rank-zero sample row is excluded from the team count. Both independent local standard full InvSqrt runs now pass 200,540,928 shots each; Chemistry passes its full 78,016-shot check. Top 1 remains unachieved.
+
 ## Public results on 2026-12-20
 
 Accelra ranked **377 of 5,296** at **33.64876** in the [Kaggle leaderboard](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) download at 13:55 UTC. Entangled Team led at **36.97325**, a gap of **3.32449**.

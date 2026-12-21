@@ -1,5 +1,5 @@
 {
-  "status": "two native full64-shot-per-x checks running; no completed local standard full receipt",
+  "status": "PASS: two independent native full64-shot-per-x checks completed",
   "salts": [
     "",
     "exp258-independent"
@@ -11,5 +11,10 @@
   "windows_parallelism": "official sequential fallback",
   "kaggle_submission_ref": 60222171,
   "kaggle_public_score": "33.67782",
-  "kaggle_status": "COMPLETE"
+  "kaggle_status": "COMPLETE",
+  "receipt_files": [
+    "invsqrt_local_full_default.json",
+    "invsqrt_local_full_alternate.json"
+  ],
+  "circuit_sha256": "41ac27107e5494356d00fc8f5533ee6ef4729b0d3546183e10b5016c8806f18b"
 }
