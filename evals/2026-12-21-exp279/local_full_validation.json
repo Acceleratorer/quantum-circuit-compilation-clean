@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "histories": [
+    "",
+    "exp279-independent"
+  ],
+  "shots_per_run": 200540928,
+  "official_tasks_per_run": 12241,
+  "each_task_checked_once": true,
+  "default_entire_metrics_match_upstream": true,
+  "runner": "exp280 subprocess scheduling; official simulation and aggregation unchanged"
+}

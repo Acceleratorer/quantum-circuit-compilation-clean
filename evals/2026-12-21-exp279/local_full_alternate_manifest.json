@@ -1,0 +1,15 @@
+{
+  "state": "complete",
+  "workers": 4,
+  "settings_sha256": "fe0f395dc447ac6e47597dc2b1703642ac2fa16b1a40f3b98e1f90ec512b93ab",
+  "note": "Own-job checkpoint only; no auto-resume or background service",
+  "child_pids": [
+    43792,
+    24620,
+    43224,
+    42296
+  ],
+  "task_count": 12241,
+  "task_sha256": "b485d21338e2d991972e5ae77234e852467e6a1b41351b226b4a3b8330ee4f9b",
+  "validated_task_count": 12241
+}
