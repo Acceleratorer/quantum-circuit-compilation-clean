@@ -1,0 +1,63 @@
+[
+  {
+    "key": "H1_I",
+    "shape": [],
+    "identical": true,
+    "changed": 0
+  },
+  {
+    "key": "H2_I",
+    "shape": [
+      9,
+      45
+    ],
+    "identical": false,
+    "changed": 403
+  },
+  {
+    "key": "Hsym_lower",
+    "shape": [
+      2926
+    ],
+    "identical": true,
+    "changed": 0
+  },
+  {
+    "key": "U",
+    "shape": [
+      9,
+      127,
+      76
+    ],
+    "identical": true,
+    "changed": 0
+  },
+  {
+    "key": "W",
+    "shape": [
+      9,
+      127,
+      45
+    ],
+    "identical": false,
+    "changed": 43114
+  },
+  {
+    "key": "angle_words",
+    "shape": [
+      1219,
+      75
+    ],
+    "identical": true,
+    "changed": 0
+  },
+  {
+    "key": "tree_edges",
+    "shape": [
+      75,
+      2
+    ],
+    "identical": true,
+    "changed": 0
+  }
+]

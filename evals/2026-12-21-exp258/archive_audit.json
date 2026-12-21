@@ -1,0 +1,132 @@
+{
+  "source": "https://www.kaggle.com/code/varianceofx/vqcc-borrowed-carry-seven-controls-refit",
+  "license": "Apache-2.0",
+  "base_archive_sha256": "efc0bf917d6622fc22b2fc78d7d3db683e3e3e9bf03af07c58fe44797bc5d824",
+  "archive_sha256": "3b549f25fb1db100a34cba692a9bfccd67e9313a0950bc33e27ef9fde35d4a87",
+  "member_count": 18,
+  "unchanged_members": 16,
+  "members": [
+    {
+      "name": "invsqrt.kmb",
+      "source_sha256": "56938053beb580577bfbd63c43619f4cb80f5b9ed845e6838626166d17e809e5",
+      "sha256": "41ac27107e5494356d00fc8f5533ee6ef4729b0d3546183e10b5016c8806f18b",
+      "changed": true
+    },
+    {
+      "name": "dqi.kmb",
+      "source_sha256": "52c16613d889092c5937286a5695a327f1a294c956f85ae341ce6ffb4e54c340",
+      "sha256": "52c16613d889092c5937286a5695a327f1a294c956f85ae341ce6ffb4e54c340",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_0.kmb",
+      "source_sha256": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+      "sha256": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_1.kmb",
+      "source_sha256": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+      "sha256": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_10.kmb",
+      "source_sha256": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+      "sha256": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_11.kmb",
+      "source_sha256": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af",
+      "sha256": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_12.kmb",
+      "source_sha256": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+      "sha256": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_13.kmb",
+      "source_sha256": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+      "sha256": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_14.kmb",
+      "source_sha256": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+      "sha256": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_2.kmb",
+      "source_sha256": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+      "sha256": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_3.kmb",
+      "source_sha256": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+      "sha256": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_4.kmb",
+      "source_sha256": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+      "sha256": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_5.kmb",
+      "source_sha256": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329",
+      "sha256": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_6.kmb",
+      "source_sha256": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+      "sha256": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_7.kmb",
+      "source_sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+      "sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_8.kmb",
+      "source_sha256": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+      "sha256": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/angle_k_9.kmb",
+      "source_sha256": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176",
+      "sha256": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176",
+      "changed": false
+    },
+    {
+      "name": "dfthcsos/submission.npz",
+      "source_sha256": "bd0ab88237b77ce3c8e614d4fed14f5415bfae9e0a9852bfb5a0830d27533783",
+      "sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+      "changed": true
+    }
+  ],
+  "crc_checked_by_full_streaming": true,
+  "invsqrt_provenance": {
+    "upstream_full_shots": 200540928,
+    "own_all_x_shots": 3133452,
+    "own_all_x_shots_per_x": 1,
+    "own_limited_domain_shots_each": 1254400,
+    "limited_domain_max_x": 19600,
+    "own_alternate_limited_shots": 1254400,
+    "own_full_64_shots_per_x_receipt": false,
+    "full_cost_source": "upstream full receipt"
+  },
+  "own_chemistry_full_shots": 78016,
+  "predicted_from_displayed_incumbent": 33.67782323280675,
+  "prediction_is_not_kaggle_score": true
+}
