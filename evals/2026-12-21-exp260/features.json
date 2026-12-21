@@ -1,0 +1,10 @@
+{
+  "source_sha256": "41ac27107e5494356d00fc8f5533ee6ef4729b0d3546183e10b5016c8806f18b",
+  "source_kmx_sha256": "be09b25a3bbfb4b0904558130dd88d1497859db68a11faa6261cfaf553a556b0",
+  "feature_file_sha256": "4bad8d43c5caa01134c07074e95f70feec30350f3f1298690f196a0adb687af6",
+  "input_count": 3133452,
+  "rotation_count": 33,
+  "minimum_slack_turns": 3.187731003641281e-12,
+  "worst_error_over_tolerance": 0.998823411844556,
+  "scope": "One fixed HMR0 branch across every legal x; not all measurement outcomes/native verification"
+}

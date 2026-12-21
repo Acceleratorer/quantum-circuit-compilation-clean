@@ -1,0 +1,13 @@
+# Chemistry and InvSqrt gates toward Top 1
+
+The final requirement remains a verified Kaggle rank 1, with the submitted archive identified by hash and the source/check records pushed to GitHub. An intermediate component improvement is not completion. Refresh the actual leaderboard before evaluating that final requirement; 36.97325 below is the historical recorded leader used for planning.
+
+At this checkpoint exp-258 submission 60222171 is pending. Its aggregate projection is about 33.67782; the last confirmed score is 33.65717. The [conditional budget record](../evals/2026-12-21-exp261/cost_budgets.json) uses upstream full InvSqrt mean cost 59893.7732, our full Chemistry cost 244109870.4122 and that projected aggregate. These budgets are not achieved scores or general lower bounds.
+
+With Chemistry fixed, InvSqrt alone would need cost below approximately **45263.77** to close the recorded gap. Even hypothetically making every arbitrary-angle rotation free, while retaining recorded mean arithmetic and base-T counts, only projects about **35.43836**. Further coefficient-only phase work therefore cannot close that whole gap by itself. A larger gain needs arithmetic/qubit changes, a substantial Chemistry improvement, or both.
+
+The [exact rank witness](../experiments/exp-261/README.md) excludes a direct 35-wire affine encoding of the current logical state at one point. It leaves computation scheduling, recomputation and nonlinear encodings open. A 35-qubit implementation could afford **less than 47.53 additional mean Toffoli-equivalents** and still beat the parent component cost; at 34 qubits the allowance is less than 97.87. Those are useful intermediate acceptance budgets, not Top 1 targets.
+
+Prioritization for the next implementation: investigate a space/time tradeoff or change of arithmetic structure for InvSqrt, or a Chemistry factorization that changes the augmented Gram/grouping while meeting the discrete accuracy and loader-cost gates. The fixed-Gram rotation bound, all-rotation deletion screen, constant/input-bit phase additions and batch-size screens already rule out or reject the specific simpler directions recorded in exp-252/257/260/256. Do not rerun them unchanged as substitutes for a new hypothesis.
+
+Accept a new component only after its measured native cost improves, its inputs/phase/scratch contracts pass at the relevant scope, its provenance is explicit, and the portfolio audit preserves every other member. Record incomplete full runs as incomplete; monitor real PIDs/start times before any restart. Submit an eligible improvement under the user's standing authorization, then verify the server result.

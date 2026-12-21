@@ -22,7 +22,7 @@ def half_to_units(angle):
     return (((n<<64)//d+1)>>1)&((1<<64)-1)
 
 
-def trace(text,xs,width=22,nq=36,outcome=0):
+def trace(text,xs,width=22,nq=36,outcome=0,observer=None):
     xs=np.asarray(xs,dtype=np.uint64)
     n=len(xs);full=(1<<n)-1
     initial=[int.from_bytes(np.packbits(((xs>>i)&1).astype(np.uint8),bitorder='little').tobytes(),'little')
@@ -70,6 +70,7 @@ def trace(text,xs,width=22,nq=36,outcome=0):
             for wire in p[1:]:f&=q[int(wire[1:])]
             parity^=f
         else:assert op=='Z_POW',op
+        if observer is not None:observer(line_number,op,tuple(q))
     assert len(stack)==1
     assert q[:width]==initial and not any(q[width:]),'Input/scratch restoration failed'
     phase=unpack(parity,n).astype(np.uint64)<<np.uint64(63)
