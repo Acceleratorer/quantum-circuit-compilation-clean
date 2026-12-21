@@ -1,6 +1,6 @@
 # Exp-258 — Public InvSqrt and Chemistry integration
 
-Submitted **60222171** on 2026-12-21T13:50:11 UTC. The [status snapshot](../../evals/2026-12-21-exp258/submission.json) is PENDING; no new Kaggle score is claimed. Starting from the confirmed 33.65717 archive, upstream full InvSqrt cost and our full Chemistry cost project approximately **33.67782**. This projection uses the displayed incumbent and is not an official result.
+Submitted **60222171** on 2026-12-21T13:50:11 UTC; the refreshed [status snapshot](../../evals/2026-12-21-exp258/submission.json) is **COMPLETE at 33.67782**, up from 33.65717 and matching the predicted displayed score. The [leaderboard download](../../evals/2026-12-21-exp258/leaderboard.json) timestamped 2026-12-21T14:29:13 UTC places Accelra at **353 of 5,355**, with leader 36.97325. The initial archive-audit projection remains labeled as a projection; this server result supplies the official score.
 
 Source: varianceofx's [borrowed-carry/seven-controls refit notebook](https://www.kaggle.com/code/varianceofx/vqcc-borrowed-carry-seven-controls-refit), API last-run timestamp 2026-12-21T09:53:14.097 UTC. Its downloaded LICENSE is Apache-2.0. Only the InvSqrt and Chemistry artifact files were used; notebook code and the automatically downloaded log were not executed or inspected. Exact notebook version was not obtained; artifact hashes identify the inputs. This experiment integrates public work and does not claim to have invented either improvement.
 

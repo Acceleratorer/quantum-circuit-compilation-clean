@@ -2,7 +2,7 @@
 
 The final requirement remains a verified Kaggle rank 1, with the submitted archive identified by hash and the source/check records pushed to GitHub. An intermediate component improvement is not completion. Refresh the actual leaderboard before evaluating that final requirement; 36.97325 below is the historical recorded leader used for planning.
 
-At this checkpoint exp-258 submission 60222171 is pending. Its aggregate projection is about 33.67782; the last confirmed score is 33.65717. The [conditional budget record](../evals/2026-12-21-exp261/cost_budgets.json) uses upstream full InvSqrt mean cost 59893.7732, our full Chemistry cost 244109870.4122 and that projected aggregate. These budgets are not achieved scores or general lower bounds.
+Exp-258 submission 60222171 is now COMPLETE at **33.67782**, up from 33.65717. The 2026-12-21T14:29:13 UTC leaderboard snapshot shows rank 353/5,355 and leader 36.97325. The [conditional budget record](../evals/2026-12-21-exp261/cost_budgets.json) uses upstream full InvSqrt mean cost 59893.7732, our full Chemistry cost 244109870.4122 and that confirmed aggregate. The proposed budgets remain conditional future costs, not achieved scores or general lower bounds.
 
 With Chemistry fixed, InvSqrt alone would need cost below approximately **45263.77** to close the recorded gap. Even hypothetically making every arbitrary-angle rotation free, while retaining recorded mean arithmetic and base-T counts, only projects about **35.43836**. Further coefficient-only phase work therefore cannot close that whole gap by itself. A larger gain needs arithmetic/qubit changes, a substantial Chemistry improvement, or both.
 

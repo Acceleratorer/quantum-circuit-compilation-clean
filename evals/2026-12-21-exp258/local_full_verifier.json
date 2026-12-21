@@ -8,5 +8,8 @@
   "shots_per_x": 64,
   "max_x": 3133452,
   "requested_workers_each": 4,
-  "windows_parallelism": "official sequential fallback"
+  "windows_parallelism": "official sequential fallback",
+  "kaggle_submission_ref": 60222171,
+  "kaggle_public_score": "33.67782",
+  "kaggle_status": "COMPLETE"
 }
