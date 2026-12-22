@@ -1,0 +1,25 @@
+{
+  "observed_utc": "2026-12-22T03:56:27.749046+00:00",
+  "source": "Kaggle CLI complete public leaderboard download after exp287 scored",
+  "csv_sha256": "f647a27370c8ca83305af0aadf8fa24c29e7382cc1a32bf50b6e28e10ad4f05e",
+  "competing_teams": 5384,
+  "rank_zero_sample_excluded": true,
+  "leader": {
+    "Rank": "1",
+    "TeamId": "17180610",
+    "TeamName": "Entangled Team",
+    "LastSubmissionDate": "2026-12-19 18:41:25",
+    "Score": "36.97325",
+    "SubmissionCount": "163",
+    "TeamMemberUserNames": "jackvd,jsday96,maciejsypetkowski,tonylica,yeoyunsianggeremie"
+  },
+  "our_team": {
+    "Rank": "378",
+    "TeamId": "17349145",
+    "TeamName": "Accelra",
+    "LastSubmissionDate": "2026-12-22 03:20:09",
+    "Score": "33.68499",
+    "SubmissionCount": "80",
+    "TeamMemberUserNames": "accelra,finnvnoi"
+  }
+}

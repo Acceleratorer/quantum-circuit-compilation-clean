@@ -1,0 +1,101 @@
+{
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "baseline_metrics": {
+    "error_1": 0.019999999979999645,
+    "error_2": 0.019999999981000056,
+    "Lambda": 282.4318159396873,
+    "E_SOS": -22144.188248000042,
+    "E_gap": 3.91489800004274,
+    "lambda_eff": 46.86210704173153,
+    "gap_in_domain": true
+  },
+  "candidate_metrics": {
+    "error_1": 0.019999999979999645,
+    "error_2": 0.019999999981000056,
+    "Lambda": 282.4318159396873,
+    "E_SOS": -22144.188248000042,
+    "E_gap": 3.91489800004274,
+    "lambda_eff": 46.86210704173153,
+    "gap_in_domain": true
+  },
+  "attempts": [
+    {
+      "radius": 0.001,
+      "success": false,
+      "message": "Positive directional derivative for linesearch",
+      "iterations": 35,
+      "predicted_error2_Ha": 0.020000000003379127,
+      "lambda_eff": 46.862106959242,
+      "accepted": false,
+      "scales_squared": [
+        1.0000000001123373,
+        0.9999999998270808,
+        0.9999999966330484,
+        1.000000001139036,
+        0.9999999973059334,
+        0.9999999989070837,
+        1.0000000071882869,
+        1.000000004173942,
+        0.9999999976907342
+      ]
+    },
+    {
+      "radius": 0.01,
+      "success": false,
+      "message": "Positive directional derivative for linesearch",
+      "iterations": 33,
+      "predicted_error2_Ha": 0.020000000000906095,
+      "lambda_eff": 46.86210696834747,
+      "accepted": false,
+      "scales_squared": [
+        1.0000000004938963,
+        0.9999999999775061,
+        0.9999999975939476,
+        1.0000000010909889,
+        0.9999999973932051,
+        0.9999999989656212,
+        1.0000000074092654,
+        1.0000000041483212,
+        0.9999999951848207
+      ]
+    },
+    {
+      "radius": 0.1,
+      "success": false,
+      "message": "Positive directional derivative for linesearch",
+      "iterations": 33,
+      "predicted_error2_Ha": 0.020000000000906095,
+      "lambda_eff": 46.86210696834747,
+      "accepted": false,
+      "scales_squared": [
+        1.0000000004938963,
+        0.9999999999775061,
+        0.9999999975939476,
+        1.0000000010909889,
+        0.9999999973932051,
+        0.9999999989656212,
+        1.0000000074092654,
+        1.0000000041483212,
+        0.9999999951848207
+      ]
+    }
+  ],
+  "scales_squared": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "feasible": true,
+  "improved": false,
+  "fractional_component_cost_gain": 0.0,
+  "words_and_loaders_unchanged": true,
+  "one_body_shift_preserved": true,
+  "elapsed_seconds": 326.78414410000005,
+  "scope": "Official word-level metrics only; no native verification, archive or submission yet"
+}

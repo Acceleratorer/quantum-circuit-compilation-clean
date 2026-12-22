@@ -1,0 +1,11 @@
+{
+  "observed_utc": "2026-12-22T04:04:17.510549+00:00",
+  "source_hashes": {
+    "ellipsoid.py": "b06132f5c16448ad7fd15e9aaebe2c5a9566fefc94e000a8800350ed9faa54a0",
+    "test_ellipsoid.py": "57a120c5a49ceb27cdb22fb9274a4eac867531553aa400b5c879fb124a586e95"
+  },
+  "unit_check": "PASS",
+  "production_run": "COMPLETE",
+  "native_verification_run": false,
+  "submission_made": false
+}
