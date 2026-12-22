@@ -63,8 +63,8 @@ def erase_suffix(lines, stack, wires, state, current, start):
             lines.append(op + " if b0")
 
 
-def rebuild(rows, groups, maps, start):
-    gates, out = p.parse(rows)
+def rebuild(rows, groups, maps, start, *, parsed=None, cleanup=erase_suffix):
+    gates, out = p.parse(rows) if parsed is None else parsed
     outputs = [p.substitute(v) for v in out]
 
     def fanout(j):
@@ -111,14 +111,14 @@ def rebuild(rows, groups, maps, start):
     assert not any(pending)
     if start is not None:
         _, state = p.evaluate(gates, out, 82)
-        erase_suffix(lines, stack, wires, state, current, start)
+        cleanup(lines, stack, wires, state, current, start)
     while stack:
         lines.extend(stack.pop())
     return km.Circuit("\n".join(lines))
 
 
-def main():
-    parent = HERE.parent / "exp-204"
+def main(here=HERE, previous="exp-204", planner=None):
+    parent = here.parent / previous
     baseline = json.loads((parent / "checks.json").read_text())
     package = json.loads((parent / "package.json").read_text())["members"]
     family = iter(enumerate(p.m.load()))
@@ -129,8 +129,12 @@ def main():
         k, rows = next(family)
         c = None
         if k and sum(s.startswith("CCX ") for s in rows) < 220:
-            gates, _ = p.parse(rows)
-            cost, groups, maps, start = search(gates)
+            gates, out = p.parse(rows)
+            extra, metadata = {}, {}
+            if planner:
+                cost, groups, maps, start, extra, metadata = planner(gates, out, k)
+            else:
+                cost, groups, maps, start = search(gates)
             estimate = len(gates) + cost
             promoted = estimate < baseline[k]["ccx"]
             plans.append(
@@ -142,10 +146,11 @@ def main():
                     "measured_suffix": start,
                     "groups": list(map(len, groups)),
                     "promoted": promoted,
+                    **metadata,
                 }
             )
             if promoted:
-                c = rebuild(rows, groups, maps, start)
+                c = rebuild(rows, groups, maps, start, **extra)
                 assert c.operation_statistics().num_toffoli_like == estimate
         if c is None:
             spec = package[f"dfthcsos/angle_k_{k}.kmb"]
@@ -163,9 +168,9 @@ def main():
         )
         return c
 
-    p.base.verify_family(build, HERE / "out/dfthcsos", HERE / "checks.json")
+    p.base.verify_family(build, here / "out/dfthcsos", here / "checks.json")
     for name, data in [("proofs", proofs), ("plans", plans)]:
-        (HERE / f"{name}.json").write_text(json.dumps(data, indent=2) + "\n")
+        (here / f"{name}.json").write_text(json.dumps(data, indent=2) + "\n")
 
 
 if __name__ == "__main__":

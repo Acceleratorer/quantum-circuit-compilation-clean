@@ -35,7 +35,7 @@ def apply(rows, state, mask, inspect=None):
     q = state.copy()
     for line, row in enumerate(rows, 1):
         op, *args = row.split()
-        if op in ('REGISTER', 'APPEND_TO_REGISTER', 'CZ', 'Z'):
+        if op in ('REGISTER', 'APPEND_TO_REGISTER', 'CZ', 'Z', 'NEG'):
             continue
         if 'if' in args:
             raise ValueError(row)

@@ -1,0 +1,222 @@
+[
+  {
+    "loader": 2,
+    "baseline": 227,
+    "estimate": 224,
+    "transitions": 19,
+    "measured_suffix": 97,
+    "groups": [
+      3,
+      37,
+      37,
+      37,
+      9
+    ],
+    "promoted": true,
+    "omitted": [
+      74,
+      75,
+      76,
+      77,
+      78
+    ]
+  },
+  {
+    "loader": 3,
+    "baseline": 220,
+    "estimate": 219,
+    "transitions": 19,
+    "measured_suffix": 105,
+    "groups": [
+      3,
+      36,
+      37,
+      37,
+      5
+    ],
+    "promoted": true,
+    "omitted": [
+      74,
+      75,
+      76,
+      77,
+      78
+    ]
+  },
+  {
+    "loader": 4,
+    "baseline": 226,
+    "estimate": 225,
+    "transitions": 20,
+    "measured_suffix": 97,
+    "groups": [
+      4,
+      37,
+      37,
+      37,
+      8
+    ],
+    "promoted": true,
+    "omitted": [
+      74,
+      75,
+      76,
+      77,
+      78
+    ]
+  },
+  {
+    "loader": 6,
+    "baseline": 226,
+    "estimate": 224,
+    "transitions": 19,
+    "measured_suffix": 105,
+    "groups": [
+      4,
+      38,
+      37,
+      37,
+      7
+    ],
+    "promoted": true,
+    "omitted": [
+      74,
+      75,
+      76,
+      77,
+      78
+    ]
+  },
+  {
+    "loader": 8,
+    "baseline": 227,
+    "estimate": 224,
+    "transitions": 19,
+    "measured_suffix": 97,
+    "groups": [
+      3,
+      36,
+      37,
+      37,
+      10
+    ],
+    "promoted": true,
+    "omitted": [
+      74,
+      75,
+      76,
+      77,
+      78
+    ]
+  },
+  {
+    "loader": 9,
+    "baseline": 219,
+    "estimate": 218,
+    "transitions": 19,
+    "measured_suffix": 97,
+    "groups": [
+      2,
+      35,
+      37,
+      37,
+      6
+    ],
+    "promoted": true,
+    "omitted": [
+      74,
+      75,
+      76,
+      77,
+      78
+    ]
+  },
+  {
+    "loader": 10,
+    "baseline": 222,
+    "estimate": 218,
+    "transitions": 19,
+    "measured_suffix": 105,
+    "groups": [
+      1,
+      37,
+      37,
+      37,
+      5
+    ],
+    "promoted": true,
+    "omitted": [
+      74,
+      75,
+      76,
+      77,
+      78
+    ]
+  },
+  {
+    "loader": 12,
+    "baseline": 226,
+    "estimate": 224,
+    "transitions": 19,
+    "measured_suffix": 97,
+    "groups": [
+      3,
+      37,
+      37,
+      37,
+      9
+    ],
+    "promoted": true,
+    "omitted": [
+      74,
+      75,
+      76,
+      77,
+      78
+    ]
+  },
+  {
+    "loader": 13,
+    "baseline": 219,
+    "estimate": 218,
+    "transitions": 19,
+    "measured_suffix": 105,
+    "groups": [
+      1,
+      37,
+      37,
+      37,
+      5
+    ],
+    "promoted": true,
+    "omitted": [
+      74,
+      75,
+      76,
+      77,
+      78
+    ]
+  },
+  {
+    "loader": 14,
+    "baseline": 219,
+    "estimate": 218,
+    "transitions": 19,
+    "measured_suffix": 97,
+    "groups": [
+      2,
+      33,
+      37,
+      37,
+      8
+    ],
+    "promoted": true,
+    "omitted": [
+      74,
+      75,
+      76,
+      77,
+      78
+    ]
+  }
+]

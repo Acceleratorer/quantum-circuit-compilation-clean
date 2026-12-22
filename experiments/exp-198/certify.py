@@ -18,7 +18,8 @@ def certify(rows, expected):
         op, *args = row.split()
         if op in ('REGISTER', 'APPEND_TO_REGISTER'):
             continue
-        if op in ('Z', 'CZ'):
+        if op in ('NEG', 'Z', 'CZ'):
+            assert len(args) == {'NEG': 2, 'Z': 3, 'CZ': 4}[op]
             assert args[-2] == 'if'
             b = args[-1]
             assert b in pending

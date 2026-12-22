@@ -1,0 +1,92 @@
+[
+  {
+    "loader": 0,
+    "hmr": 147,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  },
+  {
+    "loader": 1,
+    "hmr": 153,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  },
+  {
+    "loader": 2,
+    "hmr": 82,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  },
+  {
+    "loader": 3,
+    "hmr": 82,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  },
+  {
+    "loader": 4,
+    "hmr": 82,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  },
+  {
+    "loader": 5,
+    "hmr": 153,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  },
+  {
+    "loader": 6,
+    "hmr": 82,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  },
+  {
+    "loader": 7,
+    "hmr": 153,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  },
+  {
+    "loader": 8,
+    "hmr": 82,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  },
+  {
+    "loader": 9,
+    "hmr": 82,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  },
+  {
+    "loader": 10,
+    "hmr": 82,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  },
+  {
+    "loader": 11,
+    "hmr": 153,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  },
+  {
+    "loader": 12,
+    "hmr": 82,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  },
+  {
+    "loader": 13,
+    "hmr": 82,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  },
+  {
+    "loader": 14,
+    "hmr": 82,
+    "addresses": 1219,
+    "symbolic_word_bits": 35
+  }
+]
