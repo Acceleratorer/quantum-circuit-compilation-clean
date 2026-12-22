@@ -1,0 +1,152 @@
+[
+  {
+    "loader": 2,
+    "baseline": 227,
+    "estimate": 228,
+    "transitions": 23,
+    "measured_suffix": null,
+    "groups": [
+      3,
+      8,
+      38,
+      38,
+      36
+    ],
+    "promoted": false
+  },
+  {
+    "loader": 3,
+    "baseline": 221,
+    "estimate": 220,
+    "transitions": 20,
+    "measured_suffix": 113,
+    "groups": [
+      3,
+      38,
+      38,
+      38,
+      1
+    ],
+    "promoted": true
+  },
+  {
+    "loader": 4,
+    "baseline": 226,
+    "estimate": 228,
+    "transitions": 23,
+    "measured_suffix": null,
+    "groups": [
+      3,
+      7,
+      38,
+      38,
+      37
+    ],
+    "promoted": false
+  },
+  {
+    "loader": 6,
+    "baseline": 226,
+    "estimate": 228,
+    "transitions": 23,
+    "measured_suffix": null,
+    "groups": [
+      3,
+      7,
+      38,
+      38,
+      37
+    ],
+    "promoted": false
+  },
+  {
+    "loader": 8,
+    "baseline": 227,
+    "estimate": 228,
+    "transitions": 23,
+    "measured_suffix": null,
+    "groups": [
+      3,
+      7,
+      38,
+      38,
+      37
+    ],
+    "promoted": false
+  },
+  {
+    "loader": 9,
+    "baseline": 231,
+    "estimate": 219,
+    "transitions": 20,
+    "measured_suffix": 112,
+    "groups": [
+      2,
+      38,
+      38,
+      35,
+      4
+    ],
+    "promoted": true
+  },
+  {
+    "loader": 10,
+    "baseline": 231,
+    "estimate": 222,
+    "transitions": 23,
+    "measured_suffix": null,
+    "groups": [
+      1,
+      6,
+      38,
+      38,
+      34
+    ],
+    "promoted": true
+  },
+  {
+    "loader": 12,
+    "baseline": 226,
+    "estimate": 228,
+    "transitions": 23,
+    "measured_suffix": null,
+    "groups": [
+      3,
+      13,
+      38,
+      38,
+      31
+    ],
+    "promoted": false
+  },
+  {
+    "loader": 13,
+    "baseline": 231,
+    "estimate": 219,
+    "transitions": 20,
+    "measured_suffix": 113,
+    "groups": [
+      1,
+      38,
+      38,
+      37,
+      3
+    ],
+    "promoted": true
+  },
+  {
+    "loader": 14,
+    "baseline": 231,
+    "estimate": 219,
+    "transitions": 20,
+    "measured_suffix": 110,
+    "groups": [
+      1,
+      38,
+      38,
+      36,
+      4
+    ],
+    "promoted": true
+  }
+]
