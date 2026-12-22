@@ -9,6 +9,8 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 | [Kaggle leader](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard), Entangled Team | 36.97325 |
 | [Account submission 60252445](evals/2026-12-22-leaderboard.json), labeled exp287 | 33.68499 |
 
+The [18-file local portfolio](experiments/exp-175/results.json) projects to **33.68479** after full verification. See the [cost targets](milestone/2026-12-22-public-frontier.md).
+
 The public gap is **3.28826**. The account entry mentions V6. Its ZIP hash is unknown, so the score cannot be assigned to this repository’s [exp-175](experiments/exp-175/README.md). That experiment assembles public components and makes no claim of prize eligibility.
 
 - [Rebuild and check the archive](module/public-portfolio.md) with Kaggle CLI and the pinned manifest.
