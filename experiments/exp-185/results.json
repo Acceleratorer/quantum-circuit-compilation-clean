@@ -1,0 +1,18 @@
+{
+  "v11": {
+    "pairs": [],
+    "lines": 34581,
+    "nonlinear": 1684,
+    "eligible": 1208,
+    "pair_count": 0,
+    "circuit_sha256": "3366a5da95bb4a8001f0c694056252d2ff05eb66c43d5482131431588d046b0a"
+  },
+  "m15": {
+    "pairs": [],
+    "lines": 211965860,
+    "nonlinear": 316817,
+    "eligible": 269871,
+    "pair_count": 0,
+    "circuit_sha256": "a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1"
+  }
+}
