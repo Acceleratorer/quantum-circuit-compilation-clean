@@ -21,3 +21,10 @@ Download with Kaggle CLI from `alexchilton/qcc-schur-dqi-rebuild`, stage the arc
 ## Status
 
 2026-12-23 preregistered.
+## Conclusion
+
+The official verifier passed the 19-loader archive with 87,424 shots, but its cost is 425,969,844.47. The retained exp-188 chemistry costs 244,109,794.95 with 15 loaders. The candidate is 74.44% more expensive and cannot replace it. No Kaggle submission was made.
+
+## Status
+
+2026-12-23 verified and rejected by official cost gate.

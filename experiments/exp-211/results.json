@@ -1,0 +1,18 @@
+{
+  "exp": "exp-211",
+  "task": "dfthcsos",
+  "source": {"dataset": "alexchilton/qcc-schur-dqi-rebuild", "file": "chem_j4.qzip"},
+  "status": "PASS",
+  "score": 425969844.46904445,
+  "toffoli_count": 20966.0,
+  "num_qubits": 423,
+  "num_circuits": 19,
+  "verified_shots": 87424,
+  "submission_sha256": "957905195456942e45429afb6b1f6c2a79bc8180c4200ff710de3142051e7745",
+  "lambda_eff": 48.0311413197687,
+  "error_1": 0.018995916089582718,
+  "error_2": 0.019654313960090108,
+  "baseline": {"exp": "exp-188", "score": 244109794.94660446, "toffoli_count": 12862.0, "num_qubits": 405, "num_circuits": 15},
+  "relative_cost_vs_baseline": 1.744400420454918,
+  "kaggle_submission": false
+}
