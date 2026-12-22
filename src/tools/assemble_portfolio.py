@@ -27,7 +27,16 @@ def assemble(exp, fallback=False):
     output = here / 'out/fallback' if fallback else here
     output.mkdir(parents=True, exist_ok=True)
     prefix = output.relative_to(ROOT).as_posix()
-    candidates = {'invsqrt': CANDIDATES['v11' if exp == 'exp-183' else 'invsqrt']}
+    if exp == 'exp-188':
+        inverse = ('experiments/exp-188/out/invsqrt.kmb', read(here / 'fit.json')['sha256'])
+        origin = 'V11 via Kozykappa with exp-188 refit based on Kalidenaiarys'
+        prior = read(BASE.parent / 'exp-183/results.json')
+        if read(here / 'invsqrt.json')['score'] >= prior['costs']['invsqrt']:
+            raise ValueError('Refit did not improve V11')
+    else:
+        inverse = CANDIDATES['v11' if exp == 'exp-183' else 'invsqrt']
+        origin = 'Wellkilo V11 via Kozykappa' if exp == 'exp-183' else 'Maoxin123 R24'
+    candidates = {'invsqrt': inverse}
     if not fallback:
         candidates['dqi'] = CANDIDATES['dqi']
 
@@ -47,7 +56,6 @@ def assemble(exp, fallback=False):
             receipt['reports'][task] = report_path.relative_to(ROOT).as_posix()
     if not changed:
         raise ValueError('No improvement')
-    origin = 'Wellkilo V11 via Kozykappa' if exp == 'exp-183' else 'Maoxin123 R24'
     updates = [origin if k == 'invsqrt' else 'Maoxin123 M15' for k in changed]
     zip_name = 'submission.zip' if fallback else 'out/submission.zip'
     config.update(exp=exp, zip_path=f'{prefix}/{zip_name}',
@@ -72,7 +80,7 @@ def assemble(exp, fallback=False):
 if __name__ == '__main__':
     import argparse
     parser = argparse.ArgumentParser()
-    parser.add_argument('exp', choices=['exp-182', 'exp-183'])
+    parser.add_argument('exp', choices=['exp-182', 'exp-183', 'exp-188'])
     parser.add_argument('--fallback', action='store_true', help='Use the verified exp-171 DQI')
     args = parser.parse_args()
     assemble(args.exp, args.fallback)

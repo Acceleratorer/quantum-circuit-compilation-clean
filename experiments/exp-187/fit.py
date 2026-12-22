@@ -29,7 +29,7 @@ def fit(matrix, error, tol, active, bounds):
         if upper - lower < 1e-6 or upper < 0:
             return dict(upper=upper, lower=lower, x=int(slack.argmin()+1),
                         rounds=step+1, constraints=len(active)), delta, active
-        worst = np.argpartition(slack, 255)[:256]
+        worst = np.argpartition(slack, min(255, len(slack)-1))[:256]
         active = np.union1d(active, worst)
     raise RuntimeError('constraint generation failed to converge')
 

@@ -2,7 +2,7 @@
 id: exp-188
 title: Refit complemented rotations on V11
 task: invsqrt
-status: planned
+status: running
 date: 2026-12-23
 ---
 
@@ -20,4 +20,4 @@ Use exp-187 tagged V11 data. Solve the complemented model with coefficient matri
 
 ## Status
 
-2026-12-23 preregistered.
+2026-12-23 fitted V11 at 2.430535 trillionths of a turn. Official full verification started at 02:41 local, PID 21080. Inspect out/full.json and require a full PASS before assembly.
