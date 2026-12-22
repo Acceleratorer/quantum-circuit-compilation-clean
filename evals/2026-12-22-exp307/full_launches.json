@@ -1,0 +1,16 @@
+[
+  {
+    "name": "full_default",
+    "pid": 31856,
+    "started_utc": "2026-12-22T15:50:42.9239764Z",
+    "receipt": "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\exp307\\full_default.json",
+    "stderr": "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\exp307\\full_default.log"
+  },
+  {
+    "name": "full_alternate",
+    "pid": 4268,
+    "started_utc": "2026-12-22T15:50:43.0236117Z",
+    "receipt": "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\exp307\\full_alternate.json",
+    "stderr": "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\exp307\\full_alternate.log"
+  }
+]

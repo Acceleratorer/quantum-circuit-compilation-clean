@@ -1,0 +1,6 @@
+{
+  "entire_native_metrics_equal": true,
+  "scope": "default salt, max_x19600, 1254400 shots, 77 tasks, complete checkpoint reused",
+  "synthetic_interruption_test": "PASS",
+  "invalid_checkpoint_cases_rejected": 8
+}
