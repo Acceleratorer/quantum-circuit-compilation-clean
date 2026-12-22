@@ -1,6 +1,6 @@
 # Quantum Circuits
 
-> **Exp-175 through exp-188 public chemistry warning.** [Exp-193](experiments/exp-193/README.md) found that 14 public chemistry loaders pass sequential verification but disagree with the documented XOR on other target words. The [exp-198 rebuild](experiments/exp-198/README.md) replaces those loaders.
+> **Exp-175 through exp-188 public chemistry warning.** [Exp-193](experiments/exp-193/README.md) found that 14 public chemistry loaders pass sequential verification but disagree with the documented XOR on other target words. The [exp-200 rebuild](experiments/exp-200/README.md) replaces those loaders.
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
@@ -11,7 +11,7 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 | [Kaggle leader](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard), Entangled Team | 36.97325 |
 | [Latest account submission 60284485](evals/2026-12-23-leaderboard.json), labeled exp308 | 33.81236 |
 | [Exp-188 sequential benchmark only](experiments/exp-188/results.json) | 33.83033 |
-| [Exp-198 full XOR rebuild](experiments/exp-198/results.json), local projection | 32.83303 |
+| [Exp-200 full XOR rebuild](experiments/exp-200/results.json), local projection | 32.86889 |
 
 The account trails by **3.16089**. The new loaders preserve the angle words and pass the official verifier and all 658,260 alternate-target probes. Their added cost lowers the projected score. Neither local archive has been submitted. See the [audit and comparisons](log/2026-12-23-xor.md) and [cost targets](milestone/2026-12-23-frontier.md). Public component reuse carries no claim of prize eligibility.
 
