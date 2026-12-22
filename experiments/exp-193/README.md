@@ -23,7 +23,7 @@ Read the competition SCORING_README and scoreinfra/circuits.py. Compare the delt
 
 The [audit](results.json) found 410,468 differing outputs among 658,260 combinations of loader, address and target. Loaders 1 through 14 each have a direct counterexample on address 3 with target zero. Loader 1 should XOR 30,125,375,458 but returns 4,315,790,587. Each counterexample was reproduced in kickmix with 64 shots. All restored the selection and scratch with no phase flips. Loader 0 passed these probes.
 
-The [competition data](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/data) describes the XOR map in dfthcsos/SCORING_README.md lines 236–250. The scoring implementation checks the two sequential traversals. These are different properties. The result concerns the documented action and does not adjudicate eligibility or anyone else's submission. See also [exp-006](../exp-006/README.md) on earlier borrowed sign bits.
+The [competition data](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/data) describes the XOR map in dfthcsos/SCORING_README.md lines 236â€“250. The scoring implementation checks the two sequential traversals. These are different properties. The result concerns the documented action and does not adjudicate eligibility or anyone else's submission. See also [exp-006](../exp-006/README.md) on earlier borrowed sign bits.
 
 ## Status
 

@@ -1,6 +1,6 @@
 # Quantum Circuits
 
-> **Benchmark only.** [Exp-193](experiments/exp-193/README.md) found that 14 public chemistry loaders pass sequential verification but disagree with the documented XOR on other target words. Keep these archives out of submission pending correction or clarification.
+> **Exp-175 through exp-188 public chemistry warning.** [Exp-193](experiments/exp-193/README.md) found that 14 public chemistry loaders pass sequential verification but disagree with the documented XOR on other target words. The [exp-196 rebuild](experiments/exp-196/README.md) replaces those loaders.
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
@@ -10,9 +10,10 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 |---|---:|
 | [Kaggle leader](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard), Entangled Team | 36.97325 |
 | [Latest account submission 60284485](evals/2026-12-23-leaderboard.json), labeled exp308 | 33.81236 |
-| [Local refitted V11 + M15](experiments/exp-188/results.json), verified projection | 33.83033 |
+| [Exp-188 sequential benchmark only](experiments/exp-188/results.json) | 33.83033 |
+| [Exp-196 full XOR rebuild](experiments/exp-196/results.json), local projection | 31.98295 |
 
-The account trails by **3.16089**. The local build improves on [exp-175](experiments/exp-175/results.json) by 0.14554. The [phase refit](experiments/exp-188/README.md) accounts for 0.00539 of that gain. It has not been submitted. See the [controlled comparisons](log/2026-12-23-portfolio.md) and [cost targets](milestone/2026-12-23-frontier.md). Public component reuse carries no claim of prize eligibility.
+The account trails by **3.16089**. The new loaders preserve the angle words and pass the official verifier and all 658,260 alternate-target probes. Their added cost lowers the projected score. Neither local archive has been submitted. See the [audit and comparisons](log/2026-12-23-xor.md) and [cost targets](milestone/2026-12-23-frontier.md). Public component reuse carries no claim of prize eligibility.
 
 - [Rebuild and check the archive](module/public-portfolio.md) with Kaggle CLI and the pinned manifest.
 - [Exp-176](experiments/exp-176/README.md) rules out 33 isolated gate substitutions in the V6 cleanup.

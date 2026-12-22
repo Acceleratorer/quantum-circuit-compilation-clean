@@ -1,0 +1,23 @@
+[
+  {
+    "exp": 188,
+    "ccx_per_pass": 3220,
+    "projected_gm": 33.8303281841437,
+    "xor_disagreements": 410468,
+    "probes": 658260
+  },
+  {
+    "exp": 194,
+    "ccx_per_pass": 6975,
+    "projected_gm": 29.022255207621498,
+    "xor_disagreements": 0,
+    "probes": 658260
+  },
+  {
+    "exp": 195,
+    "ccx_per_pass": 4400,
+    "projected_gm": 31.982946632506643,
+    "xor_disagreements": 0,
+    "probes": 658260
+  }
+]

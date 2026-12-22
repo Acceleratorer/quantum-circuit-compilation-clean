@@ -2,7 +2,8 @@
 id: exp-196
 title: Three low bits and streamed high monomials for strict XOR
 task: dfthcsos
-status: planned
+status: done
+result: No partition gain. Packaged full XOR chemistry with projected GM 31.98295.
 date: 2026-12-23
 ---
 
@@ -22,6 +23,12 @@ Screen rank on a 3/8 split. Compare a streamed implementation with the existing 
 
 2026-12-23 the 3/8 split requires 144 high nonlinear monomials. Compare a two-block stream, retaining all degree-two high products and computing higher products in two chunks, including correction terms from both chunks. Reject an over-budget schedule before circuit generation. Also screen all address partitions of size four.
 
+## Results and conclusion
+
+The prediction failed. The [stream estimate](screen.json) is 7,063 CCX even before charging cross-chunk dependencies. Of 330 four-bit partitions, 15 fit the 82-wire cache. None improved on exp-195. Each pair of distinct nonzero mixed output columns in the original split has XOR rank 15. This rules out the tested pairwise basis changes only.
+
+Retained [exp-195 chemistry](../exp-195/verifier.log) with the [refitted V11](../exp-188/invsqrt.json) and [M15](../exp-182/dqi.json). All 18 [members](manifest.json) matched their hashes. [Local GM](results.json) is 31.98295. Public inputs and inspiration are attributed in the component READMEs. No prize eligibility is asserted.
+
 ## Status
 
-2026-12-23 preregistered.
+2026-12-23 packaged locally. See [reproduction](../../module/public-portfolio.md). No submission.

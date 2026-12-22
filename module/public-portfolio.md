@@ -1,6 +1,24 @@
 # Rebuilding the public portfolio
 
-> **Benchmark only.** [Exp-193](../experiments/exp-193/README.md) found that 14 public chemistry loaders pass sequential verification but disagree with the documented XOR on other target words. Keep these archives out of submission pending correction or clarification.
+> **Original public loaders are benchmarks only.** [Exp-193](../experiments/exp-193/README.md) found that 14 public chemistry loaders pass sequential verification but disagree with the documented XOR on other target words. Use the replacement below for full XOR behavior.
+
+## Full XOR replacement
+
+Start with the exp-175, M15 and V11 source files described below, then replay exp-188. The exp-195 builder reads the public words and builds 15 new loaders. The committed manifest binds them to the official report. Use Python 3.12 and kickmix 1.0.0.
+
+```powershell
+$py = ".venv/Scripts/python.exe"
+& $py -I experiments/exp-175/restore.py
+& $py -I experiments/exp-182/restore.py
+& $py -I experiments/exp-183/restore.py
+& $py -I experiments/exp-188/build.py --replay
+& $py -I experiments/exp-195/build.py
+& $py -I data/verifiers/dfthcsos/verify.py experiments/exp-195/out/dfthcsos
+& $py -I src/tools/package.py experiments/exp-196/package.json --manifest experiments/exp-196/out/rebuilt.json --expect-sha256 21e718d886d58a3b8a83efb80caf25e1af2c33af8de42045e4c43b8c1e49cb3c
+& $py -I src/tools/portfolio_receipt.py experiments/exp-196/receipt.json
+```
+
+## Historical reference
 
 [Exp-175](../experiments/exp-175/README.md) pins 18 files. Its [package map](../experiments/exp-175/package.json) gives each local path and SHA-256. Keep the Kaggle CLI authenticated and use the repository Python 3.12 environment with kickmix 1.0.0 and NumPy.
 
