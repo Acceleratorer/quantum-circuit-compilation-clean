@@ -2,7 +2,7 @@
 id: exp-175
 title: Verify and package the public portfolio
 task: all
-status: planned
+status: running
 date: 2026-12-22
 ---
 
@@ -20,4 +20,4 @@ Run the official inverse and chemistry verifiers with default options on tmp/v6.
 
 ## Status
 
-2026-12-22 preregistered.
+2026-12-22 chemistry passed, 18 hashes checked, default inverse running under PID 14412. Rebuild results with receipt.json when invsqrt.json is populated.
