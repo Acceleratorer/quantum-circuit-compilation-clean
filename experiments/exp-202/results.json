@@ -1,0 +1,198 @@
+{
+  "sha256": "c905e8992f39480c5cd3baeb6d91cd4aef0effcbb1c1ba9a9e83cd3412ce9af2",
+  "survivors": [],
+  "sites": {
+    "11674": {
+      "gate": "CCZ q20 q0 q1",
+      "rejected": "1",
+      "draws": 4096,
+      "combined_draws": 4096
+    },
+    "12123": {
+      "gate": "CCZ q22 q23 q21 if b230",
+      "rejected": "1",
+      "draws": 4096,
+      "combined_draws": 4096
+    },
+    "19259": {
+      "gate": "CCZ q16 q18 q32 if b487",
+      "rejected": 207,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "19729": {
+      "gate": "CCZ q35 q25 q17",
+      "rejected": 207,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "19932": {
+      "gate": "CCZ q28 q18 q19",
+      "rejected": 207,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "20169": {
+      "gate": "CCZ q35 q32 q17 if b551",
+      "rejected": "random",
+      "draws": 4096,
+      "combined_draws": 4096
+    },
+    "22219": {
+      "gate": "CCZ q16 q18 q34",
+      "rejected": "1",
+      "draws": 4096,
+      "combined_draws": 4096
+    },
+    "22466": {
+      "gate": "CCZ q34 q25 q17",
+      "rejected": 204,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "22578": {
+      "gate": "CCZ q19 q18 q28",
+      "rejected": 204,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "22637": {
+      "gate": "CCZ q34 q19 q32",
+      "rejected": 209,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "22843": {
+      "gate": "CCZ q34 q25 q17",
+      "rejected": "1",
+      "draws": 4096,
+      "combined_draws": 4096
+    },
+    "23003": {
+      "gate": "CCZ q34 q19 q32",
+      "rejected": "1",
+      "draws": 4096,
+      "combined_draws": 4096
+    },
+    "23572": {
+      "gate": "CCZ q34 q19 q32",
+      "rejected": 226,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "23907": {
+      "gate": "CCZ q34 q19 q32",
+      "rejected": 223,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "24175": {
+      "gate": "CCZ q33 q9 q10",
+      "rejected": "1",
+      "draws": 4096,
+      "combined_draws": 4096
+    },
+    "34480": {
+      "gate": "CCZ q29 q4 q5",
+      "rejected": "1",
+      "draws": 4096,
+      "combined_draws": 4096
+    },
+    "34491": {
+      "gate": "CCZ q25 q6 q7",
+      "rejected": "1",
+      "draws": 4096,
+      "combined_draws": 4096
+    },
+    "34504": {
+      "gate": "CCZ q28 q8 q9",
+      "rejected": 203,
+      "draws": 32768,
+      "combined_draws": 40960
+    },
+    "34511": {
+      "gate": "CCZ q27 q10 q11",
+      "rejected": 203,
+      "draws": 32768,
+      "combined_draws": 36864
+    },
+    "34519": {
+      "gate": "CCZ q26 q12 q13",
+      "rejected": "1",
+      "draws": 4096,
+      "combined_draws": 4096
+    },
+    "34527": {
+      "gate": "CCZ q22 q14 q15",
+      "rejected": "1",
+      "draws": 4096,
+      "combined_draws": 4096
+    },
+    "34535": {
+      "gate": "CCZ q23 q16 q17",
+      "rejected": "1",
+      "draws": 4096,
+      "combined_draws": 4096
+    },
+    "34543": {
+      "gate": "CCZ q24 q18 q19",
+      "rejected": "1",
+      "draws": 4096,
+      "combined_draws": 4096
+    },
+    "34558": {
+      "gate": "CCZ q27 q10 q11",
+      "rejected": 205,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "34566": {
+      "gate": "CCZ q26 q12 q13",
+      "rejected": 208,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "34574": {
+      "gate": "CCZ q22 q14 q15",
+      "rejected": 205,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "34582": {
+      "gate": "CCZ q23 q16 q17",
+      "rejected": 214,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "34590": {
+      "gate": "CCZ q24 q18 q19",
+      "rejected": 214,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "34601": {
+      "gate": "CCZ q26 q12 q13",
+      "rejected": 202,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "34609": {
+      "gate": "CCZ q22 q14 q15",
+      "rejected": 202,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "34622": {
+      "gate": "CCZ q24 q32 q33",
+      "rejected": 202,
+      "draws": 32768,
+      "combined_draws": 32768
+    },
+    "34638": {
+      "gate": "CCZ q24 q18 q19",
+      "rejected": 207,
+      "draws": 32768,
+      "combined_draws": 32768
+    }
+  }
+}

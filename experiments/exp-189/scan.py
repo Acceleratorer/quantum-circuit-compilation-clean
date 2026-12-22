@@ -31,7 +31,7 @@ def inputs():
                     + rng.sample(range(257, 3133453), N-278), dtype=np.uint64)
 
 
-def scan(rows, mode, xs, inspect=None):
+def scan(rows, mode, xs, inspect=None, inspect_phase=None):
     ones = (1 << len(xs))-1
     bits = ((xs[None, :] >> np.arange(WIDTH, dtype=np.uint64)[:, None]) & 1).astype(bool)
     q = [int.from_bytes(np.packbits(row, bitorder='little'), 'little') for row in bits]
@@ -53,6 +53,8 @@ def scan(rows, mode, xs, inspect=None):
             stack.append(yes)
         elif op == 'POP_CONDITION':
             stack.pop()
+        elif yes and inspect_phase and op == 'CCZ':
+            inspect_phase(line, [int(t[1:]) for t in tokens[1:]], q, ones)
         elif yes and op == 'BIT_INVERT':
             classical[int(tokens[1][1:])] ^= 1
         elif yes and op in ('HMR', 'X', 'CX', 'CCX', 'CSWAP', 'SWAP'):
