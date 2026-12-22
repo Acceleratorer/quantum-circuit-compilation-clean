@@ -2,7 +2,7 @@
 id: exp-209
 title: Search alternate low-product bases for high-wire encoding
 task: dfthcsos
-status: planned
+status: rejected
 date: 2026-12-23
 ---
 
@@ -18,6 +18,12 @@ At least one alternate triple will save 3 or more CCX on the four encoded loader
 
 Enumerate triples of pairwise products over low wires {0,1,2,46}. Recompute the linear constraints and compiler switch schedule, retain the best exact candidate, then run the full verifier and portfolio checks. No Kaggle submission.
 
+## Results and conclusion
+
+The exhaustive 20-triple screen found one feasible basis, `(0,2), (1,2), (2,46)`, which is the exp-207 basis. Every alternate triple failed an exact linear constraint or phase-repair feasibility in at least one of loaders 1, 5, 7 and 11. Since no alternate basis survives the symbolic screen, no verifier build was justified. The retained exp-207 result is unchanged.
+
+See [results.json](results.json). No Kaggle submission.
+
 ## Status
 
-2026-12-23 preregistered.
+2026-12-23 rejected after exhaustive symbolic screen.
