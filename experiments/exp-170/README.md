@@ -1,7 +1,7 @@
 ---
 id: exp-170
 title: Complete verifier-backed public portfolio assembly
- task: portfolio
+task: portfolio
 status: done
 date: 2026-12-22
 result: Three individually downloaded public members pass the official verifiers. Their measured geometric-mean score is 33.68276333. This is a reproducible public baseline, not a source-owned Top-1 result.
