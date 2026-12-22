@@ -1,0 +1,46 @@
+{
+  "1": {
+    "snapshots": 63,
+    "min_rank": 89,
+    "max_rank": 89,
+    "peak_prior_demand": 88,
+    "middle_groups": [
+      15,
+      14,
+      12
+    ]
+  },
+  "5": {
+    "snapshots": 63,
+    "min_rank": 89,
+    "max_rank": 89,
+    "peak_prior_demand": 88,
+    "middle_groups": [
+      15,
+      14,
+      10
+    ]
+  },
+  "7": {
+    "snapshots": 63,
+    "min_rank": 89,
+    "max_rank": 89,
+    "peak_prior_demand": 88,
+    "middle_groups": [
+      14,
+      15,
+      9
+    ]
+  },
+  "11": {
+    "snapshots": 63,
+    "min_rank": 89,
+    "max_rank": 89,
+    "peak_prior_demand": 88,
+    "middle_groups": [
+      15,
+      14,
+      12
+    ]
+  }
+}

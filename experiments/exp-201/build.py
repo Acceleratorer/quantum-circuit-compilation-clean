@@ -157,7 +157,7 @@ def linear_outputs(lines, out, idx, wire):
             lines.append(f"CX q{wire} q{11 + j}")
 
 
-def rebuild(rows, planner=None):
+def rebuild(rows, planner=None, *, middle=None):
     gates, out, windows, snaps = schedule(rows)
     groups = blocks(rows)
     val = high_truth(gates)
@@ -207,8 +207,12 @@ def rebuild(rows, planner=None):
             erase(lines, q, restore, [i for i in HIGH if i not in order[:20]], val)
 
     # Stream only the middle blocks. Both end blocks have enough free wires.
-    path = iter(
-        optimize(route(groups[1:-1])) if planner is None else planner(groups[1:-1])
+    path = (
+        iter(())
+        if middle
+        else iter(
+            optimize(route(groups[1:-1])) if planner is None else planner(groups[1:-1])
+        )
     )
     forms = dict(zip(LOW, START))
     lines.append("CCX q0 q1 q46")
@@ -233,6 +237,10 @@ def rebuild(rows, planner=None):
             raise ValueError(row)
         if at == min(snaps):
             batch(groups[0], True, at, [])
+            if middle:
+                middle(lines, rows, gates, out, windows, snaps, mask)
+                at = max(snaps)
+                break
         if at in mid:
             for step in path:
                 if step[0] == "end":

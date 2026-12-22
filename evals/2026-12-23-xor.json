@@ -68,5 +68,12 @@
     "projected_gm": 33.13405304800837,
     "xor_disagreements": 0,
     "probes": 658260
+  },
+  {
+    "exp": 207,
+    "ccx_per_pass": 3494,
+    "projected_gm": 33.363078704304726,
+    "xor_disagreements": 0,
+    "probes": 658260
   }
 ]
