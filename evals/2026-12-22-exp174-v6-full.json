@@ -1,0 +1,17 @@
+{
+  "experiment": "exp-174",
+  "date": "2026-12-22",
+  "task": "invsqrt",
+  "status": "PASS",
+  "sha256": "5091a7c4db40bbcc553773503e8f5bab0498a99d95124fd73b14287022051883",
+  "verified_shots": 3133452,
+  "shots_per_x": 1,
+  "batch_size": 4,
+  "num_qubits": 36,
+  "toffoli_count": 1425.6818330071756,
+  "rotation_count": 33.0,
+  "score": 59855.325315469345,
+  "portfolio_geomean": 33.684826143658164,
+  "source_owned": false,
+  "submitted": false
+}
