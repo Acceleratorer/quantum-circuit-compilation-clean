@@ -40,6 +40,12 @@ The [compiler](build.py) switches encodings with at most three CCX per boundary.
 
 Follow the [source restoration guide](../../module/public-portfolio.md). Use pressure.py to remeasure the ranks. Run build.py, the isolated chemistry verifier and assemble.py from the repository root. Credits include the Maoxin123 high-product schedules, Moran Zavdi factorization and exp-188 inverse authors.
 
+## Results and conclusion
+
+The fixed high schedule has rank 89 at all 63 snapshots. Future demand reaches 88 independent high functions, so no three high wires can be released under the tested order. The successful construction is a different factorization: encode three low monomials in live high wires and switch them only at output blocks. Four loaders improve by 33 to 36 CCX.
+
+[Verifier](verifier.log) passed 78,016 shots at cost 254,510,367.77. [Portfolio projection](results.json) is 33.36308. All 15 symbolic certificates and alternate probes passed. The prediction held. No Kaggle submission.
+
 ## Status
 
 2026-12-23 verified and packaged. Rebuilt sources matched all 18 hashes.
