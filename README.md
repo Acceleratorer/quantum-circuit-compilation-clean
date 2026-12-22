@@ -1,5 +1,7 @@
 # Quantum Circuits
 
+> **Benchmark only.** [Exp-193](experiments/exp-193/README.md) found that 14 public chemistry loaders pass sequential verification but disagree with the documented XOR on other target words. Keep these archives out of submission pending correction or clarification.
+
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
 ## December 23, 2026

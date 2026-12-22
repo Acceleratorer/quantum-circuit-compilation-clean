@@ -1,0 +1,300 @@
+[
+  {
+    "loader": 0,
+    "disagreements": 0
+  },
+  {
+    "loader": 1,
+    "disagreements": 24642,
+    "address": 3,
+    "block": 0,
+    "initial": 0,
+    "prior": 29565550140,
+    "reference": {
+      "output": 8080507358,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    },
+    "expected": 30125375458,
+    "alternate": {
+      "output": 4315790587,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    }
+  },
+  {
+    "loader": 2,
+    "disagreements": 31190,
+    "address": 3,
+    "block": 0,
+    "initial": 0,
+    "prior": 8080507358,
+    "reference": {
+      "output": 3525390379,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    },
+    "expected": 5159252469,
+    "alternate": {
+      "output": 6200822685,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    }
+  },
+  {
+    "loader": 3,
+    "disagreements": 31190,
+    "address": 3,
+    "block": 0,
+    "initial": 0,
+    "prior": 3525390379,
+    "reference": {
+      "output": 2015293,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    },
+    "expected": 3527405590,
+    "alternate": {
+      "output": 28452485268,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    }
+  },
+  {
+    "loader": 4,
+    "disagreements": 31190,
+    "address": 3,
+    "block": 0,
+    "initial": 0,
+    "prior": 2015293,
+    "reference": {
+      "output": 7556398687,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    },
+    "expected": 7557856866,
+    "alternate": {
+      "output": 4008067946,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    }
+  },
+  {
+    "loader": 5,
+    "disagreements": 24642,
+    "address": 3,
+    "block": 0,
+    "initial": 0,
+    "prior": 7556398687,
+    "reference": {
+      "output": 26522466722,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    },
+    "expected": 34069923837,
+    "alternate": {
+      "output": 33804088223,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    }
+  },
+  {
+    "loader": 6,
+    "disagreements": 31190,
+    "address": 3,
+    "block": 0,
+    "initial": 0,
+    "prior": 26522466722,
+    "reference": {
+      "output": 1946123201,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    },
+    "expected": 27365982819,
+    "alternate": {
+      "output": 475727747,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    }
+  },
+  {
+    "loader": 7,
+    "disagreements": 24642,
+    "address": 3,
+    "block": 0,
+    "initial": 0,
+    "prior": 1946123201,
+    "reference": {
+      "output": 294041143,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    },
+    "expected": 1652149750,
+    "alternate": {
+      "output": 32474183420,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    }
+  },
+  {
+    "loader": 8,
+    "disagreements": 31190,
+    "address": 3,
+    "block": 0,
+    "initial": 0,
+    "prior": 294041143,
+    "reference": {
+      "output": 32813813539,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    },
+    "expected": 33057257748,
+    "alternate": {
+      "output": 30826349063,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    }
+  },
+  {
+    "loader": 9,
+    "disagreements": 31190,
+    "address": 3,
+    "block": 0,
+    "initial": 0,
+    "prior": 32813813539,
+    "reference": {
+      "output": 27645151799,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    },
+    "expected": 7719388436,
+    "alternate": {
+      "output": 1281177337,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    }
+  },
+  {
+    "loader": 10,
+    "disagreements": 31190,
+    "address": 3,
+    "block": 0,
+    "initial": 0,
+    "prior": 27645151799,
+    "reference": {
+      "output": 283587104,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    },
+    "expected": 27902654487,
+    "alternate": {
+      "output": 32187366384,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    }
+  },
+  {
+    "loader": 11,
+    "disagreements": 24642,
+    "address": 3,
+    "block": 0,
+    "initial": 0,
+    "prior": 283587104,
+    "reference": {
+      "output": 1812172736,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    },
+    "expected": 2095365600,
+    "alternate": {
+      "output": 28204191614,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    }
+  },
+  {
+    "loader": 12,
+    "disagreements": 31190,
+    "address": 3,
+    "block": 0,
+    "initial": 0,
+    "prior": 1812172736,
+    "reference": {
+      "output": 28135836493,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    },
+    "expected": 29545022605,
+    "alternate": {
+      "output": 7998486664,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    }
+  },
+  {
+    "loader": 13,
+    "disagreements": 31190,
+    "address": 3,
+    "block": 0,
+    "initial": 0,
+    "prior": 28135836493,
+    "reference": {
+      "output": 2350844346,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    },
+    "expected": 25788269303,
+    "alternate": {
+      "output": 29026338182,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    }
+  },
+  {
+    "loader": 14,
+    "disagreements": 31190,
+    "address": 3,
+    "block": 0,
+    "initial": 0,
+    "prior": 2350844346,
+    "reference": {
+      "output": 30890557631,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    },
+    "expected": 33238255877,
+    "alternate": {
+      "output": 26843565585,
+      "clean": true,
+      "restored": true,
+      "phase_flips": 0
+    }
+  }
+]

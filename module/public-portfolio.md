@@ -1,5 +1,7 @@
 # Rebuilding the public portfolio
 
+> **Benchmark only.** [Exp-193](../experiments/exp-193/README.md) found that 14 public chemistry loaders pass sequential verification but disagree with the documented XOR on other target words. Keep these archives out of submission pending correction or clarification.
+
 [Exp-175](../experiments/exp-175/README.md) pins 18 files. Its [package map](../experiments/exp-175/package.json) gives each local path and SHA-256. Keep the Kaggle CLI authenticated and use the repository Python 3.12 environment with kickmix 1.0.0 and NumPy.
 
 ## Sources

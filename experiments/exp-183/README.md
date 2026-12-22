@@ -8,6 +8,8 @@ result: Verified 18 members, local GM 33.82493573.
 date: 2026-12-23
 ---
 
+> **Benchmark only.** [Exp-193](../../experiments/exp-193/README.md) found that 14 public chemistry loaders pass sequential verification but disagree with the documented XOR on other target words. Keep these archives out of submission pending correction or clarification.
+
 ## Hypothesis
 
 The V11 circuit in the Kozykappa notebook matches the Wellkilo digest and reduces verified inverse cost at fixed width.

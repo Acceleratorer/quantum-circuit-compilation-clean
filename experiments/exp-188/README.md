@@ -8,6 +8,8 @@ result: PASS 200540928 shots. Q36 cost 59153.35844 and projected GM 33.83032818.
 date: 2026-12-23
 ---
 
+> **Benchmark only.** [Exp-193](../../experiments/exp-193/README.md) found that 14 public chemistry loaders pass sequential verification but disagree with the documented XOR on other target words. Keep these archives out of submission pending correction or clarification.
+
 ## Hypothesis
 
 The [Kalidenaiarys V9 construction](https://www.kaggle.com/code/kalidenaiarys/vqcc-chemistry-refit-dqi-risk-audit) can improve V11. Complementing each rotation bit and negating its angle shifts phase by minus the sum of angles. Complementing T and appending S adds one eighth turn. The resulting constant may improve the worst absolute margin.

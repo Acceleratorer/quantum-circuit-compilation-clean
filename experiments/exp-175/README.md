@@ -7,6 +7,8 @@ result: Default V6 passed 200540928 shots. All 18 files pinned. Projected GM 33.
 date: 2026-12-22
 ---
 
+> **Benchmark only.** [Exp-193](../../experiments/exp-193/README.md) found that 14 public chemistry loaders pass sequential verification but disagree with the documented XOR on other target words. Keep these archives out of submission pending correction or clarification.
+
 ## Hypothesis
 
 The exp-174 V6 circuit retains its advantage under the default verification schedule when paired with exp-171 DQI and exp-169 chemistry.

@@ -8,6 +8,8 @@ result: Verified 18 members, local GM 33.79156374.
 date: 2026-12-22
 ---
 
+> **Benchmark only.** [Exp-193](../../experiments/exp-193/README.md) found that 14 public chemistry loaders pass sequential verification but disagree with the documented XOR on other target words. Keep these archives out of submission pending correction or clarification.
+
 ## Hypothesis
 
 Maoxin123 R24 improves exp-175 on inverse. The accompanying M15 may improve DQI. Reuse exp-175 chemistry because its measured cost is lower than the published bundle value.
