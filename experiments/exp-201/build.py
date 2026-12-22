@@ -157,7 +157,7 @@ def linear_outputs(lines, out, idx, wire):
             lines.append(f"CX q{wire} q{11 + j}")
 
 
-def rebuild(rows):
+def rebuild(rows, planner=None):
     gates, out, windows, snaps = schedule(rows)
     groups = blocks(rows)
     val = high_truth(gates)
@@ -207,7 +207,9 @@ def rebuild(rows):
             erase(lines, q, restore, [i for i in HIGH if i not in order[:20]], val)
 
     # Stream only the middle blocks. Both end blocks have enough free wires.
-    path = iter(optimize(route(groups[1:-1])))
+    path = iter(
+        optimize(route(groups[1:-1])) if planner is None else planner(groups[1:-1])
+    )
     forms = dict(zip(LOW, START))
     lines.append("CCX q0 q1 q46")
     mid = {max(l for l in snaps if l < gates[group[0][0]][0]) for group in groups[1:-1]}
@@ -240,6 +242,16 @@ def rebuild(rows):
                     continue
                 h, a, b, side = step[1]
                 u, v = windows[h][at]
+                if isinstance(side, tuple):
+                    # Two independent high combinations. The first emitted
+                    # product carries their product, up to linear terms.
+                    x, y, linear, correction = side
+                    select = (0, u, v, u ^ v)
+                    for i in bits(mask(h)):
+                        residual[i] ^= correction
+                        for w in bits(select[linear]):
+                            lines.append(f"CX q{w} q{11 + i}")
+                    u, v = select[x], select[y]
                 # Split (u+a)(v+b) into (u+a)v, ub and the low correction ab.
                 if side == "right":
                     v = 0
@@ -275,7 +287,7 @@ def rebuild(rows):
     return km.Circuit("\n".join(lines))
 
 
-def main():
+def main(here=HERE, planner=None):
     sources = iter(enumerate(prior.m.load()))
     proofs = []
 
@@ -286,7 +298,7 @@ def main():
         elif sum(row.startswith("CCX ") for row in rows) < 220:
             c = old.rebuild(rows)
         else:
-            c = rebuild(rows)
+            c = rebuild(rows, planner)
         expected = [
             sum((x >> j & 1) << i for i, x in enumerate(values)) for j in range(35)
         ]
@@ -296,8 +308,8 @@ def main():
         )
         return c
 
-    base.verify_family(build, HERE / "out/dfthcsos", HERE / "checks.json")
-    (HERE / "proofs.json").write_text(json.dumps(proofs, indent=2) + "\n")
+    base.verify_family(build, here / "out/dfthcsos", here / "checks.json")
+    (here / "proofs.json").write_text(json.dumps(proofs, indent=2) + "\n")
 
 
 if __name__ == "__main__":
