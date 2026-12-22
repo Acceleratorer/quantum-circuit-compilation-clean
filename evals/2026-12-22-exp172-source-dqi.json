@@ -1,0 +1,18 @@
+{
+  "experiment": "exp-172",
+  "date": "2026-12-22",
+  "task": "dqi",
+  "source": "src/dqi/pro_q2_897/build_897.py",
+  "sha256": "b3354f60e459dcebe67910363e96498f8bb0aa7f699bc016ef962015c3732fd6",
+  "status": "PASS",
+  "verified_shots": 102400,
+  "value_errors": 0,
+  "phase_errors": 0,
+  "num_qubits": 897,
+  "toffoli_count": 440632.99798828125,
+  "max_toffoli_count": 454477,
+  "num_ops": 55778145,
+  "score": 422346240055.8793,
+  "source_owned": true,
+  "submitted": false
+}

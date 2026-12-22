@@ -67,3 +67,5 @@ Exp-167 downloaded `heliosli/qcc-verified-circuits` and verified its `invsqrt.km
 - Exp-169 independently verified Apache public-picks components. dcbbdc96 invsqrt is 59,864.64 versus retained 60,127.79. Chemistry family 7a7c8759f5ae is 244,109,794.95 versus retained 244,111,283.61. This is a measurable component uplift, but DQI remains the dominant gap and no submission is made without a complete verified portfolio.
 
 - Exp-171 verified manifest-best public DQI 52c16613d889. It passes 102,400 shots with zero errors at cost 304,972,132,671.94635. With exp-169 inverse and chemistry, projected GM is 33.68307886. Public micro-uplift confirmed, but DQI remains far from the source-owned Top-1 gate.
+
+- Exp-172 rebuilt the pinned source-owned 897-qubit decoder and verified it on 102,400 shots. It passed with zero errors, cost 422.346B, Q=897, mean Toffolis 440,633. It is 38.5% more expensive than public DQI 52c16613d889, so reducing Toffoli count is the critical source-owned research problem.
