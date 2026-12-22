@@ -69,3 +69,5 @@ Exp-167 downloaded `heliosli/qcc-verified-circuits` and verified its `invsqrt.km
 - Exp-171 verified manifest-best public DQI 52c16613d889. It passes 102,400 shots with zero errors at cost 304,972,132,671.94635. With exp-169 inverse and chemistry, projected GM is 33.68307886. Public micro-uplift confirmed, but DQI remains far from the source-owned Top-1 gate.
 
 - Exp-172 rebuilt the pinned source-owned 897-qubit decoder and verified it on 102,400 shots. It passed with zero errors, cost 422.346B, Q=897, mean Toffolis 440,633. It is 38.5% more expensive than public DQI 52c16613d889, so reducing Toffoli count is the critical source-owned research problem.
+
+- Exp-173 adaptive inverse cleanup failed phase verification at x=9 with a 0.5-turn error. The proposed flag reuse cannot be used without a corrected phase derivation. No circuit retained.
