@@ -1,0 +1,78 @@
+{
+  "1": {
+    "public": {
+      "peak": 81,
+      "cuts_over_78": 120,
+      "excess": 246
+    },
+    "early": {
+      "peak": 81,
+      "cuts_over_78": 120,
+      "excess": 237
+    },
+    "high_only": {
+      "peak": 80,
+      "cuts_over_78": 25,
+      "excess": 36
+    },
+    "high_products": 143,
+    "output_products": 95
+  },
+  "5": {
+    "public": {
+      "peak": 81,
+      "cuts_over_78": 120,
+      "excess": 241
+    },
+    "early": {
+      "peak": 81,
+      "cuts_over_78": 120,
+      "excess": 233
+    },
+    "high_only": {
+      "peak": 80,
+      "cuts_over_78": 23,
+      "excess": 32
+    },
+    "high_products": 143,
+    "output_products": 95
+  },
+  "7": {
+    "public": {
+      "peak": 81,
+      "cuts_over_78": 119,
+      "excess": 234
+    },
+    "early": {
+      "peak": 81,
+      "cuts_over_78": 119,
+      "excess": 232
+    },
+    "high_only": {
+      "peak": 80,
+      "cuts_over_78": 23,
+      "excess": 32
+    },
+    "high_products": 143,
+    "output_products": 95
+  },
+  "11": {
+    "public": {
+      "peak": 81,
+      "cuts_over_78": 119,
+      "excess": 284
+    },
+    "early": {
+      "peak": 81,
+      "cuts_over_78": 119,
+      "excess": 280
+    },
+    "high_only": {
+      "peak": 80,
+      "cuts_over_78": 25,
+      "excess": 45
+    },
+    "high_products": 143,
+    "output_products": 94
+  }
+}

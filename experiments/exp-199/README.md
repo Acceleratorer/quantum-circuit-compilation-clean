@@ -2,7 +2,7 @@
 id: exp-199
 title: Recycle high address functions by reverse linear liveness
 task: dfthcsos
-status: planned
+status: done
 date: 2026-12-23
 ---
 
@@ -18,6 +18,14 @@ Expect at least one schedule under 300 CCX per loader and a total below 3750. Re
 
 Recover formal CCX operands from exp-175 public loaders 1, 5, 7 and 11. Split address-only operands into high functions and low functions. Measure past/future rank intersections, including upcoming product creation. Recompute or reorder high products where necessary. Apply linear output contributions when the corresponding basis bit is first computed. Check cleanup, all target words and default verifier before promotion.
 
+## Results and conclusion
+
+All four original schedules and earliest-output variants peak at 81 high values. Even ignoring output demands, the high products need 80 in this formal model. The prediction failed for these orders. This does not rule out alternate factorizations or recomputation.
+
+## Deviations
+
+2026-12-23 stopped at the rank screen. No circuit to verify. Deferred general recomputation search.
+
 ## Status
 
-2026-12-23 preregistered.
+2026-12-23 screen complete. Retain exp-198.
