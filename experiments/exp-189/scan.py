@@ -31,14 +31,14 @@ def inputs():
                     + rng.sample(range(257, 3133453), N-278), dtype=np.uint64)
 
 
-def scan(rows, mode, xs):
+def scan(rows, mode, xs, inspect=None):
     ones = (1 << len(xs))-1
     bits = ((xs[None, :] >> np.arange(WIDTH, dtype=np.uint64)[:, None]) & 1).astype(bool)
     q = [int.from_bytes(np.packbits(row, bitorder='little'), 'little') for row in bits]
     initial = q.copy()
     classical = [0]*10000
     stack = [True]
-    rng = random.Random(189)
+    rng = random.Random(189 if mode == 'random' else mode)
     peaks, executed = [], []
     active = False
     checks = 0
@@ -57,8 +57,10 @@ def scan(rows, mode, xs):
             classical[int(tokens[1][1:])] ^= 1
         elif yes and op in ('HMR', 'X', 'CX', 'CCX', 'CSWAP', 'SWAP'):
             a = [int(t[1:]) for t in tokens[1:]]
+            if inspect and op in ('CCX', 'CSWAP'):
+                inspect(line, op, a, q, ones)
             if op == 'HMR':
-                outcome = rng.getrandbits(1) if mode == 'random' else int(mode)
+                outcome = rng.getrandbits(1) if mode not in ('0', '1') else int(mode)
                 classical[a[1]] = outcome
                 q[a[0]] = 0
                 executed += [f'HMR q{a[0]} b0', f'BIT_STORE{outcome} b0']
@@ -75,7 +77,7 @@ def scan(rows, mode, xs):
                     flip = (q[i] ^ q[j]) & (q[a[0]] if op == 'CSWAP' else ones)
                     q[i] ^= flip
                     q[j] ^= flip
-            if op in ('CCX', 'CSWAP', 'HMR'):
+            if inspect is None and op in ('CCX', 'CSWAP', 'HMR'):
                 full = rank(q, ones) == WIDTH
                 if full and not active:
                     peaks.append([line, None])
@@ -84,7 +86,7 @@ def scan(rows, mode, xs):
                 active = full
         elif op not in ('REGISTER','APPEND_TO_REGISTER','Z','CZ','CCZ','Z_POW','NEG') and yes:
             raise ValueError(row)
-        if line in (1562, 11504, 17000, 27000, 31784, len(rows)):
+        if inspect is None and line in (1562, 11504, 17000, 27000, 31784, len(rows)):
             sim = km.Simulator(batch_size=len(xs), seed=189, debug_print=False, counting_operations=False)
             wires = km.array([km.q(i) for i in range(WIDTH)])
             sim.clear_for_shot()

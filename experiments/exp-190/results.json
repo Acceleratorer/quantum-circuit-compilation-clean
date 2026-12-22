@@ -1,0 +1,195 @@
+{
+  "sites": 1712,
+  "runs": [
+    {
+      "mode": "0",
+      "seen": 1342,
+      "rejected": 1342,
+      "fits": 0
+    },
+    {
+      "mode": "1",
+      "seen": 1525,
+      "rejected": 1525,
+      "fits": 0
+    },
+    {
+      "mode": "random",
+      "seen": 1565,
+      "rejected": 1565,
+      "fits": 0
+    },
+    {
+      "mode": 190,
+      "seen": 1591,
+      "rejected": 1591,
+      "fits": 0
+    },
+    {
+      "mode": 192,
+      "seen": 1595,
+      "rejected": 1595,
+      "fits": 0
+    },
+    {
+      "mode": 193,
+      "seen": 1610,
+      "rejected": 1610,
+      "fits": 0
+    },
+    {
+      "mode": 194,
+      "seen": 1625,
+      "rejected": 1625,
+      "fits": 0
+    },
+    {
+      "mode": 195,
+      "seen": 1633,
+      "rejected": 1633,
+      "fits": 0
+    },
+    {
+      "mode": 196,
+      "seen": 1637,
+      "rejected": 1637,
+      "fits": 0
+    },
+    {
+      "mode": 197,
+      "seen": 1644,
+      "rejected": 1644,
+      "fits": 0
+    },
+    {
+      "mode": 198,
+      "seen": 1649,
+      "rejected": 1649,
+      "fits": 0
+    },
+    {
+      "mode": 200,
+      "seen": 1652,
+      "rejected": 1652,
+      "fits": 0
+    },
+    {
+      "mode": 201,
+      "seen": 1659,
+      "rejected": 1659,
+      "fits": 0
+    },
+    {
+      "mode": 202,
+      "seen": 1668,
+      "rejected": 1668,
+      "fits": 0
+    },
+    {
+      "mode": 203,
+      "seen": 1671,
+      "rejected": 1671,
+      "fits": 0
+    },
+    {
+      "mode": 204,
+      "seen": 1672,
+      "rejected": 1672,
+      "fits": 0
+    },
+    {
+      "mode": 207,
+      "seen": 1681,
+      "rejected": 1681,
+      "fits": 0
+    },
+    {
+      "mode": 208,
+      "seen": 1684,
+      "rejected": 1684,
+      "fits": 0
+    },
+    {
+      "mode": 211,
+      "seen": 1687,
+      "rejected": 1687,
+      "fits": 0
+    },
+    {
+      "mode": 215,
+      "seen": 1688,
+      "rejected": 1688,
+      "fits": 0
+    },
+    {
+      "mode": 219,
+      "seen": 1692,
+      "rejected": 1692,
+      "fits": 0
+    },
+    {
+      "mode": 228,
+      "seen": 1694,
+      "rejected": 1694,
+      "fits": 0
+    },
+    {
+      "mode": 235,
+      "seen": 1696,
+      "rejected": 1696,
+      "fits": 0
+    },
+    {
+      "mode": 247,
+      "seen": 1698,
+      "rejected": 1698,
+      "fits": 0
+    },
+    {
+      "mode": 256,
+      "seen": 1699,
+      "rejected": 1699,
+      "fits": 0
+    },
+    {
+      "mode": 270,
+      "seen": 1701,
+      "rejected": 1701,
+      "fits": 0
+    },
+    {
+      "mode": 273,
+      "seen": 1703,
+      "rejected": 1703,
+      "fits": 0
+    },
+    {
+      "mode": 278,
+      "seen": 1704,
+      "rejected": 1704,
+      "fits": 0
+    },
+    {
+      "mode": 301,
+      "seen": 1705,
+      "rejected": 1705,
+      "fits": 0
+    },
+    {
+      "mode": 352,
+      "seen": 1706,
+      "rejected": 1706,
+      "fits": 0
+    }
+  ],
+  "last_mode": 899,
+  "unseen": [
+    23273,
+    23282,
+    23294,
+    23310,
+    23324,
+    23360
+  ],
+  "fits": {}
+}
