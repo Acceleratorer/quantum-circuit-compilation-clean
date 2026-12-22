@@ -2,7 +2,8 @@
 id: exp-186
 title: Factor pairs of commuting CCX and CCZ gates
 task: all
-status: planned
+status: done
+result: Zero shared-product matches on both M15 and V11.
 date: 2026-12-23
 ---
 
@@ -18,6 +19,12 @@ Expect at least 10 disjoint savings in M15 and at least one in V11 at unchanged 
 
 Use canonical KMX from exp-184 and exp-185. Move an earlier unconditional gate forward only across commuting operations, with exp-185 read and write barriers. Select disjoint intervals in stream order. Check each identity on all four-wire basis states including phase. Require an official default PASS and improved cost before replacing any exp-183 member.
 
+## Results and conclusion
+
+Both predictions failed. Among 269,871 M15 and 1,208 V11 unconditional CCX and CCZ gates, none met the forward commutation and sharing rules. See [counts](results.json) and [four-wire identity checks](../../tests/test_nonlinear_pairs.py). This excludes only these direct substitutions. No replacement circuit was produced.
+
+Run `.venv/Scripts/python.exe -I experiments/exp-186/run.py` after exp-184 export and exp-183 restore. Match data uses one-based lines and type numbers 0 (shared controls), 1 (shared target) and 2 (CCZ).
+
 ## Status
 
-2026-12-23 preregistered.
+2026-12-23 closed after static rejection.
