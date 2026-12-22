@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-12-22T05:21:29.067916+00:00",
+  "notebook": "maoxin123/qcc-33-795-open-challenge-falsification-ledger",
+  "title_claimed_score": 33.795,
+  "last_run_utc": "2026-12-22T04:54:25.397000",
+  "live_status_cli_result": "KernelWorkerStatus.RUNNING",
+  "latest_output_request_exit_code": 0,
+  "download_directory": "tmp/public_safe_refresh/maoxin_20261222",
+  "downloaded_file_count": 0,
+  "new_archive_available": false,
+  "inventory_submission_creation_utc": "2026-12-10T01:58",
+  "retained_measured_score": 33.68499,
+  "scope": "Live status confirmed by Kaggle CLI. Title and older file inventory do not establish a new verified artifact or score. No restart or submission.",
+  "latest_status_recorded_utc": "2026-12-22T05:24:05.603062+00:00",
+  "successful_running_status_checks": 2
+}

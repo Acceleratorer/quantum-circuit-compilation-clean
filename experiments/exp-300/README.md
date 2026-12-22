@@ -1,0 +1,9 @@
+# Exp-300: Chemistry generator source gate
+
+Selective Kaggle dataset downloads locate two different source families. None is executed or claimed to reproduce the retained staged loaders.
+
+The [Syed portfolio Chemistry generator](https://www.kaggle.com/datasets/syed3000/vqcc-own-circuit-portfolio) asserts a **1,220-row, 8-bit** table. Its comparison reports 4,028 loader Toffolis/pass and cost 295006518.9699476. The retained family has **1,219 rows, 7-bit** words, 3,220 loader Toffolis/pass and cost 244109870.41215408. Its stream compactor primarily reduces CNOTs while preserving Toffoli count. It is therefore not a drop-in replacement; changing word width would require a complete physical and circuit revalidation. Its downloaded rebuild script also installs an audit hook; it is inspected as source and never imported.
+
+The [ThemBones generator dataset](https://www.kaggle.com/datasets/danishlynxthembones/vqcc-thembones-milestone-generators) contains more Chemistry tools than the existing `chem_loaders_core` wrapper. Downloaded modules include the extended relation-span engine, its merged-block implementation and a kept-product emitter with helper/cache handling. Those modules use the core analysis/emission API and additional helpers; their presence alone does not establish compatibility with the retained table, plans or staged high-cache lifetimes. No new compiler capability is claimed from static inspection.
+
+[Evidence](../../evals/2026-12-22-exp300/summary.json) pins all selected source/license hashes and top-level imports. `source_gate.py` only parses Python ASTs and records known shape/resource differences. No source from another circuit family is selected, and no notebook code is read. Before execution, establish complete dependencies, current table/word-width contracts, bounded search and exact plan/replay gates. Upstream files stay unchanged under ignored storage; no third-party code is vendored into this experiment.

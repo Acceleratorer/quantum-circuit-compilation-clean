@@ -8,6 +8,8 @@ The 03:52:49 UTC API observation confirms exp-287 COMPLETE at **33.68499**; the 
 
 [Exp-294](experiments/exp-294/README.md) and [exp-295](experiments/exp-295/README.md) test exact-rank block planning and a canonical output basis; neither improves the retained loader proxies. [Exp-296](experiments/exp-296/README.md) identifies staged high-function allocation/erasure in the retained parent, unlike the compiler's all-at-once cache. That scheduling distinction is the next loader implementation lead. [Exp-297](experiments/exp-297/README.md) screens three new public Chemistry receipts; their claimed conditional gains are below a displayed-score unit and are not submitted.
 
+[Exp-298/299](experiments/exp-298/README.md) implement source-cache-aware phase-free window synthesis, with exact end-state and full phase/scratch checks. Neither the baseline nor expanded dictionary reduces the retained counts. [Exp-300](experiments/exp-300/README.md) gates newly located Chemistry generator sources before execution. [Exp-301](experiments/exp-301/README.md) records a public notebook claiming 33.795 whose live worker is running without a new output archive at the observed check; that title is not a verified score or an adopted component.
+
 ## Public results on 2026-12-20
 
 Accelra ranked **377 of 5,296** at **33.64876** in the [Kaggle leaderboard](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) download at 13:55 UTC. Entangled Team led at **36.97325**, a gap of **3.32449**.

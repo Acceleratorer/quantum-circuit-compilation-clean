@@ -1,0 +1,12 @@
+{
+  "observed_utc": "2026-12-22T05:24:05.603062+00:00",
+  "source_hashes": {
+    "window.py": "3891a63a6ec25cd1e09e42dc6428eacd8ddd2d4f7bed75175ea2f470f27889eb",
+    "run.py": "2f243d035453a138c6e248a18a91a18496b1775cf7b08d1e26e9f5d0bbc1ec22",
+    "test_window.py": "e3357554bd58ee3cfd91ab164670ba0910c5487340e60a1ec8cc14718050c104"
+  },
+  "unit_check": "PASS",
+  "production_status": "COMPLETE",
+  "native_verifier_run": false,
+  "submission_made": false
+}

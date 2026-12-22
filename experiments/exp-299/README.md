@@ -1,0 +1,9 @@
+# Exp-299: Expanded fixed-control signal dictionary
+
+Expanding the dictionary does **not** find a cheaper retained Chemistry loader. Counts remain 244/239/199 and every complete symbolic replay passes. The two searches still reach target-product ranks 15/30 and 0/23; both stop at their 12-second pair-loop limits. This is a bounded search outcome, not a circuit irreducibility result.
+
+The optional factory considers every original control and every pairwise XOR of original controls, including XORs whose individual terms are not separately representable in the fixed end-state span. Complemented functions are normalized and exact physical-wire witnesses are retained. Original representable controls come first; additional signals are shuffled with seed 299 and truncated to 1,024. The 31-CCX window has 2,051 available signals; the 116-CCX window has 27,131. All 62/232 original controls in these actual windows are individually representable, so unavailable-control cancellation is a tested general case rather than the reason for a gain here.
+
+Actual tested pair counts are 81,674 and 90,278. The 200,000-pair ceiling is not reached. Dictionary construction, extraction and complete-loader replay lie outside the pair-loop timer and are included in total runtime, 32.71 seconds. The inherited base settings in the receipt are overridden by its explicit `search_override` object. [Evidence](../../evals/2026-12-22-exp299/summary.json) records effective search parameters and counts.
+
+`test_expanded.py` checks cancellation of individually unavailable controls and the constructive 3-to-2 rewrite, while rerunning the baseline exhaustive checks. All factory witnesses are verified before synthesis. No replacement binary, archive, native run or submission is produced. Further work should change the synthesis model or make use of richer compiler source, rather than repeat this same bounded dictionary.

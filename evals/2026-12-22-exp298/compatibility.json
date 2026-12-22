@@ -1,0 +1,7 @@
+{
+  "original_helper_sha256": "eb5c0b899f9b83606789f98479535d2fbc1aa2c5f79e752847992bb72ff8cd0d",
+  "current_helper_sha256": "3891a63a6ec25cd1e09e42dc6428eacd8ddd2d4f7bed75175ea2f470f27889eb",
+  "all_nine_window_verdicts_and_counts_equal": true,
+  "complete_loader_replay_both_runs": true,
+  "scope": "Post-hook default behavior comparison; timing differences excluded"
+}

@@ -1,0 +1,9 @@
+# Phase-free window synthesis and generator gates
+
+Exp-298 implements a constructive, ancilla-free local window synthesizer on the retained Chemistry cache program. It removes selected word CCXs in segments without phase/measurement operations, models exact two-pass end-state differences, and synthesizes independent product injections from fixed end-state controls when possible. Synthetic exhaustive checks demonstrate a real three-to-two rewrite and verify affine preparations/uncomputation. No real-data window is accepted. Full loader counts and replay remain 244/239/199.
+
+Exp-299 expands original-control/XOR dictionaries to 1,024 signals. The two eligible windows still reach only target-product ranks 15 of 30 and 0 of 23 before the pair-loop time limits. This is a bounded independent-product model, not an exclusion of arbitrary nonlinear circuits. Default behavior after the optional factory hook is independently rechecked on all nine windows. Factories must provide exact witnesses on unchanged wires; invalid, mutable-wire and duplicate witnesses are rejected.
+
+Exp-300 selectively downloads and statically parses Chemistry-only generator files. Syed's 8-bit/1,220-row family has higher reported cost and different geometry. ThemBones has richer relation-span/kept-product modules than the existing wrapper, but those sources are not executed or claimed compatible. Hashes and dependencies are recorded before any future use; upstream files stay unchanged.
+
+Exp-301 checks the public Maoxin notebook claiming 33.795. The exact worker is RUNNING; no file is returned by the latest-session output request. An older archive listing does not prove a new binary exists. No notebook code/log or other family algorithm is inspected. No new archive is built or submitted in these experiments. Retained measured score remains 33.68499 and Top 1 remains unachieved.
