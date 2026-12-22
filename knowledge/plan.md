@@ -58,3 +58,6 @@ Then rebuild from source, run the official verifiers, record exact hashes and sa
 ## 2026-12-22 Kaggle refresh
 
 The live public rank 1 is 36.97325. Exp-166 audited the latest public 33.68499 lineage. Its inverse member is an Atakan borrowed-qubit, 17-adder construction, while DQI and chemistry remain inherited public members. Source and attribution are available, but the archive output timed out during download and has no local verifier receipt. Extract and rebuild the inverse generator before any submission.
+## 2026-12-22 public dataset verification
+
+Exp-167 downloaded `heliosli/qcc-verified-circuits` and verified its `invsqrt.kmb`. It passes the limited official verifier with Q=63 and score 1723.18, but is explicitly credited as an unchanged public mrmeows structural build. It is inferior to the retained 36-qubit inverse route and is not submitted.
