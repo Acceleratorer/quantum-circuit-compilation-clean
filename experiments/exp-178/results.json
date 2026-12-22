@@ -1,0 +1,12 @@
+{
+  "initial": 268.5424994593961,
+  "gain": 0.0,
+  "max_gram_error": 0.0,
+  "sweeps": [
+    {
+      "accepted": 0,
+      "best_gain": 0.0,
+      "objective": 268.5424994593961
+    }
+  ]
+}

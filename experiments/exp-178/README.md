@@ -3,7 +3,8 @@ id: exp-178
 title: Pairwise orthogonal rotations of chemistry weights
 task: dfthcsos
 date: 2026-12-22
-status: planned
+status: done
+result: No improving rotation among 8,910 column pairs.
 ---
 
 ## Hypothesis
@@ -18,6 +19,19 @@ At Q405 and 12,862 Toffolis, expect at least 0.001 lower Lambda than exp-175 and
 
 Pin exp-175 input hashes. For each of 9 ranks examine all 990 pairs of the 45 columns. Evaluate every breakpoint of the pair objective in a quarter turn. Apply strictly improving rotations in deterministic order for up to five sweeps. Record the full Gram residual and copy the original 15 loaders unchanged. Verify any improving candidate with the default chemistry verifier. If no pair improves, record the best achievable pair gain and stop.
 
+## Results and conclusion
+
+Every pair was tested at all zero crossings. The two-body term stayed at 268.5424994593961. Reject the pairwise prediction. No changed circuit or factorization needed verification.
+
+## Reproduction
+
+[Restore exp-175 inputs](../../module/public-portfolio.md), then run from the repository root.
+
+```powershell
+$env:OPENBLAS_NUM_THREADS = "1"
+.venv/Scripts/python.exe -m experiments.exp-178.run
+```
+
 ## Status
 
-2026-12-22 preregistered.
+2026-12-22 closed. See [results](results.json). No submission.
