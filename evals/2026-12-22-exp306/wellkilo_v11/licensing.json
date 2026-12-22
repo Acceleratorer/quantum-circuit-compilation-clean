@@ -1,0 +1,7 @@
+{
+  "source_label": "wellkilo_v11",
+  "source_sha256": "611a8b2b4e013c23125f9fd82c17f0e1a48f2f675e292c1c734adc5e2af7ffcb",
+  "license_lines": [],
+  "license_fields": {},
+  "scope": "Only notebook metadata and short explicit licensing Markdown lines inspected; code cells not inspected or executed."
+}

@@ -1,0 +1,6 @@
+{
+  "state": "failed_before_pricing",
+  "error": "ModuleNotFoundError: No module named <dynamic> in reused Numba cache",
+  "candidate_failure": false,
+  "mitigation": "Separate process-local NUMBA_CACHE_DIR in retry"
+}

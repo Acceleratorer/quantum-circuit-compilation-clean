@@ -1,0 +1,61 @@
+{
+  "status": "searching",
+  "slot": 0,
+  "parent_toffoli": 244,
+  "infra": 80,
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "engine_sha256": "5bf1c63d857d3ace57d7d04ebb784400384d5d1a176d4c1b65cac6f46b9d78c0",
+  "extension_sha256": "ee079b4d50b89fcd2df27bbdbebe1c7510de839be34f34210576ecbfee4ac24b",
+  "compiler_sha256": "b183352b347455bd121c2e3cd5587f72b82ebfb1c94b0ccce494c5c16465f04f",
+  "levels": [
+    {
+      "codim": [
+        15,
+        15,
+        16,
+        15
+      ],
+      "price": 195,
+      "perfect": true,
+      "evals": 7,
+      "scans": 0
+    },
+    {
+      "codim": [
+        15,
+        15,
+        17,
+        15
+      ],
+      "price": 194,
+      "perfect": true,
+      "evals": 13,
+      "scans": 0
+    },
+    {
+      "codim": [
+        15,
+        16,
+        17,
+        15
+      ],
+      "price": 194,
+      "perfect": true,
+      "evals": 19,
+      "scans": 0
+    },
+    {
+      "codim": [
+        15,
+        17,
+        17,
+        15
+      ],
+      "price": 193,
+      "perfect": true,
+      "evals": 33,
+      "scans": 0
+    }
+  ],
+  "adopted": false
+}

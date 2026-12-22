@@ -1,0 +1,7 @@
+# Exp-304: Wider-block Chemistry relation-span screen
+
+The reviewed Apache-2.0 ThemBones `chem_ld2_engx` engine is executed in an isolated process against the pinned benign Chemistry table and the existing pinned loader core. The local adapter changes only the in-memory low-coordinate partition: coordinates remain within their phase-availability classes and are grouped as 4+4+4+3 for the three slots tested. Upstream source is hash-checked and unchanged. License/provenance are recorded in exp-300 and the Apache-2.0 sidecar in exp-302.
+
+This partition differs from the earlier five three-coordinate blocks. For each of slots 0, 7 and 14, seed zero tests default, near-capacity and maximum supported relation dimensions, with at most 30 random fixed-dimension exchanges. None improves the retained parent. The best model totals are 275/270/231 against parent 244/239/199. These are engine pricing proxies, not emitted circuits or native costs; maximum relation dimension alone does not guarantee enough pairable features. No plan is adopted, emitted, verified or submitted.
+
+The small [summary](../../evals/2026-12-22-exp304/summary.json) records all nine outcomes, exact source/compiler hashes, row ranks, dimensions and evaluation counts. This bounded screen does not exclude other relation spaces or nonlinear circuits. Exp-305 separately tests growing and repairing relation spans with the richer engine extension.

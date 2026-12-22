@@ -1,0 +1,8 @@
+{
+  "source_label": "wellkilo_v11",
+  "archive_sha256": "6bd03794a60f8943fa0c405b73daf65795ad71ccb4dc362432397b056cab96f0",
+  "candidate_sha256": "3366a5da95bb4a8001f0c694056252d2ff05eb66c43d5482131431588d046b0a",
+  "qubits": 36,
+  "static_toffoli": 1744,
+  "source_bytes": 101191045
+}

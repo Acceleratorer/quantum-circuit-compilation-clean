@@ -1,9 +1,26 @@
 {
-  "observed_utc": "2026-12-22T05:57:05Z",
+  "observed_utc": "2026-12-22T15:30:42Z",
   "full_default": "running",
   "full_alternate": "running",
   "full_verified": false,
   "archive_built": false,
   "submitted": false,
-  "confirmed_incumbent_score": 33.68499
+  "confirmed_incumbent_score": 33.68499,
+  "full_attempts": [
+    {
+      "started_utc": "2026-12-22T05:33:21Z",
+      "state": "interrupted",
+      "observed_absent_utc": "2026-12-22T06:31:00Z",
+      "complete_receipts": false,
+      "preserved_at": "tmp/exp302/interrupted_20261222T0631"
+    },
+    {
+      "started_utc": "2026-12-22T15:25:32Z",
+      "state": "running",
+      "launcher_pids": [
+        31112,
+        7732
+      ]
+    }
+  ]
 }

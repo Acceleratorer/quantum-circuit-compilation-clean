@@ -1,0 +1,7 @@
+{
+  "source_label": "kozy_q33",
+  "source_sha256": "c4eda2531fb6719352e2580a98ac3b3360e1648bdd759cd320f2d7e33178b9c5",
+  "license_lines": [],
+  "license_fields": {},
+  "scope": "Only notebook metadata and short explicit licensing Markdown lines inspected; code cells not inspected or executed."
+}

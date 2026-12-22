@@ -1,0 +1,333 @@
+{
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "engine_sha256": "5bf1c63d857d3ace57d7d04ebb784400384d5d1a176d4c1b65cac6f46b9d78c0",
+  "compiler_sha256": "b183352b347455bd121c2e3cd5587f72b82ebfb1c94b0ccce494c5c16465f04f",
+  "scope": "Benign Chemistry only; finite wider-block relation-span screen, not a general bound.",
+  "status": "complete",
+  "rows": [
+    {
+      "slot": 0,
+      "mode": "default",
+      "block_sizes": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "row_ranks": [
+        76,
+        75,
+        75,
+        75
+      ],
+      "caps": [
+        44,
+        45,
+        45,
+        15
+      ],
+      "codim": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "infra": 80,
+      "initial_price": 195,
+      "price": 195,
+      "parent": 244,
+      "proxy_total": 275,
+      "evals": 31,
+      "adopted": false,
+      "seconds": 6.639999999999873
+    },
+    {
+      "slot": 0,
+      "mode": "near_capacity",
+      "block_sizes": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "row_ranks": [
+        76,
+        75,
+        75,
+        75
+      ],
+      "caps": [
+        44,
+        45,
+        45,
+        15
+      ],
+      "codim": [
+        41,
+        42,
+        42,
+        12
+      ],
+      "infra": 80,
+      "initial_price": 274,
+      "price": 274,
+      "parent": 244,
+      "proxy_total": 354,
+      "evals": 31,
+      "adopted": false,
+      "seconds": 0.36000000000012733
+    },
+    {
+      "slot": 0,
+      "mode": "capacity",
+      "block_sizes": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "row_ranks": [
+        76,
+        75,
+        75,
+        75
+      ],
+      "caps": [
+        44,
+        45,
+        45,
+        15
+      ],
+      "codim": [
+        44,
+        45,
+        45,
+        15
+      ],
+      "infra": 80,
+      "initial_price": 294,
+      "price": 294,
+      "parent": 244,
+      "proxy_total": 374,
+      "evals": 31,
+      "adopted": false,
+      "seconds": 0.3589999999999236
+    },
+    {
+      "slot": 7,
+      "mode": "default",
+      "block_sizes": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "row_ranks": [
+        76,
+        75,
+        75,
+        75
+      ],
+      "caps": [
+        44,
+        45,
+        45,
+        15
+      ],
+      "codim": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "infra": 75,
+      "initial_price": 195,
+      "price": 195,
+      "parent": 239,
+      "proxy_total": 270,
+      "evals": 31,
+      "adopted": false,
+      "seconds": 0.9369999999998981
+    },
+    {
+      "slot": 7,
+      "mode": "near_capacity",
+      "block_sizes": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "row_ranks": [
+        76,
+        75,
+        75,
+        75
+      ],
+      "caps": [
+        44,
+        45,
+        45,
+        15
+      ],
+      "codim": [
+        41,
+        42,
+        42,
+        12
+      ],
+      "infra": 75,
+      "initial_price": 274,
+      "price": 274,
+      "parent": 239,
+      "proxy_total": 349,
+      "evals": 31,
+      "adopted": false,
+      "seconds": 0.3910000000000764
+    },
+    {
+      "slot": 7,
+      "mode": "capacity",
+      "block_sizes": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "row_ranks": [
+        76,
+        75,
+        75,
+        75
+      ],
+      "caps": [
+        44,
+        45,
+        45,
+        15
+      ],
+      "codim": [
+        44,
+        45,
+        45,
+        15
+      ],
+      "infra": 75,
+      "initial_price": 295,
+      "price": 295,
+      "parent": 239,
+      "proxy_total": 370,
+      "evals": 31,
+      "adopted": false,
+      "seconds": 0.42200000000002547
+    },
+    {
+      "slot": 14,
+      "mode": "default",
+      "block_sizes": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "row_ranks": [
+        76,
+        75,
+        75,
+        69
+      ],
+      "caps": [
+        16,
+        17,
+        17,
+        0
+      ],
+      "codim": [
+        11,
+        11,
+        11,
+        0
+      ],
+      "infra": 75,
+      "initial_price": 156,
+      "price": 156,
+      "parent": 199,
+      "proxy_total": 231,
+      "evals": 27,
+      "adopted": false,
+      "seconds": 1.0
+    },
+    {
+      "slot": 14,
+      "mode": "near_capacity",
+      "block_sizes": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "row_ranks": [
+        76,
+        75,
+        75,
+        69
+      ],
+      "caps": [
+        16,
+        17,
+        17,
+        0
+      ],
+      "codim": [
+        13,
+        14,
+        14,
+        0
+      ],
+      "infra": 75,
+      "initial_price": 183,
+      "price": 177,
+      "parent": 199,
+      "proxy_total": 252,
+      "evals": 25,
+      "adopted": false,
+      "seconds": 0.5309999999999491
+    },
+    {
+      "slot": 14,
+      "mode": "capacity",
+      "block_sizes": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "row_ranks": [
+        76,
+        75,
+        75,
+        69
+      ],
+      "caps": [
+        16,
+        17,
+        17,
+        0
+      ],
+      "codim": [
+        16,
+        17,
+        17,
+        0
+      ],
+      "infra": 75,
+      "initial_price": 226,
+      "price": 226,
+      "parent": 199,
+      "proxy_total": 301,
+      "evals": 19,
+      "adopted": false,
+      "seconds": 0.21900000000005093
+    }
+  ]
+}

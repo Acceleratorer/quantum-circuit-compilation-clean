@@ -16,6 +16,8 @@ Worst observed error/tolerance is 0.9998116893350331 at x=27. Sequential and two
 
 Two full-domain runs started at 05:33:21 UTC on 2026-12-22, four shards per salt. At the 05:57 UTC observation both launchers match their original PID/start time, both manifests remain running, and all stderr logs are empty. Each must independently PASS 200,540,928 shots and exactly 12,241 unique tasks before the builder can emit an archive. The runner is pinned and remains unchanged while running.
 
+Recovery: by 06:31 UTC the original launchers and all verification children were absent, with no final receipts or shard results. Those incomplete files are preserved under `tmp/exp302/interrupted_20261222T0631`; stale RUNNING manifests are not evidence of a live job or a PASS. The narrowly scoped `restart_full.ps1` checks OS process absence and preserves old files before relaunching only the two full checks. The new launchers started at 15:25:32 UTC. Completed limited and all-x receipts were retained unchanged.
+
 The source Chemistry receipt is worse than the retained verified Chemistry cost (244111998.1215994 versus 244109870.41215408), so it is rejected. The prospective archive preserves the other 17 incumbent members unchanged. No archive has yet been built or submitted for exp-302. The latest confirmed Kaggle result remains exp-287 at 33.68499; Top 1 remains unachieved.
 
 Run from the workspace root after both full jobs complete:
