@@ -1,0 +1,48 @@
+{
+  "samples": 4096,
+  "extra_mean_budget": 46.94710987098989,
+  "branches": {
+    "0": {
+      "count": 289,
+      "lines": 3258,
+      "checks": 6,
+      "first": [
+        1562,
+        1571
+      ],
+      "last": [
+        32760,
+        32771
+      ],
+      "unique_intervals_sha256": "a9407fd8b442a9f68dd8ce5a1b2b25eaf14eaa35f89a08735acc0872bd53d057"
+    },
+    "1": {
+      "count": 295,
+      "lines": 3335,
+      "checks": 6,
+      "first": [
+        1562,
+        1571
+      ],
+      "last": [
+        32760,
+        32771
+      ],
+      "unique_intervals_sha256": "7ddcc3365d465cd04da861324cde36be36c97df9325019c3c90b52f4fb0a6519"
+    },
+    "random": {
+      "count": 298,
+      "lines": 3496,
+      "checks": 6,
+      "first": [
+        1562,
+        1571
+      ],
+      "last": [
+        32760,
+        32771
+      ],
+      "unique_intervals_sha256": "6bac7ed6b451543e355422d59730290fee205b136adbd855aa265a76bc6c41c0"
+    }
+  }
+}
