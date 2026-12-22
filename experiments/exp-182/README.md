@@ -25,3 +25,20 @@ Retrieve individual members from maoxin123/vqcc-open-challenge-33794-bundle via 
 ## Upstream
 
 [Maoxin123 notebook](https://www.kaggle.com/code/maoxin123/qcc-33-795-open-challenge-falsification-ledger) and [Apache-2.0 bundle](https://www.kaggle.com/datasets/maoxin123/vqcc-open-challenge-33794-bundle). See the upstream NOTICE including Syed Asad Ali. These compiled files stay local. No source ownership or prize eligibility is claimed.
+## Deviations
+
+The supplementary seed-175 screen used 8,192 inverse inputs at 64 shots per input and 1,024 DQI shots. The latter is statistically insufficient. Even with zero observed errors the upper bound is 1 - 2^(-128/1024) = 0.082996, above 1/16. The first full M15 run was mistakenly cancelled on this basis. The default 102,400-shot run restarted under PID 5472 at 22:34 local time. Only the full reports may be used for assembly.
+
+## Reproduction
+
+Restore the exp-175 chemistry files with [the public portfolio instructions](../../module/public-portfolio.md). From the repository root run the following with Python 3.12, kickmix 1.0.0 and Kaggle CLI.
+
+```powershell
+$py = ".venv/Scripts/python.exe"
+& $py -I experiments/exp-182/restore.py
+& $py -I data/verifiers/invsqrt/verify_submission_invsqrt.py tmp/b182/invsqrt/cleanroom_r24_slot1_r23_7_ch0x3cc3_q36.kmb
+& $py -I data/verifiers/dqi/verify_submission_dqi.py tmp/b182/dqi/dqi_m15.kmb
+& $py -m experiments.exp-182.assemble
+```
+
+Assembly reads the two full verifier JSON files stored in this directory and checks their hashes against the archive. The upstream builder imports modules absent from the bundle, including assemble_r66_e2e and pre_post_14t_r318. Reproduction here uses the pinned binaries.

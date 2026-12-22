@@ -12,6 +12,14 @@ class PortfolioReceiptTests(unittest.TestCase):
         self.reports['dfthcsos']['submission_sha256'] = self.hashes['dfthcsos']
         self.reports['invsqrt']['circuit_sha256'] = self.hashes['invsqrt']
 
+    def test_raw_dqi_report(self):
+        report = self.reports['dqi']
+        report['circuit_sha256'] = report.pop('sha256')
+        self.assertEqual(project(self.reports, self.hashes, 2)['projected_gm'], 1)
+        report['circuit_sha256'] = 'f' * 64
+        with self.assertRaises(ValueError):
+            project(self.reports, self.hashes, 2)
+
     def test_reference(self):
         result = project(self.reports, self.hashes, 2)
         self.assertEqual(result['projected_gm'], 1)
