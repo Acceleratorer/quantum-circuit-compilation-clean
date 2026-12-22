@@ -18,6 +18,10 @@ Expect at least 10 of 15 loaders to admit the split low/high address representat
 
 Track controls and outputs on all addresses. For each output-directed CCX, check if its controls admit sums of high-only and low-only functions in the 4/7 split. Recover the linear fan-out of each nonlinear product. Synthesize the delta as an independent XOR using address-based cached monomials and direct Clifford corrections. Fall back to exp-194 if necessary. Test alternate inputs and require the official full chemistry verifier.
 
+## Deviations
+
+2026-12-23 initial inspection found that most source controls mix low and high addresses. Record the separation test and synthesize an independent paired-product decomposition from each delta instead of depending on the original fan-out. Pairing two terms for the same target produces high-only and low-only errors. Correct both by linear combinations of cached monomials. Reference the full-XOR design discussed in exp-006.
+
 ## Status
 
-2026-12-23 preregistered.
+2026-12-23 paired-product method added before testing the new synthesis.
