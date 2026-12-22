@@ -1,0 +1,13 @@
+{
+  "seed": 175,
+  "max_x": 8192,
+  "shots_per_x": 64,
+  "verified_shots_each": 524288,
+  "delta": {
+    "score": 0.0,
+    "toffoli_count": 0.0,
+    "t_count": 0.0,
+    "num_ops": 10
+  },
+  "promoted": false
+}

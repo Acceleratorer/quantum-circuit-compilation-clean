@@ -1,0 +1,39 @@
+# Rebuilding the public portfolio
+
+[Exp-175](../experiments/exp-175/README.md) pins 18 files. Its [package map](../experiments/exp-175/package.json) gives each local path and SHA-256. Keep the Kaggle CLI authenticated and use the repository Python 3.12 environment with kickmix 1.0.0 and NumPy.
+
+## Sources
+
+The [Apache public picks dataset](https://www.kaggle.com/datasets/manwithacat/vqcc-apache-public-picks) supplies the compiled files. Preserve attribution and review competition rules before reuse.
+
+| Component | Author and source | Dataset member |
+|---|---|---|
+| Inverse | [Atakan Aldemir V6](https://www.kaggle.com/code/atakanaldemir/qcc-one-borrowed-qubit-17-adders) | `circuits/invsqrt/5091a7c4db40.kmb` |
+| DQI | [Youich Wada](https://www.kaggle.com/code/youichwada/vqcc-33-64372-two-window-dqi-coset-dfthc) | `circuits/dqi/52c16613d889.kmb` |
+| 15 angle loaders | [maoxin123](https://www.kaggle.com/code/maoxin123/qcc-33-632-3-220-ccx-chemistry-loader) | `circuits/chemistry/8ab213a7a8ea/angle_k_*.kmb` |
+| Factorization | [Moran Zavdi](https://www.kaggle.com/code/moranzavdi/vqcc-33-66603-public-lb-carry-reuse-explained) | `circuits/chemistry/7a7c8759f5ae/submission.npz` |
+
+## Rebuild on Windows
+
+Run from the repo root. The first command downloads only missing members. It stops on any mismatch. The packager writes a local ZIP and a scratch manifest. The final command checks the archive against the committed manifest and receipts.
+
+```powershell
+$py = ".venv/Scripts/python.exe"
+$exp = "experiments/exp-175"
+& $py -I "$exp/restore.py"
+& $py -I src/tools/package.py "$exp/package.json" --manifest "$exp/out/rebuilt.json" --expect-sha256 7bd28ff27ce47cc73a2e8cd992d1df0c779150ac07e8f9cc0dce68bb35ae8caa
+& $py -I src/tools/portfolio_receipt.py "$exp/receipt.json"
+```
+
+ZIP compression can vary across zlib versions. The recorded build used Python 3.12.10 and zlib 1.3.1. Inspect individual file digests before attributing a mismatch to compression.
+
+## Independent checks
+
+Download the [official competition verifiers](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/data) into `data/verifiers`. The two commands below use the default schedule, salt and seed derivation. The unchanged DQI was checked in [exp-171](../experiments/exp-171/README.md).
+
+```powershell
+& $py -I data/verifiers/invsqrt/verify_submission_invsqrt.py tmp/v6.kmb
+& $py -I data/verifiers/dfthcsos/verify.py tmp/portfolio_verify/dfthcsos
+```
+
+The chemistry digest is computed over the 15 KMB streams in numeric order and the U, W, H2_I, H1_I, Hsym_lower and tree_edges NPY entries. The NPZ file hash alone cannot bind the loader circuits. The receipt tool checks all member hashes as well as this composite digest. It performs no submission.

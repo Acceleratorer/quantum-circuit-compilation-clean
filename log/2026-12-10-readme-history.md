@@ -1,0 +1,96 @@
+# Repository status through December 10
+
+## Current status (2026-12-10)
+
+| Item | Value |
+|---|---:|
+| Live rank 1 (2026-12-10 snapshot) | **35.66331**, submission 59624360 |
+| Latest completed public archive | exp-163 59650937: **33.63197** |
+| Previous completed submission | exp-159 59446241: **33.62516** |
+| Earlier attempted submission | exp-156 59364524: **33.62309** (worse; rejected) |
+| 33.63197 frontier in downloaded snapshot | **around rank 190 / 4,500** |
+| Gap to public rank 1 | **2.03134** score points |
+| Best measured public DQI in current Atlas | **305.0268B**, artifact **0af13d330e75**, Q=900 |
+| Source-owned DQI score-equivalent gate | **253.390B** |
+| Best public DQI gap to gate | **20.3785%** |
+| Best eligible source-owned submission | **28.71611**, exp-065 (58832495) |
+
+The 33.63197 result is a Kaggle measurement from public compiled circuits and does not establish a prize-eligible source-owned result. Exp-163 records the exact archive and receipt. The latest DQI screens still have no candidate near the source-owned gate. See [exp-163](../experiments/exp-163/README.md), [the exp-163 evaluation](../evals/2026-12-10-exp163-hybrid-chemistry.json), and [exp-158](../experiments/exp-158/README.md).
+
+Exp-155 screened the latest public kernels and staged archives after exp-154. Mzishran explicitly selected the scored baseline, Mizerolucky and Thomas provided no measured improvement, Daniel's notebook was a static loader audit, and a Dennis amplitude-refit archive was worse on the official chemistry verifier. See [exp-155](../experiments/exp-155/README.md) and the [latest lead evaluation](../evals/2026-12-05-exp155-latest-public-screen.json).
+
+Exp-156 tested the Arsen DQI `6faebf1c` replacement. It passed the official DQI verifier with zero observed errors, but Kaggle scored the complete archive at **33.62309**. Exp-157 screened six later public kernels. Exp-158 screened the December Circuit Atlas and rejected its lower-static-count DQI rows after verifier-cost comparison. See [exp-156](../experiments/exp-156/README.md), [exp-157](../experiments/exp-157/README.md), and [exp-158](../experiments/exp-158/README.md).
+
+Exp-151 submitted the public 33.62341 archive once as a baseline uplift. Its 18-member zip and verifier receipt are recorded in [the exp-151 receipt](../evals/2026-12-03-exp151-public-62341.json); it remains public compiled-circuit evidence, not a source-owned Top-1 result.
+
+The latest terminal screens are also closed: [exp-144](../experiments/exp-144/README.md) verified a chemistry refit but left DQI at 306.423B; [exp-145](../experiments/exp-145/README.md) reproduced the public 33.62335 chemistry-only frontier with the same DQI hash; [exp-146](../experiments/exp-146/README.md) found 48 never-run invsqrt Toffolis but zero safe deletions and negligible measured saving; and [exp-147](../experiments/exp-147/README.md) screened eight DQI-related notebooks without finding a source-owned candidate near the gate. None was submitted.
+
+Exp-149 refreshed the JackVD derivative-quotient/public-waves measurement against the live gate. Its Q899 candidate is 301.529B with zero observed errors, still 18.0037% above the 253.390B source-owned gate; no source-owned rewrite or build was justified. See [the exp-149 receipt](../evals/2026-12-03-exp149-jackvd-refresh.json).
+
+Exp-140 screened the JackVD `dqi-dual-moment-decoder` lead. Its public Q899 derivative-quotient/two-wave artifact reports **301.529B** with zero observed verifier errors, about **1.1469%** below the prior public-manifest best, but still **18.0037%** above the derived source-owned gate. The archive and generator URL did not provide a source-owned path for this repository, so no submission was made; see [the exp-140 evaluation](../evals/2026-12-03-exp140-jackvd-dqi-lead.json).
+
+Exp-141 screened the updated `manwithacat/vqcc-hedge-wizardry` catalog. Its latest DQI micro-tweak saves 99.9 mean Toffolis, which is far below the roughly 47k mean-Toffoli reduction still required; no circuit was downloaded or submitted. See [the exp-141 evaluation](../evals/2026-12-03-exp141-hedge-wizardry.json).
+
+Exp-112 completed the remaining paired C/F selector law in a 16-state,
+forward/reverse algebraic probe with phase and scratch repayment, but its
+conservative 1,104-T charge is only 1.91% of the prior 57,861-T DQI reduction screen. It is
+closed as a no-go for a D80 build or submission; see [`exp-112`](../experiments/exp-112/README.md).
+
+Exp-113 audited the retained integration_v6/v7 source packets. Their own
+models are about 23.9k T worse than the D80 baseline and their native release
+chain is unexecuted, so neither is admitted to a full build or submission.
+
+Exp-114 refreshed Kaggle's newest public leads. They either harvest the known
+33.40294 archive, reproduce a 306.423B/Q900 DQI with one error, or change only
+chemistry. No new eligible source-owned DQI path was found.
+
+Exp-115 quantified the remaining H065, H139/H158, and H195 ideas before any
+large build. A deliberately wild inverse credit reaches only 3,212T, deleting
+the entire current scan still leaves a 13,586T deficit, and H195 has no value or
+cleanup contract. The screen is closed as a no-go; see
+[`exp-115`](../experiments/exp-115/README.md) and its [receipt](../experiments/exp-115/receipt.json).
+
+Submissions `58771243` and `58479383` used public circuit archives, so their
+scores are historical Kaggle measurements only. Neither demonstrates our own
+generator or counts as eligible evidence for the source-owned goal; see the
+[provenance receipt](../evals/2026-11-23-submission-58771243-provenance.json).
+
+The 2026-12-03 live snapshot has 4,124 ranked teams in the downloaded public table. Accelra's terminal best is 33.62285 at rank 375, while rank 1 is 35.26648. Exp-065 remains the best eligible source-owned submission at 28.71611 (ref 58832495); S-001 is a historical verifier projection, not a Kaggle score. The current derived DQI tie target is 253,390,350,619.138 under fixed other components, Q, and repetition factor. This is a score-equivalence target, not the leader's measured DQI cost. See the [live snapshot](../evals/leaderboard-2026-12-03-live.csv) and [exp-148 audit](../experiments/exp-148/README.md).
+Exp-072's
+ten DQI rewrites changed the final circuit hash from exp-071's `4b572141…` to
+`6f78ecdd…`; exp-066 and exp-072 both observed four value errors on that
+rewritten circuit locally, so it is not the current base.
+See the [exp-082 evaluation](../evals/2026-11-26-exp082-source-built-v22-chemistry.json)
+and [updated DQI gate](../evals/2026-11-26-dqi-score-equivalent-gate.json).
+
+Exp-102 rebuilt Rithvik's Apache-2.0 DQI generator from source and reproduced
+both published output hashes. The zero-error output measured `327,945.969`
+mean T and `309.449B` verifier cost, which is `20.92%` above the current
+rank-1 gate. It is retained as a reproducible screen and was not submitted;
+see the [exp-102 receipt](../evals/2026-11-30-exp102-rithvik-dqi-source.json).
+
+Proposal S-001 combines exp-085's source-built v155 Invsqrt, exp-063's
+source-built DQI, and exp-074's source-built V20 chemistry. Its exact archive
+passed the member-hash and CRC checks, but its `31.79818` verifier GM remains
+a projection until Kaggle scores it. It is `2.86368` below the live leader.
+The archive is staged locally and awaits the exact-hash approval file required
+by `approvals/README.md`; see the [proposal](../knowledge/submissions/S-001.md)
+and [evaluation](../evals/2026-11-27-exp085-v20-portfolio.json).
+Exp-087's independently rebuilt pro-q2-897 decoder passed the official
+verifier, but its measured cost projects to `29.48041` if substituted into
+S-001; it is a baseline measurement, not a replacement proposal. Exp-089
+rebuilds QV2's DQI source byte-for-byte and passes the official verifier with
+Q=889, mean T `333,238.013`, and three value errors. Its S-001 projection is
+`32.42186`. Exp-069 measured a lower `305.042B` with zero observed errors, but
+exp-056 rejects its dataset because its generators reconstruct released KMX
+stages ([provenance screen](../experiments/exp-056/README.md)); retain it as
+measurement context only and do not reuse its code or circuits. Neither
+projection is a Kaggle score. The next single step is a QV2
+source-level change that can credibly cut its measured score by at least
+`18.16%`. See the [exp-089 evaluation](../evals/2026-11-27-exp089-qv2-dqi-source.json),
+[live gate](../evals/2026-11-27-live-gate-153613Z.json), and
+[run log](../log/2026-11-27-exp089-qv2-dqi.md).
+
+The repository keeps generators, verifier evidence, provenance, and experiment
+notes. Large circuit binaries and Kaggle submission ZIPs stay outside Git and
+are addressed by SHA-256 receipts.

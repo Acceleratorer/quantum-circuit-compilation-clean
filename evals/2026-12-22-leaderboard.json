@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-22",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "leader": {"team": "Entangled Team", "score": 36.97325},
+  "account_submission": {
+    "ref": 60252445,
+    "date_utc": "2026-12-22 03:20:09.877000",
+    "label": "exp287",
+    "public_score": 33.68499,
+    "status": "COMPLETE",
+    "archive_match_to_exp175": "unknown"
+  },
+  "source": ["kaggle competitions leaderboard --show", "kaggle competitions submissions"]
+}
