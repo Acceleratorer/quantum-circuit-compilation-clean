@@ -18,6 +18,10 @@ Expect fewer than 4200 CCX per pass if the cost of generating high-only function
 
 Screen rank on a 3/8 split. Compare a streamed implementation with the existing 4/7 split. Also test alternate partitions and linear combinations of output columns. Retain the lowest verified strict chemistry build and package with exp-188 inverse and M15.
 
+## Deviations
+
+2026-12-23 the 3/8 split requires 144 high nonlinear monomials. Compare a two-block stream, retaining all degree-two high products and computing higher products in two chunks, including correction terms from both chunks. Reject an over-budget schedule before circuit generation. Also screen all address partitions of size four.
+
 ## Status
 
 2026-12-23 preregistered.
