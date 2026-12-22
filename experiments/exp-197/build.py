@@ -93,7 +93,7 @@ def correct(lines, stack, state, wires, delta):
             lines.extend(fan[::-1])
 
 
-def rebuild(rows):
+def rebuild(rows, correction=correct, retain=55):
     gates, out = parse(rows)
     assert all(t >= 46 for _,_,_,t in gates[:82])
     assert all(11 <= t < 46 for _,_,_,t in gates[82:])
@@ -118,11 +118,11 @@ def rebuild(rows):
         lines.extend(fan)
         fanout(lines, sum(((v >> (47+j)) & 1) << i for i,v in enumerate(outputs)), f'CCX q{x} q{y}')
         lines.extend(fan[::-1])
-    while len(stack) > 55:
+    while len(stack) > retain:
         lines.extend(stack.pop())
     full, state = evaluate(gates, out, 82)
     partial, _ = evaluate(gates, out, 77)
-    correct(lines, stack, state, wires, [x^y for x,y in zip(full, partial)])
+    correction(lines, stack, state, wires, [x^y for x,y in zip(full, partial)])
     while stack:
         lines.extend(stack.pop())
     return km.Circuit('\n'.join(lines))

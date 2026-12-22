@@ -2,7 +2,8 @@
 id: exp-198
 title: Use live mixed products as a conditional high basis
 task: dfthcsos
-status: planned
+status: done
+result: 3824 CCX per pass, 32.83303378 local GM, phase and XOR checks passed.
 date: 2026-12-23
 ---
 
@@ -18,6 +19,16 @@ Expect 3900 CCX per pass or 3824 if loader zero is certified. Expect projected G
 
 At each affected low address solve for the correction in the span of live mixed functions. Use the exact low indicator as one CCX control. Require controls independent of target words. Certify XOR values symbolically for every target and address, and phase by tracking coefficients of all HMR outcomes. Verify default chemistry and assemble an archive only after the checks pass.
 
+## Results and conclusion
+
+The prediction held. The live basis supplies every correction on all ten masked loaders without another high cache. This saves 250 CCX per pass. Symbolic verification also permits retaining the public loader zero, saving 76 more. The other four circuits retain exp-195. [Official chemistry](verifier.log) passed 78,016 shots at Q405, cost 267,036,605.11. [Local GM](results.json) improved from 31.98295 to 32.83303. No submission.
+
+The [certificate checker](certify.py) represents every wire as an address truth table and 35 formal target coefficients. It rejects target dependence on nonlinear controls, measurements and phase operands. Each HMR introduces a fresh independent sign. Its coefficient must vanish before reuse of the outcome bit or termination. Every output must be the corresponding input XOR the intended delta, with selection restored and scratch zero. The [per-loader records](proofs.json) and [alternate probes](checks.json) supplement the verifier.
+
+## Sources and reproduction
+
+Use the [public portfolio restoration steps](../../module/public-portfolio.md). This derives from the Maoxin123 public circuits, including unchanged loader zero. The other components are the exp-188 inverse, Maoxin123 M15 and Moran Zavdi factorization. See [exp-197](../exp-197/README.md) for how sign differences were replaced with address-only controls. Compiled assets stay local.
+
 ## Status
 
-2026-12-23 preregistered.
+2026-12-23 complete. The four 320-CCX loaders remain the largest targets.

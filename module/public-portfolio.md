@@ -4,7 +4,7 @@
 
 ## Full XOR replacement
 
-Start with the exp-175, M15 and V11 source files described below, then replay exp-188. The exp-195 builder reads the public words and builds 15 new loaders. The committed manifest binds them to the official report. Use Python 3.12 and kickmix 1.0.0.
+Start with the exp-175, M15 and V11 source files described below, then replay exp-188. Exp-198 reconstructs 14 loaders and retains the original loader zero after symbolic checks. The committed manifest binds them to the official report. Use Python 3.12 and kickmix 1.0.0.
 
 ```powershell
 $py = ".venv/Scripts/python.exe"
@@ -12,10 +12,10 @@ $py = ".venv/Scripts/python.exe"
 & $py -I experiments/exp-182/restore.py
 & $py -I experiments/exp-183/restore.py
 & $py -I experiments/exp-188/build.py --replay
-& $py -I experiments/exp-195/build.py
-& $py -I data/verifiers/dfthcsos/verify.py experiments/exp-195/out/dfthcsos
-& $py -I src/tools/package.py experiments/exp-196/package.json --manifest experiments/exp-196/out/rebuilt.json --expect-sha256 21e718d886d58a3b8a83efb80caf25e1af2c33af8de42045e4c43b8c1e49cb3c
-& $py -I src/tools/portfolio_receipt.py experiments/exp-196/receipt.json
+& $py -I experiments/exp-198/build.py
+& $py -I data/verifiers/dfthcsos/verify.py experiments/exp-198/out/dfthcsos
+& $py -I src/tools/package.py experiments/exp-198/package.json --manifest experiments/exp-198/out/rebuilt.json --expect-sha256 90528bda5d4a58776ad7612fa305c0c7386ef094b93342d3c1a8ccb9a21c600a
+& $py -I src/tools/portfolio_receipt.py experiments/exp-198/receipt.json
 ```
 
 ## Historical reference
