@@ -21,7 +21,7 @@ Downloaded `circuits/dqi/52c16613d889.kmb` individually from `manwithacat/vqcc-a
 
 The circuit passed with SHA-256 `52c16613d889092c5937286a5695a327f1a294c956f85ae341ce6ffb4e54c340`, Q=900, mean Toffoli count `316059.180078125`, score `304972132671.94635`, 102,400 verified shots, 0 value errors, and 0 phase errors.
 
-The prior public DQI member in exp-170 scored `304980703516.5587`. Combining this DQI with the independently verified `dcbbdc96` inverse and `7a7c8759f5ae` chemistry family gives geometric mean **33.68307886354293** using the official reference costs.
+The prior public DQI member in exp-170 scored `304980703516.5587`. Combining this DQI with the limited-range `dcbbdc96` inverse (x through 20,000) and `7a7c8759f5ae` chemistry family gives geometric mean **33.68307886354293** using the official reference costs.
 
 ## Conclusion
 

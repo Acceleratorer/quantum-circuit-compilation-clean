@@ -13,6 +13,7 @@
   "max_toffoli_count": 454477,
   "num_ops": 55778145,
   "score": 422346240055.8793,
-  "source_owned": true,
+  "source_owned": false,
+  "origin": "somejoint, Apache-2.0 port per src/dqi/NOTICE",
   "submitted": false
 }

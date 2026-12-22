@@ -1,3 +1,11 @@
+---
+id: exp-173
+title: Adaptive cleanup of inverse normalization flags
+task: invsqrt
+status: rejected
+result: Half-turn phase error at x=9.
+---
+
 # exp-173 · Adaptive cleanup of inverse normalization flags
 
 ## Hypothesis
@@ -17,4 +25,8 @@ The first adaptive-cleanup rewrite failed the official verifier at x=9 with a ha
 
 ## Decision
 
-closed_no_go_phase. The flag equations were not sufficient to preserve the measured-phase correction. No generated circuit or submission is retained.
+closed_no_go_phase. The flag equations were not sufficient to preserve the measured-phase correction. The rejected output was available locally for diagnosis and was excluded from packaging.
+
+## Follow-up
+
+Write Fj for the predicate x < 4^j. On the b2310=0 path, measuring q28 and q29 adds signs for F2 XOR F4 XOR F8 and F3. The rewrite instead assigned the q29 outcome to F4 and also injected F5 on the q28 outcome. At x=9, F3 and F4 are both true, so their difference alone cannot explain that failure. The extra F5 sign can. Exp-176 checks the incoming flags directly against the V6 prefix.

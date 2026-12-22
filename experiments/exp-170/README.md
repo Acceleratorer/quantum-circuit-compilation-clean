@@ -1,13 +1,13 @@
 ---
 id: exp-170
-title: Complete verifier-backed public portfolio assembly
+title: Public portfolio with a limited inverse screen
 task: portfolio
 status: done
 date: 2026-12-22
-result: Three individually downloaded public members pass the official verifiers. Their measured geometric-mean score is 33.68276333. This is a reproducible public baseline, not a source-owned Top-1 result.
+result: Projected GM 33.68276333 using a limited inverse screen.
 ---
 
-# exp-170 - Complete verifier-backed public portfolio assembly
+# exp-170 - Public portfolio with a limited inverse screen
 
 ## Hypothesis
 
@@ -17,7 +17,7 @@ The Apache public-picks dataset has a complete composition that can be verified 
 
 Downloaded the exact members from `manwithacat/vqcc-apache-public-picks` individually and ran the repository's official verifiers.
 
-- Inverse member `dcbbdc96634a` with full limited-range verifier receipt
+- Inverse member `dcbbdc96634a` with verification only through x=20,000
 - DQI member `480869d9e6ed` with the full 102,400-shot verifier
 - Chemistry family `7a7c8759f5ae` with all 15 angle circuits and `submission.npz`
 
@@ -37,12 +37,12 @@ Member hashes are
 - `dqi.kmb` `480869d9e6ed9f17d94a5aee3a760892b7b7183d11da229b01c8f28a87893f64`
 - chemistry `submission.npz` `80d347f9f22827e1f7caa142039db91a8ac9a5a6cafd4951124cf567eb96a44e`
 
-The public score is below the current leaderboard Top 1 of 36.97325. The archive is public lineage and is not treated as a source-owned winning submission.
+The projection is below the current leaderboard Top 1 of 36.97325. The archive is public lineage and is not treated as a source-owned winning submission.
 
 ## Conclusion
 
-The hypothesis held. We now have an independently verifier-backed public portfolio and exact member hashes. It is a strong reproducible baseline, but it does not satisfy the Top-1 objective. The remaining gap is dominated by DQI cost, so further work should target a source-owned DQI reduction rather than micro-optimizing the already strong inverse and chemistry members.
+The estimate used only 20,000 inverse inputs. The original receipt lists three hashes and omits the 15 angle files. See exp-175 for the complete member map of the later portfolio.
 
 ## Status
 
-2026-12-22: all three members downloaded and verified. No Kaggle submission made.
+2026-12-22: two full checks and one limited screen. No Kaggle submission made.

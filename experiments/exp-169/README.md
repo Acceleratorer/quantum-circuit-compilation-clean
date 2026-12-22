@@ -21,7 +21,7 @@ Downloaded `circuits/invsqrt/dcbbdc96634a.kmb` and the 15 angle circuits plus `s
 
 ### Inverse square root
 
-The exact SHA-256 is `dcbbdc96634a0ad25c53a5d696e6157818a03c4d572cfbb27365ad194400227a`. The official verifier passed 1,280,000 shots with Q=36, mean Toffoli count 1,425.9408453125, and score `59864.640625875174`.
+The exact SHA-256 is `dcbbdc96634a0ad25c53a5d696e6157818a03c4d572cfbb27365ad194400227a`. The official verifier passed a limited screen of x=1 through 20,000 (1,280,000 shots) with Q=36, mean Toffoli count 1,425.9408453125, and score `59864.640625875174`.
 
 This improves the retained exp-163 inverse score `60127.786384860774` by about 0.438%.
 

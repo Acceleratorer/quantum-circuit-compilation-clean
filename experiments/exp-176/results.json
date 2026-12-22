@@ -1,0 +1,12 @@
+{
+  "inputs": 8897,
+  "paths": 16,
+  "contexts": 33,
+  "gates": 33,
+  "possible_offsets": [],
+  "prefix_seeds": [
+    0,
+    1
+  ],
+  "sha256": "5091a7c4db40bbcc553773503e8f5bab0498a99d95124fd73b14287022051883"
+}
