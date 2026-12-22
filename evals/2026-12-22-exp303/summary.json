@@ -1,0 +1,53 @@
+{
+  "source_sha256": "bb1ada0be6aba3b8a9d0e46f0378a7fd3b7a08632ccd810533e140f3e5f9f61c",
+  "parent_static_toffoli": 1564,
+  "parent_qubits": 36,
+  "variants": [
+    {
+      "name": "native",
+      "static_toffoli": 1564,
+      "qubits": 36,
+      "sha256": "8bdd23f1e838881a7d537e83ba924845e6daf72140d259e7c8cce22cf2647532",
+      "improves_static_resource": false,
+      "expanded_cswaps": 0,
+      "stages": [
+        {
+          "iteration": 0,
+          "cancelled": {
+            "CX": 1760,
+            "X": 2176,
+            "CZ": 192
+          },
+          "merged": {}
+        }
+      ],
+      "final_cancelled": {}
+    },
+    {
+      "name": "expanded_cswap",
+      "static_toffoli": 1564,
+      "qubits": 36,
+      "sha256": "3aa386ea3ddb2778706e4887e0f7b29f248a77defe2ecf59c4793dafa11d4d2f",
+      "improves_static_resource": false,
+      "expanded_cswaps": 60,
+      "stages": [
+        {
+          "iteration": 0,
+          "cancelled": {
+            "CX": 1760,
+            "X": 2176,
+            "CZ": 192
+          },
+          "merged": {}
+        }
+      ],
+      "final_cancelled": {}
+    }
+  ],
+  "helper_sha256": {
+    "cancel.py": "439e684596e93ae26fc16f8cef711811754b59fcedec016a05a383c9f2bd9ed0",
+    "merge.py": "49ee656118eb0201877d8dd94eb0af00bdb703523c193b2600516478590b7016"
+  },
+  "parent_provenance": "exp302 Maoxin public Apache-2.0 InvSqrt, candidate verification separate",
+  "scope": "Existing algebraic full-unitary templates on a new source hash. Static screen only; parent native receipts do not validate a rewritten hash. No archive or submission."
+}

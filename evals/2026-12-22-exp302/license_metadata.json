@@ -1,0 +1,14 @@
+{
+  "notebook": "maoxin123/qcc-33-795-open-challenge-falsification-ledger",
+  "title": "QCC 33.795 | Open Challenge & Falsification Ledger",
+  "source_sha256": "4cfe414b47e7ab23a6c72f6f6d70a4beb1593a163b6e4885161c37e9cca90cfb",
+  "license_fields": {},
+  "license_lines": [
+    "4. **`FALSIFICATION_LEDGER.md`**, **`NOTICE`**, and **`LICENSE`** (Apache-2.0, **Syed Asad Ali** credited first).",
+    "## License & Credits (Apache-2.0)",
+    "Licensed under the **Apache License, Version 2.0**.",
+    "- **`dfthcsos` (`WR #43`, `8e7ed8f4` `.npz`, 405Q, `3,220 CCX/pass`, `244,111,998.12`)**: 4-batch `N_{v2}` `P = 95` nullspace cascade (`k = 0, 1, 5, 7`), `k = 11: 238 CCX`, control-bracketed `k = 2: 205 CCX`, and `blas_1e6_safe` float64 `(W, H2_I)` polish (`maoxin123`), built on **Aaron Flouro**'s 9"
+  ],
+  "scope": "Metadata and explicit licensing lines only; notebook code not executed, other algorithm content not inspected",
+  "notebook_license_metadata": {}
+}

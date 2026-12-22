@@ -1,0 +1,84 @@
+{
+  "notebook": "maoxin123/qcc-33-795-open-challenge-falsification-ledger",
+  "archive_sha256": "2a5e4840c1cfe0edb45e65e5e938ab0ab3fbed492c784226abcd06fba29a747e",
+  "members": {
+    "invsqrt.kmb": "bb1ada0be6aba3b8a9d0e46f0378a7fd3b7a08632ccd810533e140f3e5f9f61c",
+    "dfthcsos/submission.npz": "8e7ed8f4ff8026f6b580470ccc80ffa3c16ea42cef5996cf2cc9f4bba5e08fd1",
+    "dfthcsos/angle_k_0.kmb": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+    "dfthcsos/angle_k_1.kmb": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+    "dfthcsos/angle_k_2.kmb": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+    "dfthcsos/angle_k_3.kmb": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+    "dfthcsos/angle_k_4.kmb": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+    "dfthcsos/angle_k_5.kmb": "aaf55b7682190e1421f98b6b8f1adac70d9268ed7ef5a71bb9678806cf794063",
+    "dfthcsos/angle_k_6.kmb": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+    "dfthcsos/angle_k_7.kmb": "034459630003723ee9c53c957198e3440d21d241321b01da43d754f70760bcd2",
+    "dfthcsos/angle_k_8.kmb": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+    "dfthcsos/angle_k_9.kmb": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176",
+    "dfthcsos/angle_k_10.kmb": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+    "dfthcsos/angle_k_11.kmb": "202136e97c213b37d11d77c6460c82aa93eaf98f8160e7fcf393ec3d4f0097c8",
+    "dfthcsos/angle_k_12.kmb": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+    "dfthcsos/angle_k_13.kmb": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+    "dfthcsos/angle_k_14.kmb": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4"
+  },
+  "chemistry_arrays": {
+    "U": {
+      "shape": [
+        9,
+        127,
+        76
+      ],
+      "dtype": "float64",
+      "equals_incumbent": true
+    },
+    "W": {
+      "shape": [
+        9,
+        127,
+        45
+      ],
+      "dtype": "float64",
+      "equals_incumbent": false
+    },
+    "H2_I": {
+      "shape": [
+        9,
+        45
+      ],
+      "dtype": "float64",
+      "equals_incumbent": false
+    },
+    "H1_I": {
+      "shape": [],
+      "dtype": "float32",
+      "equals_incumbent": true
+    },
+    "Hsym_lower": {
+      "shape": [
+        2926
+      ],
+      "dtype": "float32",
+      "equals_incumbent": true
+    },
+    "tree_edges": {
+      "shape": [
+        75,
+        2
+      ],
+      "dtype": "int64",
+      "equals_incumbent": true
+    },
+    "angle_words": {
+      "shape": [
+        1219,
+        75
+      ],
+      "dtype": "int64",
+      "equals_incumbent": false
+    }
+  },
+  "chemistry_word_range": [
+    0,
+    127
+  ],
+  "scope": "Only InvSqrt and Chemistry members extracted/hashed; other members not read or analyzed. No title-based score claim."
+}
