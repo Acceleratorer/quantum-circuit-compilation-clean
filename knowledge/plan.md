@@ -61,3 +61,5 @@ The live public rank 1 is 36.97325. Exp-166 audited the latest public 33.68499 l
 ## 2026-12-22 public dataset verification
 
 Exp-167 downloaded `heliosli/qcc-verified-circuits` and verified its `invsqrt.kmb`. It passes the limited official verifier with Q=63 and score 1723.18, but is explicitly credited as an unchanged public mrmeows structural build. It is inferior to the retained 36-qubit inverse route and is not submitted.
+
+- Exp-168 attempted to retrieve the public 33.68499 output archive. Kaggle transfer repeatedly timed out at 136 MB, and the partial file was not a valid ZIP. Keep the published results as unverified reference only.
