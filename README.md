@@ -2,16 +2,15 @@
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
-## December 22, 2026
+## December 23, 2026
 
 | Measurement | Score |
 |---|---:|
 | [Kaggle leader](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard), Entangled Team | 36.97325 |
-| [Account submission 60252445](evals/2026-12-22-leaderboard.json), labeled exp287 | 33.68499 |
+| [Latest account submission 60284485](evals/2026-12-23-leaderboard.json), labeled exp308 | 33.81236 |
+| [Local R24 fallback](evals/2026-12-23-r24-fallback.json), verified projection | 33.77880 |
 
-The [18-file local portfolio](experiments/exp-175/results.json) projects to **33.68479** after full verification. See the [cost targets](milestone/2026-12-22-public-frontier.md).
-
-The public gap is **3.28826**. The account entry mentions V6. Its ZIP hash is unknown, so the score cannot be assigned to this repository’s [exp-175](experiments/exp-175/README.md). That experiment assembles public components and makes no claim of prize eligibility.
+The account trails by **3.16089**. The R24 fallback improves on [exp-175](experiments/exp-175/results.json) by 0.09400. It has a different archive digest from the prefix in the account entry. These public components carry no claim of prize eligibility.
 
 - [Rebuild and check the archive](module/public-portfolio.md) with Kaggle CLI and the pinned manifest.
 - [Exp-176](experiments/exp-176/README.md) rules out 33 isolated gate substitutions in the V6 cleanup.

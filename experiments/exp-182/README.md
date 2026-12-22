@@ -18,13 +18,10 @@ Expect Q36 and 59,350–59,365 inverse cost, M15 cost below 305 billion, and loc
 
 Retrieve individual members from maoxin123/vqcc-open-challenge-33794-bundle via the Kaggle CLI. Check the published SHA-256 for the inverse and compressed M15. Decompress locally. Run official verifiers at defaults. Compare component receipts and package only validated improvements. Preserve upstream attribution, keep artifacts local and do not submit.
 
-## Status
-
-2026-12-22 default verifiers started at 15:19 (DQI, PID 18648) and 15:20 (inverse, PID 11288) local time. Receipts are dqi.json and invsqrt.json. Check out/*.err before packaging.
-
 ## Upstream
 
 [Maoxin123 notebook](https://www.kaggle.com/code/maoxin123/qcc-33-795-open-challenge-falsification-ledger) and [Apache-2.0 bundle](https://www.kaggle.com/datasets/maoxin123/vqcc-open-challenge-33794-bundle). See the upstream NOTICE including Syed Asad Ali. These compiled files stay local. No source ownership or prize eligibility is claimed.
+
 ## Deviations
 
 The supplementary seed-175 screen used 8,192 inverse inputs at 64 shots per input and 1,024 DQI shots. The latter is statistically insufficient. Even with zero observed errors the upper bound is 1 - 2^(-128/1024) = 0.082996, above 1/16. The first full M15 run was mistakenly cancelled on this basis. The default 102,400-shot run restarted under PID 5472 at 22:34 local time. Only the full reports may be used for assembly.
@@ -42,3 +39,7 @@ $py = ".venv/Scripts/python.exe"
 ```
 
 Assembly reads the two full verifier JSON files stored in this directory and checks their hashes against the archive. The upstream builder imports modules absent from the bundle, including assemble_r66_e2e and pre_post_14t_r318. Reproduction here uses the pinned binaries.
+
+## Status
+
+2026-12-23 R24 passed 200,540,928 shots. The second M15 run ended at reboot. PID 21456 now runs `.venv/Scripts/python.exe -I src/tools/dqi_checkpoint.py tmp/b182/dqi/dqi_m15.kmb`. This replaces only the batch dispatcher with serial, restartable calls. Check out/dqi-progress.log and promote out/dqi-resume.json only after a full PASS. The [R24 fallback](../../evals/2026-12-23-r24-fallback.json) uses the exp-171 DQI and projects to 33.77880. Reproduce with `.venv/Scripts/python.exe -m src.tools.assemble_portfolio exp-182 --fallback`.
