@@ -2,7 +2,9 @@
 id: exp-182
 title: Hybrid R24 inverse and M15 public benchmark
 task: all
-status: running
+status: done
+commit: 09f6b94
+result: Verified 18 members, local GM 33.79156374.
 date: 2026-12-22
 ---
 
@@ -40,6 +42,12 @@ $py = ".venv/Scripts/python.exe"
 
 Assembly reads the two full verifier JSON files stored in this directory and checks their hashes against the archive. The upstream builder imports modules absent from the bundle, including assemble_r66_e2e and pre_post_14t_r318. Reproduction here uses the pinned binaries.
 
+The second M15 run ended at reboot. The completed run used `.venv/Scripts/python.exe -I src/tools/dqi_checkpoint.py tmp/b182/dqi/dqi_m15.kmb`. Only batch dispatch changed. The wrapper calls the verifier serially and saves each result with its seed tuple. All 400 default batches completed.
+
+## Results and conclusion
+
+The prediction held. [R24](invsqrt.json) passed 200,540,928 shots at Q36 and cost 59,357.17. [M15](dqi.json) passed 102,400 shots at Q900 with zero phase and value errors and cost 304,626,614,249.26. The [portfolio](results.json) gains 0.10677 over exp-175 and projects to 33.79156. The [control with exp-171 DQI](../../evals/2026-12-23-r24-fallback.json) projects to 33.77880. Rebuild that control with `.venv/Scripts/python.exe -m src.tools.assemble_portfolio exp-182 --fallback`.
+
 ## Status
 
-2026-12-23 R24 passed 200,540,928 shots. The second M15 run ended at reboot. PID 21456 now runs `.venv/Scripts/python.exe -I src/tools/dqi_checkpoint.py tmp/b182/dqi/dqi_m15.kmb`. This replaces only the batch dispatcher with serial, restartable calls. Check out/dqi-progress.log and promote out/dqi-resume.json only after a full PASS. The [R24 fallback](../../evals/2026-12-23-r24-fallback.json) uses the exp-171 DQI and projects to 33.77880. Reproduce with `.venv/Scripts/python.exe -m src.tools.assemble_portfolio exp-182 --fallback`.
+2026-12-23 complete. ZIP checked locally. No submission.

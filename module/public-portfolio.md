@@ -37,3 +37,17 @@ Download the [official competition verifiers](https://www.kaggle.com/competition
 ```
 
 The chemistry digest is computed over the 15 KMB streams in numeric order and the U, W, H2_I, H1_I, Hsym_lower and tree_edges NPY entries. The NPZ file hash alone cannot bind the loader circuits. The receipt tool checks all member hashes as well as this composite digest. It performs no submission.
+
+## V11 and M15 upgrade
+
+Start with the exp-175 restore step above. The [R24 and M15 sources](../experiments/exp-182/README.md) and [V11 sources](../experiments/exp-183/README.md) describe the additional public artifacts. The notebook restore reads the pinned payload without executing cells. To rebuild against committed receipts, run from the repository root.
+
+```powershell
+$py = ".venv/Scripts/python.exe"
+& $py -I experiments/exp-182/restore.py
+& $py -I experiments/exp-183/restore.py
+& $py -I src/tools/package.py experiments/exp-183/package.json --manifest experiments/exp-183/out/rebuilt.json --expect-sha256 8fe43b3df9c1891aac497d6ace6c77ac9e1af7d02cf6c607309c94565b0e9ab3
+& $py -I src/tools/portfolio_receipt.py experiments/exp-183/receipt.json
+```
+
+To independently rerun the long checks, use the default verifier commands in each experiment. The restartable DQI dispatcher stores batches under tmp/dqi-checkpoints keyed by circuit, verifier and runtime versions. Use a single writer per key. Use the original verifier directly for a fresh run independent of local cache.

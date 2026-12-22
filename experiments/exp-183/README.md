@@ -2,7 +2,9 @@
 id: exp-183
 title: Verify V11 against the R24 inverse
 task: invsqrt
-status: running
+status: done
+commit: 09f6b94
+result: Verified 18 members, local GM 33.82493573.
 date: 2026-12-23
 ---
 
@@ -29,7 +31,14 @@ $py = ".venv/Scripts/python.exe"
 & $py -m src.tools.assemble_portfolio exp-183
 ```
 
+Restore exp-175 chemistry and exp-182 M15 first. See the [combined instructions](../../module/public-portfolio.md).
+
+## Results and conclusion
+
+The prediction held. [V11](invsqrt.json) passed 200,540,928 shots at Q36, with 1,405.25013 mean Toffolis and cost 59,181.65. The worst error reached 99.9812% of tolerance at x = 27. Keep this input in regression checks. The maximum Toffoli count rose from 1,564 to 1,744 even as the mean fell.
+
+With M15 and fixed chemistry, [GM](results.json) rises from 33.79156 to 33.82494 (+0.03337). With exp-171 DQI, the [control](../../evals/2026-12-23-v11-fallback.json) reaches 33.81216. Rebuild the control by adding `--fallback` to the assembly command.
 
 ## Status
 
-2026-12-23 extracted 284035 bytes matching the expected digest. Default inverse verification started at 00:50 local under PID 33924. Check out/full.json before assembly.
+2026-12-23 complete. ZIP checked locally. No submission.
