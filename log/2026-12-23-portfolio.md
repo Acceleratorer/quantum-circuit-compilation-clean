@@ -15,3 +15,7 @@ M15 adds 0.01278 with V11 fixed. The 1,024-shot screen lacked statistical power 
 ## Follow-up compiler screens
 
 [Exp-184](../experiments/exp-184/README.md) measured a 60-wire scratch peak using unconditional resets. The input floor is 840. [Exp-185](../experiments/exp-185/README.md) found zero matching commuting nonlinear pairs under its conservative barriers. Keep exp-183 unchanged. Focus future rewrites on combining distinct products or changing the schedule.
+
+## Complemented V11
+
+[Exp-186](../experiments/exp-186/README.md) found no direct shared-product substitutions. [Exp-187](../experiments/exp-187/README.md) found negligible room for conventional angle changes. [Exp-188](../experiments/exp-188/README.md) changed the constant phase using complemented bits and refitted all 33 angles. The [comparison](../evals/2026-12-23-exp188.json) shows 17 files unchanged and GM rising from 33.82494 to **33.83033**. The official inverse verifier passed 200,540,928 shots. The default M15 and chemistry reports were reused by digest.

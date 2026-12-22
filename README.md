@@ -8,9 +8,9 @@ Research log and reproducible tooling for the Google Quantum AI Verifiable Quant
 |---|---:|
 | [Kaggle leader](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard), Entangled Team | 36.97325 |
 | [Latest account submission 60284485](evals/2026-12-23-leaderboard.json), labeled exp308 | 33.81236 |
-| [Local V11 + M15](experiments/exp-183/results.json), verified projection | 33.82494 |
+| [Local refitted V11 + M15](experiments/exp-188/results.json), verified projection | 33.83033 |
 
-The account trails by **3.16089**. The local build improves on [exp-175](experiments/exp-175/results.json) by 0.14014. It has not been submitted. See the [controlled comparisons](log/2026-12-23-portfolio.md) and [cost targets](milestone/2026-12-23-frontier.md). Public component reuse carries no claim of prize eligibility.
+The account trails by **3.16089**. The local build improves on [exp-175](experiments/exp-175/results.json) by 0.14554. The [phase refit](experiments/exp-188/README.md) accounts for 0.00539 of that gain. It has not been submitted. See the [controlled comparisons](log/2026-12-23-portfolio.md) and [cost targets](milestone/2026-12-23-frontier.md). Public component reuse carries no claim of prize eligibility.
 
 - [Rebuild and check the archive](module/public-portfolio.md) with Kaggle CLI and the pinned manifest.
 - [Exp-176](experiments/exp-176/README.md) rules out 33 isolated gate substitutions in the V6 cleanup.

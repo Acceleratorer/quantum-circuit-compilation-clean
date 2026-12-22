@@ -51,3 +51,15 @@ $py = ".venv/Scripts/python.exe"
 ```
 
 To independently rerun the long checks, use the default verifier commands in each experiment. The restartable DQI dispatcher stores batches under tmp/dqi-checkpoints keyed by circuit, verifier and runtime versions. Use a single writer per key. Use the original verifier directly for a fresh run independent of local cache.
+
+## Complemented V11 upgrade
+
+With the exp-183 sources restored and the official verifier installed, replay the [exp-188 fitted angles](../experiments/exp-188/fit.json). Replay checks the KMB digest before replacing the local candidate. The verifier command repeats the long full-domain test. Assembly uses the committed reports.
+
+```powershell
+$py = ".venv/Scripts/python.exe"
+& $py -I experiments/exp-188/build.py --replay
+& $py -I data/verifiers/invsqrt/verify_submission_invsqrt.py experiments/exp-188/out/invsqrt.kmb
+& $py -I src/tools/package.py experiments/exp-188/package.json --manifest experiments/exp-188/out/rebuilt.json --expect-sha256 2afbdfd2df59c3c4c8446c569dfd2aa0421c1253ddd28b7592a0240acbc32e99
+& $py -I src/tools/portfolio_receipt.py experiments/exp-188/receipt.json
+```

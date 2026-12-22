@@ -1,0 +1,12 @@
+{
+  "baseline": "exp-183",
+  "candidate": "exp-188",
+  "changed": [
+    "invsqrt.kmb"
+  ],
+  "unchanged": 17,
+  "projected_gain": 0.0053924580888562446,
+  "inverse_cost_saved": 28.295651267930225,
+  "rotation_eps_ratio": 1.1252125609938814,
+  "submitted": false
+}
