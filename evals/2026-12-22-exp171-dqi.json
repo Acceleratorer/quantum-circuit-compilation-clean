@@ -1,0 +1,18 @@
+{
+  "experiment": "exp-171",
+  "date": "2026-12-22",
+  "task": "dqi",
+  "source": "manwithacat/vqcc-apache-public-picks",
+  "sha256": "52c16613d889092c5937286a5695a327f1a294c956f85ae341ce6ffb4e54c340",
+  "status": "PASS",
+  "verified_shots": 102400,
+  "value_errors": 0,
+  "phase_errors": 0,
+  "num_qubits": 900,
+  "toffoli_count": 316059.180078125,
+  "score": 304972132671.94635,
+  "portfolio_geomean_with_exp169_components": 33.68307886354293,
+  "public_top1_snapshot": 36.97325,
+  "source_owned": false,
+  "submitted": false
+}
