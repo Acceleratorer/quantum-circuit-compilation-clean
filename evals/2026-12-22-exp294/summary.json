@@ -1,0 +1,387 @@
+{
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "compiler_sha256": "b183352b347455bd121c2e3cd5587f72b82ebfb1c94b0ccce494c5c16465f04f",
+  "compiler_credit": "ThemBones, chem/tools/chem_loaders_core.py, Kaggle dataset danishlynxthembones/vqcc-thembones-milestone-generators v2 (Apache-2.0), unmodified",
+  "settings": {
+    "brot": 7,
+    "J": 5,
+    "low_bits": 4,
+    "seed": 0,
+    "effort": 1,
+    "engine": "auto"
+  },
+  "local_planner_sha256": "ccaca569254b402b1c777b1dbf4acf70845269ba643e0dff3d9c723ec30f7680",
+  "status": "complete",
+  "slots": [
+    {
+      "slot": 0,
+      "mode": "original",
+      "toffoli": 269,
+      "parent_toffoli": 244,
+      "qubits": 126,
+      "exact_replay": true,
+      "infra": 80,
+      "products": 189,
+      "compiler_log": [
+        "blocks [3, 3, 3, 3, 3] cells [90, 90, 90, 90, 90] rowspace [76, 76, 75, 75, 75] codim [14, 14, 15, 15, 15] pairs 188 singles 1 -> 189",
+        "generic b=6 a=15 kills=(0,0) dimW=76 amb=90 bonus=13 -> 39",
+        "generic b=6 a=15 kills=(0,0) dimW=76 amb=90 bonus=13 -> 39",
+        "generic b=6 a=15 kills=(0,0) dimW=76 amb=90 bonus=13 -> 39",
+        "generic b=6 a=14 kills=(1,0) dimW=76 amb=84 bonus=12 -> 39",
+        "generic b=6 a=14 kills=(1,2) dimW=74 amb=84 bonus=12 -> 37",
+        "engine: blocks"
+      ],
+      "partition_details": [],
+      "kmx_sha256": "a527a51476fd3588b81ad063ab67c403b1557d80c629c9837e5467fa8a7a8bfa",
+      "seconds": 1.7566628999993554
+    },
+    {
+      "slot": 0,
+      "mode": "exact_rank_partition",
+      "toffoli": 269,
+      "parent_toffoli": 244,
+      "qubits": 126,
+      "exact_replay": true,
+      "infra": 80,
+      "products": 189,
+      "compiler_log": [
+        "blocks [3, 3, 3, 3, 3] cells [90, 90, 90, 90, 90] rowspace [76, 75, 75, 75, 75] codim [14, 15, 15, 15, 15] pairs 187 singles 2 -> 189",
+        "generic b=6 a=15 kills=(0,0) dimW=76 amb=90 bonus=13 -> 39",
+        "generic b=6 a=15 kills=(0,0) dimW=76 amb=90 bonus=13 -> 39",
+        "generic b=6 a=15 kills=(0,0) dimW=76 amb=90 bonus=13 -> 39",
+        "generic b=6 a=14 kills=(1,0) dimW=76 amb=84 bonus=12 -> 39",
+        "generic b=6 a=14 kills=(1,2) dimW=74 amb=84 bonus=12 -> 37",
+        "engine: blocks"
+      ],
+      "partition_details": [
+        {
+          "phase_signature": [
+            true
+          ],
+          "coordinates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "candidate_blocks": 1940,
+          "minimum_feature_score": 376,
+          "selected": [
+            {
+              "coordinates": [
+                0,
+                1,
+                2
+              ],
+              "ambient": 90,
+              "row_rank": 76,
+              "default_codimension": 14,
+              "feature_score": 76
+            },
+            {
+              "coordinates": [
+                3,
+                4,
+                5
+              ],
+              "ambient": 90,
+              "row_rank": 75,
+              "default_codimension": 15,
+              "feature_score": 75
+            },
+            {
+              "coordinates": [
+                6,
+                7,
+                8
+              ],
+              "ambient": 90,
+              "row_rank": 75,
+              "default_codimension": 15,
+              "feature_score": 75
+            },
+            {
+              "coordinates": [
+                9,
+                10,
+                11
+              ],
+              "ambient": 90,
+              "row_rank": 75,
+              "default_codimension": 15,
+              "feature_score": 75
+            },
+            {
+              "coordinates": [
+                12,
+                13,
+                14
+              ],
+              "ambient": 90,
+              "row_rank": 75,
+              "default_codimension": 15,
+              "feature_score": 75
+            }
+          ]
+        }
+      ],
+      "kmx_sha256": "0a92a3fc9db2b0e6916a02c6186fb2b464af7cf5a937cc7aba02ecbaf8950541",
+      "seconds": 6.656483699999626
+    },
+    {
+      "slot": 7,
+      "mode": "original",
+      "toffoli": 264,
+      "parent_toffoli": 239,
+      "qubits": 121,
+      "exact_replay": true,
+      "infra": 75,
+      "products": 189,
+      "compiler_log": [
+        "blocks [3, 3, 3, 3, 3] cells [90, 90, 90, 90, 90] rowspace [76, 76, 75, 75, 75] codim [14, 14, 15, 15, 15] pairs 188 singles 1 -> 189",
+        "generic b=6 a=15 kills=(0,0) dimW=76 amb=90 bonus=13 -> 39",
+        "generic b=6 a=15 kills=(0,0) dimW=76 amb=90 bonus=13 -> 39",
+        "generic b=6 a=15 kills=(0,0) dimW=76 amb=90 bonus=13 -> 39",
+        "generic b=6 a=14 kills=(1,0) dimW=76 amb=84 bonus=12 -> 38",
+        "generic b=6 a=14 kills=(1,2) dimW=74 amb=84 bonus=12 -> 37",
+        "engine: blocks"
+      ],
+      "partition_details": [],
+      "kmx_sha256": "016688b49c6352b2b43c5645c59b985f12f9866a849b53cca15f55354974e63c",
+      "seconds": 1.7700231000007989
+    },
+    {
+      "slot": 7,
+      "mode": "exact_rank_partition",
+      "toffoli": 267,
+      "parent_toffoli": 239,
+      "qubits": 121,
+      "exact_replay": true,
+      "infra": 75,
+      "products": 192,
+      "compiler_log": [
+        "blocks [3, 3, 3, 3, 3] cells [90, 90, 90, 90, 90] rowspace [76, 75, 75, 75, 75] codim [14, 15, 15, 15, 15] pairs 184 singles 8 -> 192",
+        "generic b=6 a=15 kills=(0,0) dimW=76 amb=90 bonus=13 -> 39",
+        "generic b=6 a=15 kills=(0,0) dimW=76 amb=90 bonus=13 -> 39",
+        "generic b=6 a=15 kills=(0,0) dimW=76 amb=90 bonus=13 -> 39",
+        "generic b=6 a=14 kills=(1,0) dimW=76 amb=84 bonus=12 -> 38",
+        "generic b=6 a=14 kills=(1,2) dimW=74 amb=84 bonus=12 -> 37",
+        "engine: blocks"
+      ],
+      "partition_details": [
+        {
+          "phase_signature": [
+            true
+          ],
+          "coordinates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "candidate_blocks": 1940,
+          "minimum_feature_score": 376,
+          "selected": [
+            {
+              "coordinates": [
+                0,
+                1,
+                2
+              ],
+              "ambient": 90,
+              "row_rank": 76,
+              "default_codimension": 14,
+              "feature_score": 76
+            },
+            {
+              "coordinates": [
+                3,
+                4,
+                5
+              ],
+              "ambient": 90,
+              "row_rank": 75,
+              "default_codimension": 15,
+              "feature_score": 75
+            },
+            {
+              "coordinates": [
+                6,
+                7,
+                8
+              ],
+              "ambient": 90,
+              "row_rank": 75,
+              "default_codimension": 15,
+              "feature_score": 75
+            },
+            {
+              "coordinates": [
+                9,
+                10,
+                11
+              ],
+              "ambient": 90,
+              "row_rank": 75,
+              "default_codimension": 15,
+              "feature_score": 75
+            },
+            {
+              "coordinates": [
+                12,
+                13,
+                14
+              ],
+              "ambient": 90,
+              "row_rank": 75,
+              "default_codimension": 15,
+              "feature_score": 75
+            }
+          ]
+        }
+      ],
+      "kmx_sha256": "f0ff1d4fa6285cec135a1bca56c420a31e88b84a5021d43ea25967df065f6757",
+      "seconds": 6.393469699999514
+    },
+    {
+      "slot": 14,
+      "mode": "original",
+      "toffoli": 229,
+      "parent_toffoli": 199,
+      "qubits": 121,
+      "exact_replay": true,
+      "infra": 75,
+      "products": 154,
+      "compiler_log": [
+        "blocks [4, 4, 4, 3] cells [92, 92, 92, 69] rowspace [76, 76, 75, 69] codim [11, 11, 11, 0] pairs 156 singles 0 -> 156",
+        "generic b=2 a=15 kills=(0,0) dimW=30 amb=30 bonus=13 -> 16",
+        "generic b=7 a=15 kills=(0,0) dimW=76 amb=105 bonus=13 -> 46",
+        "generic b=7 a=15 kills=(0,0) dimW=76 amb=105 bonus=13 -> 46",
+        "generic b=7 a=15 kills=(0,0) dimW=76 amb=105 bonus=13 -> 46",
+        "engine: groups"
+      ],
+      "partition_details": [],
+      "kmx_sha256": "0a941e8677229e09a6b59ee48ab0311ed2b374fa775f3768a4dbf1efa3e08856",
+      "seconds": 1.6362159000000247
+    },
+    {
+      "slot": 14,
+      "mode": "exact_rank_partition",
+      "toffoli": 229,
+      "parent_toffoli": 199,
+      "qubits": 121,
+      "exact_replay": true,
+      "infra": 75,
+      "products": 154,
+      "compiler_log": [
+        "blocks [4, 4, 3, 4] cells [92, 92, 69, 92] rowspace [76, 75, 68, 75] codim [11, 11, 1, 11] pairs 155 singles 1 -> 156",
+        "generic b=2 a=15 kills=(0,0) dimW=30 amb=30 bonus=13 -> 16",
+        "generic b=7 a=15 kills=(0,0) dimW=76 amb=105 bonus=13 -> 46",
+        "generic b=7 a=15 kills=(0,0) dimW=76 amb=105 bonus=13 -> 46",
+        "generic b=7 a=15 kills=(0,0) dimW=76 amb=105 bonus=13 -> 46",
+        "engine: groups"
+      ],
+      "partition_details": [
+        {
+          "phase_signature": [
+            true
+          ],
+          "coordinates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "candidate_blocks": 1940,
+          "minimum_feature_score": 311,
+          "selected": [
+            {
+              "coordinates": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "ambient": 92,
+              "row_rank": 76,
+              "default_codimension": 11,
+              "feature_score": 81
+            },
+            {
+              "coordinates": [
+                4,
+                5,
+                6,
+                8
+              ],
+              "ambient": 92,
+              "row_rank": 75,
+              "default_codimension": 11,
+              "feature_score": 81
+            },
+            {
+              "coordinates": [
+                7,
+                10,
+                12
+              ],
+              "ambient": 69,
+              "row_rank": 68,
+              "default_codimension": 1,
+              "feature_score": 68
+            },
+            {
+              "coordinates": [
+                9,
+                11,
+                13,
+                14
+              ],
+              "ambient": 92,
+              "row_rank": 75,
+              "default_codimension": 11,
+              "feature_score": 81
+            }
+          ]
+        }
+      ],
+      "kmx_sha256": "0a941e8677229e09a6b59ee48ab0311ed2b374fa775f3768a4dbf1efa3e08856",
+      "seconds": 6.891566999999668
+    }
+  ],
+  "elapsed_seconds": 25.137448399999812,
+  "scope": "Three-slot matched compiler proxies; feature-score optimum is not a gate optimum or full-family cost. Existing parent remains acceptance baseline. Exact forward/reverse phase/scratch replay only; no native run or submission."
+}

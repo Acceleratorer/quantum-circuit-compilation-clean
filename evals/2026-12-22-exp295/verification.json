@@ -1,0 +1,12 @@
+{
+  "observed_utc": "2026-12-22T04:33:53.050145+00:00",
+  "source_hashes": {
+    "basis.py": "726be16e69a940f46fc4c5232bf5a2d76074122ae5f6c15bcd77b9f02baae626",
+    "proxy.py": "e57e8c58c53cea328cd5a101a3ce5ac377e8c86de5ffbf6281becd1c2dd69144",
+    "test_basis.py": "3706cf87cbf86dd7f71ebfb4c1ef72a34458e925cebc0ab774e9d4a1ae75741b"
+  },
+  "unit_check": "PASS",
+  "production_status": "COMPLETE",
+  "native_verifier_run": false,
+  "submission_made": false
+}

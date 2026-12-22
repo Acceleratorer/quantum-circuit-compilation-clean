@@ -1,0 +1,8 @@
+{
+  "observed_utc": "2026-12-22T04:40:11.579599+00:00",
+  "screen_sha256": "4d5db5eb0931c46799d2299aa9b80f5e7dcd872dceab74d29864fba61760686c",
+  "screen_executed": true,
+  "assertions_passed": true,
+  "no_archives_or_notebook_code_in_download_folders": true,
+  "scope": "Receipt-only screen; does not independently verify upstream costs"
+}

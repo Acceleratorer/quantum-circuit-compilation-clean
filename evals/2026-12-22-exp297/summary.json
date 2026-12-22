@@ -1,0 +1,74 @@
+{
+  "observed_utc": "2026-12-22T04:37:51.138488+00:00",
+  "baseline_chemistry_cost": 244109870.41215408,
+  "baseline_displayed_score": 33.68499,
+  "sources": [
+    {
+      "notebook": "ozertuu/qcc-j5-chemistry-loaders-deeper-lookup-plans",
+      "url": "https://www.kaggle.com/code/ozertuu/qcc-j5-chemistry-loaders-deeper-lookup-plans",
+      "last_run_utc": "2026-12-22T01:09:22.727000",
+      "notebook_version": null,
+      "receipt_sha256": "273d87df1f8750eb9b9ffda3ce99d68477738029a4b16b230e959d8f9e4d9e3a",
+      "upstream_claimed_chemistry_cost": 244109870.14289638,
+      "component_cost_gain": 0.26925769448280334,
+      "conditional_aggregate_gain": 1.238505395495304e-08,
+      "projection_not_kaggle_measurement": true,
+      "below_half_display_unit": true,
+      "license_file_hashes": {
+        "NOTICE": "74b447d9dbdcd6b55f4a05cd25b8c83d28061f94a3dbb1c15368ff58dcf95455"
+      },
+      "archive_downloaded": false,
+      "notebook_code_downloaded_or_executed": false,
+      "notebook_log_inspected": false,
+      "upstream_claimed_chemistry_metrics": {
+        "error_1": 0.019999999992000184,
+        "error_2": 0.019999999992000004,
+        "Lambda": 282.43181532302094,
+        "E_SOS": -22144.188248000013,
+        "E_gap": 3.914898000013636,
+        "lambda_eff": 46.86210699004175,
+        "gap_in_domain": 1.0
+      }
+    },
+    {
+      "notebook": "kozykappa/vqcc-33-684990000067-lb-chemistry-fit",
+      "url": "https://www.kaggle.com/code/kozykappa/vqcc-33-684990000067-lb-chemistry-fit",
+      "last_run_utc": "2026-12-22T02:33:05.150000",
+      "notebook_version": null,
+      "receipt_sha256": "6aec4bae0f8ab360a9b3b00a6b056696ecc56b45f87c66665baacde3f2895d7b",
+      "upstream_claimed_chemistry_cost": 244109870.1414358,
+      "component_cost_gain": 0.2707182765007019,
+      "conditional_aggregate_gain": 1.2452235455355787e-08,
+      "projection_not_kaggle_measurement": true,
+      "below_half_display_unit": true,
+      "license_file_hashes": {
+        "LICENSE": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+        "NOTICE": "70d3faa47ecb450d190c1b432a45b62bd0ef1d09fb99e560f953bb3347a0ef48"
+      },
+      "archive_downloaded": false,
+      "notebook_code_downloaded_or_executed": false,
+      "notebook_log_inspected": false
+    },
+    {
+      "notebook": "hitoshiashida/how-to-hit-33-68499-chemistry-fit",
+      "url": "https://www.kaggle.com/code/hitoshiashida/how-to-hit-33-68499-chemistry-fit",
+      "last_run_utc": "2026-12-22T03:31:13.300000",
+      "notebook_version": null,
+      "receipt_sha256": "6aec4bae0f8ab360a9b3b00a6b056696ecc56b45f87c66665baacde3f2895d7b",
+      "upstream_claimed_chemistry_cost": 244109870.1414358,
+      "component_cost_gain": 0.2707182765007019,
+      "conditional_aggregate_gain": 1.2452235455355787e-08,
+      "projection_not_kaggle_measurement": true,
+      "below_half_display_unit": true,
+      "license_file_hashes": {
+        "LICENSE": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+        "NOTICE": "70d3faa47ecb450d190c1b432a45b62bd0ef1d09fb99e560f953bb3347a0ef48"
+      },
+      "archive_downloaded": false,
+      "notebook_code_downloaded_or_executed": false,
+      "notebook_log_inspected": false
+    }
+  ],
+  "all_gains_below_half_display_unit": true,
+  "scope": "Three downloaded public Chemistry JSON receipts only. Costs are upstream claims, not independently verified candidates. No archive/code execution, integration or submission."
+}

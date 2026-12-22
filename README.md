@@ -6,6 +6,8 @@ Latest confirmed result: **33.68499**, submission **60252445** ([exp-287](experi
 
 The 03:52:49 UTC API observation confirms exp-287 COMPLETE at **33.68499**; the earlier projection is retained only as historical evidence. Chemistry research reaches 159.09 mHa in [exp-289](experiments/exp-289/README.md), above the 20 mHa gate. [Exp-290](experiments/exp-290/README.md) finds an 80.67 mHa relaxed numerical floor for that fixed dictionary. [Exp-291/292](experiments/exp-292/README.md) accept no eligible fixed-loader group rescaling. [Exp-293](experiments/exp-293/README.md) bounds that positive group-scaling class at aggregate **33.68776** with other components fixed, numerically far below the recorded leader. Larger gains require a different coefficient/vector structure, loader or InvSqrt implementation.
 
+[Exp-294](experiments/exp-294/README.md) and [exp-295](experiments/exp-295/README.md) test exact-rank block planning and a canonical output basis; neither improves the retained loader proxies. [Exp-296](experiments/exp-296/README.md) identifies staged high-function allocation/erasure in the retained parent, unlike the compiler's all-at-once cache. That scheduling distinction is the next loader implementation lead. [Exp-297](experiments/exp-297/README.md) screens three new public Chemistry receipts; their claimed conditional gains are below a displayed-score unit and are not submitted.
+
 ## Public results on 2026-12-20
 
 Accelra ranked **377 of 5,296** at **33.64876** in the [Kaggle leaderboard](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) download at 13:55 UTC. Entangled Team led at **36.97325**, a gap of **3.32449**.
