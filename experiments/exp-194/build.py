@@ -48,8 +48,7 @@ def factor(rows):
     return list(basis.values())
 
 
-def build(values):
-    coeff = anf(values, 11)
+def cache(coeff):
     lines = [f'APPEND_TO_REGISTER q{i} r0' for i in range(11)] + ['REGISTER r0 "selection"']
     for j in range(5):
         lines.extend(f'APPEND_TO_REGISTER q{11+7*j+i} r{j+1}' for i in range(7))
@@ -65,6 +64,12 @@ def build(values):
         lines.append(f'CCX q{a} q{b} q{t}')
         cleanup.append((a,b,t))
     assert 46+len(cleanup) <= 128
+    return lines, wires, cleanup
+
+
+def build(values):
+    coeff = anf(values, 11)
+    lines, wires, cleanup = cache(coeff)
     for m, val in enumerate(coeff):
         if m == 0 or m in wires:
             for j in set_bits(val):
@@ -82,18 +87,18 @@ def build(values):
     return km.Circuit('\n'.join(lines))
 
 
-def main():
-    OUT.mkdir(parents=True, exist_ok=True)
+def verify_family(builder, out, checks):
+    out.mkdir(parents=True, exist_ok=True)
     source = HERE.parent / 'exp-175/package.json'
     npz = json.loads(source.read_text())['members']['dfthcsos/submission.npz']
     path = ROOT / npz['source']
     assert hashlib.sha256(path.read_bytes()).hexdigest() == npz['expected_sha256']
-    shutil.copyfile(path, OUT / 'submission.npz')
+    shutil.copyfile(path, out / 'submission.npz')
     family = loader.load()
     results = []
     for k, pair in enumerate(loader.paired_states(family)):
         vals = [audit.word(pair, i) ^ audit.word(pair, i+loader.N) for i in range(loader.N)]
-        c = build(vals)
+        c = builder(vals)
         r = str(c).splitlines()
         assert loader.apply(r, pair, (1 << (2*loader.N))-1) == [
             (x >> loader.N) | ((x & loader.MASK) << loader.N) for x in pair]
@@ -101,11 +106,11 @@ def main():
         assert check['disagreements'] == 0
         count = c.operation_statistics().num_toffoli_like
         results.append(dict(loader=k, ccx=count, width=c.num_qubits, **check))
-        c.to_file(OUT / f'angle_k_{k}.kmb', format='kmb')
+        c.to_file(out / f'angle_k_{k}.kmb', format='kmb')
         print(k, count, flush=True)
     print('total',sum(r['ccx'] for r in results))
-    (HERE / 'checks.json').write_text(json.dumps(results, indent=2)+'\n')
+    checks.write_text(json.dumps(results, indent=2)+'\n')
 
 
 if __name__ == '__main__':
-    main()
+    verify_family(build, OUT, HERE / 'checks.json')

@@ -2,7 +2,8 @@
 id: exp-195
 title: Recover a separable product basis for full XOR chemistry
 task: dfthcsos
-status: planned
+status: done
+result: Paired products verified at 4400 CCX per pass, Q405.
 date: 2026-12-23
 ---
 
@@ -22,6 +23,10 @@ Track controls and outputs on all addresses. For each output-directed CCX, check
 
 2026-12-23 initial inspection found that most source controls mix low and high addresses. Record the separation test and synthesize an independent paired-product decomposition from each delta instead of depending on the original fan-out. Pairing two terms for the same target produces high-only and low-only errors. Correct both by linear combinations of cached monomials. Reference the full-XOR design discussed in exp-006.
 
+## Results and conclusion
+
+The forecast failed. The 4/7 split did not separate both controls of all output products in any loader. Instead, independently factor the mixed coefficient matrix per output. For two cross terms AB and CD, apply (A+D)(B+C) and compensate AC and BD using same-side cached monomials. Uncompute controls before the next term. This yields 126 wires and 280 or 320 CCX per circuit, 4,400 per pass. All alternate inputs agreed. [Default PASS](verifier.log) at 288,900,583.01, a 25.28% chemistry cost reduction from exp-194.
+
 ## Status
 
-2026-12-23 paired-product method added before testing the new synthesis.
+2026-12-23 complete. Run build.py then the official chemistry verifier on out/dfthcsos. Test whether changing the output basis reduces the sum of ranks.
