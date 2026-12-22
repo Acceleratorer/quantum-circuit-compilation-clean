@@ -1,17 +1,17 @@
 """Eliminate phase monomials over the legal input vectors."""
 
-from pathlib import Path
-import sys
-import json
 import hashlib
+import json
+import sys
 from itertools import combinations_with_replacement
+from pathlib import Path
 
 import kickmix as km
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "exp-189"))
-from scan import BASE, scan, inputs
+from scan import BASE, inputs, scan
 
 PAIRS = list(combinations_with_replacement(range(37), 2))
 
@@ -45,7 +45,7 @@ def main():
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
     assert digest == json.loads((BASE / "invsqrt.json").read_text())["circuit_sha256"]
     rows = str(km.Circuit.from_file(path, format="kmb")).splitlines()
-    records = {i: dict(gate=r) for i, r in enumerate(rows, 1) if r.startswith("CCZ")}
+    records = {i: {"gate": r} for i, r in enumerate(rows, 1) if r.startswith("CCZ")}
     samples = {}
     xs = inputs()
     for mode in ["0", "1", "random", *range(202, 266)]:
@@ -59,7 +59,7 @@ def main():
                 ]
             )
 
-        def inspect(line, indices, q, ones):
+        def inspect(line, indices, q, ones, mode=mode, xs=xs):
             rec = records[line]
             if "rejected" in rec:
                 return
@@ -89,7 +89,8 @@ def main():
         if not rem:
             break
     (HERE / "results.json").write_text(
-        json.dumps(dict(sha256=digest, survivors=rem, sites=records), indent=2) + "\n"
+        json.dumps({"sha256": digest, "survivors": rem, "sites": records}, indent=2)
+        + "\n"
     )
 
 

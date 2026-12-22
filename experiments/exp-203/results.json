@@ -1,0 +1,294 @@
+{
+  "digest": "c905e8992f39480c5cd3baeb6d91cd4aef0effcbb1c1ba9a9e83cd3412ce9af2",
+  "regions": [
+    {
+      "start": 11639,
+      "end": 11695,
+      "sites": [
+        11674
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 12123,
+      "end": 12128,
+      "sites": [
+        12123
+      ],
+      "quadratic_rank": 700,
+      "matches": []
+    },
+    {
+      "start": 19243,
+      "end": 19268,
+      "sites": [
+        19259
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 19720,
+      "end": 19734,
+      "sites": [
+        19729
+      ],
+      "quadratic_rank": 700,
+      "matches": []
+    },
+    {
+      "start": 19916,
+      "end": 19941,
+      "sites": [
+        19932
+      ],
+      "quadratic_rank": 700,
+      "matches": []
+    },
+    {
+      "start": 20168,
+      "end": 20169,
+      "sites": [
+        20169
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 22186,
+      "end": 22261,
+      "sites": [
+        22219
+      ],
+      "quadratic_rank": 733,
+      "matches": []
+    },
+    {
+      "start": 22445,
+      "end": 22471,
+      "sites": [
+        22466
+      ],
+      "quadratic_rank": 766,
+      "matches": []
+    },
+    {
+      "start": 22557,
+      "end": 22582,
+      "sites": [
+        22578
+      ],
+      "quadratic_rank": 700,
+      "matches": []
+    },
+    {
+      "start": 22623,
+      "end": 22638,
+      "sites": [
+        22637
+      ],
+      "quadratic_rank": 766,
+      "matches": []
+    },
+    {
+      "start": 22822,
+      "end": 22848,
+      "sites": [
+        22843
+      ],
+      "quadratic_rank": 766,
+      "matches": []
+    },
+    {
+      "start": 22989,
+      "end": 23004,
+      "sites": [
+        23003
+      ],
+      "quadratic_rank": 766,
+      "matches": []
+    },
+    {
+      "start": 23558,
+      "end": 23573,
+      "sites": [
+        23572
+      ],
+      "quadratic_rank": 766,
+      "matches": []
+    },
+    {
+      "start": 23893,
+      "end": 23908,
+      "sites": [
+        23907
+      ],
+      "quadratic_rank": 766,
+      "matches": []
+    },
+    {
+      "start": 24174,
+      "end": 24175,
+      "sites": [
+        24175
+      ],
+      "quadratic_rank": 700,
+      "matches": []
+    },
+    {
+      "start": 34478,
+      "end": 34485,
+      "sites": [
+        34480
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 34489,
+      "end": 34493,
+      "sites": [
+        34491
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 34497,
+      "end": 34506,
+      "sites": [
+        34504
+      ],
+      "quadratic_rank": 700,
+      "matches": []
+    },
+    {
+      "start": 34509,
+      "end": 34513,
+      "sites": [
+        34511
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 34517,
+      "end": 34521,
+      "sites": [
+        34519
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 34525,
+      "end": 34529,
+      "sites": [
+        34527
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 34533,
+      "end": 34537,
+      "sites": [
+        34535
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 34541,
+      "end": 34545,
+      "sites": [
+        34543
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 34552,
+      "end": 34561,
+      "sites": [
+        34558
+      ],
+      "quadratic_rank": 700,
+      "matches": []
+    },
+    {
+      "start": 34564,
+      "end": 34568,
+      "sites": [
+        34566
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 34572,
+      "end": 34576,
+      "sites": [
+        34574
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 34580,
+      "end": 34584,
+      "sites": [
+        34582
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 34588,
+      "end": 34592,
+      "sites": [
+        34590
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 34599,
+      "end": 34603,
+      "sites": [
+        34601
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 34607,
+      "end": 34611,
+      "sites": [
+        34609
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 34622,
+      "end": 34622,
+      "sites": [
+        34622
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    },
+    {
+      "start": 34636,
+      "end": 34640,
+      "sites": [
+        34638
+      ],
+      "quadratic_rank": 667,
+      "matches": []
+    }
+  ],
+  "count": 0
+}
