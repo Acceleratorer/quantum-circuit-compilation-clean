@@ -1,0 +1,27 @@
+{
+  "costs": {
+    "invsqrt": 59153.35843744726,
+    "dqi": 304626614249.2581,
+    "dfthcsos": 262937109.2513029
+  },
+  "hashes": {
+    "invsqrt": "c905e8992f39480c5cd3baeb6d91cd4aef0effcbb1c1ba9a9e83cd3412ce9af2",
+    "dqi": "a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1",
+    "dfthcsos": "9a5a87acdc643c320e9fe84799d442567a0895bf89c32b34960f0af8686e159f"
+  },
+  "verified_shots": {
+    "invsqrt": 200540928,
+    "dqi": 102400,
+    "dfthcsos": 78016
+  },
+  "projected_gm": 33.002789661680765,
+  "public_snapshot": 36.97325,
+  "required_product_drop": 0.2888043813556186,
+  "single_task_tie_costs": {
+    "invsqrt": 42069.609348813145,
+    "dqi": 216649113376.54446,
+    "dfthcsos": 186999720.07854566
+  },
+  "zip_sha256": "75580e856cc1123a0f7348dce58a6aaee8040a565337407816e1e681b9118ca9",
+  "submitted": false
+}

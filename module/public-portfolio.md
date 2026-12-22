@@ -4,7 +4,7 @@
 
 ## Full XOR replacement
 
-Start with the exp-175, M15 and V11 source files described below, then replay exp-188. Exp-200 reconstructs 14 loaders and retains the original loader zero after symbolic checks. The committed manifest binds them to the official report. Use Python 3.12 and kickmix 1.0.0.
+Start with the exp-175, M15 and V11 source files described below, then replay exp-188. Exp-201 reconstructs 14 loaders and retains the original loader zero after symbolic checks. The committed manifest binds them to the official report. Use Python 3.12, SciPy 1.18.1 and kickmix 1.0.0.
 
 ```powershell
 $py = ".venv/Scripts/python.exe"
@@ -12,10 +12,10 @@ $py = ".venv/Scripts/python.exe"
 & $py -I experiments/exp-182/restore.py
 & $py -I experiments/exp-183/restore.py
 & $py -I experiments/exp-188/build.py --replay
-& $py -I experiments/exp-200/build.py
-& $py -I data/verifiers/dfthcsos/verify.py experiments/exp-200/out/dfthcsos
-& $py -I src/tools/package.py experiments/exp-200/package.json --manifest experiments/exp-200/out/rebuilt.json --expect-sha256 e6ebf042d4b52737de37106e62e8dfbdcc4573a1bf409690e8c8b6d0e9a14ce3
-& $py -I src/tools/portfolio_receipt.py experiments/exp-200/receipt.json
+& $py -I experiments/exp-201/build.py
+& $py -I data/verifiers/dfthcsos/verify.py experiments/exp-201/out/dfthcsos
+& $py -I src/tools/package.py experiments/exp-201/package.json --manifest experiments/exp-201/out/rebuilt.json --expect-sha256 75580e856cc1123a0f7348dce58a6aaee8040a565337407816e1e681b9118ca9
+& $py -I src/tools/portfolio_receipt.py experiments/exp-201/receipt.json
 ```
 
 ## Historical reference
