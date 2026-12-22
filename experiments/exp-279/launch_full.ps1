@@ -1,9 +1,13 @@
-param([string]$Workspace = (Get-Location).Path)
+param(
+    [string]$Workspace = (Get-Location).Path,
+    [ValidateSet('exp279','exp287')][string]$Experiment = 'exp279',
+    [ValidatePattern('^[0-9a-f]{64}$')][string]$CandidateHash = '2dc42c7a14a29cb806efc456e1f0eee5ce9c2dc44d1471572c69fbb2ca1781a2'
+)
 $ErrorActionPreference = 'Stop'
 $taskWorkspace = (Resolve-Path -LiteralPath $Workspace).Path
 $taskPython = (Resolve-Path (Join-Path $taskWorkspace '.venv\Scripts\python.exe')).Path
-$taskOutput = Join-Path $taskWorkspace 'tmp\exp279'
-$taskHash = '2dc42c7a14a29cb806efc456e1f0eee5ce9c2dc44d1471572c69fbb2ca1781a2'
+$taskOutput = Join-Path $taskWorkspace "tmp\$Experiment"
+$taskHash = $CandidateHash
 if ((Get-FileHash -LiteralPath (Join-Path $taskOutput 'inputs\invsqrt.kmb') -Algorithm SHA256).Hash.ToLowerInvariant() -ne $taskHash) {
     throw 'Unexpected staged candidate'
 }
@@ -12,13 +16,14 @@ if ((Get-FileHash -LiteralPath $taskVerifier -Algorithm SHA256).Hash.ToLowerInva
     throw 'Unexpected official verifier revision'
 }
 $active = @(Get-CimInstance Win32_Process -Filter "Name='python.exe'" | Where-Object {
-    $_.CommandLine -like '*windows_runner.py*exp279*'
+    $_.CommandLine -like "*windows_runner.py*$Experiment*"
 })
 if ($active.Count -gt 0) { throw 'Candidate sharded verification already live; monitor its process' }
 $env:OPENBLAS_NUM_THREADS = '1'
 $taskJobs = @()
+$taskShardRoot = if ($Experiment -eq 'exp279') { 'tmp/exp280' } else { "tmp/$Experiment/full_jobs" }
 foreach ($variant in @('default','alternate')) {
-    $jobPath = Join-Path $taskWorkspace "tmp\exp280\full_$variant"
+    $jobPath = Join-Path $taskWorkspace "$taskShardRoot/full_$variant"
     $resultPath = Join-Path $taskOutput "full_$variant.json"
     $errorPath = Join-Path $taskOutput "full_$variant.log"
     if ((Test-Path -LiteralPath $resultPath) -and (Get-Item -LiteralPath $resultPath).Length -gt 0) {
@@ -34,10 +39,11 @@ foreach ($variant in @('default','alternate')) {
         throw 'Preserve full-run stderr for review'
     }
     $taskArgs = @('-u','tmp/github_publish/experiments/exp-280/windows_runner.py','run',
-        '--circuit','tmp/exp279/inputs/invsqrt.kmb',
+        '--circuit',"tmp/$Experiment/inputs/invsqrt.kmb",
         '--verifier','tmp/competition_data_refresh/verifiers/invsqrt/verify_submission_invsqrt.py',
-        '--output',"tmp/exp280/full_$variant",'--max-x','3133452','--workers','4')
-    if ($variant -eq 'alternate') { $taskArgs += @('--salt','exp279-independent') }
+        '--output',"$taskShardRoot/full_$variant",'--max-x','3133452','--workers','4',
+        '--expected-circuit-sha',$taskHash)
+    if ($variant -eq 'alternate') { $taskArgs += @('--salt',"$Experiment-independent") }
     $p = Start-Process -FilePath $taskPython -ArgumentList $taskArgs -WorkingDirectory $taskWorkspace `
         -WindowStyle Hidden -RedirectStandardOutput $resultPath -RedirectStandardError $errorPath -PassThru
     $taskJobs += [pscustomobject]@{

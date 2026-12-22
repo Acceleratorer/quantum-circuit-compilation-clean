@@ -1,0 +1,10 @@
+{
+  "runner_malformed_shard_cases_rejected": 11,
+  "expected_sha_syntax_cases_rejected": 3,
+  "historical_runner_default_preserved": true,
+  "exp287_receipt_cases_rejected": 5,
+  "shared_builder_synthetic_18_members": true,
+  "powershell_launchers_parse_clean": true,
+  "archive_built": false,
+  "full_jobs_launched": false
+}

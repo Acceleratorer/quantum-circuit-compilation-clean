@@ -1,0 +1,59 @@
+{
+  "baseline_archive_sha256": "0bdc8e2e1eb3b9eeb2925c90d6ba7bbe0e656fcc967c1f70b1ec02b2eabe0c7e",
+  "archive_sha256": "198d2fa4cd96fed6bd827b405b25834bb176243086570a158875b8a886528639",
+  "member_count": 18,
+  "crc_checked_by_streaming": true,
+  "changed_members": [
+    "invsqrt.kmb"
+  ],
+  "unchanged_member_count": 17,
+  "old_inv_sha256": "2dc42c7a14a29cb806efc456e1f0eee5ce9c2dc44d1471572c69fbb2ca1781a2",
+  "new_inv_sha256": "5091a7c4db40bbcc553773503e8f5bab0498a99d95124fd73b14287022051883",
+  "full_receipt_provenance": "upstream",
+  "full_receipt_costs": {
+    "default": 59855.503683208815,
+    "alternate": 59855.50155685982
+  },
+  "local_functional_check_shots": 1254400,
+  "conservative_cost": 59855.503683208815,
+  "baseline_inv_cost": 59875.75300325285,
+  "baseline_displayed_score": 33.68119,
+  "prediction_is_not_kaggle_score": true,
+  "member_hashes": {
+    "invsqrt.kmb": "5091a7c4db40bbcc553773503e8f5bab0498a99d95124fd73b14287022051883",
+    "dqi.kmb": "52c16613d889092c5937286a5695a327f1a294c956f85ae341ce6ffb4e54c340",
+    "dfthcsos/angle_k_0.kmb": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+    "dfthcsos/angle_k_1.kmb": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+    "dfthcsos/angle_k_10.kmb": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+    "dfthcsos/angle_k_11.kmb": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af",
+    "dfthcsos/angle_k_12.kmb": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+    "dfthcsos/angle_k_13.kmb": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+    "dfthcsos/angle_k_14.kmb": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+    "dfthcsos/angle_k_2.kmb": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+    "dfthcsos/angle_k_3.kmb": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+    "dfthcsos/angle_k_4.kmb": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+    "dfthcsos/angle_k_5.kmb": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329",
+    "dfthcsos/angle_k_6.kmb": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+    "dfthcsos/angle_k_7.kmb": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+    "dfthcsos/angle_k_8.kmb": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+    "dfthcsos/angle_k_9.kmb": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176",
+    "dfthcsos/submission.npz": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30"
+  },
+  "projected_score": 33.684987725401086,
+  "source": "https://www.kaggle.com/code/atakanaldemir/qcc-one-borrowed-qubit-17-adders",
+  "source_last_run_utc": "2026-12-21T23:45:52.123000",
+  "source_archive_sha256": "2a2738cc683f411994f4073b23e5a4eacf4a24fd2235626af06034fc9a821377",
+  "license": "Apache-2.0",
+  "independent_local_checks": {
+    "all_x_one_shot": 3133452,
+    "smoke_default": 1254400,
+    "smoke_alternate": 1254400
+  },
+  "all_x_shots_per_x": 1,
+  "limited_64shot_domain_max_x": 19600,
+  "scheduler_entire_metrics_equal_both_salts": true,
+  "independent_local_full64_completed_at_build": false,
+  "upstream_full_shots_each": 200540928,
+  "notebook_code_executed": false,
+  "retained_other_members": 17
+}

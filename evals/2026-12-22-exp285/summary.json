@@ -1,0 +1,45 @@
+{
+  "source_body_sha256": "0fe26d7b732efec46a07c5456931e7495833852886d3208ed4a9142a77d77d5e",
+  "fixed_baseline_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "target_pair_tensor_sha256": "ebf93a164b67d5e2aed426c0302c9cedb0a7ccb785c394e71d2cf0653ab9814e",
+  "initial_error2_Ha": 0.18334422311893284,
+  "sampled_coordinates": 512,
+  "integer_proposals": 1024,
+  "seed": 285,
+  "global_best_squared_error_change": -1.0605571826394303e-05,
+  "all_negative_proposals": 370,
+  "selections": [
+    {
+      "priority": "linear",
+      "exact_budget": 128,
+      "captures_global_best": true,
+      "best_exact_squared_error_change": -1.0605571826394303e-05,
+      "negative_proposals_captured": 63,
+      "best_proposal_index": 546,
+      "predicted_error_after_best_move_Ha": 0.1833152982684714
+    },
+    {
+      "priority": "linear_plus_exact_norm",
+      "exact_budget": 128,
+      "captures_global_best": true,
+      "best_exact_squared_error_change": -1.0605571826394303e-05,
+      "negative_proposals_captured": 128,
+      "best_proposal_index": 546,
+      "predicted_error_after_best_move_Ha": 0.1833152982684714
+    },
+    {
+      "priority": "curvature_lower_bound",
+      "exact_budget": 128,
+      "captures_global_best": true,
+      "best_exact_squared_error_change": -1.0605571826394303e-05,
+      "negative_proposals_captured": 92,
+      "best_proposal_index": 546,
+      "predicted_error_after_best_move_Ha": 0.1833152982684714
+    }
+  ],
+  "priority_seconds": 0.1055293000000006,
+  "all_exact_seconds": 0.9870292999999606,
+  "total_seconds": 38.017339700000036,
+  "source_unchanged": true,
+  "scope": "One frozen-state proposal-ranking comparison; no accepted move, refit, metrics or score"
+}

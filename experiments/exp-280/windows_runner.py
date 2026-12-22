@@ -155,12 +155,16 @@ def parallel(settings,workers,job_dir):
     return metrics
 
 
-def settings_for(circuit_path,verifier_path,max_x,salt):
+DEFAULT_CIRCUIT_SHA='2dc42c7a14a29cb806efc456e1f0eee5ce9c2dc44d1471572c69fbb2ca1781a2'
+
+
+def settings_for(circuit_path,verifier_path,max_x,salt,expected_circuit_sha=DEFAULT_CIRCUIT_SHA):
+    assert len(expected_circuit_sha)==64 and all(c in '0123456789abcdef' for c in expected_circuit_sha),'Invalid expected circuit SHA-256'
     settings=dict(circuit=str(Path(circuit_path).resolve()),verifier=str(Path(verifier_path).resolve()),
                   file_sha256=digest_bytes(Path(circuit_path).read_bytes()),
                   runner_sha256=digest_bytes(Path(__file__).read_bytes()),
                   verifier_sha256=digest_bytes(Path(verifier_path).read_bytes()),
-                  circuit_sha256='2dc42c7a14a29cb806efc456e1f0eee5ce9c2dc44d1471572c69fbb2ca1781a2',
+                  circuit_sha256=expected_circuit_sha,
                   seed=None,salt=salt,batch_size=256,
                   spec=dict(width=22,max_x=max_x,beta='1',precision_bits=24,
                             shots_per_x=64,system_qubits=6540))
@@ -179,18 +183,20 @@ def main():
     parser.add_argument('--output',required=True)
     parser.add_argument('--max-x',required=True,type=int)
     parser.add_argument('--salt',default='')
+    parser.add_argument('--expected-circuit-sha',default=DEFAULT_CIRCUIT_SHA)
+    parser.add_argument('--alternate-salt',default='exp280-alternate')
     parser.add_argument('--workers',default=2,type=int)
     args=parser.parse_args()
     if args.mode=='run':
-        settings=settings_for(args.circuit,args.verifier,args.max_x,args.salt)
+        settings=settings_for(args.circuit,args.verifier,args.max_x,args.salt,args.expected_circuit_sha)
         print(json.dumps(parallel(settings,args.workers,args.output)))
         return
     assert args.max_x==19600 and args.workers==2,'Bounded test requires max_x=19600, two workers'
     output=Path(args.output)
     output.mkdir(parents=True,exist_ok=False)
     rows=[]
-    for label,salt in [('default',''),('alternate','exp280-alternate')]:
-        settings=settings_for(args.circuit,args.verifier,args.max_x,salt)
+    for label,salt in [('default',''),('alternate',args.alternate_salt)]:
+        settings=settings_for(args.circuit,args.verifier,args.max_x,salt,args.expected_circuit_sha)
         module,circuit=load_official(settings)
         sequential=verify(module,circuit,settings)
         write_json(output/f'{label}-sequential.json',sequential)

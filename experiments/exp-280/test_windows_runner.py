@@ -1,9 +1,14 @@
 """Coverage and fingerprint checks reject incomplete or mismatched shards."""
 from copy import deepcopy
-from windows_runner import fingerprint,merge_payloads
+from windows_runner import DEFAULT_CIRCUIT_SHA,fingerprint,merge_payloads,settings_for
 
 
 def check():
+    assert settings_for.__defaults__==(DEFAULT_CIRCUIT_SHA,)
+    for bad in ('', 'G'*64, 'a'*63):
+        try:settings_for('missing','missing',19600,'',bad)
+        except AssertionError:pass
+        else:raise AssertionError('Malformed expected circuit SHA accepted')
     settings={'example':'settings'}
     tasks=[(i,i+1,i+100) for i in range(7)]
     payloads=[dict(kind='raw_chunk_results',settings_sha256=fingerprint(settings),

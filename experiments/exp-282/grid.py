@@ -30,7 +30,7 @@ def factors(dictionary,weights):
                      for g in range(len(weights))])
 
 
-def optimize(words,weights,edges,target,decode,max_steps=30,seconds=90.,seed=282):
+def optimize(words,weights,edges,target,decode,max_steps=30,seconds=90.,seed=282,selection_callback=None):
     words=words.copy();vectors=decode(words/64,edges);dictionary=packed_rows(vectors)
     # X[g] is pairdimension x copies.
     x=factors(dictionary,weights)
@@ -63,13 +63,32 @@ def optimize(words,weights,edges,target,decode,max_steps=30,seconds=90.,seed=282
         new_vectors=decode(proposed/64,edges)
         d=(packed_rows(new_vectors)-np.repeat(dictionary[row_ids],2,axis=0)).T
         where=np.repeat(inverse,2)
-        linear=4*np.sum(d*res_b_unique[:,where],axis=0)
-        chosen=np.argsort(linear,kind='stable')[:min(128,len(linear))]
-        delta=exact_changes(residual,b_unique[:,where[chosen]],d[:,chosen],
-                            gamma_unique[where[chosen]],res_b_unique[:,where[chosen]])
+        selection_metadata=None
+        if selection_callback is None:
+            linear=4*np.sum(d*res_b_unique[:,where],axis=0)
+            chosen=np.argsort(linear,kind='stable')[:min(128,len(linear))]
+            delta=exact_changes(residual,b_unique[:,where[chosen]],d[:,chosen],
+                                gamma_unique[where[chosen]],res_b_unique[:,where[chosen]])
+        else:
+            b_full=b_unique[:,where];gamma_full=gamma_unique[where];res_b_full=res_b_unique[:,where]
+            queried=[];evaluated=[]
+            def exact_for_indices(indices):
+                indices=np.asarray(indices,dtype=int)
+                assert indices.ndim==1 and len(indices)>0 and len(np.unique(indices))==len(indices)
+                assert np.all((indices>=0)&(indices<len(where)))
+                assert not set(map(int,indices)).intersection(queried),'Duplicate exact proposal query'
+                values=exact_changes(residual,b_full[:,indices],d[:,indices],gamma_full[indices],res_b_full[:,indices])
+                queried.extend(map(int,indices));evaluated.extend(map(float,values))
+                return values
+            chosen,delta,selection_metadata=selection_callback(residual,b_full,d,gamma_full,res_b_full,exact_for_indices)
+            chosen=np.asarray(chosen,dtype=int);delta=np.asarray(delta,dtype=float)
+            np.testing.assert_array_equal(chosen,np.asarray(queried))
+            np.testing.assert_array_equal(delta,np.asarray(evaluated))
+            assert len(chosen)>0 and np.all(np.isfinite(delta))
         winner_local=int(np.argmin(delta));winner=int(chosen[winner_local]);change=float(delta[winner_local])
         round_record=dict(round=iteration+1,sampled_coordinates=len(coordinates),
                           proposed_moves=len(proposed),exact_scored=len(chosen),best_squared_error_change=change)
+        if selection_metadata is not None:round_record['selection']=selection_metadata
         rounds.append(round_record)
         if change>=-1e-13:
             reason='no_improvement_in_bounded_sample';round_record['seconds']=time.perf_counter()-tick;break
@@ -101,7 +120,8 @@ def optimize(words,weights,edges,target,decode,max_steps=30,seconds=90.,seed=282
             predicted_final_error2_Ha=float(np.sqrt(error2)),accepted_steps=len(history),
             optimization_seconds=optimization_seconds,stop_reason=reason,steps=history,rounds=rounds,
             final_residual_max_update_disagreement=float(np.max(np.abs(direct-residual))),
-            priority='512 random coordinates; official ±1 decode; first-order residual term ranks up to128 exact proposals')
+            priority=('512 random coordinates; official ±1 decode; first-order residual term ranks up to128 exact proposals'
+                      if selection_callback is None else 'Optional on-demand selection callback; see per-round certificate'))
 
 
 def run(max_steps=30):

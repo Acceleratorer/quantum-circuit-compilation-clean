@@ -2,7 +2,9 @@
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
-Latest confirmed result: **33.68119**, submission **60229460** ([exp-279](experiments/exp-279/README.md)), up from 33.67782. The [2026-12-21 17:22:38 UTC leaderboard snapshot](evals/2026-12-21-exp279/leaderboard.json) places Accelra **303 of 5,358** competing teams; leader **36.97325**. The CSV's rank-zero sample row is excluded from the team count. Both independent local standard full InvSqrt runs pass 200,540,928 shots each; retained Chemistry passes its full 78,016-shot check. Top 1 remains unachieved.
+Latest confirmed result: **33.68119**, submission **60229460** ([exp-279](experiments/exp-279/README.md)), up from 33.67782. The [2026-12-22 03:33 UTC leaderboard snapshot](evals/2026-12-22-exp287/leaderboard.json) places Accelra **590 of 5,384** competing teams; leader **36.97325**. The rank-zero sample row is excluded. Both independent local standard full exp-279 InvSqrt runs pass 200,540,928 shots each; retained Chemistry passes its full 78,016-shot check. Top 1 remains unachieved.
+
+New [exp-287](experiments/exp-287/README.md) was submitted once as **60252445** and is **PENDING** at the snapshot. Its 33.68499 estimate is not a server score. Both independent standard full local runs subsequently completed PASS at 200,540,928 shots each; all official default metrics match upstream exactly. Chemistry research reaches 159.09 mHa in [exp-289](experiments/exp-289/README.md), above the 20 mHa gate. [Exp-290](experiments/exp-290/README.md) finds an 80.67 mHa relaxed numerical floor for that fixed dictionary; future feasibility work must change its vectors or representation.
 
 ## Public results on 2026-12-20
 

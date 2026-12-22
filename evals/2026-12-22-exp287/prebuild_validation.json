@@ -1,0 +1,36 @@
+{
+  "candidate_sha256": "5091a7c4db40bbcc553773503e8f5bab0498a99d95124fd73b14287022051883",
+  "local_functional_checks": {
+    "all_x_one_shot": {
+      "status": "PASS",
+      "verified_shots": 3133452,
+      "score": 59855.477500663175
+    },
+    "smoke_default": {
+      "status": "PASS",
+      "verified_shots": 1254400,
+      "score": 59855.19325312326
+    },
+    "smoke_alternate": {
+      "status": "PASS",
+      "verified_shots": 1254400,
+      "score": 59855.57725264495
+    }
+  },
+  "scheduler_comparisons": [
+    {
+      "salt": "",
+      "exact_entire_metrics_equal": true,
+      "verified_shots": 1254400
+    },
+    {
+      "salt": "exp287-independent",
+      "exact_entire_metrics_equal": true,
+      "verified_shots": 1254400
+    }
+  ],
+  "all_stderr_empty": true,
+  "prebuild_gates": "PASS; validate() only, build not invoked",
+  "archive_built": false,
+  "standard_full_local_jobs_launched": false
+}

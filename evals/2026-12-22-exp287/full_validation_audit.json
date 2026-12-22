@@ -1,0 +1,27 @@
+{
+  "observed_utc": "2026-12-22T03:37:42.303666+00:00",
+  "checks": [
+    {
+      "variant": "default",
+      "status": "PASS",
+      "shots": 200540928,
+      "cost": 59855.503683208815,
+      "validated_unique_tasks": 12241,
+      "stderr_empty": true
+    },
+    {
+      "variant": "alternate",
+      "status": "PASS",
+      "shots": 200540928,
+      "cost": 59855.445379284945,
+      "validated_unique_tasks": 12241,
+      "stderr_empty": true
+    }
+  ],
+  "default_all_official_metrics_exact_upstream_match": true,
+  "excluded_upstream_metadata": [
+    "hosted_runtime_seconds"
+  ],
+  "runner_and_verifier_hashes_match": true,
+  "scope": "Both original full-domain 64-shot runs; task coverage independently rechecked against all four shard index sequences. Upstream adds hosted timing metadata; all official metrics match exactly."
+}

@@ -1,0 +1,23 @@
+{
+  "observed_utc": "2026-12-22T03:38:27.701951+00:00",
+  "submissions": [
+    {
+      "ref": "60252445",
+      "fileName": "submission.zip",
+      "date": "2026-12-22 03:20:09.877000",
+      "description": "exp287: Atakan Apache InvSqrt5091a7c4; upstream2x200540928PASS, own all-x1shot+two64shot limitedPASS, exact scheduler comparisons;18member SHA/CRC,17 unchanged. Full local checks active.",
+      "status": "SubmissionStatus.PENDING",
+      "publicScore": "",
+      "privateScore": ""
+    },
+    {
+      "ref": "60229460",
+      "fileName": "submission.zip",
+      "date": "2026-12-21 16:46:26.620000",
+      "description": "exp279: Atakan Apache InvSqrt2dc42c7a; upstream2x200540928PASS, local all-x1shot and two64shot limitedPASS;18member SHA/CRC, other17 unchanged. Local full64shot checks running.",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "33.68119",
+      "privateScore": ""
+    }
+  ]
+}

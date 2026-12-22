@@ -1,0 +1,9 @@
+{
+  "posthoc_adaptive_batch16_exact_queries": 32,
+  "total_proposals": 1024,
+  "selected_best_exact": -1.0605571826394303e-05,
+  "global_best_exact": -1.0605571826394303e-05,
+  "exact_best_recovered": true,
+  "numerical_lower_guard": 1e-11,
+  "scope": "Posthoc query-count simulation using already-computed exact values, not a runtime benchmark"
+}
