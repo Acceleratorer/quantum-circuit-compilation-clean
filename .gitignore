@@ -25,3 +25,6 @@ __pycache__/
 
 # Claude Code local settings
 .claude/settings.local.json
+kaggle/scout/**/*.ipynb
+kaggle/scout/**/kernel-metadata.json
+kaggle/scout/**/*.txt

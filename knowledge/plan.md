@@ -54,3 +54,7 @@ Priced against the exp-163 portfolio (GM 33.63158) and the live rank 1 at
 3. A published result shows a chemistry refit (or invsqrt reconstruction) that clears one of the two ~6% distributed-path legs without regressing the other two constraints — exp-165 establishes that the current point cannot be improved by local perturbation, so only a *different factorization* would reopen it.
 
 Then rebuild from source, run the official verifiers, record exact hashes and salts, compare the complete portfolio score, and only submit a distinct candidate with evidence of improvement.
+
+## 2026-12-22 Kaggle refresh
+
+The live public rank 1 is 36.97325. Exp-166 audited the latest public 33.68499 lineage. Its inverse member is an Atakan borrowed-qubit, 17-adder construction, while DQI and chemistry remain inherited public members. Source and attribution are available, but the archive output timed out during download and has no local verifier receipt. Extract and rebuild the inverse generator before any submission.
