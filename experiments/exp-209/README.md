@@ -1,0 +1,23 @@
+---
+id: exp-209
+title: Search alternate low-product bases for high-wire encoding
+task: dfthcsos
+status: planned
+date: 2026-12-23
+---
+
+## Hypothesis
+
+Exp-207 encodes the three products (q0,q2), (q1,q2), and (q46,q2). A different triple of low products may reduce encoding switches or make output blocks align with fewer boundaries while preserving the exact XOR contract.
+
+## Prediction
+
+At least one alternate triple will save 3 or more CCX on the four encoded loaders, lowering chemistry below 3494 CCX per pass and projected GM above 33.38. Reject any candidate failing symbolic, phase, alternate-target, or official verification.
+
+## Method
+
+Enumerate triples of pairwise products over low wires {0,1,2,46}. Recompute the linear constraints and compiler switch schedule, retain the best exact candidate, then run the full verifier and portfolio checks. No Kaggle submission.
+
+## Status
+
+2026-12-23 preregistered.
