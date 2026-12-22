@@ -1,0 +1,7 @@
+# Exp-310: Exact rewrite and width gates on V11
+
+These checks are repeated on the new V11 hash `3366a5da...`; earlier negative results on other circuits are not assumed to transfer. The existing exact cancellation/pair-merge templates leave both variants at **1,744 static Toffolis and 36 qubits**, with no nonlinear pair merges. Removing Clifford operations alone supplies no demonstrated scoring-resource gain, so neither rewritten hash is adopted or submitted.
+
+An exact 37-input minor has augmented rank **37** at original KMX line **1561**, after CCX. Its row and column ranks are independently checked by transposed elimination. This constrains affine encodings of those same intermediate logical functions to at least 36 computational wires. It is not a general quantum width bound; the whole function still depends on only 22 input bits, and other algorithms, nonlinear encodings, recomputation and schedules remain open.
+
+The existing transported-affine-control, fanout-only temporary-AND scanner produces **zero structural candidates** on this new source. The Clifford-preprocessed circuit still has an exact rank-37 minor at line **1391**. With no candidate, relative candidate timing is recorded as not applicable. No phase/cleanup rewrite is asserted. The [records](../../evals/2026-12-22-exp310/) also give component-cost budgets for lower widths, labeled as estimates from a one-shot cost.

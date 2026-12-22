@@ -1,0 +1,42 @@
+[
+  {
+    "variant": "default",
+    "shard": 0,
+    "sha256": "abb0cf5365b8741493fed8da25b4ba484337d1f005326ce8403c408c11d5bd61"
+  },
+  {
+    "variant": "default",
+    "shard": 1,
+    "sha256": "48c9ed6457228d08a21cd69f91cadab75ccfc376135b4b17789dbdde78f662f4"
+  },
+  {
+    "variant": "default",
+    "shard": 2,
+    "sha256": "5cf8ddd9ef4142310482dbcd3059be9eea034bbea242822701bd5ec83129d106"
+  },
+  {
+    "variant": "default",
+    "shard": 3,
+    "sha256": "dddac514c64e0e84b6f04cc640372e41d189c8926fce06e5aaf22cb1a97040f6"
+  },
+  {
+    "variant": "alternate",
+    "shard": 0,
+    "sha256": "94ad2e237dc1851d3562cec174933d218231093be03a5517400bbb860dad21d1"
+  },
+  {
+    "variant": "alternate",
+    "shard": 1,
+    "sha256": "2e324ac3564cbc9fe99b6b8874759fb0155500c231b0fce7c3ba4b02f8ae2bd1"
+  },
+  {
+    "variant": "alternate",
+    "shard": 2,
+    "sha256": "d36425e64bb285fb3ffa5beb65dab12a91627c366af7806ca49cac706aa528cf"
+  },
+  {
+    "variant": "alternate",
+    "shard": 3,
+    "sha256": "07482ee56001734ff6408515ac414a7a52c05899138cdd3a736fa378213dba57"
+  }
+]

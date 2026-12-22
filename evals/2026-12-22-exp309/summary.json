@@ -1,0 +1,320 @@
+{
+  "status": "complete",
+  "scope": "Chemistry members only; static resource/data comparison is not a native cost or verification.",
+  "baseline_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "baseline_loader_toffoli_sum": 3220,
+  "sources": [
+    {
+      "notebook": "kozykappa/vqcc-q33-delayed-phase-lean-chemistry",
+      "source_archive_sha256": "e330bfc413aa9cd5001ad458509b2fb8b98697f0514cc500de30185c35ca1e71",
+      "npz_sha256": "c51abff3caf0990fb15321a042ac9dd2abde6b84297b7da042033d7dbe216272",
+      "arrays": {
+        "U": {
+          "shape": [
+            9,
+            127,
+            76
+          ],
+          "dtype": "float64",
+          "equals_incumbent": true
+        },
+        "W": {
+          "shape": [
+            9,
+            127,
+            45
+          ],
+          "dtype": "float64",
+          "equals_incumbent": false
+        },
+        "H2_I": {
+          "shape": [
+            9,
+            45
+          ],
+          "dtype": "float64",
+          "equals_incumbent": false
+        },
+        "H1_I": {
+          "shape": [],
+          "dtype": "float32",
+          "equals_incumbent": true
+        },
+        "Hsym_lower": {
+          "shape": [
+            2926
+          ],
+          "dtype": "float32",
+          "equals_incumbent": true
+        },
+        "tree_edges": {
+          "shape": [
+            75,
+            2
+          ],
+          "dtype": "int64",
+          "equals_incumbent": true
+        },
+        "angle_words": {
+          "shape": [
+            1219,
+            75
+          ],
+          "dtype": "int64",
+          "equals_incumbent": true
+        }
+      },
+      "loaders": [
+        {
+          "slot": 0,
+          "sha256": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+          "static_toffoli": 244,
+          "qubits": 128
+        },
+        {
+          "slot": 1,
+          "sha256": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+          "static_toffoli": 239,
+          "qubits": 128
+        },
+        {
+          "slot": 2,
+          "sha256": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+          "static_toffoli": 205,
+          "qubits": 128
+        },
+        {
+          "slot": 3,
+          "sha256": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+          "static_toffoli": 200,
+          "qubits": 128
+        },
+        {
+          "slot": 4,
+          "sha256": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+          "static_toffoli": 205,
+          "qubits": 128
+        },
+        {
+          "slot": 5,
+          "sha256": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329",
+          "static_toffoli": 239,
+          "qubits": 128
+        },
+        {
+          "slot": 6,
+          "sha256": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+          "static_toffoli": 205,
+          "qubits": 128
+        },
+        {
+          "slot": 7,
+          "sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+          "static_toffoli": 239,
+          "qubits": 128
+        },
+        {
+          "slot": 8,
+          "sha256": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+          "static_toffoli": 205,
+          "qubits": 128
+        },
+        {
+          "slot": 9,
+          "sha256": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176",
+          "static_toffoli": 199,
+          "qubits": 128
+        },
+        {
+          "slot": 10,
+          "sha256": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+          "static_toffoli": 199,
+          "qubits": 128
+        },
+        {
+          "slot": 11,
+          "sha256": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af",
+          "static_toffoli": 238,
+          "qubits": 128
+        },
+        {
+          "slot": 12,
+          "sha256": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+          "static_toffoli": 205,
+          "qubits": 128
+        },
+        {
+          "slot": 13,
+          "sha256": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+          "static_toffoli": 199,
+          "qubits": 128
+        },
+        {
+          "slot": 14,
+          "sha256": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+          "static_toffoli": 199,
+          "qubits": 128
+        }
+      ],
+      "total_static_loader_toffoli": 3220,
+      "native_verified": false,
+      "adopted": false
+    },
+    {
+      "notebook": "wellkilo/lb-33-82498-vqcc-v11-inverse-square-root",
+      "source_archive_sha256": "6bd03794a60f8943fa0c405b73daf65795ad71ccb4dc362432397b056cab96f0",
+      "npz_sha256": "bb494b9d1fb55e7f03760abcd182ffe98b25ff7c43bc7522589c7888289b0a1a",
+      "arrays": {
+        "U": {
+          "shape": [
+            9,
+            127,
+            76
+          ],
+          "dtype": "float64",
+          "equals_incumbent": true
+        },
+        "W": {
+          "shape": [
+            9,
+            127,
+            45
+          ],
+          "dtype": "float64",
+          "equals_incumbent": false
+        },
+        "H2_I": {
+          "shape": [
+            9,
+            45
+          ],
+          "dtype": "float64",
+          "equals_incumbent": false
+        },
+        "H1_I": {
+          "shape": [],
+          "dtype": "float32",
+          "equals_incumbent": true
+        },
+        "Hsym_lower": {
+          "shape": [
+            2926
+          ],
+          "dtype": "float32",
+          "equals_incumbent": true
+        },
+        "tree_edges": {
+          "shape": [
+            75,
+            2
+          ],
+          "dtype": "int64",
+          "equals_incumbent": true
+        },
+        "angle_words": {
+          "shape": [
+            1219,
+            75
+          ],
+          "dtype": "int64",
+          "equals_incumbent": true
+        }
+      },
+      "loaders": [
+        {
+          "slot": 0,
+          "sha256": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+          "static_toffoli": 244,
+          "qubits": 128
+        },
+        {
+          "slot": 1,
+          "sha256": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+          "static_toffoli": 239,
+          "qubits": 128
+        },
+        {
+          "slot": 2,
+          "sha256": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+          "static_toffoli": 205,
+          "qubits": 128
+        },
+        {
+          "slot": 3,
+          "sha256": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+          "static_toffoli": 200,
+          "qubits": 128
+        },
+        {
+          "slot": 4,
+          "sha256": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+          "static_toffoli": 205,
+          "qubits": 128
+        },
+        {
+          "slot": 5,
+          "sha256": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329",
+          "static_toffoli": 239,
+          "qubits": 128
+        },
+        {
+          "slot": 6,
+          "sha256": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+          "static_toffoli": 205,
+          "qubits": 128
+        },
+        {
+          "slot": 7,
+          "sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+          "static_toffoli": 239,
+          "qubits": 128
+        },
+        {
+          "slot": 8,
+          "sha256": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+          "static_toffoli": 205,
+          "qubits": 128
+        },
+        {
+          "slot": 9,
+          "sha256": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176",
+          "static_toffoli": 199,
+          "qubits": 128
+        },
+        {
+          "slot": 10,
+          "sha256": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+          "static_toffoli": 199,
+          "qubits": 128
+        },
+        {
+          "slot": 11,
+          "sha256": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af",
+          "static_toffoli": 238,
+          "qubits": 128
+        },
+        {
+          "slot": 12,
+          "sha256": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+          "static_toffoli": 205,
+          "qubits": 128
+        },
+        {
+          "slot": 13,
+          "sha256": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+          "static_toffoli": 199,
+          "qubits": 128
+        },
+        {
+          "slot": 14,
+          "sha256": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+          "static_toffoli": 199,
+          "qubits": 128
+        }
+      ],
+      "total_static_loader_toffoli": 3220,
+      "native_verified": false,
+      "adopted": false
+    }
+  ]
+}

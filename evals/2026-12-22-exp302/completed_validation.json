@@ -1,0 +1,24 @@
+{
+  "independent_local_full_runs": [
+    {
+      "variant": "default",
+      "verified_shots": 200540928,
+      "cost": 59357.167781720535,
+      "unique_tasks": 12241,
+      "settings_sha256": "51d7bd0efcec4ead74b7c5a2166387b960cd589935739ff3de6a5dd2a0624046"
+    },
+    {
+      "variant": "alternate",
+      "verified_shots": 200540928,
+      "cost": 59357.12981763971,
+      "unique_tasks": 12241,
+      "settings_sha256": "8a5671945ca23d5af8a2e18bb3406ed23c34b72b28544bc5b7d7400d946cc133"
+    }
+  ],
+  "candidate_sha256": "bb1ada0be6aba3b8a9d0e46f0378a7fd3b7a08632ccd810533e140f3e5f9f61c",
+  "source_archive_sha256": "2a5e4840c1cfe0edb45e65e5e938ab0ab3fbed492c784226abcd06fba29a747e",
+  "source_notebook": "maoxin123/qcc-33-795-open-challenge-falsification-ledger",
+  "license": "Apache-2.0",
+  "only_replacement": "invsqrt.kmb",
+  "preserved_other_members": 17
+}

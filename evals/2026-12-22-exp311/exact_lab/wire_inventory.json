@@ -1,0 +1,7 @@
+{
+  "label": "exact_lab",
+  "declared_qubits": 36,
+  "distinct_all_wires": 36,
+  "distinct_gate_wires": 36,
+  "holes": []
+}

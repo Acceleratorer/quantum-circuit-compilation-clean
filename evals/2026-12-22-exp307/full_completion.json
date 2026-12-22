@@ -1,0 +1,8 @@
+{
+  "observed_utc": "2026-12-22T17:08:08.423730+00:00",
+  "state": "both_complete_pass",
+  "shots_each": 200540928,
+  "tasks_each": 12241,
+  "strict_original_verifier_reaggregation": "exact entire metrics match",
+  "submitted_archive_sha256": "73d766435b3c32b88f16399316e98b63a4d9a1d5ee1d037a26b406bb0f7e4ceb"
+}

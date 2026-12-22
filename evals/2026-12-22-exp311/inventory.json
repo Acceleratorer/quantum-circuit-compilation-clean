@@ -1,0 +1,40 @@
+{
+  "observed_utc": "2026-12-22T16:28:33.756452+00:00",
+  "sources": [
+    {
+      "notebook": "atakanaldemir/qcc-one-borrowed-qubit-17-adders",
+      "status": "KernelWorkerStatus.COMPLETE",
+      "file_count": 2,
+      "safe_named_outputs": [],
+      "all_pages_read": true
+    },
+    {
+      "notebook": "zikuanqi/qcc-b1-signed-digit-invsqrt-12x-rebuild-verify",
+      "status": "KernelWorkerStatus.COMPLETE",
+      "file_count": 5,
+      "safe_named_outputs": [
+        "invsqrt.kmb"
+      ],
+      "all_pages_read": true
+    },
+    {
+      "notebook": "gatewood/how-to-hit-33-80529-quantum-exact-lab",
+      "status": "KernelWorkerStatus.COMPLETE",
+      "file_count": 1,
+      "safe_named_outputs": [
+        "submission.zip"
+      ],
+      "all_pages_read": true
+    },
+    {
+      "notebook": "ramprasadatluri/vqcc-verifier-audited-sota-portfolio",
+      "status": "KernelWorkerStatus.COMPLETE",
+      "file_count": 2,
+      "safe_named_outputs": [
+        "submission.zip"
+      ],
+      "all_pages_read": true
+    }
+  ],
+  "scope": "Output filenames and worker status only; no logs, code, signed URLs or other-family artifacts inspected"
+}

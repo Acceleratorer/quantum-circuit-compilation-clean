@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-12-22T16:02:36.652533+00:00",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "archive_sha256": "73d766435b3c32b88f16399316e98b63a4d9a1d5ee1d037a26b406bb0f7e4ceb",
+  "message": "exp308: V11 InvSqrt3366a5da; own all-x1shot+two limited64shot PASS; native scheduler/reuse exact; full local pending; 17 members unchanged; archive73d766435b3c",
+  "local_full_complete_at_upload": false,
+  "state": "cli_returned",
+  "exit_code": 0,
+  "finished_utc": "2026-12-22T16:03:20.449445+00:00"
+}

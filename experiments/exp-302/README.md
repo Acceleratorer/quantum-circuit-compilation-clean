@@ -1,4 +1,8 @@
-# Exp-302: Public InvSqrt candidate, independent verification pending
+# Exp-302: Independently full-verified InvSqrt fallback
+
+Both resumed full runs now PASS **200,540,928 shots and all 12,241 unique tasks each**, at costs **59357.167781720535** and **59357.12981763971**. The strict validator checks all shard index sequences, settings fingerprints, pinned verifier/runner and empty logs. [Completion evidence](../../evals/2026-12-22-exp302/completed_validation.json) supersedes the historical running observations below. The jobs finished normally before a supersession cancellation was attempted; the cancellation guard saw final receipts and stopped without killing a process.
+
+No exp-302 archive is built or submitted. The lower-cost V11 successor in exp-308 has already completed Kaggle scoring at **33.81236**. Preserve these full receipts as a verified fallback; do not submit the older component merely because its local runs have finished.
 
 Only the benign fixed-point InvSqrt component is a candidate replacement. The source is [Maoxin's public notebook](https://www.kaggle.com/code/maoxin123/qcc-33-795-open-challenge-falsification-ledger), last-run metadata 2026-12-22 04:54:25.397 UTC. Its previously running worker completed and its new output became available after exp-301. The notebook title's 33.795 is the author's claim, not our measured result. Notebook algorithm cells were neither inspected nor executed.
 

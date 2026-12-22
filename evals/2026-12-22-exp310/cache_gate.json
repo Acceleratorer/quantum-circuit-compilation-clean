@@ -1,0 +1,97 @@
+{
+  "source_sha256": "3366a5da95bb4a8001f0c694056252d2ff05eb66c43d5482131431588d046b0a",
+  "structural_screen": {
+    "scope": "Structural prefilter only: target-zero and complete phase-correction proofs not performed; no rewrite",
+    "preprocessed_kmx_sha256": "6e392e36d7566bfc3f0645dfff8f8893a27d9146e6a0fb2984deaf9e54955f74",
+    "window": 500,
+    "minimum_target": 0,
+    "cancelled_clifford_gates": {
+      "CX": 1682,
+      "X": 1446,
+      "CZ": 186
+    },
+    "counts": {
+      "other_target_use": 1414,
+      "nonlinear_or_measurement_control_change": 78,
+      "target_in_control_form": 35,
+      "measurement_shared": 2,
+      "guard_boundary": 14
+    },
+    "candidate_count": 0,
+    "candidates": []
+  },
+  "preprocessed_width_witness": {
+    "line_zero_based": 1391,
+    "augmented_rank": 37,
+    "minor_rows": [
+      27457062625,
+      64369398809,
+      58992702233,
+      59655573473,
+      60049788953,
+      69841113313,
+      35470895329,
+      59621998945,
+      60016233593,
+      60016245081,
+      60007865433,
+      59873645025,
+      60007848409,
+      59873632993,
+      59873637929,
+      106979236041,
+      139118609,
+      92347340769,
+      59997006325,
+      1616636005,
+      92616283947,
+      69665036381,
+      55836416711,
+      25507399413,
+      56641727085,
+      94361204139,
+      93287462777,
+      58923528061,
+      140345369,
+      24299537229,
+      17320215581,
+      25641714937,
+      94092761045,
+      58118212499,
+      52481068075,
+      24567998253,
+      58118241035
+    ]
+  },
+  "all_candidates_after_width_witness": null,
+  "elision_alone_leaves_earlier_affine_width_obstruction": null,
+  "qubit_cost_budgets_from_one_shot_estimate": [
+    {
+      "qubits": 35,
+      "maximum_toffoli_equivalent_for_equal_component_cost": 1690.9081193665988
+    },
+    {
+      "qubits": 34,
+      "maximum_toffoli_equivalent_for_equal_component_cost": 1740.6407111126753
+    },
+    {
+      "qubits": 33,
+      "maximum_toffoli_equivalent_for_equal_component_cost": 1793.387399328211
+    },
+    {
+      "qubits": 32,
+      "maximum_toffoli_equivalent_for_equal_component_cost": 1849.4307555572175
+    },
+    {
+      "qubits": 30,
+      "maximum_toffoli_equivalent_for_equal_component_cost": 1972.726139261032
+    },
+    {
+      "qubits": 28,
+      "maximum_toffoli_equivalent_for_equal_component_cost": 2113.6351492082485
+    }
+  ],
+  "input_cost_is_one_shot_estimate": true,
+  "scope": "Only the existing transported-affine-control, fanout-only AND template is screened. Candidate phase/cleanup equivalence is not proved. This does not exclude other nonlinear or scheduling changes.",
+  "candidate_count": 0
+}

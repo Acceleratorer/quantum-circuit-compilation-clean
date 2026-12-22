@@ -2,6 +2,10 @@
 
 This directory separates local verifier estimates from Kaggle results.
 
+## 2026-12-22 benign InvSqrt/Chemistry result
+
+[Exp-308](2026-12-22-exp308/remote_status.json) is COMPLETE at **33.81236**, submission **60284485**. The [post-result leaderboard](2026-12-22-exp308/leaderboard_after_result.json) places team ID17349145 at **228/5426**. [V11 full validation](2026-12-22-exp308/full_validation.json) binds both independent local 200,540,928-shot PASS checks to the submitted archive; these are not inferred from the server score. [Exp-302's full validation](2026-12-22-exp302/completed_validation.json) records the verified fallback. Other new screens are in the dated exp-309/310/311 directories.
+
 ## 2026-12-07 exp-158 Atlas screen — queue closed
 
 - The live snapshot has rank 1 at `35.36103`; our completed best is submission `59457888` at `33.62521`.

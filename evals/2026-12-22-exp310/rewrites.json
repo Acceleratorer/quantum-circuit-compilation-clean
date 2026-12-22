@@ -1,0 +1,47 @@
+{
+  "source_sha256": "3366a5da95bb4a8001f0c694056252d2ff05eb66c43d5482131431588d046b0a",
+  "parent_static_toffoli": 1744,
+  "parent_qubits": 36,
+  "variants": [
+    {
+      "name": "native",
+      "static_toffoli": 1744,
+      "qubits": 36,
+      "sha256": "1c2c3ad342751661d54396e772c4a097b8cb521977fb89ff39101241936d56e3",
+      "improves_static_resource": false,
+      "expanded_cswaps": 0,
+      "stages": [
+        {
+          "iteration": 0,
+          "cancelled": {
+            "CX": 1682,
+            "X": 1446,
+            "CZ": 186
+          },
+          "merged": {}
+        }
+      ],
+      "final_cancelled": {}
+    },
+    {
+      "name": "expanded_cswap",
+      "static_toffoli": 1744,
+      "qubits": 36,
+      "sha256": "1a253494a19ea59d19fa6814759f78dae169fcaa9fef08967dc6f57e8774c3a0",
+      "improves_static_resource": false,
+      "expanded_cswaps": 60,
+      "stages": [
+        {
+          "iteration": 0,
+          "cancelled": {
+            "CX": 1690,
+            "X": 1446,
+            "CZ": 186
+          },
+          "merged": {}
+        }
+      ],
+      "final_cancelled": {}
+    }
+  ]
+}
