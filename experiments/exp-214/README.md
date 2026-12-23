@@ -15,5 +15,4 @@ The audit will confirm the exp-212 frozen configuration as the only currently ve
 ## Method
 Parse the checked-in frozen entry and the source modules under `src/dqi/qv2_m4/kit/repo`. Extract the active flags and documented switch domains. Produce a JSON matrix of neighboring configurations with a required verification gate. Do not synthesize or submit a circuit from this audit.
 
-## Status
-2026-12-23 preregistered. Static audit is the next step.
+## Results\n\nThe source parser found the active frozen configuration and neighboring switch families. No candidate was built or verified in this experiment.\n\n## Conclusion\n\nThe audit provides a clean starting matrix, but it does not produce a new DQI circuit or score. Exp-212 remains the best verified local fallback.\n\n## Status\n- 2026-12-23 static matrix generated. No verifier-ready candidate.\n
