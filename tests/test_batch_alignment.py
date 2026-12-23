@@ -1,7 +1,7 @@
 import unittest
 from importlib import import_module
 
-align = import_module("experiments.exp-206.align")
+align = import_module("experiments.exp-f206.align")
 certify = align.compiler.certify
 
 

@@ -1,7 +1,7 @@
 from importlib import import_module
 import unittest
 
-proof = import_module('experiments.exp-198.certify')
+proof = import_module('experiments.exp-f198.certify')
 
 
 class SymbolicLoaderTests(unittest.TestCase):

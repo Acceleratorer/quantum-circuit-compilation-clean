@@ -4,7 +4,7 @@ import unittest
 from importlib import import_module
 from itertools import product
 
-planner = import_module("experiments.exp-204.build")
+planner = import_module("experiments.exp-f204.build")
 
 
 class ProductSplitTests(unittest.TestCase):

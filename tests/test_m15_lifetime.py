@@ -14,7 +14,7 @@ class LifetimeTests(unittest.TestCase):
         cls.tmp = tempfile.TemporaryDirectory()
         cls.addClassCleanup(cls.tmp.cleanup)
         cls.binary = Path(cls.tmp.name) / 'scan.exe'
-        source = Path(__file__).resolve().parents[1] / 'experiments/exp-184/scan.cpp'
+        source = Path(__file__).resolve().parents[1] / 'experiments/exp-f184/scan.cpp'
         subprocess.run(['g++', '-std=c++20', source, '-o', cls.binary], check=True)
 
     def scan(self, text):

@@ -49,7 +49,7 @@ def project(reports, hashes, target):
             raise ValueError(f'incomplete {task} verification')
         field = 'submission_sha256' if task == 'dfthcsos' else 'circuit_sha256'
         if task == 'dqi' and field not in r:
-            field = 'sha256'  # Exp-171 compact receipt
+            field = 'sha256'  # Exp-f171 compact receipt
         if r[field] != hashes[task]:
             raise ValueError(f'{task} receipt mismatch')
         if task == 'dqi' and (r['value_errors'] or r['phase_errors']):

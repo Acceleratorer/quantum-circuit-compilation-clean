@@ -1,0 +1,298 @@
+{
+ "exp": "exp-f188",
+ "zip_path": "experiments/exp-f188/out/submission.zip",
+ "zip_sha256": "2afbdfd2df59c3c4c8446c569dfd2aa0421c1253ddd28b7592a0240acbc32e99",
+ "zip_size": 73057505,
+ "n_members": 18,
+ "sources": "V11 via Kozykappa with exp-f188 refit based on Kalidenaiarys, Maoxin123 M15. Remaining files from exp-f175. See source notices.",
+ "zip_params": {
+  "compression": "ZIP_DEFLATED",
+  "compresslevel": 6,
+  "date_time": [
+   1980,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "create_system": 3,
+  "unix_mode": "0o100644",
+  "python": "3.12.10",
+  "zlib": "1.3.1"
+ },
+ "checks": {
+  "member_names_exact": true,
+  "no_directory_entries": true,
+  "no_duplicates": true,
+  "testzip_ok": true,
+  "one_invsqrt": true,
+  "one_dqi": true,
+  "angle_k_contiguous_from_0": true,
+  "n_angle_k": 15,
+  "has_submission_npz": true,
+  "no_zip64": true,
+  "all_members_byte_identical_to_source": true,
+  "members_match_expected_sha256": true,
+  "npz_required_keys_present": true,
+  "npz_all_little_endian": true
+ },
+ "members": [
+  {
+   "name": "invsqrt.kmb",
+   "size": 284396,
+   "compressed_size": 38481,
+   "crc32": "57f6527a",
+   "sha256": "c905e8992f39480c5cd3baeb6d91cd4aef0effcbb1c1ba9a9e83cd3412ce9af2",
+   "source": "experiments/exp-f188/out/invsqrt.kmb",
+   "source_sha256": "c905e8992f39480c5cd3baeb6d91cd4aef0effcbb1c1ba9a9e83cd3412ce9af2",
+   "byte_identical_to_source": true,
+   "expected_sha256": "c905e8992f39480c5cd3baeb6d91cd4aef0effcbb1c1ba9a9e83cd3412ce9af2"
+  },
+  {
+   "name": "dqi.kmb",
+   "size": 1165358296,
+   "compressed_size": 71370016,
+   "crc32": "8841783a",
+   "sha256": "a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1",
+   "source": "tmp/b182/dqi/dqi_m15.kmb",
+   "source_sha256": "a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1",
+   "byte_identical_to_source": true,
+   "expected_sha256": "a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1"
+  },
+  {
+   "name": "dfthcsos/angle_k_0.kmb",
+   "size": 461984,
+   "compressed_size": 44971,
+   "crc32": "087781d4",
+   "sha256": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_0.kmb",
+   "source_sha256": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+   "byte_identical_to_source": true,
+   "expected_sha256": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc"
+  },
+  {
+   "name": "dfthcsos/angle_k_1.kmb",
+   "size": 461260,
+   "compressed_size": 45207,
+   "crc32": "769c09a0",
+   "sha256": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_1.kmb",
+   "source_sha256": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+   "byte_identical_to_source": true,
+   "expected_sha256": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd"
+  },
+  {
+   "name": "dfthcsos/angle_k_2.kmb",
+   "size": 338560,
+   "compressed_size": 32246,
+   "crc32": "542b10a3",
+   "sha256": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_2.kmb",
+   "source_sha256": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+   "byte_identical_to_source": true,
+   "expected_sha256": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6"
+  },
+  {
+   "name": "dfthcsos/angle_k_3.kmb",
+   "size": 330913,
+   "compressed_size": 31228,
+   "crc32": "14c3d36f",
+   "sha256": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_3.kmb",
+   "source_sha256": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+   "byte_identical_to_source": true,
+   "expected_sha256": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1"
+  },
+  {
+   "name": "dfthcsos/angle_k_4.kmb",
+   "size": 334041,
+   "compressed_size": 32350,
+   "crc32": "deaf1525",
+   "sha256": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_4.kmb",
+   "source_sha256": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+   "byte_identical_to_source": true,
+   "expected_sha256": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2"
+  },
+  {
+   "name": "dfthcsos/angle_k_5.kmb",
+   "size": 460897,
+   "compressed_size": 45189,
+   "crc32": "db1c7546",
+   "sha256": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_5.kmb",
+   "source_sha256": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329",
+   "byte_identical_to_source": true,
+   "expected_sha256": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329"
+  },
+  {
+   "name": "dfthcsos/angle_k_6.kmb",
+   "size": 341278,
+   "compressed_size": 32396,
+   "crc32": "50b10034",
+   "sha256": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_6.kmb",
+   "source_sha256": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+   "byte_identical_to_source": true,
+   "expected_sha256": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a"
+  },
+  {
+   "name": "dfthcsos/angle_k_7.kmb",
+   "size": 463886,
+   "compressed_size": 45189,
+   "crc32": "0e32b55a",
+   "sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_7.kmb",
+   "source_sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+   "byte_identical_to_source": true,
+   "expected_sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd"
+  },
+  {
+   "name": "dfthcsos/angle_k_8.kmb",
+   "size": 338912,
+   "compressed_size": 32608,
+   "crc32": "8950ae2d",
+   "sha256": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_8.kmb",
+   "source_sha256": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+   "byte_identical_to_source": true,
+   "expected_sha256": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b"
+  },
+  {
+   "name": "dfthcsos/angle_k_9.kmb",
+   "size": 330782,
+   "compressed_size": 31251,
+   "crc32": "84c8a314",
+   "sha256": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_9.kmb",
+   "source_sha256": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176",
+   "byte_identical_to_source": true,
+   "expected_sha256": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176"
+  },
+  {
+   "name": "dfthcsos/angle_k_10.kmb",
+   "size": 327237,
+   "compressed_size": 31559,
+   "crc32": "a2b35e89",
+   "sha256": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_10.kmb",
+   "source_sha256": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+   "byte_identical_to_source": true,
+   "expected_sha256": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2"
+  },
+  {
+   "name": "dfthcsos/angle_k_11.kmb",
+   "size": 460957,
+   "compressed_size": 44923,
+   "crc32": "ebb072fb",
+   "sha256": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_11.kmb",
+   "source_sha256": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af",
+   "byte_identical_to_source": true,
+   "expected_sha256": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af"
+  },
+  {
+   "name": "dfthcsos/angle_k_12.kmb",
+   "size": 341666,
+   "compressed_size": 32443,
+   "crc32": "86377c80",
+   "sha256": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_12.kmb",
+   "source_sha256": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+   "byte_identical_to_source": true,
+   "expected_sha256": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e"
+  },
+  {
+   "name": "dfthcsos/angle_k_13.kmb",
+   "size": 326757,
+   "compressed_size": 31121,
+   "crc32": "287b5510",
+   "sha256": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_13.kmb",
+   "source_sha256": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+   "byte_identical_to_source": true,
+   "expected_sha256": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15"
+  },
+  {
+   "name": "dfthcsos/angle_k_14.kmb",
+   "size": 326605,
+   "compressed_size": 31029,
+   "crc32": "c67e2d4f",
+   "sha256": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+   "source": "tmp/portfolio_verify/dfthcsos/angle_k_14.kmb",
+   "source_sha256": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+   "byte_identical_to_source": true,
+   "expected_sha256": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4"
+  },
+  {
+   "name": "dfthcsos/submission.npz",
+   "size": 1855700,
+   "compressed_size": 1103156,
+   "crc32": "2382918e",
+   "sha256": "80d347f9f22827e1f7caa142039db91a8ac9a5a6cafd4951124cf567eb96a44e",
+   "source": "tmp/portfolio_verify/dfthcsos/submission.npz",
+   "source_sha256": "80d347f9f22827e1f7caa142039db91a8ac9a5a6cafd4951124cf567eb96a44e",
+   "byte_identical_to_source": true,
+   "expected_sha256": "80d347f9f22827e1f7caa142039db91a8ac9a5a6cafd4951124cf567eb96a44e"
+  }
+ ],
+ "npz_arrays": {
+  "H1_I": {
+   "dtype": "<f4",
+   "shape": [],
+   "little_endian_or_na": true
+  },
+  "H2_I": {
+   "dtype": "<f8",
+   "shape": [
+    9,
+    45
+   ],
+   "little_endian_or_na": true
+  },
+  "Hsym_lower": {
+   "dtype": "<f4",
+   "shape": [
+    2926
+   ],
+   "little_endian_or_na": true
+  },
+  "U": {
+   "dtype": "<f8",
+   "shape": [
+    9,
+    127,
+    76
+   ],
+   "little_endian_or_na": true
+  },
+  "W": {
+   "dtype": "<f8",
+   "shape": [
+    9,
+    127,
+    45
+   ],
+   "little_endian_or_na": true
+  },
+  "angle_words": {
+   "dtype": "<i8",
+   "shape": [
+    1219,
+    75
+   ],
+   "little_endian_or_na": true
+  },
+  "tree_edges": {
+   "dtype": "<i8",
+   "shape": [
+    75,
+    2
+   ],
+   "little_endian_or_na": true
+  }
+ },
+ "all_checks_pass": true,
+ "runtime_s": 36.9
+}

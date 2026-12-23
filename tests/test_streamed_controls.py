@@ -3,7 +3,7 @@
 import unittest
 from importlib import import_module
 
-compiler = import_module("experiments.exp-201.build")
+compiler = import_module("experiments.exp-f201.build")
 stream = import_module("stream")
 
 

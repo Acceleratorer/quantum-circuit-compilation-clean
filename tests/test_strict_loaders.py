@@ -4,7 +4,7 @@ import unittest
 import kickmix as km
 import numpy as np
 
-paired = import_module('experiments.exp-195.build')
+paired = import_module('experiments.exp-f195.build')
 base = paired.base
 
 

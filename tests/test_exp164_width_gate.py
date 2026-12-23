@@ -1,4 +1,4 @@
-"""Arithmetic checks for exp-164's width (Q²) headroom screen."""
+"""Arithmetic checks for exp-f164's width (Q²) headroom screen."""
 
 import importlib.util
 import json
@@ -9,7 +9,7 @@ import unittest
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 SPEC = importlib.util.spec_from_file_location(
-    "exp164_width_gate", HERE.parent / "experiments" / "exp-164" / "width_gate.py"
+    "exp164_width_gate", HERE.parent / "experiments" / "exp-f164" / "width_gate.py"
 )
 width_gate = importlib.util.module_from_spec(SPEC)
 assert SPEC.loader is not None
@@ -22,7 +22,7 @@ SPEC.loader.exec_module(width_gate)
 class WidthGateTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        with open(HERE.parent / "experiments" / "exp-164" / "width_gate.json", "r", encoding="utf-8") as fh:
+        with open(HERE.parent / "experiments" / "exp-f164" / "width_gate.json", "r", encoding="utf-8") as fh:
             cls.cfg = json.load(fh)
         cls.report = width_gate.report(cls.cfg)
 

@@ -1,0 +1,28 @@
+{
+  "exp": "exp-f215",
+  "task": "dqi",
+  "status": "PASS_REPRODUCTION_BASELINE",
+  "verifier": "verify_submission_dqi.py",
+  "verifier_cmd": "python verify_submission_dqi.py dqi.kmb --max-workers 4",
+  "passed": true,
+  "circuit_sha256": "3c03fa53dd86be8e2ea3caa5d37597d371bc49426605a57a6ae8d31adc3c2ef3",
+  "metrics": {
+    "num_qubits": 889,
+    "verified_shots": 102400,
+    "value_errors": 3,
+    "phase_errors": 0,
+    "score": 317508715032.3894,
+    "toffoli_count": 333238.01297851565,
+    "max_toffoli_count": 333684,
+    "reaction_depth": 39067,
+    "num_ops": 58413215
+  },
+  "baseline": {
+    "exp": "exp-f212",
+    "circuit_sha256": "a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1",
+    "cost": 304626614249.2581
+  },
+  "improvement_factor": 0.9594283804,
+  "kaggle_submission": false,
+  "kaggle_kernel": "finnvnoi/qcc-dqi-exp215-rebuild2"
+}

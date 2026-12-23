@@ -6,7 +6,7 @@ from pathlib import Path
 from src.tools.portfolio_receipt import project
 
 ROOT = Path(__file__).resolve().parents[1]
-HERE = ROOT / "experiments/exp-227"
+HERE = ROOT / "experiments/exp-f227"
 
 
 def read(path):
@@ -15,7 +15,7 @@ def read(path):
 
 class TestEncodedTail(unittest.TestCase):
     def test_xor_coverage_and_savings(self):
-        before = read(HERE.parent / "exp-226/checks.json")
+        before = read(HERE.parent / "exp-f226/checks.json")
         after = read(HERE / "checks.json")
         proofs = read(HERE / "proofs.json")
         self.assertEqual(len(after), 15)
@@ -32,7 +32,7 @@ class TestEncodedTail(unittest.TestCase):
         cfg = read(HERE / "receipt.json")
         reports = {k: read(ROOT / path) for k, path in cfg["reports"].items()}
         result = read(HERE / "results.json")
-        old = read(HERE.parent / "exp-226/results.json")
+        old = read(HERE.parent / "exp-f226/results.json")
         for task in ("invsqrt", "dqi"):
             self.assertEqual(result["hashes"][task], old["hashes"][task])
         actual = project(reports, result["hashes"], cfg["target"])

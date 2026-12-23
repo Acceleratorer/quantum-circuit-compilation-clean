@@ -1,5 +1,5 @@
 {
-  "experiment": "exp-173",
+  "experiment": "exp-f173",
   "status": "FAIL",
   "failure": "x=9 phase error 0.5 turns",
   "baseline_sha256": "5091a7c4db40bbcc553773503e8f5bab0498a99d95124fd73b14287022051883",

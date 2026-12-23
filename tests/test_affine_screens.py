@@ -1,9 +1,9 @@
 from importlib import import_module
 import unittest
 
-scan = import_module('experiments.exp-189.scan')
-search = import_module('experiments.exp-190.search')
-chem = import_module('experiments.exp-191.search')
+scan = import_module('experiments.exp-f189.scan')
+search = import_module('experiments.exp-f190.search')
+chem = import_module('experiments.exp-f191.search')
 
 
 class AffineTests(unittest.TestCase):

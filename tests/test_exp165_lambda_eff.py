@@ -1,4 +1,4 @@
-"""Arithmetic checks for exp-165's chemistry lambda_eff screen.
+"""Arithmetic checks for exp-f165's chemistry lambda_eff screen.
 
 These pin the numbers the README asserts: the inversion of the exp-163 receipt
 back to (lambda_eff, Lambda), the saturation of all three constraints, the
@@ -114,7 +114,7 @@ class Exp165Tests(unittest.TestCase):
         self.assertAlmostEqual(q_bound, 822.9, delta=0.2)
         # The Q bound sits BELOW the 840 syndrome floor, so "narrow to q_bound
         # at fixed T" is physically unattainable -- width alone cannot deliver
-        # the cut. This is exp-164's finding restated as an inequality.
+        # the cut. This is exp-f164's finding restated as an inequality.
         syndrome_floor = 840
         self.assertLess(q_bound, syndrome_floor)
 

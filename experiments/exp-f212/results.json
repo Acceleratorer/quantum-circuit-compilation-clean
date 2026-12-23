@@ -1,0 +1,14 @@
+{
+  "exp": "exp-f212",
+  "task": "portfolio",
+  "status": "PASS_WITH_REUSED_DQI_RECEIPT",
+  "source": {"kernel": "gatewood/how-to-hit-33-83037-quantum-exact-lab", "output_sha256": "36871e898abde48e91c431698b3f4c8a10a627e6ad54ee0ec98229ffdb277145"},
+  "costs": {"invsqrt": 59153.34131690356, "dqi": 304626614249.2581, "dfthcsos": 244109794.9368852},
+  "hashes": {"invsqrt": "d7c2b757b945f2a365a488ac0ace5a78c02d8ec69524fa306ad84bd4ccff7306", "dqi": "a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1", "dfthcsos": "9b03af484c76c8b0ed0078ae1d46b518e305f407a6e007c7a7e7fe88d87b498d"},
+  "verified_shots": {"invsqrt": 200540928, "dqi": 102400, "dfthcsos": 78016},
+  "projected_gm": 33.830331448390034,
+  "baseline": {"exp": "exp-f188", "projected_gm": 33.8303281841437},
+  "gain_vs_exp188": 0.000003264246334,
+  "dqi_note": "The direct rerun hit MemoryError while computing reaction_depth. The circuit hash exactly matches exp-f182 M15, whose official verifier receipt is reused.",
+  "kaggle_submission": false
+}

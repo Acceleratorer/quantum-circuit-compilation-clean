@@ -1,6 +1,6 @@
 {
-  "baseline": "exp-183",
-  "candidate": "exp-188",
+  "baseline": "exp-f183",
+  "candidate": "exp-f188",
   "changed": [
     "invsqrt.kmb"
   ],

@@ -1,0 +1,9 @@
+{
+  "target": 37.02816,
+  "manifest": "experiments/exp-f226/manifest.json",
+  "reports": {
+    "invsqrt": "experiments/exp-f226/upstream_inverse.json",
+    "dqi": "experiments/exp-f182/dqi.json",
+    "dfthcsos": "experiments/exp-f226/verifier.log"
+  }
+}

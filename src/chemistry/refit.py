@@ -8,7 +8,7 @@ from src.chemistry.rotations import objective
 
 
 def run(here, optimizer):
-    config = json.loads((here.parent / 'exp-175/package.json').read_text())
+    config = json.loads((here.parent / 'exp-f175/package.json').read_text())
     sources = {}
     for name, member in config['members'].items():
         if not name.startswith('dfthcsos/'):

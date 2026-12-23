@@ -1,0 +1,9 @@
+{
+  "target": 36.97325,
+  "manifest": "experiments/exp-f175/manifest.json",
+  "reports": {
+    "invsqrt": "experiments/exp-f175/invsqrt.json",
+    "dqi": "evals/2026-12-22-exp171-dqi.json",
+    "dfthcsos": "experiments/exp-f175/dfthcsos.json"
+  }
+}

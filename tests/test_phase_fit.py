@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
                      'requires competition verifier')
 class PhaseFitTests(unittest.TestCase):
     def test_active_set_adds_omitted_input(self):
-        fit = import_module('experiments.exp-187.fit').fit
+        fit = import_module('experiments.exp-f187.fit').fit
         matrix = np.ones((3, 1))
         r, delta, _ = fit(matrix, np.array([-1., -1., 3.]), np.ones(3)*5,
                           np.array([0, 1]), [(-10, 10)])
@@ -22,7 +22,7 @@ class PhaseFitTests(unittest.TestCase):
         self.assertAlmostEqual(r['lower'], 3)
 
     def test_compiled_phase(self):
-        build = import_module('experiments.exp-188.build')
+        build = import_module('experiments.exp-f188.build')
         rows = ['Z_POW q0 0.25', 'Z_POW q1 0.0625']
         circuit = build.compile_rows(rows, [0, 1], [Fraction(1, 4), Fraction(1, 16)], {1: 2.5})
         km = build.km

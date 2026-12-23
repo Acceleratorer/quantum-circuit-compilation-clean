@@ -1,6 +1,6 @@
 {
-  "experiment": "exp-181",
-  "baseline": "exp-175",
+  "experiment": "exp-f181",
+  "baseline": "exp-f175",
   "chemistry_cost": 244109794.9458262,
   "chemistry_digest": "00e7c6761e3978b6415e76f9e37cde1597bb2edb0d5d712e8bc2057df46859d8",
   "verified_shots": 78016,

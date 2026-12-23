@@ -7,9 +7,9 @@ import sys
 from src.tools.portfolio_receipt import project, archive_hashes
 
 ROOT = Path(__file__).resolve().parents[2]
-BASE = ROOT / 'experiments/exp-175'
+BASE = ROOT / 'experiments/exp-f175'
 CANDIDATES = {
-    'v11': ('experiments/exp-183/out/invsqrt.kmb',
+    'v11': ('experiments/exp-f183/out/invsqrt.kmb',
             '3366a5da95bb4a8001f0c694056252d2ff05eb66c43d5482131431588d046b0a'),
     'invsqrt': ('tmp/b182/invsqrt/cleanroom_r24_slot1_r23_7_ch0x3cc3_q36.kmb',
                 'bb1ada0be6aba3b8a9d0e46f0378a7fd3b7a08632ccd810533e140f3e5f9f61c'),
@@ -27,15 +27,15 @@ def assemble(exp, fallback=False):
     output = here / 'out/fallback' if fallback else here
     output.mkdir(parents=True, exist_ok=True)
     prefix = output.relative_to(ROOT).as_posix()
-    if exp == 'exp-188':
-        inverse = ('experiments/exp-188/out/invsqrt.kmb', read(here / 'fit.json')['sha256'])
-        origin = 'V11 via Kozykappa with exp-188 refit based on Kalidenaiarys'
-        prior = read(BASE.parent / 'exp-183/results.json')
+    if exp == 'exp-f188':
+        inverse = ('experiments/exp-f188/out/invsqrt.kmb', read(here / 'fit.json')['sha256'])
+        origin = 'V11 via Kozykappa with exp-f188 refit based on Kalidenaiarys'
+        prior = read(BASE.parent / 'exp-f183/results.json')
         if read(here / 'invsqrt.json')['score'] >= prior['costs']['invsqrt']:
             raise ValueError('Refit did not improve V11')
     else:
-        inverse = CANDIDATES['v11' if exp == 'exp-183' else 'invsqrt']
-        origin = 'Wellkilo V11 via Kozykappa' if exp == 'exp-183' else 'Maoxin123 R24'
+        inverse = CANDIDATES['v11' if exp == 'exp-f183' else 'invsqrt']
+        origin = 'Wellkilo V11 via Kozykappa' if exp == 'exp-f183' else 'Maoxin123 R24'
     candidates = {'invsqrt': inverse}
     if not fallback:
         candidates['dqi'] = CANDIDATES['dqi']
@@ -48,7 +48,7 @@ def assemble(exp, fallback=False):
     baseline = read(BASE / 'results.json')
     changed = []
     for task, (path, digest) in candidates.items():
-        report_path = here / 'invsqrt.json' if task == 'invsqrt' else BASE.parent / 'exp-182/dqi.json'
+        report_path = here / 'invsqrt.json' if task == 'invsqrt' else BASE.parent / 'exp-f182/dqi.json'
         report = read(report_path)
         if report['score'] < baseline['costs'][task]:
             changed.append(task)
@@ -60,7 +60,7 @@ def assemble(exp, fallback=False):
     zip_name = 'submission.zip' if fallback else 'out/submission.zip'
     config.update(exp=exp, zip_path=f'{prefix}/{zip_name}',
                   manifest_path=f'{prefix}/manifest.json',
-                  sources_note=', '.join(updates) + '. Remaining files from exp-175. See source notices.')
+                  sources_note=', '.join(updates) + '. Remaining files from exp-f175. See source notices.')
     receipt['manifest'] = config['manifest_path']
     reports = {k: read(ROOT / v) for k, v in receipt['reports'].items()}
     hashes = {**baseline['hashes'], **{k: candidates[k][1] for k in changed}}
@@ -80,7 +80,7 @@ def assemble(exp, fallback=False):
 if __name__ == '__main__':
     import argparse
     parser = argparse.ArgumentParser()
-    parser.add_argument('exp', choices=['exp-182', 'exp-183', 'exp-188'])
-    parser.add_argument('--fallback', action='store_true', help='Use the verified exp-171 DQI')
+    parser.add_argument('exp', choices=['exp-f182', 'exp-f183', 'exp-f188'])
+    parser.add_argument('--fallback', action='store_true', help='Use the verified exp-f171 DQI')
     args = parser.parse_args()
     assemble(args.exp, args.fallback)

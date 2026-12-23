@@ -2,7 +2,7 @@ import unittest
 from importlib import import_module
 from itertools import product
 
-compiler = import_module("experiments.exp-205.build")
+compiler = import_module("experiments.exp-f205.build")
 encode = import_module("encode")
 
 

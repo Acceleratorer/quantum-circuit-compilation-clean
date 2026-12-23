@@ -6,7 +6,7 @@ from pathlib import Path
 from src.tools.portfolio_receipt import project
 
 ROOT = Path(__file__).resolve().parents[1]
-HERE = ROOT / "experiments/exp-226"
+HERE = ROOT / "experiments/exp-f226"
 
 
 def read(path):
@@ -15,7 +15,7 @@ def read(path):
 
 class TestPrefix(unittest.TestCase):
     def test_savings_and_coverage(self):
-        old = read(HERE.parent / "exp-207/checks.json")
+        old = read(HERE.parent / "exp-f207/checks.json")
         checks = read(HERE / "checks.json")
         proofs = read(HERE / "proofs.json")
         self.assertEqual(len(checks), 15)
@@ -38,4 +38,4 @@ class TestPrefix(unittest.TestCase):
         result = read(HERE / "results.json")
         actual = project(reports, result["hashes"], config["target"])
         self.assertAlmostEqual(actual["projected_gm"], result["projected_gm"], places=10)
-        self.assertLess(actual["costs"]["dfthcsos"], read(HERE.parent / "exp-207/results.json")["costs"]["dfthcsos"])
+        self.assertLess(actual["costs"]["dfthcsos"], read(HERE.parent / "exp-f207/results.json")["costs"]["dfthcsos"])

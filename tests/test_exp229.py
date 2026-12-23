@@ -4,8 +4,8 @@ from pathlib import Path
 import json
 import unittest
 
-builder = import_module("experiments.exp-229.build")
-HERE = Path(__file__).resolve().parents[1] / "experiments/exp-229"
+builder = import_module("experiments.exp-f229.build")
+HERE = Path(__file__).resolve().parents[1] / "experiments/exp-f229"
 
 
 class TestMeasurementBasis(unittest.TestCase):
@@ -39,7 +39,7 @@ class TestMeasurementBasis(unittest.TestCase):
         self.assertIsNone(builder.schedule(state, [1, 0, 0, 0, 0]))
 
     def test_all_loaders(self):
-        before = json.loads((HERE.parent / "exp-228/checks.json").read_text())
+        before = json.loads((HERE.parent / "exp-f228/checks.json").read_text())
         after = json.loads((HERE / "checks.json").read_text())
         proofs = json.loads((HERE / "proofs.json").read_text())
         self.assertEqual(len(after), 15)

@@ -8,7 +8,7 @@ import unittest
 
 @unittest.skipUnless(shutil.which('g++'), 'requires g++ with C++20')
 class NativeScan(unittest.TestCase):
-    source = 'exp-185/pairs.cpp'
+    source = 'exp-f185/pairs.cpp'
     @classmethod
     def setUpClass(cls):
         cls.tmp = tempfile.TemporaryDirectory()
@@ -40,7 +40,7 @@ class PairTests(NativeScan):
 
 
 class FactorTests(NativeScan):
-    source = 'exp-186/factor.cpp'
+    source = 'exp-f186/factor.cpp'
 
     def test_patterns(self):
         for k, (gate, other) in enumerate([

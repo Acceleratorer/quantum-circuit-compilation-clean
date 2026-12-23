@@ -1,0 +1,12 @@
+{
+  "exp": "exp-f216",
+  "task": "dqi",
+  "status": "REJECTED_STATIC_AUDIT",
+  "baseline": {"exp": "exp-f212", "cost": 304626614249.2581, "hash": "a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1"},
+  "audited": {"circuit_id": "qv2-dqi-r51p", "hash": "fd84b1d6eebfd65aab9732d587a17afc791c7374ef18c66e79602d5b1f3c3fa8", "qubits": 901, "static_toffolis": 342626, "mean_toffolis": 342421.41594726563, "verifier_cost": 332665085984.2998, "value_errors": 1, "phase_errors": 0},
+  "ratio_to_baseline": 1.0920,
+  "build_performed": false,
+  "official_verification_performed": false,
+  "kaggle_submission": false,
+  "decision": "no_safe_selective_transplant_boundary"
+}

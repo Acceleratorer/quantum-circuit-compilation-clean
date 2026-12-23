@@ -4,12 +4,12 @@ import json
 from pathlib import Path
 import unittest
 
-HERE = Path(__file__).resolve().parents[1] / "experiments/exp-228"
+HERE = Path(__file__).resolve().parents[1] / "experiments/exp-f228"
 
 
 class TestMaskedBasis(unittest.TestCase):
     def test_all_parities_and_operands(self):
-        change = import_module("experiments.exp-228.build").change_basis
+        change = import_module("experiments.exp-f228.build").change_basis
         products = [(i, 1 << i, 32, 0) for i in range(5)]
         outputs = [i << 124 for i in range(32)]
         uses = [(i, x, outputs[31-i], 0) for i, x in enumerate(outputs)]
@@ -29,7 +29,7 @@ class TestMaskedBasis(unittest.TestCase):
         def members(folder):
             return json.loads((folder / "package.json").read_text())["members"]
 
-        old = members(HERE.parent / "exp-227")
+        old = members(HERE.parent / "exp-f227")
         new = members(HERE)
         self.assertEqual(old.keys(), new.keys())
         self.assertEqual([k for k in old if old[k]["expected_sha256"] != new[k]["expected_sha256"]],

@@ -1,0 +1,80 @@
+{
+  "exp": "exp-f196",
+  "zip_path": "experiments/exp-f196/out/submission.zip",
+  "manifest_path": "experiments/exp-f196/manifest.json",
+  "members": {
+    "invsqrt.kmb": {
+      "source": "experiments/exp-f188/out/invsqrt.kmb",
+      "expected_sha256": "c905e8992f39480c5cd3baeb6d91cd4aef0effcbb1c1ba9a9e83cd3412ce9af2"
+    },
+    "dqi.kmb": {
+      "source": "tmp/b182/dqi/dqi_m15.kmb",
+      "expected_sha256": "a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1"
+    },
+    "dfthcsos/angle_k_0.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_0.kmb",
+      "expected_sha256": "cfd1497fdd52e2bbe3d674e28d71decc9605f9b1ab4813ad8dd2107b90f1da99"
+    },
+    "dfthcsos/angle_k_1.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_1.kmb",
+      "expected_sha256": "75ba10d46864860007f6903ae76a70855f38e165cb10580254c21b58f0497d1f"
+    },
+    "dfthcsos/angle_k_2.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_2.kmb",
+      "expected_sha256": "9bec45abb48ce0827ab1170f51fcf2ae4c76425822f80e54c81ef6647a2837d4"
+    },
+    "dfthcsos/angle_k_3.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_3.kmb",
+      "expected_sha256": "4a3661258d57085aa1702ff4e2dae96cc9cf9504927e53701dd6d6454983ec5f"
+    },
+    "dfthcsos/angle_k_4.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_4.kmb",
+      "expected_sha256": "53ddc3c971e930d3a3b6e7b016228fb2fad3f9aa01dff19eb4f09f0f44476093"
+    },
+    "dfthcsos/angle_k_5.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_5.kmb",
+      "expected_sha256": "a878083f19cb2ae3e01b251a178ac43672588d4bb58208964fad3105ea343abd"
+    },
+    "dfthcsos/angle_k_6.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_6.kmb",
+      "expected_sha256": "034ac98711d77179fbc4d37f2281ebc10491da1944dcdddfe23a95131dbb8ab6"
+    },
+    "dfthcsos/angle_k_7.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_7.kmb",
+      "expected_sha256": "51256dd5b2a58478a82c4904b676aed24904efadbf1ba11d66556d4d805c620f"
+    },
+    "dfthcsos/angle_k_8.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_8.kmb",
+      "expected_sha256": "2d9866414789f37bfcde923b3040fc251f64d0b55ab54d35f7b28968ebcffd31"
+    },
+    "dfthcsos/angle_k_9.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_9.kmb",
+      "expected_sha256": "4e5387a6b45a45ecd9c0ed98045fc1f198f7e0eca71a489c03f86a864270a783"
+    },
+    "dfthcsos/angle_k_10.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_10.kmb",
+      "expected_sha256": "e4535efd97a0f4ce6ba762e0cc2e6f1bc1ad7599400c66365f23dba8a94479ae"
+    },
+    "dfthcsos/angle_k_11.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_11.kmb",
+      "expected_sha256": "ce7b5764ce3be5a3f857f2f29f3970a76b6ed4523e09e046a8b6d24692301090"
+    },
+    "dfthcsos/angle_k_12.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_12.kmb",
+      "expected_sha256": "ea392352a355fbc241d491b48bed781d2bc3573f43fb6a8cab0d18b97afbff9c"
+    },
+    "dfthcsos/angle_k_13.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_13.kmb",
+      "expected_sha256": "38c511d80e2d3e552f7b183ffa0b64136cd06a8138004b2164ffc7d374ca4c41"
+    },
+    "dfthcsos/angle_k_14.kmb": {
+      "source": "experiments/exp-f195/out/dfthcsos/angle_k_14.kmb",
+      "expected_sha256": "da48a35bfce9b7a0c87e7f21f19b138bc00d1220cbf692fd5390da212617f13c"
+    },
+    "dfthcsos/submission.npz": {
+      "source": "tmp/portfolio_verify/dfthcsos/submission.npz",
+      "expected_sha256": "80d347f9f22827e1f7caa142039db91a8ac9a5a6cafd4951124cf567eb96a44e"
+    }
+  },
+  "sources_note": "Exp-f188 refit, Maoxin123 M15, exp-f195 full XOR loaders from Maoxin123 words and Moran Zavdi factorization."
+}

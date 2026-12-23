@@ -1,4 +1,4 @@
-"""Package the strict XOR build with unchanged exp-188 inverse and M15."""
+"""Package the strict XOR build with unchanged exp-f188 inverse and M15."""
 from pathlib import Path
 import hashlib
 import json
@@ -19,7 +19,7 @@ def assemble(exp, source, *, inverse=None, target=None):
     def save(name, value):
         (here / name).write_text(json.dumps(value, indent=2)+'\n')
 
-    base = here.parent / 'exp-188'
+    base = here.parent / 'exp-f188'
     chem = here.parent / source
     cfg = read(base / 'package.json')
     receipt = read(base / 'receipt.json')
@@ -28,7 +28,7 @@ def assemble(exp, source, *, inverse=None, target=None):
         raise ValueError('failed alternate XOR probe')
     cfg.update(exp=exp, zip_path=f'experiments/{exp}/out/submission.zip',
                manifest_path=f'experiments/{exp}/manifest.json',
-               sources_note=f'Exp-188 refit, Maoxin123 M15, {source} full XOR loaders from Maoxin123 words and Moran Zavdi factorization.')
+               sources_note=f'Exp-f188 refit, Maoxin123 M15, {source} full XOR loaders from Maoxin123 words and Moran Zavdi factorization.')
     if target is not None:
         receipt['target'] = target
     if inverse is not None:
@@ -37,7 +37,7 @@ def assemble(exp, source, *, inverse=None, target=None):
             source=path.relative_to(ROOT).as_posix(),
             expected_sha256=read(report)['circuit_sha256'])
         receipt['reports']['invsqrt'] = report.relative_to(ROOT).as_posix()
-        cfg['sources_note'] = cfg['sources_note'].replace('Exp-188 refit', credit)
+        cfg['sources_note'] = cfg['sources_note'].replace('Exp-f188 refit', credit)
     for k in range(15):
         key = f'dfthcsos/angle_k_{k}.kmb'
         path = chem / 'out' / key

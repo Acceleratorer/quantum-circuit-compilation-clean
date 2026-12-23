@@ -1,4 +1,4 @@
-"""Adapter for exp-175 chemistry inputs and the local competition verifier."""
+"""Adapter for exp-f175 chemistry inputs and the local competition verifier."""
 import hashlib
 import json
 from pathlib import Path
@@ -31,7 +31,7 @@ def model(data, arrays):
 
 def inputs():
     source = ROOT / 'tmp/portfolio_verify/dfthcsos'
-    config = json.loads((ROOT / 'experiments/exp-175/package.json').read_text())
+    config = json.loads((ROOT / 'experiments/exp-f175/package.json').read_text())
     for path in source.iterdir():
         member = config['members']['dfthcsos/' + path.name]
         if hashlib.sha256(path.read_bytes()).hexdigest() != member['expected_sha256']:

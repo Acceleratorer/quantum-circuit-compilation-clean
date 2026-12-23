@@ -1,0 +1,23 @@
+{
+  "exp": "exp-f214",
+  "verified": false,
+  "active_flags": [
+    "--rank62",
+    "--norm-pay",
+    "--first-tail 17",
+    "--native-seed",
+    "--terminal-guard",
+    "--unconditional-scalar",
+    "--cut 15",
+    "--base joint",
+    "--variant timed-mask",
+    "--consume-units",
+    "--fuse-phase"
+  ],
+  "baseline": {
+    "projected_gm": 33.830331448390034,
+    "exp": "exp-f212"
+  },
+  "task": "dqi",
+  "status": "STATIC_AUDIT_ONLY"
+}
