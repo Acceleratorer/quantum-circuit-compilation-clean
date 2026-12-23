@@ -1,0 +1,43 @@
+{
+  "shape": {
+    "R": 9,
+    "B": 127,
+    "C": 45,
+    "brot": 7
+  },
+  "verifier": {
+    "error_1": 0.01998707362910121,
+    "error_2": 0.0199986821175453,
+    "Lambda": 282.43662154854644,
+    "E_gap": 3.9148991772526642,
+    "lambda_eff": 46.862515501035574
+  },
+  "Lambda_h1": 13.859176138492941,
+  "Lambda_h2": 268.5774454100535,
+  "D": 560.9583439198402,
+  "D_parts": {
+    "one_body_positive": 1.8250219732753088,
+    "two_body": 0.0008487980617246649,
+    "constant": 559.1324731485038,
+    "sum": 560.9583439198408
+  },
+  "positive_eigenvalues": 14,
+  "electrons": 113,
+  "beta_1": 4.955104996915907,
+  "sum_W2": 1074.3080840440905,
+  "heuristic": {
+    "outer_state_prep_toffoli": 335,
+    "inner_state_prep_toffoli": 4137,
+    "givens_rotations_toffoli": 1950,
+    "outer_state_prep_persistent_qubits": 40,
+    "outer_state_prep_temporary_qubits": 90,
+    "outer_state_prep_qubits": 130,
+    "inner_state_prep_persistent_qubits": 43,
+    "inner_state_prep_temporary_qubits": 287,
+    "inner_state_prep_qubits": 330,
+    "persistent_qubits": 83,
+    "temporary_qubits": 287,
+    "toffoli": 6422,
+    "qubits": 370
+  }
+}
