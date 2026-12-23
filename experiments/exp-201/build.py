@@ -239,7 +239,8 @@ def rebuild(rows, planner=None, *, middle=None, encode_first=False):
             if not encode_first:
                 batch(groups[0], True, at, [])
             if middle:
-                middle(lines, rows, gates, out, windows, snaps, mask)
+                if middle(lines, rows, gates, out, windows, snaps, mask):
+                    return km.Circuit("\n".join(lines))
                 at = max(snaps)
                 break
         if at in mid:

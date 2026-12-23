@@ -1,1 +1,10 @@
-{"exp":"exp-221","status":"PENDING","submission_ref":"60322681","archive":"tmp/latest_candidates/combined_areeb_exp212/submission.zip","archive_sha256":"4c3646af44708e37e8c0efe76fb1cdf5f0dc35d1a6ed0995e7d289abd2f188da","projected_gm":33.88500565,"public_score":null,"private_score":null}
+{
+  "exp": "exp-221",
+  "status": "COMPLETE",
+  "submission_ref": "60322681",
+  "archive": "tmp/latest_candidates/combined_areeb_exp212/submission.zip",
+  "archive_sha256": "4c3646af44708e37e8c0efe76fb1cdf5f0dc35d1a6ed0995e7d289abd2f188da",
+  "projected_gm": 33.88500565,
+  "public_score": 33.88501,
+  "private_score": null
+}

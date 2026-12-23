@@ -1,7 +1,7 @@
 ---
 id: exp-221
 title: Areeb inverse plus exp-212 chemistry submission
-status: pending
+status: complete
 task: portfolio
 date: 2026-12-23
 ---
@@ -19,3 +19,5 @@ Created by replacing only `invsqrt.kmb` in the verified exp-212 archive with Are
 The projected gain over Areeb's archive is tiny because the chemistry cost differs by less than one unit, but the assembly preserves independently verified exp-212 chemistry.
 
 > [Exp-226](../exp-226/README.md) confirmed that 14 loaders have arbitrary-word XOR counterexamples. Retain as a benchmark pending clarification.
+
+Kaggle completed submission 60322681 with public score **33.88501**, tying exp-219 at displayed precision. The private score is unavailable.

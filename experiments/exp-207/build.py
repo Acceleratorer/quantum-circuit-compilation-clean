@@ -35,27 +35,31 @@ def phase_repair(lines, q, target):
     raise ValueError("No quadratic repair")
 
 
-def middle(lines, rows, gates, out, windows, snaps, mask, *, prefix=()):
+def middle(lines, rows, gates, out, windows, snaps, mask, *, prefix=(), suffix=(), finish=None, outputs=None):
     val = c.high_truth(gates)
     unit = sum(1 << (8 * i) for i in range(153))
     q = {i: x * unit for i, x in TABLE.items() if i < 128}
     q.update({i: expand(val(snaps[min(snaps)][i])) for i in HIGH})
     current = {i: 0 for i in HIGH}
 
+    pending = dict(outputs or {})
+
     def switch(wanted):
         for j, (a, b) in enumerate([(0, 2), (1, 2), (46, 2)]):
             targets = [i for i in HIGH if (current[i] ^ wanted[i]) >> j & 1]
             if not targets:
                 continue
+            # Fan out each low product to the word only on its first use.
+            extra = pending.pop(j, [])
             pivot, *others = targets
-            fan = [f"CX q{pivot} q{i}" for i in others]
+            fan = [f"CX q{pivot} q{i}" for i in others + extra]
             lines.extend(fan + [f"CCX q{a} q{b} q{pivot}"] + fan[::-1])
             for i in targets:
                 q[i] ^= q[a] & q[b]
                 current[i] ^= 1 << j
         assert current == wanted
 
-    for block, wanted in partition([*prefix, *events(rows, gates, windows, snaps)]):
+    for block, wanted in partition([*prefix, *events(rows, gates, windows, snaps), *suffix]):
         switch(wanted)
         for op, ids, *args in block:
             if op == "cx":
@@ -63,6 +67,8 @@ def middle(lines, rows, gates, out, windows, snaps, mask, *, prefix=()):
                 lines.append(f"CX q{a} q{b}")
                 current[b] ^= current[a]
                 q[b] ^= q[a]
+            elif op == "clean":
+                assert not any(current[i] for i in ids)
             elif op == "high":
                 a, b, t = ids
                 assert not (current[a] or current[b] or current[t] or q[t])
@@ -84,6 +90,10 @@ def middle(lines, rows, gates, out, windows, snaps, mask, *, prefix=()):
                 c.emit(lines, u, v, mask(j))
             else:
                 raise ValueError(op)
+    assert not pending
+    if finish:
+        finish(lines, rows, snaps, q)
+        return True
     switch({i: 0 for i in HIGH})
     assert all(q[i] == expand(val(snaps[max(snaps)][i])) for i in HIGH)
 

@@ -58,7 +58,7 @@ def solve(ops):
                 for i in bits(u):
                     x ^= q[i]
                 constraints.append((x, low >> 128))
-        elif op == "high":
+        elif op in ("high", "clean"):
             constraints = [(q[i], 0) for i in ids]
         else:
             constraints = []
