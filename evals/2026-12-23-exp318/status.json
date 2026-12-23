@@ -1,0 +1,8 @@
+{
+  "state": "continuation_running_at_publication",
+  "observed_cases": 334,
+  "planned_cases": 462,
+  "inherited_cases": 156,
+  "candidate_count": 0,
+  "scope": "In-progress source/prefix verification checkpoint; no completion or new score claim"
+}

@@ -27,10 +27,27 @@ def parity_phase(text, first, second, coefficient):
     return text+toggle+tail+toggle
 
 
+def checked_prefix(prior, feature_sha, pairs, margin):
+    assert prior['status'] in ('budget_complete', 'complete')
+    assert prior['source_sha256'] == CIRCUIT_SHA
+    assert prior['feature_sha256'] == feature_sha
+    assert prior['input_count'] == 3133452 and prior['pair_order_seed'] == 316
+    assert prior['planned_pairs'] == len(pairs) and prior['baseline_margin_turns'] == margin
+    expected = [(f'xor{a}_{b}_'+('control' if not drop else 'drop30'), [a, b], list(drop))
+                for a, b in pairs for drop in ((), (30,))]
+    rows = prior['trials']
+    assert len(rows) <= len(expected)
+    for row, (name, pair, dropped) in zip(rows, expected):
+        assert (row['name'], row['parity_bits'], row['dropped_rotation_indices']) == (name, pair, dropped)
+        assert 'candidate_file' not in row, 'Candidate-bearing prefixes need a separate artifact review'
+    return rows
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--seconds', type=float, default=300)
     parser.add_argument('--output', type=Path, default=Path('tmp/exp316'))
+    parser.add_argument('--continue-from', type=Path, help='Read an immutable candidate-free report prefix into a fresh output')
     args = parser.parse_args()
     assert args.seconds > 0
     root = args.output
@@ -65,16 +82,29 @@ def main():
         pair_order_seed=316, baseline_margin_turns=margin, budget_seconds=args.seconds,
         planned_pairs=len(pairs), trials=[],
         scope='Full legal-input fixed-HMR0 feature LP only; numerical feasibility is not a proof for every measurement history. Targeted controls and drop30 only; no exhaustive arithmetic claim.')
+    previous_seconds = 0.
+    if args.continue_from is not None:
+        prior = json.loads(args.continue_from.read_text())
+        report['trials'] = list(checked_prefix(prior, metadata['feature_sha256'], pairs, margin))
+        previous_seconds = prior['elapsed_seconds']
+        report.update(continued_from_report_sha256=sha(args.continue_from),
+                      inherited_trials=len(report['trials']), budget_scope='new trials only')
+    prefix_count = len(report['trials'])
+    case_index = 0
     started = time.monotonic()
 
     def save():
-        report['elapsed_seconds'] = time.monotonic()-started
+        report['segment_elapsed_seconds'] = time.monotonic()-started
+        report['elapsed_seconds'] = previous_seconds+report['segment_elapsed_seconds']
         (root/'summary.json').write_text(json.dumps(report, indent=2)+'\n')
 
     save()
     for first, second in pairs:
         augmented[:, 33] = (((xs >> first) ^ (xs >> second)) & 1).astype(np.uint8)
         for dropped in ((), (30,)):
+            case_index += 1
+            if case_index <= prefix_count:
+                continue
             if time.monotonic()-started >= args.seconds:
                 report['status'] = 'budget_complete'
                 save()

@@ -1,0 +1,35 @@
+{
+  "python": "3.12.0",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "immutable_prefix_sha256": "92c628bde61a7817e57a413bce9a48f1ba3575b9ca984a632a58c8fd8f7e63c3",
+  "published_prefix_hash_matches": true,
+  "inherited_cases": 156,
+  "prefix_copied_unchanged": true,
+  "checks": [
+    "PASS: ordered partial-pair continuation and rejection of mismatches/candidates",
+    "PASS: complete two-bit phase, both signs, restoration, no scratch/Toffoli, classification"
+  ],
+  "code": [
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-316\\parity_fit.py",
+      "sha256": "e0fdfe6b7275f772e65ec1896852a1ce1be4d53e5461c1d61b6d6308771a23bd"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-316\\test_prefix.py",
+      "sha256": "dfd29fb1752bf6ba33093742887c26fef8ad54fa5e9d51a0eef0c78174b1baed"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-316\\test_parity.py",
+      "sha256": "663e0af60c3d1afa561dd03749fba894bb24e0676bef9e24bc85d9ce3e09169b"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-257\\fit.py",
+      "sha256": "70e7daf1fdf756899da763bcd8c78d14bd4ff187bca3ed10fb3ccfc1e9313c64"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-260\\fit_inputs.py",
+      "sha256": "b111ebc309fc199a8f8843cc86babbb874ebe2a89baf3e86526bce1481281659"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "returned_count": 86,
+  "best_among_returned": {
+    "ref": 60324981,
+    "date": "2026-12-23T08:40:31.253000",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.88501"
+  },
+  "recent": [
+    {
+      "ref": 60327337,
+      "date": "2026-12-23T09:34:23.947000",
+      "status": "SubmissionStatus.PENDING",
+      "publicScore": ""
+    },
+    {
+      "ref": 60324981,
+      "date": "2026-12-23T08:40:31.253000",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "33.88501"
+    },
+    {
+      "ref": 60322681,
+      "date": "2026-12-23T07:59:15.487000",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "33.88501"
+    },
+    {
+      "ref": 60321813,
+      "date": "2026-12-23T07:39:17.577000",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "33.88501"
+    },
+    {
+      "ref": 60319299,
+      "date": "2026-12-23T06:52:13.110000",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "33.83037"
+    }
+  ],
+  "scope": "Metadata only; no submission payload or notebook algorithms read"
+}
