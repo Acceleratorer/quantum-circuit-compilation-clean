@@ -1,219 +1,61 @@
 # Quantum Circuits
 
-Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
+Research log and reproducible tooling for the Kaggle competition [Google Quantum AI: Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation). The repository keeps generators, verifier receipts, provenance and experiment notes. Compiled circuits and submission ZIPs stay outside Git; SHA-256 receipts identify them.
 
-**Team best (2026-12-23): 33.88501.** Three submissions tie on it: 60321813 ([exp-f219](experiments/exp-f219/README.md)), 60322681 ([exp-f221](experiments/exp-f221/README.md)) and 60324981 ([exp-f225](experiments/exp-f225/README.md)). All three pair a lower-cost public InvSqrt (about 58,867.7) with the retained M15 DQI. Submission 60327337 ([exp-f229](experiments/exp-f229/README.md)) tests the full-XOR chemistry rebuild and was still scoring when this was written.
+## Status on 2026-12-23
 
-FinnVnoi's line of work (PR #1) is merged as `exp-f164` and up. The `f` prefix keeps it apart from the main line's own exp-164 to exp-316. Before you reuse a public chemistry loader, read [exp-f193](experiments/exp-f193/README.md) and [exp-f226](experiments/exp-f226/README.md). They show that 14 public loaders pass the sequential verifier but do not compute the documented XOR for arbitrary target words.
-
-Latest confirmed result: **33.81236**, submission **60284485** ([exp-308](experiments/exp-308/README.md)), up **0.12737** from 33.68499. The [post-result leaderboard download](evals/2026-12-22-exp308/leaderboard_after_result.json) places team ID 17349145 at **228 of 5,426**, with leader **36.97325**. The team's current display name is AnhBaChaCu, previously Accelra. Top 1 remains unachieved.
-
-Independent verification: V11 now passes **two own full 200,540,928-shot checks**, each with all 12,241 tasks and exact official raw-result reaggregation, plus native scheduler and checkpoint-reuse comparisons. [Exp-307](experiments/exp-307/README.md) records the full runs; [exp-308](experiments/exp-308/README.md) binds them to the exact submitted ZIP and the separate COMPLETE Kaggle result. [Exp-302](experiments/exp-302/README.md) also has two full local PASS receipts as a fallback. [Exp-309](experiments/exp-309/README.md) finds only sub-display-unit Chemistry coefficient gains; [exp-310](experiments/exp-310/README.md) finds no scoring-resource gain from the existing V11 rewrite templates, and [exp-311](experiments/exp-311/README.md) finds no better InvSqrt among its screened outputs.
-
-Previous confirmed result: **33.68499**, submission **60252445** ([exp-287](experiments/exp-287/README.md)), up 0.00380 from 33.68119. The historical [2026-12-22 post-completion leaderboard snapshot](evals/2026-12-22-exp287/leaderboard-after-completion.json) placed Accelra **378 of 5,384** competing teams; leader **36.97325**. The rank-zero sample row is excluded. Both independent local standard full exp-287 InvSqrt runs pass 200,540,928 shots each; retained Chemistry passes its full 78,016-shot check.
-
-The 03:52:49 UTC API observation confirms exp-287 COMPLETE at **33.68499**; the earlier projection is retained only as historical evidence. Chemistry research reaches 159.09 mHa in [exp-289](experiments/exp-289/README.md), above the 20 mHa gate. [Exp-290](experiments/exp-290/README.md) finds an 80.67 mHa relaxed numerical floor for that fixed dictionary. [Exp-291/292](experiments/exp-292/README.md) accept no eligible fixed-loader group rescaling. [Exp-293](experiments/exp-293/README.md) bounds that positive group-scaling class at aggregate **33.68776** with other components fixed, numerically far below the recorded leader. Larger gains require a different coefficient/vector structure, loader or InvSqrt implementation.
-
-[Exp-294](experiments/exp-294/README.md) and [exp-295](experiments/exp-295/README.md) test exact-rank block planning and a canonical output basis; neither improves the retained loader proxies. [Exp-296](experiments/exp-296/README.md) identifies staged high-function allocation/erasure in the retained parent, unlike the compiler's all-at-once cache. That scheduling distinction is the next loader implementation lead. [Exp-297](experiments/exp-297/README.md) screens three new public Chemistry receipts; their claimed conditional gains are below a displayed-score unit and are not submitted.
-
-[Exp-298/299](experiments/exp-298/README.md) implement source-cache-aware phase-free window synthesis, with exact end-state and full phase/scratch checks. Neither the baseline nor expanded dictionary reduces the retained counts. [Exp-300](experiments/exp-300/README.md) gates newly located Chemistry generator sources before execution. [Exp-301](experiments/exp-301/README.md) records a public notebook initially observed running without output. Its completed output is now screened in [exp-302](experiments/exp-302/README.md): the new InvSqrt passes all-x one-shot and two limited checks, with both full checks still running. [Exp-303](experiments/exp-303/README.md) finds no Toffoli/qubit improvement from the existing algebraic templates. No new score is claimed.
-
-## Public results on 2026-12-20
-
-Accelra ranked **377 of 5,296** at **33.64876** in the [Kaggle leaderboard](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) download at 13:55 UTC. Entangled Team led at **36.97325**, a gap of **3.32449**.
-
-| Experiment | Submission | Kaggle score | Change from exp-201 |
-|---|---:|---:|---:|
-| [203](experiments/exp-203/README.md) | 60159784 | 33.64340 | −0.00032 |
-| [204](experiments/exp-204/README.md) | 60160007 | 33.64676 | +0.00304 |
-| [205](experiments/exp-205/README.md) | 60160102 | 33.64708 | +0.00336 |
-| [208](experiments/exp-208/README.md) | 60166101 | 33.64876 | +0.00504 |
-
-Exp-205 reproduces [KozyKappa's public archive](https://www.kaggle.com/code/kozykappa/vqcc-33-6470800742-lb-chemistry-refinement) unchanged. Exp-208 swaps in Areeb Ali’s InvSqrt and gains 0.00168. See the [score receipts](log/2026-12-20-terminal.md).
-
-## Historical results (2026-12-17)
-
-Exp-188 completed Kaggle scoring at **33.63900** (ref `59977771`), the best
-displayed public score at that time. The 2026-12-17 06:16 UTC leaderboard snapshot puts
-Accelra at **504 / 5,038** in the archived 06:16 UTC snapshot; the latest
-terminal leaderboard poll shows rank 1 at **36.41418**. Its exact 18-member archive
-passed ZIP CRC and the official source verifier receipts. See [exp-188](experiments/exp-188/README.md)
-and [the terminal receipt](evals/2026-12-17-exp188-v25-public-redraw.json).
-
-Exp-190 is the strict local-cost champion at predicted GM **33.6390527749**.
-Its Avazaku chemistry replacement passed the official verifier, but the
-projected gain over exp-186 is only `0.0000000186`, below displayed-score
-resolution, so it was not submitted. See [exp-190](experiments/exp-190/README.md).
-
-Exp-186 (59958690) completed Kaggle scoring at **33.63898**, tying exp-185 while lowering the verified chemistry cost by about `0.8274`. Its 18-member archive passed zip.testzip() and all component checks. See [the exp-186 receipt](evals/2026-12-16-exp186-positive-spectrum.json), [experiment notes](experiments/exp-186/README.md), and the [exp-185 baseline](experiments/exp-185/README.md).
-
-## Historical status (2026-12-10)
-
-| Item | Value |
+| | Score |
 |---|---:|
-| Live rank 1 (2026-12-10 snapshot) | **35.66331**, submission 59624360 |
-| Latest completed public archive | exp-163 59650937: **33.63197** |
-| Previous completed submission | exp-159 59446241: **33.62516** |
-| Earlier attempted submission | exp-156 59364524: **33.62309** (worse; rejected) |
-| 33.63197 frontier in downloaded snapshot | **around rank 190 / 4,500** |
-| Gap to public rank 1 | **2.03134** score points |
-| Best measured public DQI in current Atlas | **305.0268B**, artifact **0af13d330e75**, Q=900 |
-| Source-owned DQI score-equivalent gate | **253.390B** |
-| Best public DQI gap to gate | **20.3785%** |
-| Best eligible source-owned submission | **28.71611**, exp-065 (58832495) |
+| Team best, submissions 60321813, 60322681, 60324981 | **33.88501** |
+| Kaggle leader (Z-ConverGence) | 37.02816 |
+| Gap | 3.14315 |
 
-The 33.63197 result is a Kaggle measurement from public compiled circuits and does not establish a prize-eligible source-owned result. Exp-163 records the exact archive and receipt. The latest DQI screens still have no candidate near the source-owned gate. See [exp-163](experiments/exp-163/README.md), [the exp-163 evaluation](evals/2026-12-10-exp163-hybrid-chemistry.json), and [exp-158](experiments/exp-158/README.md).
+The score is the geometric mean of `reference cost / cost` over three tasks. Closing the gap needs the product of the three costs to fall **23.4%**.
 
-Exp-155 screened the latest public kernels and staged archives after exp-154. Mzishran explicitly selected the scored baseline, Mizerolucky and Thomas provided no measured improvement, Daniel's notebook was a static loader audit, and a Dennis amplitude-refit archive was worse on the official chemistry verifier. See [exp-155](experiments/exp-155/README.md) and the [latest lead evaluation](evals/2026-12-05-exp155-latest-public-screen.json).
+| Task | Our cost | Reference | Ratio | Cost to tie alone |
+|---|---:|---:|---:|---:|
+| InvSqrt | 58,867.65 | 2,076,774.23 | 35.28 | 45,112 |
+| DQI | 304.63 B | 24,439 B | 80.23 | 233.4 B |
+| Chemistry (FeMoCo) | 244.11 M | 3,355.60 M | **13.75** | 187.1 M |
 
-Exp-156 tested the Arsen DQI `6faebf1c` replacement. It passed the official DQI verifier with zero observed errors, but Kaggle scored the complete archive at **33.62309**. Exp-157 screened six later public kernels. Exp-158 screened the December Circuit Atlas and rejected its lower-static-count DQI rows after verifier-cost comparison. See [exp-156](experiments/exp-156/README.md), [exp-157](experiments/exp-157/README.md), and [exp-158](experiments/exp-158/README.md).
+The best submission pairs a public lower-cost InvSqrt ([exp-f219](experiments/exp-f219/README.md), [exp-f225](experiments/exp-f225/README.md)) with the retained M15 DQI ([exp-f183](experiments/exp-f183/README.md)) and public chemistry loaders. Every component is a public compiled circuit that we verified ourselves. None comes from a generator we own, so this is not a prize-eligible result.
 
-Exp-151 submitted the public 33.62341 archive once as a baseline uplift. Its 18-member zip and verifier receipt are recorded in [the exp-151 receipt](evals/2026-12-03-exp151-public-62341.json); it remains public compiled-circuit evidence, not a source-owned Top-1 result.
+> **Chemistry warning.** [Exp-f193](experiments/exp-f193/README.md) and [exp-f226](experiments/exp-f226/README.md) show that 14 public chemistry loaders pass the sequential verifier but do not compute the documented XOR for arbitrary target words. The full-XOR rebuild ([exp-f229](experiments/exp-f229/README.md), submission 60327337) is the honest benchmark for that specification.
 
-The latest terminal screens are also closed: [exp-144](experiments/exp-144/README.md) verified a chemistry refit but left DQI at 306.423B; [exp-145](experiments/exp-145/README.md) reproduced the public 33.62335 chemistry-only frontier with the same DQI hash; [exp-146](experiments/exp-146/README.md) found 48 never-run invsqrt Toffolis but zero safe deletions and negligible measured saving; and [exp-147](experiments/exp-147/README.md) screened eight DQI-related notebooks without finding a source-owned candidate near the gate. None was submitted.
+## Where to start
 
-Exp-149 refreshed the JackVD derivative-quotient/public-waves measurement against the live gate. Its Q899 candidate is 301.529B with zero observed errors, still 18.0037% above the 253.390B source-owned gate; no source-owned rewrite or build was justified. See [the exp-149 receipt](evals/2026-12-03-exp149-jackvd-refresh.json).
-
-Exp-140 screened the JackVD `dqi-dual-moment-decoder` lead. Its public Q899 derivative-quotient/two-wave artifact reports **301.529B** with zero observed verifier errors, about **1.1469%** below the prior public-manifest best, but still **18.0037%** above the derived source-owned gate. The archive and generator URL did not provide a source-owned path for this repository, so no submission was made; see [the exp-140 evaluation](evals/2026-12-03-exp140-jackvd-dqi-lead.json).
-
-Exp-141 screened the updated `manwithacat/vqcc-hedge-wizardry` catalog. Its latest DQI micro-tweak saves 99.9 mean Toffolis, which is far below the roughly 47k mean-Toffoli reduction still required; no circuit was downloaded or submitted. See [the exp-141 evaluation](evals/2026-12-03-exp141-hedge-wizardry.json).
-
-Exp-112 completed the remaining paired C/F selector law in a 16-state,
-forward/reverse algebraic probe with phase and scratch repayment, but its
-conservative 1,104-T charge is only 1.91% of the prior 57,861-T DQI reduction screen. It is
-closed as a no-go for a D80 build or submission; see [`exp-112`](experiments/exp-112/README.md).
-
-Exp-113 audited the retained integration_v6/v7 source packets. Their own
-models are about 23.9k T worse than the D80 baseline and their native release
-chain is unexecuted, so neither is admitted to a full build or submission.
-
-Exp-114 refreshed Kaggle's newest public leads. They either harvest the known
-33.40294 archive, reproduce a 306.423B/Q900 DQI with one error, or change only
-chemistry. No new eligible source-owned DQI path was found.
-
-Exp-115 quantified the remaining H065, H139/H158, and H195 ideas before any
-large build. A deliberately wild inverse credit reaches only 3,212T, deleting
-the entire current scan still leaves a 13,586T deficit, and H195 has no value or
-cleanup contract. The screen is closed as a no-go; see
-[`exp-115`](experiments/exp-115/README.md) and its [receipt](experiments/exp-115/receipt.json).
-
-Submissions `58771243` and `58479383` used public circuit archives, so their
-scores are historical Kaggle measurements only. Neither demonstrates our own
-generator or counts as eligible evidence for the source-owned goal; see the
-[provenance receipt](evals/2026-11-23-submission-58771243-provenance.json).
-
-The 2026-12-03 live snapshot has 4,124 ranked teams in the downloaded public table. Accelra's terminal best is 33.62285 at rank 375, while rank 1 is 35.26648. Exp-065 remains the best eligible source-owned submission at 28.71611 (ref 58832495); S-001 is a historical verifier projection, not a Kaggle score. The current derived DQI tie target is 253,390,350,619.138 under fixed other components, Q, and repetition factor. This is a score-equivalence target, not the leader's measured DQI cost. See the [live snapshot](evals/leaderboard-2026-12-03-live.csv) and [exp-148 audit](experiments/exp-148/README.md).
-Exp-072's
-ten DQI rewrites changed the final circuit hash from exp-071's `4b572141…` to
-`6f78ecdd…`; exp-066 and exp-072 both observed four value errors on that
-rewritten circuit locally, so it is not the current base.
-See the [exp-082 evaluation](evals/2026-11-26-exp082-source-built-v22-chemistry.json)
-and [updated DQI gate](evals/2026-11-26-dqi-score-equivalent-gate.json).
-
-Exp-102 rebuilt Rithvik's Apache-2.0 DQI generator from source and reproduced
-both published output hashes. The zero-error output measured `327,945.969`
-mean T and `309.449B` verifier cost, which is `20.92%` above the current
-rank-1 gate. It is retained as a reproducible screen and was not submitted;
-see the [exp-102 receipt](evals/2026-11-30-exp102-rithvik-dqi-source.json).
-
-Proposal S-001 combines exp-085's source-built v155 Invsqrt, exp-063's
-source-built DQI, and exp-074's source-built V20 chemistry. Its exact archive
-passed the member-hash and CRC checks, but its `31.79818` verifier GM remains
-a projection until Kaggle scores it. It is `2.86368` below the live leader.
-The archive is staged locally and awaits the exact-hash approval file required
-by `approvals/README.md`; see the [proposal](knowledge/submissions/S-001.md)
-and [evaluation](evals/2026-11-27-exp085-v20-portfolio.json).
-Exp-087's independently rebuilt pro-q2-897 decoder passed the official
-verifier, but its measured cost projects to `29.48041` if substituted into
-S-001; it is a baseline measurement, not a replacement proposal. Exp-089
-rebuilds QV2's DQI source byte-for-byte and passes the official verifier with
-Q=889, mean T `333,238.013`, and three value errors. Its S-001 projection is
-`32.42186`. Exp-069 measured a lower `305.042B` with zero observed errors, but
-exp-056 rejects its dataset because its generators reconstruct released KMX
-stages ([provenance screen](experiments/exp-056/README.md)); retain it as
-measurement context only and do not reuse its code or circuits. Neither
-projection is a Kaggle score. The next single step is a QV2
-source-level change that can credibly cut its measured score by at least
-`18.16%`. See the [exp-089 evaluation](evals/2026-11-27-exp089-qv2-dqi-source.json),
-[live gate](evals/2026-11-27-live-gate-153613Z.json), and
-[run log](log/2026-11-27-exp089-qv2-dqi.md).
-
-The repository keeps generators, verifier evidence, provenance, and experiment
-notes. Large circuit binaries and Kaggle submission ZIPs stay outside Git and
-are addressed by SHA-256 receipts.
+- **Current plan and lever map:** [knowledge/plan.md](knowledge/plan.md), [milestone/2026-12-23-frontier.md](milestone/2026-12-23-frontier.md)
+- **Rebuild and check the best archive:** [module/public-portfolio.md](module/public-portfolio.md)
+- **Every experiment, with status and result:** [experiments/INDEX.md](experiments/INDEX.md)
+- **Competition rules, data and metric:** [competition.md](competition.md)
+- **Papers and sources:** [literature/INDEX.md](literature/INDEX.md), [kaggle/INDEX.md](kaggle/INDEX.md)
+- **How we work, numbering and submitting:** [CONTRIBUTING.md](CONTRIBUTING.md)
+- **Earlier front pages:** [log/2026-12-23-readme-history.md](log/2026-12-23-readme-history.md), [log/2026-12-10-readme-history.md](log/2026-12-10-readme-history.md)
 
 ## Layout
 
-- `experiments/` — numbered experiments, resource screens, and verifier receipts.
-- `src/` and `module/` — source-owned generators and module-level references.
-- `evals/` — leaderboard snapshots and score-equivalence calculations.
-- `tests/` — receipt and source-screen checks.
-- `log/` and `milestone/` — dated progress records and resource gates.
-- `knowledge/` — active directions, decisions, and claims.
-- `kaggle/` and `literature/` — competition source notes and research papers.
+| Folder | Contents |
+|---|---|
+| `experiments/` | One folder per experiment: README with frontmatter, scripts, `results.json`, receipts. `exp-NNN` is the main line; `exp-fNNN` is FinnVnoi's line. |
+| `src/` | Generators and shared tools: `invsqrt/`, `dqi/`, `angleload/`, `chemistry/`, `tools/`. |
+| `module/` | Short operational guides for packaging, hashing and rebuilding archives. |
+| `tests/` | Receipt checks and unit tests for the generators and screens. |
+| `evals/` | Leaderboard snapshots, verifier outputs and score-equivalence calculations. |
+| `log/` | Dated progress records. |
+| `milestone/` | Cost targets and frontier summaries at key points. |
+| `knowledge/` | Plan, decisions, claims and active directions. |
+| `kaggle/`, `literature/` | Notes on Kaggle notebooks, discussions and papers. |
+| `scripts/` | Repository maintenance, such as `build_index.py`. |
+| `approvals/`, `cleanup/` | Submission approvals and pruning manifests for local artifacts. |
 
-## Latest public reference portfolio (not source-owned)
-
-This reference portfolio combined the 44-qubit inverse and chemistry files from
-[`Bori's Gap-3 / C43 kernel`](https://www.kaggle.com/code/boristown/qcc-gap-3-residue-repair-and-c43-native-compiler)
-with the previously scored DQI from
-[`Asterios's kernel`](https://www.kaggle.com/code/asteriospanoras/qcc-atlas-toolkit-in-notebook-chemistry-refit).
-Its local zero-error geometric mean is `28.1402768383`; Kaggle submission
-`58479383` scored `28.14028`. The `2026-11-20T17:14:49Z` snapshot ranked the
-team **1079**; the `2026-11-21T12:55:34Z` snapshot ranked it **1202**; the
-`2026-11-22T23:05:56Z` snapshot ranked it **1353**; the
-`2026-11-23T00:16:46Z` snapshot ranked it **1356**; the
-`2026-11-23T02:43:43Z` snapshot ranked it **1368**; and the latest
-`2026-11-23T04:27:24Z` snapshot ranks it **1372**, with a `5.71251`-point gap
-to rank 1.
-The earlier `2026-11-20T01:43:00Z` snapshot ranked it 981.
-The hash-verified 18-member archive has SHA-256
-`4ccce01059e6d5c769e80a8091cc08a8c05a38588fc10a3877524412dd9e95cf`.
-The downloaded archive was removed from local staging; its hash, member hashes,
-and verifier evidence remain in [the evaluation record](evals/2026-11-18-bori-frontier-hybrid.json)
-and [the cleanup manifest](cleanup/2026-11-19-staging-artifact-prune-manifest.json).
-This public portfolio is a measurement reference, not a source-owned candidate.
-
-This improves the previous public score `28.05962` by `0.08066`.
-
-A later public portfolio's published verifier receipt reports three PASS
-results and a local geometric mean of `28.23163`; it would fall near rank 72
-in that leaderboard snapshot. It was not submitted: the standing user decision
-requires our own generator for every submitted circuit.
-Its receipts and source hashes are recorded in
-[`evals/2026-11-18-ozertuu-282316.json`](evals/2026-11-18-ozertuu-282316.json).
-
-This archive is a leaderboard probe assembled from public compiled circuit
-files. The tracked source has not yet been shown to regenerate every exact
-member, so this result is not treated as prize-ready. Future submissions must
-be built by our own attributed generators and accompanied by exact-output
-hashes.
-
-## Source-owned member progress
-
-The exp-062/063/064 members are source-built and verifier-checked. The best
-eligible source-owned result is exp-065 at `28.71611`. Its DQI from exp-063 is
-`356,677.49` mean T at `Q=890`; the historical `205,608.39T` gate used the
-older exp-065 component costs. With exp-085 Invsqrt and exp-074 V20 chemistry,
-the current score-equivalent tie gate is `275,376.53T` at Q=890 under the fixed
-repetition factor. Exp-089's QV2 source rebuild passed the verifier but remains
-22.19% above this gate. Exp-082 and exp-074 used DQI/Invsqrt inputs excluded by
-exp-056 and are historical measurements only. See the
-[source-owned archive milestone](milestone/2026-11-23-source-owned-archive.md),
-[exp-082 evaluation](evals/2026-11-26-exp082-source-built-v22-chemistry.json),
-the [exp-089 evaluation](evals/2026-11-27-exp089-qv2-dqi-source.json), and
-[current leaderboard gate](evals/2026-11-27-live-gate-153613Z.json).
-
-Rebuild the local archive with:
+## Setup
 
 ```powershell
-python experiments/exp-014/package_candidate.py `
-  --invsqrt <path-to-invsqrt.kmb> `
-  --dqi <path-to-tagged-dqi.kmb> `
-  --chem-dir <path-to-dfthcsos> `
-  --out <path-to-submission.zip>
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt pytest
+.venv\Scripts\python -m pytest -q tests
 ```
 
-## Reproducibility rule
+The official verifiers and sample data come from `kaggle competitions download google-verifiable-quantum-circuit-compilation`. Unzip them to `data/`, which Git ignores.
 
-Every candidate that is submitted must have a receipt containing member hashes, the archive SHA-256, verifier status, and the exact salt/shot settings. Do not commit credentials or generated circuit binaries.
+On Windows, `tests/test_m15_lifetime.py` and `tests/test_nonlinear_pairs.py` fail because their compiled helper exits with status 5 or 6. The other tests pass.
