@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "experiment": "exp327",
+  "source_notebook": "lijiancheng123/33-93702-lb-1-public-notebook-33-rotations",
+  "source_archive_sha256": "1dbcfa0777606b547a3bef5869196cf193dcc40a709b470ca3baf4ebb68435f7",
+  "candidate_archive_sha256": "031cf377226ac23a7536495d132e71ebb6a3764d42f83a062aea41f440b30cf4",
+  "submission_status": "awaiting Kaggle daily quota reset"
+}
