@@ -1,7 +1,7 @@
 ---
 id: exp-219
 title: Submit Areeb 33.88501 inverse replacement with retained M15
-status: pending
+status: complete
 task: portfolio
 date: 2026-12-23
 ---
@@ -27,4 +27,5 @@ The candidate's own output reports full inverse verification at 200,540,928 shot
 - DQI SHA-256: `a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1`
 - Kaggle ref: `60321813`
 
-Kaggle accepted the upload. The first status poll reports `PENDING`, so no official leaderboard score is recorded yet.
+Kaggle completed submission `60321813` with public score **33.88501**. This matches the local projection `33.88500565349421` rounded to five decimals. It improves the previous official score 33.83037, but remains below the current rank-1 snapshot 37.02816. No private score was available in the CLI response.
+
