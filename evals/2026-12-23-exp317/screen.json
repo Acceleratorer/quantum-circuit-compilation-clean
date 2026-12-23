@@ -1,0 +1,47 @@
+{
+  "scope": "Limited native checks only; duplicates reuse identified existing evidence. No aggregate-score or full64shot proof.",
+  "reference_circuit_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+  "reference_limited_cost": 58867.29060296836,
+  "verifier_sha256": "ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a",
+  "artifacts": [
+    {
+      "notebook": "alexchilton/33-89-lb-which-circuits-survive-private-salt",
+      "source_label": "alex",
+      "output_name": "submission.zip",
+      "invsqrt_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+      "duplicate_of_current": true,
+      "native_check_repeated": false,
+      "reused_evidence": "exp315/limited and exp315/all_x_one_shot_batch2044"
+    },
+    {
+      "notebook": "kozykappa/vqcc-33-87811-lb-adaptive-phase-refinement",
+      "source_label": "kozy_phase",
+      "output_name": "submission.zip",
+      "invsqrt_sha256": "b91bdc131e814a9c8d1f5929be6a08f30106948d8621dc87ecf8a94842f3b757",
+      "native_check_repeated": true,
+      "verified_shots": 1254400,
+      "limited_native_cost": 58903.93029604872,
+      "lower_limited_cost_than_current": false,
+      "full_domain_checked_here": false
+    },
+    {
+      "notebook": "areebbb/qai-hidden-costs-of-quantum-circuits-33-88501",
+      "source_label": "areeb",
+      "output_name": "invsqrt.kmb",
+      "invsqrt_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+      "duplicate_of_current": true,
+      "native_check_repeated": false,
+      "reused_evidence": "exp315/limited and exp315/all_x_one_shot_batch2044"
+    },
+    {
+      "notebook": "areebbb/qai-hidden-costs-of-quantum-circuits-33-88501",
+      "source_label": "areeb",
+      "output_name": "submission.zip",
+      "invsqrt_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+      "duplicate_of_current": true,
+      "native_check_repeated": false,
+      "reused_evidence": "exp315/limited and exp315/all_x_one_shot_batch2044"
+    }
+  ],
+  "new_native_checks": 1
+}

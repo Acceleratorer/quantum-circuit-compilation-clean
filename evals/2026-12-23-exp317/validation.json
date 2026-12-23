@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "python": "3.12.0",
+  "downloaded_artifacts": 4,
+  "unique_numerical_hashes": 2,
+  "new_native_limited_checks": 1,
+  "new_submission": false,
+  "unit_check": "PASS: numerical ZIP interoperability with unrelated invalid member; absent member and filename selection",
+  "scope": "Only numerical InvSqrt payload inspected; no notebook algorithms or logs read",
+  "code": [
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-317\\public_outputs.py",
+      "sha256": "c5c127fd8917f504c52f31ed28f34cda01d77f4d581de4b2cef6236aae02e49c"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-317\\screen.py",
+      "sha256": "7631c42679f1e2f679f932cb477fbcf0554dec95354caef58b1d9a8c92c3140d"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-317\\test_selection.py",
+      "sha256": "a65db820747938a009f0d9bfc349551e8dc5cee57dc2df5cbebc690734a650f4"
+    }
+  ],
+  "raw_receipts": [
+    {
+      "path": "initial_observation.json",
+      "sha256": "d886578e7d6dd48503ba0b77726e9e04716034da3f0fdf34e2a5c87bc9c3d1dd",
+      "bytes": 490
+    },
+    {
+      "path": "inventory.json",
+      "sha256": "5732d0af8fe1990d82d7111ed549ffdadaa3e4cfd5ee1ff131f7318f0216e280",
+      "bytes": 3250
+    },
+    {
+      "path": "screen.json",
+      "sha256": "ae8cbce829e291c1fde3ad2a8a143c1bc3dec8218e4b8b4790db8cd5d6e7bebc",
+      "bytes": 2125
+    },
+    {
+      "path": "kozy_rewrites/summary.json",
+      "sha256": "ec630857c5316e0c312db8574b2d3e5cf1fd93c8031f82f292df95872b2e55e1",
+      "bytes": 1116
+    },
+    {
+      "path": "checks/b91bdc131e81/metrics.json",
+      "sha256": "873a9495692c79d87cd097b48d7801e0b435000d5941a231d630ed83bffc1e8c",
+      "bytes": 534
+    },
+    {
+      "path": "checks/b91bdc131e81/process.json",
+      "sha256": "da855661488503aeef33d2a47531ef571aa5c02d52ebea7df0af101f9b065940",
+      "bytes": 395
+    },
+    {
+      "path": "checks/b91bdc131e81/stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ]
+}

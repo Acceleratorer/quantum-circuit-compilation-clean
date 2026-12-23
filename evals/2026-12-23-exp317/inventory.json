@@ -1,0 +1,81 @@
+{
+  "observed_utc": "2026-12-23T09:42:26.734654+00:00",
+  "sources": [
+    {
+      "label": "alex",
+      "notebook": "alexchilton/33-89-lb-which-circuits-survive-private-salt",
+      "worker_status": "KernelWorkerStatus.COMPLETE",
+      "file_count": 1,
+      "all_pages_read": true,
+      "artifacts": [
+        {
+          "output_name": "submission.zip",
+          "staged_path": "tmp\\exp317_refresh\\alex\\000_submission.zip",
+          "output_sha256": "c61fb7d1d58ed9ee58f9e8c8ae6d2f33f774ca989ac7e6ce3ffb9988548c43ad",
+          "status": "numerical_member_inspected",
+          "invsqrt_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+          "matches_current": true,
+          "qubits": 36,
+          "static_toffoli": 1559,
+          "static_rotations": 33,
+          "native_verified_here": false
+        }
+      ]
+    },
+    {
+      "label": "kozy_phase",
+      "notebook": "kozykappa/vqcc-33-87811-lb-adaptive-phase-refinement",
+      "worker_status": "KernelWorkerStatus.COMPLETE",
+      "file_count": 22,
+      "all_pages_read": true,
+      "artifacts": [
+        {
+          "output_name": "submission.zip",
+          "staged_path": "tmp\\exp317_refresh\\kozy_phase\\000_submission.zip",
+          "output_sha256": "93b1c287cf0a91e610ab92dcfe229025d4d33923f370004cb468536a05437beb",
+          "status": "numerical_member_inspected",
+          "invsqrt_sha256": "b91bdc131e814a9c8d1f5929be6a08f30106948d8621dc87ecf8a94842f3b757",
+          "matches_current": false,
+          "qubits": 36,
+          "static_toffoli": 1560,
+          "static_rotations": 33,
+          "native_verified_here": false
+        }
+      ]
+    },
+    {
+      "label": "areeb",
+      "notebook": "areebbb/qai-hidden-costs-of-quantum-circuits-33-88501",
+      "worker_status": "KernelWorkerStatus.COMPLETE",
+      "file_count": 22,
+      "all_pages_read": true,
+      "artifacts": [
+        {
+          "output_name": "invsqrt.kmb",
+          "staged_path": "tmp\\exp317_refresh\\areeb\\000_invsqrt.kmb",
+          "output_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+          "status": "numerical_member_inspected",
+          "invsqrt_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+          "matches_current": true,
+          "qubits": 36,
+          "static_toffoli": 1559,
+          "static_rotations": 33,
+          "native_verified_here": false
+        },
+        {
+          "output_name": "submission.zip",
+          "staged_path": "tmp\\exp317_refresh\\areeb\\001_submission.zip",
+          "output_sha256": "a25129df0132db72577ddbba416e45feb334d6022e93fb86030b8b964d229179",
+          "status": "numerical_member_inspected",
+          "invsqrt_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+          "matches_current": true,
+          "qubits": 36,
+          "static_toffoli": 1559,
+          "static_rotations": 33,
+          "native_verified_here": false
+        }
+      ]
+    }
+  ],
+  "scope": "Output metadata and exact InvSqrt payload only; notebook code, logs and other-family members not read. Public titles are not component scores."
+}

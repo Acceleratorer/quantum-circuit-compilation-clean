@@ -1,0 +1,14 @@
+{
+  "observed_utc": "2026-12-23T09:41:16.125419+00:00",
+  "sources": [
+    {
+      "label": "alex",
+      "notebook": "alexchilton/33-89-lb-which-circuits-survive-private-salt",
+      "worker_status": "KernelWorkerStatus.RUNNING",
+      "file_count": 0,
+      "all_pages_read": false,
+      "artifacts": []
+    }
+  ],
+  "scope": "Output metadata and exact InvSqrt payload only; notebook code, logs and other-family members not read. Public titles are not component scores."
+}
