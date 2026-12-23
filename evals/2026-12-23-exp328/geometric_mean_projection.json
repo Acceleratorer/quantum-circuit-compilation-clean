@@ -1,0 +1,9 @@
+{
+  "status": "PROJECTION",
+  "basis": "manwithacat public receipt geometric mean, same DQI and Chemistry loader mix; InvSqrt replaced by independently verified exp327 bytes",
+  "baseline_geometric_mean": 33.92311644637565,
+  "baseline_invsqrt_cost": 58696.668375117544,
+  "exp328_invsqrt_cost": 58597.547163981886,
+  "predicted_geometric_mean": 33.942233322843755,
+  "leaderboard_score": null
+}
