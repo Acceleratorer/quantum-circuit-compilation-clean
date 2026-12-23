@@ -42,9 +42,13 @@ def main():
     for keep in (44,40,36,32):
         reduced=[];dropped=[]
         for group in range(9):
-            gram=x[group].T@x[group];eigval,eigvec=np.linalg.eigh(gram);order=np.argsort(eigval)[::-1]
-            dropped.append(float(np.sqrt(np.maximum(eigval[keep:],0)@np.maximum(eigval[keep:],0))))
-            reduced.append(eigvec[:,order[:keep]]*np.sqrt(np.maximum(eigval[order[:keep]],0)))
+            block=x[group]
+            eigval,eigvec=np.linalg.eigh(block@block.T)
+            eigval=np.maximum(eigval,0.);order=np.argsort(eigval)[::-1]
+            tail=max(float(np.sum(eigval[order[keep:]])),0.)
+            dropped.append(float(np.sqrt(tail)))
+            # Rows are sqrt(lambda) times left singular directions in packed space.
+            reduced.append((eigvec[:,order[:keep]].T@block))
         candidate=np.asarray(reduced).reshape(9*keep,-1)
         error=float(np.linalg.norm(candidate.T@candidate-packed_target))
         rows.append(dict(C=keep,latent_rank=9*keep,continuous_tensor_error=error,

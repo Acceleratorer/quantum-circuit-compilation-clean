@@ -7,7 +7,8 @@
   "continuous_compression_status": "incomplete_stopped_no_evaluated_state",
   "attempts": [
     "exp322 initial shape mismatch fixed before retry",
-    "exp322_retry2 full eigendecomposition produced no output within observation window and was terminated with owned process tree"
+    "exp322_retry2 full eigendecomposition produced no output within observation window and was terminated with owned process tree",
+    "Corrected 45-dimensional group eigensolver still required expensive 2,926-dimensional tensor residual; stopped before result file. No candidate state exists."
   ],
   "candidate_count": 0,
   "new_submission": false,
