@@ -53,5 +53,10 @@ def assemble(exp, source, *, inverse=None, target=None):
     hashes = archive_hashes(ROOT / cfg['zip_path'], manifest)
     result = project({k:read(ROOT / v) for k,v in receipt['reports'].items()}, hashes, receipt['target'])
     result.update(zip_sha256=manifest['zip_sha256'], submitted=False)
+    submission = here / 'submission.json'
+    if submission.exists():
+        record = read(submission)
+        if record.get('zip_sha256') == manifest['zip_sha256'] and record.get('submission_ref'):
+            result.update(submitted=True, submission_ref=record['submission_ref'])
     save('results.json', result)
     print(result['projected_gm'])

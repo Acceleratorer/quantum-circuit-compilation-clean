@@ -1,7 +1,7 @@
 ---
 id: exp-225
 title: Submit Kaliden lower-cost inverse with verified M15 and chemistry
-status: pending
+status: complete
 task: portfolio
 date: 2026-12-23
 ---
@@ -17,6 +17,6 @@ The original published comparison projection `33.884936018403636` is inconsisten
 - DQI hash `a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1`
 - Kaggle ref `60324981`
 
-Kaggle accepted the upload. Status is pending and one daily submission remains.
+Kaggle completed submission 60324981 at **33.88501**, tied with exp-219 and exp-221 at public precision. No private score was returned.
 
 > [Exp-226](../exp-226/README.md) confirmed that 14 loaders have arbitrary-word XOR counterexamples. Retain as a benchmark pending clarification.
