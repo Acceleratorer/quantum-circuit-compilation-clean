@@ -23,7 +23,7 @@ def finish(lines, rows, snaps, q):
     assert set(q) == set(range(11))
 
 
-def compile_all(lines, rows, gates, out, windows, snaps, mask, *, keep=10):
+def compile_all(lines, rows, gates, out, windows, snaps, mask, *, keep=10, planner=stream.partition):
     groups = c.blocks(rows)
 
     def group(items, at):
@@ -52,7 +52,7 @@ def compile_all(lines, rows, gates, out, windows, snaps, mask, *, keep=10):
                 outputs.setdefault(i - 128, []).append(11 + j)
     return stream.middle(lines, rows, gates, out, windows, snaps, mask,
                          prefix=group(groups[0], min(snaps)), suffix=suffix,
-                         outputs=outputs, finish=finish)
+                         outputs=outputs, finish=finish, planner=planner)
 
 
 if __name__ == "__main__":

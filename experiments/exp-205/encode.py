@@ -9,10 +9,10 @@ bits = p.base.set_bits
 CACHE = sum(1 << i for i in [*p.signs, *range(47, 124)])
 
 
-def solve(rows):
+def solve(rows, allowed=CACHE):
     basis = {}
     for row in rows:
-        result = p.insert(basis, row & CACHE, row >> 124)
+        result = p.insert(basis, row & allowed, row >> 124)
         if result:
             return None
     result = {}

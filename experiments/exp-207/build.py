@@ -35,7 +35,7 @@ def phase_repair(lines, q, target):
     raise ValueError("No quadratic repair")
 
 
-def middle(lines, rows, gates, out, windows, snaps, mask, *, prefix=(), suffix=(), finish=None, outputs=None):
+def middle(lines, rows, gates, out, windows, snaps, mask, *, prefix=(), suffix=(), finish=None, outputs=None, planner=partition):
     val = c.high_truth(gates)
     unit = sum(1 << (8 * i) for i in range(153))
     q = {i: x * unit for i, x in TABLE.items() if i < 128}
@@ -59,7 +59,7 @@ def middle(lines, rows, gates, out, windows, snaps, mask, *, prefix=(), suffix=(
                 current[i] ^= 1 << j
         assert current == wanted
 
-    for block, wanted in partition([*prefix, *events(rows, gates, windows, snaps), *suffix]):
+    for block, wanted in planner([*prefix, *events(rows, gates, windows, snaps), *suffix]):
         switch(wanted)
         for op, ids, *args in block:
             if op == "cx":

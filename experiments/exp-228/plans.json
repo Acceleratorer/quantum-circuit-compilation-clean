@@ -1,0 +1,222 @@
+[
+  {
+    "loader": 2,
+    "baseline": 224,
+    "estimate": 224,
+    "transitions": 19,
+    "measured_suffix": null,
+    "groups": [
+      3,
+      38,
+      44,
+      38
+    ],
+    "promoted": false,
+    "omitted": [
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "basis_mask": 29
+  },
+  {
+    "loader": 3,
+    "baseline": 219,
+    "estimate": 219,
+    "transitions": 19,
+    "measured_suffix": null,
+    "groups": [
+      3,
+      39,
+      43,
+      33
+    ],
+    "promoted": false,
+    "omitted": [
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "basis_mask": 3
+  },
+  {
+    "loader": 4,
+    "baseline": 225,
+    "estimate": 224,
+    "transitions": 19,
+    "measured_suffix": null,
+    "groups": [
+      3,
+      39,
+      44,
+      37
+    ],
+    "promoted": true,
+    "omitted": [
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "basis_mask": 13
+  },
+  {
+    "loader": 6,
+    "baseline": 224,
+    "estimate": 224,
+    "transitions": 19,
+    "measured_suffix": null,
+    "groups": [
+      3,
+      40,
+      43,
+      37
+    ],
+    "promoted": false,
+    "omitted": [
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "basis_mask": 12
+  },
+  {
+    "loader": 8,
+    "baseline": 224,
+    "estimate": 224,
+    "transitions": 19,
+    "measured_suffix": null,
+    "groups": [
+      3,
+      39,
+      43,
+      38
+    ],
+    "promoted": false,
+    "omitted": [
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "basis_mask": 23
+  },
+  {
+    "loader": 9,
+    "baseline": 218,
+    "estimate": 218,
+    "transitions": 19,
+    "measured_suffix": null,
+    "groups": [
+      2,
+      35,
+      43,
+      37
+    ],
+    "promoted": false,
+    "omitted": [
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "basis_mask": 10
+  },
+  {
+    "loader": 10,
+    "baseline": 218,
+    "estimate": 218,
+    "transitions": 19,
+    "measured_suffix": null,
+    "groups": [
+      1,
+      43,
+      43,
+      30
+    ],
+    "promoted": false,
+    "omitted": [
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "basis_mask": 26
+  },
+  {
+    "loader": 12,
+    "baseline": 224,
+    "estimate": 224,
+    "transitions": 19,
+    "measured_suffix": null,
+    "groups": [
+      3,
+      39,
+      43,
+      38
+    ],
+    "promoted": false,
+    "omitted": [
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "basis_mask": 11
+  },
+  {
+    "loader": 13,
+    "baseline": 218,
+    "estimate": 218,
+    "transitions": 19,
+    "measured_suffix": null,
+    "groups": [
+      1,
+      37,
+      43,
+      36
+    ],
+    "promoted": false,
+    "omitted": [
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "basis_mask": 1
+  },
+  {
+    "loader": 14,
+    "baseline": 218,
+    "estimate": 218,
+    "transitions": 19,
+    "measured_suffix": null,
+    "groups": [
+      1,
+      35,
+      43,
+      38
+    ],
+    "promoted": false,
+    "omitted": [
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "basis_mask": 8
+  }
+]
