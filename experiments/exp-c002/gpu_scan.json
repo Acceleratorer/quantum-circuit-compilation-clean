@@ -1,0 +1,122 @@
+[
+ {
+  "shape": [
+   9,
+   127,
+   45
+  ],
+  "init": "parent",
+  "rows": 1219,
+  "error_continuous": 0.013026560167426555,
+  "error_rounded": 0.2989805935602458,
+  "error_quantized": 0.08601132037113023,
+  "fit_seconds": 600,
+  "fit_evals": 11597,
+  "quant_seconds": 248
+ },
+ {
+  "shape": [
+   22,
+   63,
+   19
+  ],
+  "init": "parent",
+  "rows": 1462,
+  "error_continuous": 0.028926974706780913,
+  "error_rounded": 0.3211622034750791,
+  "error_quantized": 0.11684739020777839,
+  "fit_seconds": 602,
+  "fit_evals": 11201,
+  "quant_seconds": 251
+ },
+ {
+  "shape": [
+   9,
+   95,
+   45
+  ],
+  "init": "parent",
+  "rows": 931,
+  "error_continuous": 0.031965982836968165,
+  "error_rounded": 0.34221334178951046,
+  "error_quantized": 0.13118662205415174,
+  "fit_seconds": 600,
+  "fit_evals": 11901,
+  "quant_seconds": 249
+ },
+ {
+  "shape": [
+   18,
+   63,
+   17
+  ],
+  "init": "parent",
+  "rows": 1210,
+  "error_continuous": 0.04577395286911618,
+  "error_rounded": 0.361209137532224,
+  "error_quantized": 0.15184559158238076,
+  "fit_seconds": 602,
+  "fit_evals": 15456,
+  "quant_seconds": 253
+ },
+ {
+  "shape": [
+   15,
+   63,
+   22
+  ],
+  "init": "parent",
+  "rows": 1021,
+  "error_continuous": 0.050801224471122515,
+  "error_rounded": 0.38912856390932926,
+  "error_quantized": 0.15895403835832253,
+  "fit_seconds": 600,
+  "fit_evals": 14018,
+  "quant_seconds": 256
+ },
+ {
+  "shape": [
+   12,
+   63,
+   34
+  ],
+  "init": "parent",
+  "rows": 832,
+  "error_continuous": 0.05726164053115187,
+  "error_rounded": 0.402720291217802,
+  "error_quantized": 0.18656605542495305,
+  "fit_seconds": 600,
+  "fit_evals": 12455,
+  "quant_seconds": 254
+ },
+ {
+  "shape": [
+   9,
+   63,
+   45
+  ],
+  "init": "parent",
+  "rows": 643,
+  "error_continuous": 0.0948768814425708,
+  "error_rounded": 0.4794931274667103,
+  "error_quantized": 0.2525652707380314,
+  "fit_seconds": 602,
+  "fit_evals": 12761,
+  "quant_seconds": 252
+ },
+ {
+  "shape": [
+   9,
+   63,
+   45
+  ],
+  "init": "random",
+  "rows": 643,
+  "error_continuous": 0.09634380278198235,
+  "error_rounded": 0.4873749710408849,
+  "error_quantized": 0.24752110763631324,
+  "fit_seconds": 602,
+  "fit_evals": 12828,
+  "quant_seconds": 254
+ }
+]

@@ -58,9 +58,29 @@ These need a factorization that passes both 20 mHa gates on the 7-bit grid. None
 
 The first loader run is discarded: it read the competition's sample `submission.npz` as the control, and it replayed tables under 1,025 rows with 11 address bits instead of 10.
 
-## Result 2: accuracy (running)
+## Result 2: B = 63 at these ranks is too small
 
-[`shape_scan.py`](shape_scan.py) fits `u` and `w` jointly by L-BFGS in float64. It then freezes angles to the 7-bit grid in stages and refits the rest after each stage. Only `error_2` is optimized; one-body rows, `W` and `lambda_eff` come later.
+[`shape_scan.py`](shape_scan.py) fits `u` and `w` jointly by L-BFGS in float64, then freezes angles to the 7-bit grid in stages and refits the rest after each stage. Only `error_2` is optimized. Each shape got 10 minutes of fitting and about 4 minutes of quantization on one Kaggle T4. Raw values: [`gpu_scan.json`](gpu_scan.json).
 
-- GPU kernel `accelra/qcc-exp-c002-shape-scan` version 2: the original shape list, 10 minutes per shape, with 9, 127, 45 as the control.
-- CPU kernels from [`push_cpu.py`](push_cpu.py), one hour of fitting each: 9, 63, 45 (parent and random starts), 9, 63, 55 and 8, 63, 45.
+| R, B, C | Start | Rows | Continuous, mHa | On the 7-bit grid, mHa |
+|---|---|---:|---:|---:|
+| 9, 127, 45 | parent | 1,219 | 13.0 | 86.0 |
+| 22, 63, 19 | parent | 1,462 | 28.9 | 116.8 |
+| 9, 95, 45 | parent | 931 | 32.0 | 131.2 |
+| 18, 63, 17 | parent | 1,210 | 45.8 | 151.8 |
+| 15, 63, 22 | parent | 1,021 | 50.8 | 159.0 |
+| 12, 63, 34 | parent | 832 | 57.3 | 186.6 |
+| 9, 63, 45 | parent | 643 | 94.9 | 252.6 |
+| 9, 63, 45 | random | 643 | 96.3 | 247.5 |
+
+- The gate is 20 mHa. Only the current shape 9, 127, 45 passes with continuous angles.
+- 9, 63, 45, the shape that projected to 37.31, stops near 95 mHa from two unrelated starts. That is about five times the gate, so that projection is withdrawn.
+- The fits were still falling slowly when they stopped, so these are upper bounds. 22, 63, 19 was at 28.9 mHa and losing about 0.4 mHa per 50 seconds.
+- The staged quantizer is weak. On the current shape it goes from 13.0 to 86.0 mHa, while the submitted grid solution has 20.0 mHa. Its grid column does not show what the grid allows.
+
+Four one-hour CPU fits from [`push_cpu.py`](push_cpu.py) (9, 63, 45 twice, 9, 63, 55 and 8, 63, 45) are still running.
+
+## Next: more columns, and a better quantizer (running)
+
+- **More columns at small B.** If a structured table keeps the saving seen on the retained one (3,615 against 4,485 for random words), shapes such as 18, 63, 37 and 16, 63, 46 cost about 2% less than the current solution and so does 12, 63, 73, with nearly as many coefficients as 9, 127, 45. Kernel `accelra/qcc-exp-c002-wide-scan` fits 18, 63, 37; 16, 63, 46; 14, 63, 57 and 12, 63, 73 for 25 minutes each.
+- **Exact grid descent.** [`grid_descent.py`](grid_descent.py) prices every +-1 and +-2 word change exactly and alternates sweeps with `w` refits. It starts from the submitted table (keeping its quadrant code) and from the 86.0 mHa grid point above.
