@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "baseline_error": 0.01999999998100007,
+  "removed_vectors": 81,
+  "d_norm_squared": 0.001698909963180502,
+  "trace_current_d": 0.04253600949377727,
+  "trace_target_d": 0.04254147523937682,
+  "trace_error_d": -5.465745599550487e-06,
+  "C": 36,
+  "latent_rank": 324,
+  "continuous_error": 0.04593301050028841,
+  "passes_20mHa": false,
+  "heuristic_toffoli": 5706,
+  "scope": "Exact low-rank residual update for continuous spectral compression; no quantized vectors, official score or submission."
+}

@@ -4,7 +4,7 @@
   "numpy": "2.5.4",
   "scipy": "1.18.1",
   "gradient_test": "PASS: dense four-index convention, all coordinates finite-difference, normalization/radial invariance, full-rank rotation, singular rejection and small joint fit",
-  "continuous_compression_status": "incomplete_stopped_no_evaluated_state",
+  "continuous_compression_status": "complete_tensor_gate_negative",
   "attempts": [
     "exp322 initial shape mismatch fixed before retry",
     "exp322_retry2 full eigendecomposition produced no output within observation window and was terminated with owned process tree",
@@ -27,5 +27,19 @@
       "path": "tmp\\github_publish\\experiments\\exp-322\\test_joint_model.py",
       "sha256": "910662dcd5b6da341267ac4ad10795d0519762bd3d798779eae93618e3d8dd9c"
     }
-  ]
+  ],
+  "low_rank_receipts": [
+    {
+      "path": "C36_low_rank_residual.json",
+      "sha256": "e73edbfc3f3335e9ab46e10f834259bd492d0d285a62f1522d0c0e6ecf31522f"
+    },
+    {
+      "path": "C44_low_rank_residual.json",
+      "sha256": "44a99377fa1ee51ccdd9e9690920686c912dc732c521e79c179113ee3d596119"
+    }
+  ],
+  "C44_continuous_error": 0.021343009028375055,
+  "C36_continuous_error": 0.04593301050028841,
+  "C45_baseline_error": 0.01999999998100007,
+  "all_reduced_C_fail_20mHa": true
 }
