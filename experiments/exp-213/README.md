@@ -21,3 +21,12 @@ Download and inspect the public `vqcc-combo-candidates` ledger, enumerate DQI ha
 ## Status
 
 2026-12-23 preregistered.
+## Results and conclusion
+
+The downloaded public ledger contains 23 unique DQI hashes. The best claim is M15 hash `a245d193` at about 304.626B. Zero unique hashes are below 300B and only three are below 305B. The fixed-other-task cost needed to match the 36.97325 rank-1 snapshot is approximately 233.358B, requiring a 23.34% DQI reduction from M15. The checked-in qv2_m4 source runs contain algebraic probes and incomplete structural experiments, but no complete verifier-ready circuit below M15. No public artifact clears the gate, so no verifier build or submission was justified.
+
+The prediction held. This is a public-frontier audit, not a Top-1 result.
+
+## Status
+
+2026-12-23 closed no-go. Next work must be a new source-level DQI construction with a measured Toffoli reduction, not another public hash scan.

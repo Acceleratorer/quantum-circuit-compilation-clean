@@ -1,0 +1,21 @@
+{
+  "exp": "exp-213",
+  "task": "dqi",
+  "status": "closed_no_go_public_frontier",
+  "source": "ghazarosbarseghyan91/vqcc-combo-candidates",
+  "ledger_snapshot": "2026-12-23 00:07:57",
+  "unique_dqi_hashes": 23,
+  "best_public_hash": "a245d193",
+  "best_public_cost_claim": 304625596997.093,
+  "best_public_q": 900,
+  "best_public_mean_toffoli": 315701,
+  "hashes_below_300B": 0,
+  "hashes_below_305B": 3,
+  "retained_m15_cost": 304626614249.2581,
+  "current_projected_gm": 33.830331448390034,
+  "rank1_snapshot": 36.97325,
+  "approx_dqi_cost_needed_at_fixed_other_tasks": 233358483650.96,
+  "required_reduction_vs_retained": 0.23335848365096,
+  "source_run_finding": "qv2_m4 contains algebraic probes and incomplete structural experiments, but no checked-in complete verifier-ready circuit below M15",
+  "kaggle_submission": false
+}
