@@ -1,12 +1,12 @@
 {
   "exp": "exp-219",
   "task": "portfolio",
-  "status": "PENDING",
+  "status": "COMPLETE",
   "submission_ref": "60321813",
   "archive": "tmp/latest_candidates/areeb/submission.zip",
   "archive_sha256": "a25129df0132db72577ddbba416e45feb334d6022e93fb86030b8b964d229179",
   "projected_gm": 33.88500565349421,
-  "public_score": null,
+  "public_score": 33.88501,
   "private_score": null,
   "kaggle_submission": true
 }

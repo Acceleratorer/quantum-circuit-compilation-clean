@@ -18,3 +18,5 @@ The original published comparison projection `33.884936018403636` is inconsisten
 - Kaggle ref `60324981`
 
 Kaggle accepted the upload. Status is pending and one daily submission remains.
+
+> [Exp-226](../exp-226/README.md) confirmed that 14 loaders have arbitrary-word XOR counterexamples. Retain as a benchmark pending clarification.

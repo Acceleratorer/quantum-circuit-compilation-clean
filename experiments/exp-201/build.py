@@ -157,7 +157,7 @@ def linear_outputs(lines, out, idx, wire):
             lines.append(f"CX q{wire} q{11 + j}")
 
 
-def rebuild(rows, planner=None, *, middle=None):
+def rebuild(rows, planner=None, *, middle=None, encode_first=False):
     gates, out, windows, snaps = schedule(rows)
     groups = blocks(rows)
     val = high_truth(gates)
@@ -236,7 +236,8 @@ def rebuild(rows, planner=None, *, middle=None):
         else:
             raise ValueError(row)
         if at == min(snaps):
-            batch(groups[0], True, at, [])
+            if not encode_first:
+                batch(groups[0], True, at, [])
             if middle:
                 middle(lines, rows, gates, out, windows, snaps, mask)
                 at = max(snaps)

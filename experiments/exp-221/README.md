@@ -12,8 +12,10 @@ Created by replacing only `invsqrt.kmb` in the verified exp-212 archive with Are
 
 - inverse hash `469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b`
 - DQI hash `a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1`
-- chemistry NPZ hash `0fd9ad9c1d4ad2d4a29a2347d23c9231e0cbb806f90de6d29512e3166f3d3881`
+- chemistry NPZ hash `8d34195ef50214b21b41e5354f672a7137c68cfdbe1586127e014976dca7baba`
 - archive hash `4c3646af44708e37e8c0efe76fb1cdf5f0dc35d1a6ed0995e7d289abd2f188da`
 - Kaggle ref `60322681`
 
 The projected gain over Areeb's archive is tiny because the chemistry cost differs by less than one unit, but the assembly preserves independently verified exp-212 chemistry.
+
+> [Exp-226](../exp-226/README.md) confirmed that 14 loaders have arbitrary-word XOR counterexamples. Retain as a benchmark pending clarification.

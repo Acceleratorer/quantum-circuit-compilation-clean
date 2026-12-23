@@ -8,7 +8,7 @@ date: 2026-12-23
 
 ## Candidate
 
-The Areeb kernel output `areebbb/qai-hidden-costs-of-quantum-circuits-33-88501` changes only the inverse-square-root circuit from exp-212. DQI remains the verified M15 circuit and all chemistry loader streams remain unchanged.
+The Areeb kernel output `areebbb/qai-hidden-costs-of-quantum-circuits-33-88501` changes the inverse-square-root circuit and chemistry NPZ from exp-212. DQI remains the verified M15 circuit and all chemistry loader streams remain unchanged.
 
 | component | exp-212 | Areeb candidate |
 | --- | ---: | ---: |
@@ -29,3 +29,4 @@ The candidate's own output reports full inverse verification at 200,540,928 shot
 
 Kaggle completed submission `60321813` with public score **33.88501**. This matches the local projection `33.88500565349421` rounded to five decimals. It improves the previous official score 33.83037, but remains below the current rank-1 snapshot 37.02816. No private score was available in the CLI response.
 
+> [Exp-226](../exp-226/README.md) confirmed that 14 loaders have arbitrary-word XOR counterexamples. Retain as a benchmark pending clarification.

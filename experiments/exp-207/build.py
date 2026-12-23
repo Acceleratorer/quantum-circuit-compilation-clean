@@ -35,7 +35,7 @@ def phase_repair(lines, q, target):
     raise ValueError("No quadratic repair")
 
 
-def middle(lines, rows, gates, out, windows, snaps, mask):
+def middle(lines, rows, gates, out, windows, snaps, mask, *, prefix=()):
     val = c.high_truth(gates)
     unit = sum(1 << (8 * i) for i in range(153))
     q = {i: x * unit for i, x in TABLE.items() if i < 128}
@@ -55,7 +55,7 @@ def middle(lines, rows, gates, out, windows, snaps, mask):
                 current[i] ^= 1 << j
         assert current == wanted
 
-    for block, wanted in partition(events(rows, gates, windows, snaps)):
+    for block, wanted in partition([*prefix, *events(rows, gates, windows, snaps)]):
         switch(wanted)
         for op, ids, *args in block:
             if op == "cx":
@@ -88,7 +88,7 @@ def middle(lines, rows, gates, out, windows, snaps, mask):
     assert all(q[i] == expand(val(snaps[max(snaps)][i])) for i in HIGH)
 
 
-def main():
+def main(here=HERE, compiler=middle, encode_first=False):
     parent = HERE.parent / "exp-206"
     members = json.loads((parent / "package.json").read_text())["members"]
     family = iter(enumerate(c.p.m.load()))
@@ -97,7 +97,7 @@ def main():
     def build(values):
         k, rows = next(family)
         if k in (1, 5, 7, 11):
-            circuit = c.rebuild(rows, middle=middle)
+            circuit = c.rebuild(rows, middle=compiler, encode_first=encode_first)
         else:
             spec = members[f"dfthcsos/angle_k_{k}.kmb"]
             path = HERE.parents[1] / spec["source"]
@@ -114,8 +114,8 @@ def main():
         )
         return circuit
 
-    c.base.verify_family(build, HERE / "out/dfthcsos", HERE / "checks.json")
-    (HERE / "proofs.json").write_text(json.dumps(proofs, indent=2) + "\n")
+    c.base.verify_family(build, here / "out/dfthcsos", here / "checks.json")
+    (here / "proofs.json").write_text(json.dumps(proofs, indent=2) + "\n")
 
 
 if __name__ == "__main__":
