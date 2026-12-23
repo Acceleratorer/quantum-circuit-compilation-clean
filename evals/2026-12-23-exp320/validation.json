@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "python": "3.12.0",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "sources": 4,
+  "best_coefficient_label": "alex",
+  "current_component_cost": 244109795.1810493,
+  "best_component_cost": 244109794.9368852,
+  "absolute_component_saving": 0.24416407942771912,
+  "relative_component_saving": 1.0002223763558098e-09,
+  "inherited_native_shots": 78016,
+  "fresh_native_loader_simulation": false,
+  "changed_source_loaders_adopted": false,
+  "new_submission": false,
+  "scope": "Official coefficient evaluation with explicitly identical retained loader contract; no aggregate score claim",
+  "files": [
+    {
+      "path": "inventory.json",
+      "sha256": "df7405ee15621e69552b9f2fecd79042b4558311c9b6640170c826b2627f7094",
+      "bytes": 20154
+    },
+    {
+      "path": "coefficients.json",
+      "sha256": "3394e669e76160e87e70eed6b345ddcfd0f3c45e5aeae50db5eef1075c55a191",
+      "bytes": 3430
+    }
+  ],
+  "code": [
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-320\\evaluate_coefficients.py",
+      "sha256": "b851cb51b6abeb6de0609b7b00d838c8e3451b643fd5d4b5c59bf7da95239472"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-320\\extract_chemistry.py",
+      "sha256": "6fbbadcc40859becb886ecf2c5a3d0fd2dfedc3c3ba09008b9ad95f91f52d3fb"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "status": "complete",
+  "verifier_sha256": "0775be7a528922367caebe9e4d051d6199811f1aefeaa4b793eaaa4621b8ec9d",
+  "baseline_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "reproduced_retained_cost": 244109870.41215408,
+  "inherited_native_shots": 78016,
+  "loader_simulation_repeated": false,
+  "sources": [
+    {
+      "label": "current",
+      "npz_sha256": "0fd9ad9c1d4ad2d4a29a2347d23c9231e0cbb806f90de6d29512e3166f3d3881",
+      "metrics": {
+        "error_1": 0.019999998999999505,
+        "error_2": 0.019999999000016068,
+        "Lambda": 282.4316429954199,
+        "E_SOS": -22144.188248001,
+        "E_gap": 3.9148980009995284,
+        "lambda_eff": 46.862092599513026,
+        "gap_in_domain": true
+      },
+      "passes_accuracy": true,
+      "rejection_reason": null,
+      "chemistry_cost_with_retained_loaders": 244109795.1810493,
+      "source_loaders_match_retained": true,
+      "retained_loader_resources_exact": true,
+      "cost_reduction_vs_current": 0.0
+    },
+    {
+      "label": "alex",
+      "npz_sha256": "8d34195ef50214b21b41e5354f672a7137c68cfdbe1586127e014976dca7baba",
+      "metrics": {
+        "error_1": 0.019999999998000405,
+        "error_2": 0.019999999998054612,
+        "Lambda": 282.4316425050034,
+        "E_SOS": -22144.188248000006,
+        "E_gap": 3.9148980000063602,
+        "lambda_eff": 46.862092552640505,
+        "gap_in_domain": true
+      },
+      "passes_accuracy": true,
+      "rejection_reason": null,
+      "chemistry_cost_with_retained_loaders": 244109794.9368852,
+      "source_loaders_match_retained": true,
+      "retained_loader_resources_exact": true,
+      "cost_reduction_vs_current": 0.24416407942771912
+    },
+    {
+      "label": "kozy",
+      "npz_sha256": "c51abff3caf0990fb15321a042ac9dd2abde6b84297b7da042033d7dbe216272",
+      "metrics": {
+        "error_1": 0.019999999988993697,
+        "error_2": 0.019999999989950182,
+        "Lambda": 282.43164250921205,
+        "E_SOS": -22144.188248000017,
+        "E_gap": 3.914898000017274,
+        "lambda_eff": 46.86209255305696,
+        "gap_in_domain": true
+      },
+      "passes_accuracy": true,
+      "rejection_reason": null,
+      "chemistry_cost_with_retained_loaders": 244109794.93905452,
+      "source_loaders_match_retained": true,
+      "retained_loader_resources_exact": true,
+      "cost_reduction_vs_current": 0.24199476838111877
+    },
+    {
+      "label": "team60327337",
+      "npz_sha256": "80d347f9f22827e1f7caa142039db91a8ac9a5a6cafd4951124cf567eb96a44e",
+      "metrics": {
+        "error_1": 0.019999999960998865,
+        "error_2": 0.019999999961000044,
+        "Lambda": 282.4316425250083,
+        "E_SOS": -22144.18824800004,
+        "E_gap": 3.914898000039102,
+        "lambda_eff": 46.86209255450632,
+        "gap_in_domain": true
+      },
+      "passes_accuracy": true,
+      "rejection_reason": null,
+      "chemistry_cost_with_retained_loaders": 244109794.94660443,
+      "source_loaders_match_retained": false,
+      "retained_loader_resources_exact": true,
+      "cost_reduction_vs_current": 0.23444485664367676
+    }
+  ],
+  "scope": "Official new coefficient calculations with exact retained loader bytes, words, tree and shapes. Changed source loaders are not adopted or assigned the retained native receipt.",
+  "current_cost": 244109795.1810493
+}
