@@ -1,0 +1,10 @@
+{
+  "exp": "exp-220",
+  "status": "AUDIT_COMPLETE",
+  "active_submission": "60321813",
+  "best_projected_gm": 33.88500565349421,
+  "rejected": [
+    {"kernel": "kalidenaiarys/vqcc-33-87811-529-phase-blocks-to-529-cz-gates", "projected_score": 33.87811},
+    {"kernel": "ramprasadatluri/vqcc-verifier-audited-sota-portfolio", "dqi_cost": 307213804758.7948}
+  ]
+}
