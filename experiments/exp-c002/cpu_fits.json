@@ -1,0 +1,62 @@
+[
+ {
+  "shape": [
+   9,
+   63,
+   55
+  ],
+  "init": "parent",
+  "rows": 643,
+  "error_continuous": 0.09092734918979974,
+  "error_rounded": 0.48396111202960146,
+  "error_quantized": 0.2585231744589625,
+  "fit_seconds": 3607,
+  "fit_evals": 15424,
+  "quant_seconds": 1523
+ },
+ {
+  "shape": [
+   9,
+   63,
+   45
+  ],
+  "init": "parent",
+  "rows": 643,
+  "error_continuous": 0.09118242450009363,
+  "error_rounded": 0.511319795713406,
+  "error_quantized": 0.25205487536786986,
+  "fit_seconds": 3606,
+  "fit_evals": 19316,
+  "quant_seconds": 1553
+ },
+ {
+  "shape": [
+   9,
+   63,
+   45
+  ],
+  "init": "random",
+  "rows": 643,
+  "error_continuous": 0.09660509294539613,
+  "error_rounded": 0.45621402303444275,
+  "error_quantized": 0.24051733930965696,
+  "fit_seconds": 3601,
+  "fit_evals": 20656,
+  "quant_seconds": 1436
+ },
+ {
+  "shape": [
+   8,
+   63,
+   45
+  ],
+  "init": "parent",
+  "rows": 580,
+  "error_continuous": 0.11405959300194576,
+  "error_rounded": 0.5361560027993201,
+  "error_quantized": 0.27788270644674445,
+  "fit_seconds": 3602,
+  "fit_evals": 18536,
+  "quant_seconds": 1540
+ }
+]

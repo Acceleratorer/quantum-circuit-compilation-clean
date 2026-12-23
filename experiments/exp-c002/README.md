@@ -78,7 +78,16 @@ The first loader run is discarded: it read the competition's sample `submission.
 - The fits were still falling slowly when they stopped, so these are upper bounds. 22, 63, 19 was at 28.9 mHa and losing about 0.4 mHa per 50 seconds.
 - The staged quantizer is weak. On the current shape it goes from 13.0 to 86.0 mHa, while the submitted grid solution has 20.0 mHa. Its grid column does not show what the grid allows.
 
-Four one-hour CPU fits from [`push_cpu.py`](push_cpu.py) (9, 63, 45 twice, 9, 63, 55 and 8, 63, 45) are still running.
+One-hour CPU fits from [`push_cpu.py`](push_cpu.py) agree ([`cpu_fits.json`](cpu_fits.json)):
+
+| R, B, C | Start | Continuous, mHa | On the 7-bit grid, mHa |
+|---|---|---:|---:|
+| 9, 63, 55 | parent | 90.9 | 258.5 |
+| 9, 63, 45 | parent | 91.2 | 252.1 |
+| 9, 63, 45 | random | 96.6 | 240.5 |
+| 8, 63, 45 | parent | 114.1 | 277.9 |
+
+Six times more fitting time takes 9, 63, 45 from 94.9 to only 91.2 mHa. Raising C from 45 to 55 changes almost nothing (90.9 mHa), so with 9 groups of 63 the number of leaves is the limit, not the number of columns.
 
 ## Next: more columns, and a better quantizer (running)
 
