@@ -1,0 +1,19 @@
+Kaggle official verifier output for exp-215.
+
+status: PASS
+score: 317508715032.3894
+m: 4095
+n: 70
+degree: 12
+r: 2016
+verified_shots: 102400
+value_errors: 3
+phase_errors: 0
+effective_error_rate: 0.000983909102617945
+repetition_factor: 1.2055843238398525
+toffoli_count: 333238.01297851565
+max_toffoli_count: 333684
+reaction_depth: 39067
+num_ops: 58413215
+num_qubits: 889
+circuit_sha256: 3c03fa53dd86be8e2ea3caa5d37597d371bc49426605a57a6ae8d31adc3c2ef3
