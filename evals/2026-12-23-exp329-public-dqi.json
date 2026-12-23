@@ -1,0 +1,140 @@
+{
+  "status": "REJECTED",
+  "source": "maoxin123/qcc-33-795-open-challenge-falsification-ledger",
+  "archive_sha256": "2a5e4840c1cfe0edb45e65e5e938ab0ab3fbed492c784226abcd06fba29a747e",
+  "component_comparison": {
+    "dqi.kmb": {
+      "source_sha256": "a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1",
+      "exp328_sha256": "a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1",
+      "same": true
+    },
+    "invsqrt.kmb": {
+      "source_sha256": "bb1ada0be6aba3b8a9d0e46f0378a7fd3b7a08632ccd810533e140f3e5f9f61c",
+      "exp328_sha256": "064a11bfb481ac0cfb3edc58b718b83d3b5194c1b5b1aaff5d2207570f2d6beb",
+      "same": false
+    },
+    "dfthcsos/submission.npz": {
+      "source_sha256": "8e7ed8f4ff8026f6b580470ccc80ffa3c16ea42cef5996cf2cc9f4bba5e08fd1",
+      "exp328_sha256": "8d34195ef50214b21b41e5354f672a7137c68cfdbe1586127e014976dca7baba",
+      "same": false
+    }
+  },
+  "reason": "DQI identical to incumbent; public InvSqrt and Chemistry are both worse than exp328",
+  "source_report": {
+    "gm": 33.79146207620808,
+    "ratios": {
+      "invsqrt": 34.987758198847885,
+      "dqi": 80.22760468222106,
+      "dfthcsos": 13.746147727831117
+    },
+    "tasks": {
+      "dfthcsos": {
+        "status": "PASS",
+        "score": 244111998.1215994,
+        "lambda_eff": 46.86251550103557,
+        "toffoli_count": 12862.0,
+        "num_qubits": 405,
+        "brot": 7,
+        "batch_size": 5,
+        "num_circuits": 15,
+        "reaction_depth": 1171,
+        "num_ops": 610560,
+        "verified_shots": 78016,
+        "submission_sha256": "131a36de87c0c0a6d6d88d9988f8d7074c1e7a0509ccaae14b5b22378ec3368e",
+        "resources": {
+          "brot": 7,
+          "keep_bits": 10,
+          "angles_toffoli_per_pass": 3220.0,
+          "angles_toffoli": 6440.0,
+          "angles_qubits": 128,
+          "angles_selection_qubits": 11,
+          "angles_persistent_qubits": 35,
+          "angles_temporary_qubits": 82,
+          "outer_state_prep_toffoli": 335,
+          "inner_state_prep_toffoli": 4137,
+          "givens_rotations_toffoli": 1950,
+          "outer_state_prep_persistent_qubits": 40,
+          "outer_state_prep_temporary_qubits": 90,
+          "outer_state_prep_qubits": 130,
+          "inner_state_prep_persistent_qubits": 43,
+          "inner_state_prep_temporary_qubits": 287,
+          "inner_state_prep_qubits": 330,
+          "heuristic_persistent_qubits": 83,
+          "heuristic_temporary_qubits": 287,
+          "heuristic_toffoli": 6422,
+          "heuristic_qubits": 370,
+          "persistent_qubits": 118,
+          "temporary_qubits": 287,
+          "toffoli": 12862.0,
+          "qubits": 405,
+          "angles_within_cap": true
+        },
+        "metrics": {
+          "error_1": 0.019987073629100974,
+          "error_2": 0.019998682117545265,
+          "Lambda": 282.4366215485464,
+          "E_SOS": -22144.188249177252,
+          "E_gap": 3.9148991772526642,
+          "lambda_eff": 46.86251550103557,
+          "gap_in_domain": true
+        }
+      },
+      "invsqrt": {
+        "status": "PASS",
+        "score": 59357.167781720535,
+        "toffoli_equivalent": 1648.8102161589038,
+        "toffoli_count": 1410.1255064203153,
+        "max_toffoli_count": 1564,
+        "t_count": 1.0,
+        "rotation_count": 33.0,
+        "rotation_eps": 2.0563793297827372e-13,
+        "num_qubits": 36,
+        "reaction_depth": 2183,
+        "num_ops": 34249,
+        "verified_shots": 200540928,
+        "worst_error_over_tolerance": 0.9998116893350331,
+        "worst_x": 27,
+        "circuit_sha256": "bb1ada0be6aba3b8a9d0e46f0378a7fd3b7a08632ccd810533e140f3e5f9f61c"
+      },
+      "dqi": {
+        "status": "PASS",
+        "score": 304626614249.2581,
+        "m": 4095,
+        "n": 70,
+        "degree": 12,
+        "r": 2016,
+        "verified_shots": 102400,
+        "value_errors": 0,
+        "phase_errors": 0,
+        "empirical_error_rate": 0.0,
+        "effective_error_rate": 0.0008660587301657926,
+        "log2_delta": -128.0,
+        "repetition_factor": 1.1912604648115832,
+        "mean_error_weight": 31.046737331746634,
+        "toffoli_count": 315701.1005761719,
+        "max_toffoli_count": 316817,
+        "reaction_depth": 19370,
+        "num_ops": 211911715,
+        "shot_operation_counts": {
+          "NEG": 2503110,
+          "BIT_INVERT": 529590090673,
+          "BIT_STORE0": 24492133410,
+          "BIT_STORE1": 139724914631,
+          "X": 17209512116,
+          "Z": 3096620344,
+          "HMR": 9149017509,
+          "CX": 5654909985042,
+          "CZ": 66012375633,
+          "SWAP": 164243574046,
+          "CCX": 31673164484,
+          "CCZ": 654628215,
+          "POP_CONDITION": 4884068864000,
+          "PUSH_CONDITION": 4884068864000
+        },
+        "num_qubits": 900,
+        "num_bits": 106026,
+        "circuit_sha256": "a245d193675198e073675895a0bff2b2877d027625ad53ed8438a9f6113d5cb1"
+      }
+    }
+  }
+}
