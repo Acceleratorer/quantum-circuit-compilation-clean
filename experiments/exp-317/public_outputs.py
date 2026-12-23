@@ -44,7 +44,7 @@ def download(url, path):
 
 
 def inspect_invsqrt(path, destination):
-    if path.name.endswith('.zip'):
+    if zipfile.is_zipfile(path):
         with zipfile.ZipFile(path) as archive:
             items = [item for item in archive.infolist() if item.filename == 'invsqrt.kmb']
             if not items:

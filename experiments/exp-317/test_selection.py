@@ -30,6 +30,9 @@ with TemporaryDirectory() as directory:
     assert target.read_bytes() == raw
     assert result['invsqrt_sha256'] == hashlib.sha256(raw).hexdigest()
     assert result['qubits'] == 1 and result['static_toffoli'] == 0
+    renamed = root/'submission.raw'
+    archive.rename(renamed)
+    assert inspect_invsqrt(renamed, root/'renamed_member.kmb')['invsqrt_sha256'] == result['invsqrt_sha256']
     with zipfile.ZipFile(root/'absent.zip', 'w') as z:
         z.writestr('other.kmb', b'Also not a circuit.')
     missing = root/'missing.kmb'

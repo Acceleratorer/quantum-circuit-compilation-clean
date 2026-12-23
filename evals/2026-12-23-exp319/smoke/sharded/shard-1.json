@@ -1,0 +1,9 @@
+{
+  "kind": "raw_chunk_results",
+  "settings_sha256": "c07afd44b04106e1f23fb125bc2d0d88810bef787313c0c1113878f2510b49b5",
+  "task_sha256": "7197378503a698915cd0379f527eaaa411407b1fd7a02414c37f6fe98d3e1d2f",
+  "task_count": 1,
+  "shard": 1,
+  "workers": 2,
+  "rows": []
+}

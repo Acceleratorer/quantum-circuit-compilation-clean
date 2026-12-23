@@ -1,0 +1,9 @@
+{
+  "prefix_cases": 403,
+  "remaining_cases_at_start": 59,
+  "prefix_sha256": "331782f71ef4ff64d49916a1d06c6b3a263f40c625254d2a0ed6bd318700c8bd",
+  "prefix_copied_unchanged": true,
+  "reproduction_source_sha256": "82151f12983e89151d11066d11ad431d1998ed356466ae98ead620b386ccf916",
+  "source_change": "Atomic JSON checkpoint replacement; numerical model unchanged",
+  "continuation_test": "PASS after atomic-write change"
+}

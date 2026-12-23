@@ -96,7 +96,9 @@ def main():
     def save():
         report['segment_elapsed_seconds'] = time.monotonic()-started
         report['elapsed_seconds'] = previous_seconds+report['segment_elapsed_seconds']
-        (root/'summary.json').write_text(json.dumps(report, indent=2)+'\n')
+        temporary = root/'summary.json.tmp'
+        temporary.write_text(json.dumps(report, indent=2)+'\n')
+        temporary.replace(root/'summary.json')
 
     save()
     for first, second in pairs:

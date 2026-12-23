@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "ordered_case_coverage_exact": true,
+  "immutable_156_case_prefix_unchanged": true,
+  "immutable_403_case_prefix_unchanged": true,
+  "controls": 231,
+  "controls_with_estimated_saving": 0,
+  "targeted_deletions_numerically_infeasible": 231,
+  "full_input_rows_per_model": 3133452,
+  "measurement_branch": "HMR0 only",
+  "new_submission": false,
+  "files": [
+    {
+      "path": "runtime.json",
+      "sha256": "f4daedb0d3631339ce6296616a5ae548ab1e58991bc813629b26a3d23ceb47ca",
+      "bytes": 1362
+    },
+    {
+      "path": "segment1_summary.json",
+      "sha256": "331782f71ef4ff64d49916a1d06c6b3a263f40c625254d2a0ed6bd318700c8bd",
+      "bytes": 326538
+    },
+    {
+      "path": "segment2_runtime.json",
+      "sha256": "683c965a21cef867e84fe3eb6a5e8039435d61cf5d3f8507e29537eae167ec05",
+      "bytes": 432
+    },
+    {
+      "path": "cache_gate.json",
+      "sha256": "a260ca205c96e5337df019e501399e224ba2f5630a41f75b7ddf55027c27b86b",
+      "bytes": 662
+    },
+    {
+      "path": "account_start.json",
+      "sha256": "bda47020fb57c1f18710ebed40bbb16fa4c41ccb783784ea4eae55aad1fe5024",
+      "bytes": 1110
+    },
+    {
+      "path": "summary.json",
+      "sha256": "0aea0601322aff291fd8ab4c0c005cfa65701380eb94ef9cd8f397f0d7a35690",
+      "bytes": 375281
+    },
+    {
+      "path": "team_submission_observations.jsonl",
+      "sha256": "682d3e91f58fe0ce65cd43a55fa49d2af98e85fbed3dacece682c81d34dd064f",
+      "bytes": 768
+    },
+    {
+      "path": "team_submission/identity.json",
+      "sha256": "bb003ee5ac135c0a3c506037288da3498e2fd6a0d6bcbcaccfb1913af43e0597",
+      "bytes": 587
+    },
+    {
+      "path": "team_submission/angle_changes.json",
+      "sha256": "e95ebe9bd477162d34d8e35aa51be300dcf2c6074ff580292049e9b0bbbe0e68",
+      "bytes": 332
+    },
+    {
+      "path": "team_submission/limited/metrics.json",
+      "sha256": "a8b08ce0c39edfb0933d531fd59f18a7a5dce1b732cf93b582390d1b6c92d47b",
+      "bytes": 538
+    },
+    {
+      "path": "team_submission/limited/process.json",
+      "sha256": "49d7c37a886d135addd5fec4c73c25f83932bb5517669ccdbcce68d22708ec05",
+      "bytes": 565
+    },
+    {
+      "path": "team_submission/limited/comparison.json",
+      "sha256": "6a47f287223421c17fdc9b3d010767e1583b8c0f2185038e1861398d676b46b9",
+      "bytes": 389
+    },
+    {
+      "path": "team_submission/limited/stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ]
+}

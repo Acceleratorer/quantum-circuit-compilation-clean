@@ -1,0 +1,9 @@
+{
+  "source_sha256": "620826329e008b34f7575aba8609e3729c090c55c1bcde369a64f92026bf0d7b",
+  "native_limited_cost": 58454.54099084994,
+  "current_limited_cost": 58867.29060296836,
+  "lower_limited_cost": true,
+  "full_input_domain_checked_here": false,
+  "new_submission": false,
+  "scope": "Only numerical member of existing team submission; no inference about other components"
+}

@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "source_sha256": "620826329e008b34f7575aba8609e3729c090c55c1bcde369a64f92026bf0d7b",
+  "strict_original_verifier_reaggregation_exact": true,
+  "unique_native_tasks": 24,
+  "whole_input_verified_shots": 3133452,
+  "whole_input_cost": 58867.95470317821,
+  "incumbent_same_scope_cost": 58867.64184247379,
+  "whole_input_cost_difference": 0.312860704420018,
+  "rotation_eps_equal": true,
+  "smoke_entire_metrics_equal": true,
+  "full64_complete": false,
+  "full64_disposition": "cancelled_unpromising_numerical_candidate",
+  "partial_checkpoints": [
+    {
+      "path": "shard-0.checkpoint.json",
+      "sha256": "9c4eb8d40af08ae092ca6671ad297c03c9d1223fd2123b3cf26af00c145a7213",
+      "persisted_rows": 32
+    },
+    {
+      "path": "shard-1.checkpoint.json",
+      "sha256": "154d4504abfcac97b3153510121b78765554f05e923555921d473b1c86adf48b",
+      "persisted_rows": 32
+    },
+    {
+      "path": "shard-2.checkpoint.json",
+      "sha256": "b51a4cdaaeb7130c73edfcf2bb5e12538b47c7abcac2bdf1dbd22fa3d755ebb1",
+      "persisted_rows": 32
+    },
+    {
+      "path": "shard-3.checkpoint.json",
+      "sha256": "3e03f8b8a205fcb68aa033428b62dd3c605d9b024dbdc119868a66874c8176d3",
+      "persisted_rows": 32
+    }
+  ],
+  "candidate_adopted": false,
+  "new_submission": false,
+  "scope": "Whole-input one-shot proof and explicit incomplete full64 disposition; no overall-score improvement claimed"
+}

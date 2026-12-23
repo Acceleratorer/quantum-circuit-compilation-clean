@@ -1,0 +1,15 @@
+{
+  "state": "cancelled_unpromising_numerical_candidate",
+  "observed_utc": "2026-12-23T10:33:59.126146+00:00",
+  "source_sha256": "620826329e008b34f7575aba8609e3729c090c55c1bcde369a64f92026bf0d7b",
+  "reason": "Whole-input one-shot cost 58867.95470317821 did not improve incumbent 58867.64184247379; limited-domain gain did not persist.",
+  "coordinator_pid": 3660,
+  "process_tree_identity_verified_before_stop": true,
+  "taskkill_tree_completed": true,
+  "initial_absence_check": "Immediate check reported remaining PIDs; no success receipt was written until the later absence verification.",
+  "follow_up": "CIM exact known-PID set and own worker command-line filter both returned no processes",
+  "all_owned_processes_confirmed_absent": true,
+  "full_metrics_absent": true,
+  "checkpoints_preserved": true,
+  "full64_completed": false
+}

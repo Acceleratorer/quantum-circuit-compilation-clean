@@ -1,0 +1,11 @@
+{
+  "source_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+  "compared_sha256": "620826329e008b34f7575aba8609e3729c090c55c1bcde369a64f92026bf0d7b",
+  "same_line_count": false,
+  "line_counts": [
+    33445,
+    31335
+  ],
+  "changes": [],
+  "scope": "Numerical InvSqrt KMX comparison only"
+}

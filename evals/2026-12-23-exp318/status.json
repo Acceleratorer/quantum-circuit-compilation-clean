@@ -1,8 +1,10 @@
 {
-  "state": "continuation_running_at_publication",
-  "observed_cases": 334,
-  "planned_cases": 462,
-  "inherited_cases": 156,
-  "candidate_count": 0,
-  "scope": "In-progress source/prefix verification checkpoint; no completion or new score claim"
+  "state": "experiment_complete",
+  "pairs": 231,
+  "cases": 462,
+  "new_cases_after_exp316": 306,
+  "continuation_segments": 2,
+  "parity_candidates": 0,
+  "new_submission": false,
+  "separate_numerical_candidate": "exp-319: limited gain did not persist across all inputs"
 }

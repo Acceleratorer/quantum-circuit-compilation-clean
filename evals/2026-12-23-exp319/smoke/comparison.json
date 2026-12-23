@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "exact_entire_metrics_equal": true,
+  "verified_shots": 130816,
+  "settings": {
+    "circuit": "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\exp318_team_submission\\invsqrt.kmb",
+    "verifier": "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\competition_data_refresh\\verifiers\\invsqrt\\verify_submission_invsqrt.py",
+    "file_sha256": "620826329e008b34f7575aba8609e3729c090c55c1bcde369a64f92026bf0d7b",
+    "runner_sha256": "137aa2fe3b1a342e4812dada26876164c80d76dc20eb6a15bb30dbeb46b837e2",
+    "verifier_sha256": "ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a",
+    "circuit_sha256": "620826329e008b34f7575aba8609e3729c090c55c1bcde369a64f92026bf0d7b",
+    "seed": null,
+    "salt": "",
+    "batch_size": 2044,
+    "spec": {
+      "width": 22,
+      "max_x": 2044,
+      "beta": "1",
+      "precision_bits": 24,
+      "shots_per_x": 64,
+      "system_qubits": 6540
+    },
+    "coordinator_sha256": "a8e8d8de6c199e12f007cfc8225a71fd8838311ea9fd1cb27567a631f49d451c",
+    "source_submission_ref": "60327337"
+  }
+}

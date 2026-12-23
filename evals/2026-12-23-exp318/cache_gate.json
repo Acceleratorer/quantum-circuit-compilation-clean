@@ -1,0 +1,20 @@
+{
+  "source_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+  "scope": "Structural prefilter only: target-zero and complete phase-correction proofs not performed; no rewrite",
+  "preprocessed_kmx_sha256": "8a2e3c2d694277f008c6c608bec31d0b6e5db4fe418bf0c931f80ac13c0e132d",
+  "window": 500,
+  "minimum_target": 22,
+  "cancelled_clifford_gates": {
+    "CX": 1564,
+    "X": 2080
+  },
+  "counts": {
+    "other_target_use": 1090,
+    "nonlinear_or_measurement_control_change": 23,
+    "measurement_shared": 2,
+    "guard_boundary": 19,
+    "target_in_control_form": 8
+  },
+  "candidate_count": 0,
+  "candidates": []
+}

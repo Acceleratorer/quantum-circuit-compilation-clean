@@ -1,0 +1,14 @@
+{
+  "submission_ref": "60327337",
+  "observed_complete_score": "33.54929",
+  "archive_sha256": "e0fdbd99df3a18702b2385d54287cbc7deb99ee7e099cec407714d2303189f9b",
+  "downloaded_filename": "60327337.raw",
+  "scope": "Exact numerical InvSqrt member only; other-family payloads and submission description not read",
+  "status": "numerical_member_inspected",
+  "invsqrt_sha256": "620826329e008b34f7575aba8609e3729c090c55c1bcde369a64f92026bf0d7b",
+  "matches_current": false,
+  "qubits": 36,
+  "static_toffoli": 1559,
+  "static_rotations": 33,
+  "native_verified_here": false
+}

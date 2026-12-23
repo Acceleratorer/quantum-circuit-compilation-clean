@@ -1,0 +1,3 @@
+{"observed_utc": "2026-12-23T09:52:28.539312+00:00", "submission_ref": "60327337", "status": "SubmissionStatus.PENDING", "public_score": "", "scope": "Pinned existing team submission; no upload or retry performed"}
+{"observed_utc": "2026-12-23T09:58:20.174693+00:00", "submission_ref": "60327337", "status": "SubmissionStatus.PENDING", "public_score": "", "scope": "Pinned existing team submission; no upload or retry performed"}
+{"observed_utc": "2026-12-23T10:13:43.388926+00:00", "submission_ref": "60327337", "status": "SubmissionStatus.COMPLETE", "public_score": "33.54929", "best_returned_completed_ref": "60324981", "best_returned_completed_score": "33.88501", "scope": "Pinned existing team submission and returned page only; no upload or retry performed"}
