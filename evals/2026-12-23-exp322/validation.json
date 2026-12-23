@@ -1,0 +1,30 @@
+{
+  "status": "prototype_gate_only",
+  "python": "3.12.0",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "gradient_test": "PASS: dense four-index convention, all coordinates finite-difference, normalization/radial invariance, full-rank rotation, singular rejection and small joint fit",
+  "continuous_compression_status": "incomplete_stopped_no_evaluated_state",
+  "attempts": [
+    "exp322 initial shape mismatch fixed before retry",
+    "exp322_retry2 full eigendecomposition produced no output within observation window and was terminated with owned process tree"
+  ],
+  "candidate_count": 0,
+  "new_submission": false,
+  "scope": "Benign continuous Chemistry model only; no official candidate, no quantization, no score claim",
+  "files": [],
+  "code": [
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-322\\compress_gate.py",
+      "sha256": "8f3f01e1a9f79fafc1faf69ceecf296e4b6c6ddf01207d2740872a667da9090e"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-322\\joint_model.py",
+      "sha256": "fe0cf2ae36932ba5f7144d1f6f6ce6e4afb824ea5a2acf126b943b7a52c15f73"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-322\\test_joint_model.py",
+      "sha256": "910662dcd5b6da341267ac4ad10795d0519762bd3d798779eae93618e3d8dd9c"
+    }
+  ]
+}
