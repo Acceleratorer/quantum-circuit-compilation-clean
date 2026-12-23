@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "experiment": "exp328",
+  "public_source": "manwithacat/the-real-150k-was-the-friends-we-made",
+  "candidate_archive_sha256": "939a839a227ccbac8f2136c6383c3fc1f389289948f04e6eac93f7591c1efd2d",
+  "changed_members": ["dfthcsos/angle_k_0.kmb", "dfthcsos/angle_k_1.kmb", "dfthcsos/angle_k_7.kmb"],
+  "submission_status": "awaiting Kaggle daily quota reset"
+}
