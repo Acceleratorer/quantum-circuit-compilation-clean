@@ -21,3 +21,10 @@ Download the public output with Kaggle CLI, extract the 18 portfolio members, ru
 ## Status
 
 2026-12-23 preregistered.
+## Results and conclusion
+
+The Gatewood composition improves the retained exp-188 projection by 0.000003264 GM points. Invsqrt and chemistry both passed the official verifier. The DQI file is byte-identical to exp-182 M15, so its 102,400-shot PASS receipt and cost are reused. A direct rerun reached the verifier's `reaction_depth` calculation and failed with `MemoryError: bad allocation`, which is recorded explicitly. The composition is promoted as the best local projected candidate, but it has not been submitted to Kaggle.
+
+## Status
+
+2026-12-23 verified composition and promoted locally.

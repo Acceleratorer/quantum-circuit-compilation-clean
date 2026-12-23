@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\CS116\quantum-circuit-compilation-clean\data\verifiers\dqi\verify_submission_dqi.py", line 501, in <module>
+    main()
+  File "D:\CS116\quantum-circuit-compilation-clean\data\verifiers\dqi\verify_submission_dqi.py", line 485, in main
+    summary = verify(
+              ^^^^^^^
+  File "D:\CS116\quantum-circuit-compilation-clean\data\verifiers\dqi\verify_submission_dqi.py", line 435, in verify
+    'reaction_depth': circuit.reaction_depth(),
+                      ^^^^^^^^^^^^^^^^^^^^^^^^
+MemoryError: bad allocation
