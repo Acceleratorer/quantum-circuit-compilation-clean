@@ -1,0 +1,12 @@
+{
+  "base_submission": "60324981",
+  "base_archive_sha256": "11d093f01ce9d0bb691c795db5605b8162398509986228b3eeecdd763f3f019c",
+  "candidate_archive_sha256": "5249ee033816b75566cdfc66b23a216481ba970daeb712de440cc301eb929c9e",
+  "member_count": 18,
+  "changed_members": [
+    "invsqrt.kmb"
+  ],
+  "unchanged_members": 17,
+  "new_invsqrt_sha256": "f242c80292c007638618799191bfb8e65c37cb71a0f6ef260f69d51f8d13c660",
+  "scope": "Opaque preservation of non-InvSqrt members; no other member parsed"
+}

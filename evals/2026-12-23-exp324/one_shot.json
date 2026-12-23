@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "circuit_sha256": "f242c80292c007638618799191bfb8e65c37cb71a0f6ef260f69d51f8d13c660",
+  "verified_shots": 3133452,
+  "score": 58696.253577071926,
+  "max_toffoli_count": 1513,
+  "full_domain_64shot_checked": false,
+  "new_submission": false
+}

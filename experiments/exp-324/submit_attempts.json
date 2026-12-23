@@ -1,0 +1,11 @@
+{
+  "candidate_archive_sha256": "5249ee033816b75566cdfc66b23a216481ba970daeb712de440cc301eb929c9e",
+  "candidate_invsqrt_sha256": "f242c80292c007638618799191bfb8e65c37cb71a0f6ef260f69d51f8d13c660",
+  "base_submission": "60324981",
+  "attempts": 2,
+  "upload_transferred": true,
+  "create_submission_result": "HTTP 400 Bad Request",
+  "submission_refs_created": [],
+  "retry_policy": "Stopped after two identical API failures; no repeated upload loop",
+  "score_claim": false
+}

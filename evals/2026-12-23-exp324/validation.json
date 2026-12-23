@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "new_public_artifact": true,
+  "limited_pass": true,
+  "whole_input_one_shot_pass": true,
+  "whole_input_cost": 58696.253577071926,
+  "incumbent_whole_input_cost": 58867.64184247379,
+  "component_reduction": 171.3882654018671,
+  "archive_changed_members": [
+    "invsqrt.kmb"
+  ],
+  "archive_unchanged_members": 17,
+  "submission_api_attempts": 2,
+  "submission_refs_created": [],
+  "api_result": "HTTP 400 Bad Request after upload",
+  "new_submission": false,
+  "full64_complete": false,
+  "scope": "InvSqrt numerical member and opaque archive preservation only"
+}

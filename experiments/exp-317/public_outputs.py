@@ -15,6 +15,7 @@ SOURCES = {
     'alex': 'alexchilton/33-89-lb-which-circuits-survive-private-salt',
     'kozy_phase': 'kozykappa/vqcc-33-87811-lb-adaptive-phase-refinement',
     'areeb': 'areebbb/qai-hidden-costs-of-quantum-circuits-33-88501',
+    'areeb_top': 'areebbb/qai-hidden-costs-of-quantum-circuits-33-91788',
 }
 CURRENT = '469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b'
 
