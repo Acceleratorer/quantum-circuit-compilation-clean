@@ -1,0 +1,13 @@
+{
+  "exp": "exp-217",
+  "task": "portfolio",
+  "status": "PENDING",
+  "submission_ref": "60319299",
+  "archive": "tmp/gatewood_out/submission.zip",
+  "archive_sha256": "36871e898abde48e91c431698b3f4c8a10a627e6ad54ee0ec98229ffdb277145",
+  "expected_projected_gm": 33.830331448390034,
+  "public_score": null,
+  "private_score": null,
+  "kaggle_submission": true,
+  "submitted_at": "2026-12-23T06:52:13.110000Z"
+}
