@@ -1,0 +1,41 @@
+{
+  "checked_at_utc": "2026-12-23T13:45:20.761869+00:00",
+  "latest_five": [
+    {
+      "ref": 60327337,
+      "date_utc": "2026-12-23T09:34:23.947000Z",
+      "description": "exp-229 full XOR chemistry 3415 CCX per pass, 78016 PASS, symbolic word and phase checks. Kaliden inverse and M15. Local GM 33.54925",
+      "public_score": "33.54929",
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "ref": 60324981,
+      "date_utc": "2026-12-23T08:40:31.253000Z",
+      "description": "exp-225 Kaliden lower-cost inverse with verified M15 DQI and chemistry; projected 33.88501188",
+      "public_score": "33.88501",
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "ref": 60322681,
+      "date_utc": "2026-12-23T07:59:15.487000Z",
+      "description": "exp-221 Areeb inverse plus independently verified exp212 chemistry",
+      "public_score": "33.88501",
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "ref": 60321813,
+      "date_utc": "2026-12-23T07:39:17.577000Z",
+      "description": "exp-219 Areeb 33.88501 inverse replacement with retained M15",
+      "public_score": "33.88501",
+      "status": "SubmissionStatus.COMPLETE"
+    },
+    {
+      "ref": 60319299,
+      "date_utc": "2026-12-23T06:52:13.110000Z",
+      "description": "exp-212 best verified portfolio; score probe",
+      "public_score": "33.83037",
+      "status": "SubmissionStatus.COMPLETE"
+    }
+  ],
+  "quota_observation": "Five COMPLETE submissions exist on 2026-12-23 UTC; exp327 was not retried while quota remained exhausted. Submit runner is ready."
+}
