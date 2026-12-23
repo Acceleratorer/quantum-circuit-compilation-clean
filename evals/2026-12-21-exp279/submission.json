@@ -1,0 +1,11 @@
+[
+  {
+    "ref": 60229460,
+    "fileName": "submission.zip",
+    "date": "2026-12-21T16:46:26.620000",
+    "description": "exp279: Atakan Apache InvSqrt2dc42c7a; upstream2x200540928PASS, local all-x1shot and two64shot limitedPASS;18member SHA/CRC, other17 unchanged. Local full64shot checks running.",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.68119",
+    "privateScore": ""
+  }
+]

@@ -1,0 +1,11 @@
+# Exp-230 • Reuse InvSqrt scratch after measurement resets
+
+Run `python test_lifetimes.py`, then `python lifetimes.py path/to/circuit.kmb path/to/submission.zip`. Passing a directory instead scans its files named `invsqrt.kmb` and deduplicates them by SHA-256. The CLI prints resource measurements without saving a new circuit. `compact` returns the rewritten Kickmix circuit for further use.
+
+The x register is pinned, with its wire order preserved. A scratch lifetime starts at first use and ends at an unconditional HMR outside every condition block. Remaining lifetimes extend to the circuit end. After a reset the physical wire is zero, so a later lifetime may use it without extra gates. Conditional measurements and measurements inside nested condition blocks do not release a wire. Greedy interval allocation minimizes wire count for these fixed lifetimes. Every quantum-wire reference is rewritten while preserving classical bits and instruction order.
+
+The [inventory](../../evals/2026-12-20-exp230/survey.jsonl) covers 23 distinct local binaries. The current exp-208 inverse remains 36 qubits across 977 scratch lifetimes. Two large circuits shrink by one wire, from 260 to 259 and from 259 to 258. Other inventoried circuits do not shrink. The [separate parent record](../../evals/2026-12-20-exp230/parent.jsonl) identifies the retained inverse.
+
+Tests cover a five-to-four-wire toy circuit on all eight inputs repeated 128 times, plus a check that a nested reset does not release a wire. The [three real-circuit comparisons](../../evals/2026-12-20-exp230/comparisons.jsonl) use 128 matched shots each, including magnitude boundaries. They reproduce the exact tracked phases and executed Toffoli counts, restore x and leave scratch zero. These are sampled implementation checks and do not replace the full official accuracy verifier. No transformed circuit was submitted.
+
+An older source report lists a 62-qubit polynomial inverse with cost about 96,958. Its corresponding binary was not found in the staged source directory or local named-binary inventory, so that circuit was not reallocated. The 23-circuit inventory does not cover every inverse component inside all local ZIP files. Further reductions could require rescheduling or recomputation instead of this reset-only allocation pass.

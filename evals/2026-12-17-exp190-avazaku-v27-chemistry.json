@@ -1,0 +1,28 @@
+{
+  "experiment": "exp-190",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "source_kernel": "avazaku/gauge-prox-sign-copy-qrom",
+  "base_experiment": "exp-186",
+  "changed_member": "dfthcsos/submission.npz",
+  "archive_sha256": "762309cae137d8b5172f8d4adb2175044d82afe36c24af80328de306912e6c6e",
+  "archive_members": 18,
+  "zip_crc": "PASS",
+  "official_chemistry_verifier": {
+    "status": "PASS",
+    "cost": 244110462.30828372,
+    "lambda_eff": 46.86222066884434,
+    "toffolis": 12862,
+    "qubits": 405,
+    "shots": 78016
+  },
+  "retained_costs": {
+    "invsqrt": 60094.03164783273,
+    "dqi": 305001573287.28357
+  },
+  "baseline_chemistry_cost": 244110462.7139651,
+  "projected_local_gm": 33.63905277490588,
+  "baseline_local_gm": 33.6390527563,
+  "submission_created": false,
+  "decision": "verified local cost improvement, below public display resolution",
+  "local_evidence": "tmp/exp190_avazaku_hybrid/build-receipt.json"
+}

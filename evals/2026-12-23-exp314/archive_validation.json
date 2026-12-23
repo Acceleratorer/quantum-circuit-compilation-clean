@@ -1,0 +1,24 @@
+{
+  "scope": "Independent benign Chemistry experiments 312-314 only",
+  "checks": [
+    "exp-312: archived hashes and Python syntax verified",
+    "exp-313: archived hashes and Python syntax verified",
+    "exp-314: archived hashes and Python syntax verified"
+  ],
+  "tests": [
+    {
+      "path": "experiments/exp-312/test_profiles.py",
+      "exit_code": 0,
+      "stdout": "PASS: all32 partial-domain high functions, canonical inversion, mixed-bank and pass-dependence rejection",
+      "sha256": "fb30700623e399f4f6825191f2c520714da13e85936804d0663c654d111ad305"
+    },
+    {
+      "path": "experiments/exp-314/test_rank_shapes.py",
+      "exit_code": 0,
+      "stdout": "PASS: indefinite spectrum, rank truncation and independent rotated-matrix residual",
+      "sha256": "0a81a853edf2b4b60bbfe1e9aa92a61e37f55276821d4b1f5dccc88cce140f63"
+    }
+  ],
+  "full_experiments_rerun": false,
+  "new_submission": false
+}

@@ -1,0 +1,29 @@
+{
+  "experiment": "exp-178-rdaccel-ozertuu-hedge",
+  "created_utc": "2026-12-14T09:16:26Z",
+  "objective": "Record the independently assembled public hedge submission tested alongside exp-176.",
+  "source": "rdaccel/qcc-33-63341-bundle-ozertuu; exact public source ref 59839490",
+  "archive": {
+    "path": "tmp/submit_rdaccel_3363341/submission.zip",
+    "members": 18,
+    "testzip": "PASS",
+    "sha256": "5e30f01c6de11cee3151ce00076353661c78d368f430046c80a4a8da6cd3c43d"
+  },
+  "components": {
+    "dqi_sha256": "de246c6a",
+    "invsqrt_sha256": "8c58a7af",
+    "chemistry_sha256": "b7a04382"
+  },
+  "submission": {
+    "competition": "google-verifiable-quantum-circuit-compilation",
+    "ref": 59858491,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": 33.63341
+  },
+  "comparison": {
+    "champion_ref": 59858668,
+    "champion_score": 33.63508,
+    "delta_public_score": -0.00167,
+    "decision": "retain_exp176_champion"
+  }
+}

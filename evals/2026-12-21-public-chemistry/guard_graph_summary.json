@@ -1,0 +1,24 @@
+{
+  "source_url": "https://www.kaggle.com/code/omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u",
+  "api_last_run_time": "2026-12-20T14:09:52.340000",
+  "inspection_time_utc": "2026-12-21T08:02:34.067874+00:00",
+  "source_current_bundle_sha256_reported_by_prior_audit": "6b4a17a687ef6f2bbe269b85a9ef1662ed7684132807df22c063f92a4c3835ea",
+  "fresh_chemistry_member_hashes_match_prior_audit": 16,
+  "retained_bundle_sha256": "6799c3f521c5bc1722c8a225df00aefb31fc972390394cd2b6fa1fcc98c04ba1",
+  "conclusion": "Clifford X/CX rewrite with identical ordered CCX/HMR/Z/CZ anchor operations; same reachable CCX control and product truths in all15 loaders. No new reachable nonlinear graph.",
+  "operation_delta": {
+    "CX": -90822,
+    "X": -472,
+    "CCX": 0,
+    "HMR": 0,
+    "Z": 0,
+    "CZ": 0,
+    "total": -91294
+  },
+  "limitations": [
+    "Selective dfthcsos ZIP range retrieval prevents independent full-bundle hash calculation; all16 actual chemistry member hashes match prior fresh audit.",
+    "Boolean reachable forward/reverse check ignores Z/CZ phase behavior and invalid addresses; phase operations are unchanged ordered anchors.",
+    "Canonical X/CX block maps differ on unrestricted wire states, so this is not a full-Hilbert-space equivalence proof.",
+    "No official verifier rerun, notebook execution, optimization deletion scan, or submission was performed."
+  ]
+}

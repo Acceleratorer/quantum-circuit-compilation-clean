@@ -1,0 +1,11 @@
+{
+  "observed_utc": "2026-12-22T04:04:17.509549+00:00",
+  "source_hashes": {
+    "rescale.py": "160ec3e1151cd07e4b0f155b1dc512123c73b14d7044e66a594bf6c90d1f2ac1",
+    "test_rescale.py": "066bb069675889b5a23668c5ca6e301abd7a8e5e734a9091be89db5780879932"
+  },
+  "unit_check": "PASS",
+  "production_run": "COMPLETE",
+  "native_verification_run": false,
+  "submission_made": false
+}

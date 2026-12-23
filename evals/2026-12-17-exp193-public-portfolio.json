@@ -1,0 +1,29 @@
+{
+  "experiment": "exp-193",
+  "date": "2026-12-17",
+  "kind": "portfolio",
+  "status": "complete",
+  "source": "kozykappa/vqcc-33-64305-lb-chemistry-refit-5-815e-6",
+  "kaggle_ref": "60017012",
+  "description": "Exact public 33.64305 portfolio; 18-member ZIP; CRC PASS.",
+  "archive_sha256": "928493f4e1f9370f1bc0ea4d505e2d36cd7e5cb4335eff33f84a3c65369364ae",
+  "components": {
+    "invsqrt": "f926b359206ae809acbf7fd62ea7c4f178004359bb5292421210dd84182d5452",
+    "dqi": "d601314dfb34d01c33a2058148219fa518a7ec0c389f4e071dedfa78b0902799",
+    "chemistry": "e6984b4a57882ac0bbbfe8cc5bd08cd8b9f196714688770ce0efdb4a4f190b02"
+  },
+  "chemistry_verifier": {
+    "status": "PASS",
+    "score": 244110304.1264238,
+    "lambda_eff": 46.86219030245547,
+    "toffoli_count": 12862.0,
+    "num_qubits": 405,
+    "verified_shots": 78016
+  },
+  "public_expected_score": 33.64305,
+  "notes": "Full DQI and InvSqrt gates were launched locally; exact public hashes match the published receipt.",
+  "terminal_public_score": 33.64305,
+  "terminal_rank": 316,
+  "terminal_leaderboard_snapshot": "2026-12-17 15:57 UTC",
+  "top1_at_terminal_poll": 36.64949
+}

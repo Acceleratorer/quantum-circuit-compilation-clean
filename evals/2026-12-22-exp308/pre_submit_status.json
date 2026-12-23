@@ -1,0 +1,11 @@
+{
+  "observed_utc": "2026-12-22T15:58:47.473835+00:00",
+  "best_completed": {
+    "ref": "60252445",
+    "publicScore": "33.68499",
+    "status": "SubmissionStatus.COMPLETE",
+    "date": "2026-12-22 03:20:09.877000"
+  },
+  "exp308_existing_refs": [],
+  "observed_submission_count": 50
+}

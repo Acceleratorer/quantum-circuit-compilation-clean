@@ -1,0 +1,19 @@
+{
+  "initial_error": 0.020545881146715402,
+  "bits": [
+    0,
+    1,
+    2
+  ],
+  "bank_size": 16,
+  "rounds": [
+    {
+      "sweep": 1,
+      "exact": 0,
+      "candidates": 0,
+      "accepted": [],
+      "error": 0.020545881146715357,
+      "changed_entries": 0
+    }
+  ]
+}

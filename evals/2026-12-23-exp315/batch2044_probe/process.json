@@ -1,0 +1,18 @@
+{
+  "command": [
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "tmp/competition_data_refresh/verifiers/invsqrt/verify_submission_invsqrt.py",
+    "tmp/exp315/inputs/invsqrt.kmb",
+    "--max-x",
+    "2044",
+    "--shots-per-x",
+    "1",
+    "--batch-size",
+    "2044",
+    "--max-workers",
+    "1"
+  ],
+  "exit_code": 0
+}

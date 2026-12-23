@@ -1,0 +1,28 @@
+{
+  "experiment": "exp-195",
+  "date": "2026-12-17",
+  "status": "submitted_pending",
+  "baseline": {"submission_ref": 60017012, "public_score": 33.64305, "rank_at_poll": 316},
+  "submission": {"submission_ref": 60019461, "status_at_record": "PENDING", "description": "exp-195 best public portfolio: f926 InvSqrt + d601 DQI + e698 chemistry; Alex 33.64 audit archive"},
+  "selected_archive": {
+    "source": "alexchilton/33-64-lb-which-circuits-survive-private-salt",
+    "path": "tmp/research_20261217_exp195/0/submission.zip",
+    "sha256": "2c0b8ea7f49dc4a86ea336c39c42234f7e719f25118dfa060fd62fde17d18065",
+    "members": 18,
+    "circuits": {
+      "invsqrt": "f926b359206ae809acbf7fd62ea7c4f178004359bb5292421210dd84182d5452",
+      "dqi": "d601314dfb34d01c33a2058148219fa518a7ec0c389f4e071dedfa78b0902799",
+      "chemistry": "e6984b4a57882ac0bbbfe8cc5bd08cd8b9f196714688770ce0efdb4a4f190b02"
+    }
+  },
+  "candidates": [
+    {"source": "alexchilton/33-64-lb-which-circuits-survive-private-salt", "result": "selected; same best circuit hashes"},
+    {"source": "goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6430", "result": "same best circuit hashes; local estimate 33.64305"},
+    {"source": "kozykappa/vqcc-33-64305-lb-chemistry-refit-5-815e-6", "result": "same chemistry family; public estimate 33.6430505103"},
+    {"source": "mizeroluckygall/quantum-circuits-gauge-prox-region-dqi", "result": "same best circuit hashes"},
+    {"source": "mzishran/google-quantum-ai-quadratic-loader-fusion", "result": "worse local costs: invsqrt 60094.03165, dqi 305004909445.02, chemistry 244110463.54"},
+    {"source": "dennis6886/qcc-verified-circuit-refit-lab", "result": "worse chemistry cost 244110440.08"}
+  ],
+  "leaderboard_top1_at_record": {"team": "Entangled Team", "submission_ref": 60001642, "score": 36.64949},
+  "verification": {"chemistry": "PASS", "chemistry_cost": 244110304.1264238, "chemistry_lambda_eff": 46.86219030245547, "chemistry_toffolis": 12862, "chemistry_qubits": 405, "verified_shots": 78016}
+}

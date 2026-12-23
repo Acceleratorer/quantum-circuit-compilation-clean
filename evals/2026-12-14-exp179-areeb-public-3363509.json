@@ -1,0 +1,41 @@
+{
+  "experiment": "exp-179-areeb-public-3363509",
+  "created_utc": "2026-12-14T12:17:09Z",
+  "objective": "Validate and submit the public Areeb 33.63509 archive as a candidate improvement over exp-176.",
+  "source": {
+    "kernel": "areebbb/qai-beyond-the-quantum-frontier-33-63509",
+    "source_version": 382625456,
+    "source_score": 33.63509
+  },
+  "archive": {
+    "path": "tmp/exp179_areeb_download/submission.zip",
+    "members": 18,
+    "testzip": "PASS",
+    "size_bytes": 200848738,
+    "sha256": "cac04f24d06c60e02ad3ea8efdf66d74f2823b11c128cc74021a85fabcceae6f"
+  },
+  "components": {
+    "dqi_sha256": "de246c6aac93e971d46258b0a556933ad56beb9ef889d8310aa628b28a2ac470",
+    "invsqrt_sha256": "db223fc413c52afa288d048c94b6e156bc7b1f89c530bbf61ca7c7104e2178cc",
+    "chemistry_sha256": "2cd1e4fe0fce49c5b9a18a1eeaa59d562c0cb5785437a033de521bb309ec71df"
+  },
+  "submission": {
+    "competition": "google-verifiable-quantum-circuit-compilation",
+    "ref": 59866081,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": 33.63509
+  },
+  "comparison": {
+    "champion_ref": 59858668,
+    "champion_score": 33.63508,
+    "delta_public_score": 1e-05,
+    "decision": "promote_exp179_champion"
+  },
+  "verification": {
+    "local_sha256_match": true,
+    "source_verification": "PASS",
+    "inverse_checks": "PASS",
+    "chemistry_check": "PASS",
+    "dqi_check": "PASS"
+  }
+}

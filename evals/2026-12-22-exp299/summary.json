@@ -1,0 +1,170 @@
+{
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "compiler_span_source_sha256": "b183352b347455bd121c2e3cd5587f72b82ebfb1c94b0ccce494c5c16465f04f",
+  "helper_sha256": "3891a63a6ec25cd1e09e42dc6428eacd8ddd2d4f7bed75175ea2f470f27889eb",
+  "settings": {
+    "slots": [
+      0,
+      7,
+      14
+    ],
+    "max_windows_per_slot": 3,
+    "max_signals": 192,
+    "max_pairs": 20000,
+    "seconds_per_search": 12
+  },
+  "status": "complete",
+  "slots": [
+    {
+      "slot": 0,
+      "parent_sha256": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+      "parent_toffoli": 244,
+      "candidate_toffoli": 244,
+      "saved": 0,
+      "exact_replay": true,
+      "qubits": 128,
+      "windows": [
+        {
+          "removed_word_ccx": 29,
+          "accepted": false,
+          "target_feature_rank": 29,
+          "affine_control_rank": 99,
+          "mutable_targets": 30,
+          "reason": "fixed_pool_feature_rank_has_no_gate_budget",
+          "start_op": 36843,
+          "end_op": 42698
+        },
+        {
+          "removed_word_ccx": 27,
+          "accepted": false,
+          "target_feature_rank": 27,
+          "affine_control_rank": 99,
+          "mutable_targets": 30,
+          "reason": "fixed_pool_feature_rank_has_no_gate_budget",
+          "start_op": 0,
+          "end_op": 13134
+        },
+        {
+          "removed_word_ccx": 6,
+          "accepted": false,
+          "target_feature_rank": 6,
+          "affine_control_rank": 100,
+          "mutable_targets": 29,
+          "reason": "fixed_pool_feature_rank_has_no_gate_budget",
+          "start_op": 35055,
+          "end_op": 36770
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "parent_sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+      "parent_toffoli": 239,
+      "candidate_toffoli": 239,
+      "saved": 0,
+      "exact_replay": true,
+      "qubits": 128,
+      "windows": [
+        {
+          "removed_word_ccx": 31,
+          "accepted": false,
+          "target_feature_rank": 30,
+          "affine_control_rank": 99,
+          "mutable_targets": 30,
+          "signals": 1024,
+          "pairs_tested": 81674,
+          "product_feature_rank": 15,
+          "search_seconds": 12.002447299999403,
+          "reason": "pair_or_time_budget",
+          "dictionary": {
+            "unique_original_controls": 62,
+            "representable_original_controls": 62,
+            "expanded_available_signals": 2051,
+            "selected_signals": 1024,
+            "seed": 299
+          },
+          "start_op": 36304,
+          "end_op": 42596
+        },
+        {
+          "removed_word_ccx": 26,
+          "accepted": false,
+          "target_feature_rank": 26,
+          "affine_control_rank": 99,
+          "mutable_targets": 30,
+          "reason": "fixed_pool_feature_rank_has_no_gate_budget",
+          "start_op": 0,
+          "end_op": 13416
+        },
+        {
+          "removed_word_ccx": 5,
+          "accepted": false,
+          "target_feature_rank": 5,
+          "affine_control_rank": 100,
+          "mutable_targets": 29,
+          "reason": "fixed_pool_feature_rank_has_no_gate_budget",
+          "start_op": 34839,
+          "end_op": 36233
+        }
+      ]
+    },
+    {
+      "slot": 14,
+      "parent_sha256": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+      "parent_toffoli": 199,
+      "candidate_toffoli": 199,
+      "saved": 0,
+      "exact_replay": true,
+      "qubits": 128,
+      "windows": [
+        {
+          "removed_word_ccx": 116,
+          "accepted": false,
+          "target_feature_rank": 23,
+          "affine_control_rank": 104,
+          "mutable_targets": 25,
+          "signals": 1024,
+          "pairs_tested": 90278,
+          "product_feature_rank": 0,
+          "search_seconds": 12.000087200000053,
+          "reason": "pair_or_time_budget",
+          "dictionary": {
+            "unique_original_controls": 232,
+            "representable_original_controls": 232,
+            "expanded_available_signals": 27131,
+            "selected_signals": 1024,
+            "seed": 299
+          },
+          "start_op": 0,
+          "end_op": 29416
+        },
+        {
+          "removed_word_ccx": 1,
+          "accepted": false,
+          "target_feature_rank": 1,
+          "affine_control_rank": 107,
+          "mutable_targets": 14,
+          "reason": "fixed_pool_feature_rank_has_no_gate_budget",
+          "start_op": 29964,
+          "end_op": 31565
+        },
+        {
+          "removed_word_ccx": 0,
+          "accepted": false,
+          "reason": "no_word_ccx",
+          "start_op": 29418,
+          "end_op": 29496
+        }
+      ]
+    }
+  ],
+  "search_override": {
+    "max_signals": 1024,
+    "max_pairs": 200000,
+    "seconds": 12,
+    "seed": 299,
+    "search_sha256": "59b1470b980fe0d4157d07d2d198c33891d7eb4776f3e03e5a3107a72d589512"
+  },
+  "elapsed_seconds": 32.71375790000002,
+  "scope": "Three largest phase-free windows per selected slot. Fixed unchanged end-state controls and target-minimal independent product bases only. Rank skips do not exclude mutable-control or other nonlinear circuits. Full symbolic replay, no native verifier or submission yet."
+}

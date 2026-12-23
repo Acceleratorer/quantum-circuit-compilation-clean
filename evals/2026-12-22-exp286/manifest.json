@@ -1,0 +1,41 @@
+{
+  "pid": 7200,
+  "start_utc": "2026-12-22T02:55:10.345312+00:00",
+  "status": "complete",
+  "source_body": "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\exp284\\best_body.npz",
+  "source_body_sha256": "0fe26d7b732efec46a07c5456931e7495833852886d3208ed4a9142a77d77d5e",
+  "baseline_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "target_sha256": "ebf93a164b67d5e2aed426c0302c9cedb0a7ccb785c394e71d2cf0653ab9814e",
+  "settings": {
+    "max_cycles": 4,
+    "weight_max_iterations": 200,
+    "weight_seconds": 120,
+    "grid_max_moves": 60,
+    "grid_seconds": 90,
+    "global_seconds": 900,
+    "initial_grid_seed": 286,
+    "stagnation_Ha": 1e-05,
+    "stagnant_cycles": 2,
+    "checkpoint_weight_iterations": 10,
+    "accuracy_gate_Ha": 0.02
+  },
+  "helpers": {
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\github_publish\\experiments\\exp-282\\grid.py": "2f35bcc81fb0ac2929abb1067d1c9774e8d84465164ad76b29fcff6cc767238e",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\github_publish\\experiments\\exp-283\\refit.py": "e8dcc6a91c05c98db0ff86a092d8b5de1cb0179c33a5faead88a0e4620cb8269",
+    "D:\\Code\\Kaggle\\competitions\\Google Quantum AI\\tmp\\github_publish\\experiments\\exp-236\\continuous.py": "798b5d7d3871155c24bab256a040877c79a9cbc9a75c79ac2f2c7b2defe3ea7c"
+  },
+  "runner_sha256": "f3ef3a11b2d27fec798ab963a55b912eac2a7570684be3a54c048d3e2b274663",
+  "blas_threads": "2",
+  "initial_direct_error2_Ha": 0.18334422311893284,
+  "setup_seconds": 37.793177300000025,
+  "current_cycle": 4,
+  "current_phase": "grid",
+  "reason": "cycle_limit",
+  "final_direct_error2_Ha": 0.16024443474151925,
+  "best_body_sha256": "46b26fea566fea5f6f29c550bcdb6fc6cbe921e879c800d1c82b24df553cf0d7",
+  "completed_cycles": 4,
+  "completed_phases": 8,
+  "global_seconds": 595.129889,
+  "gate_pass": false,
+  "scope": "H2 feasibility only; no offsets, one-body, lambda, score, compile or native run"
+}

@@ -1,0 +1,13 @@
+Original upstream builder acknowledged first: Syed Asad Ali.
+https://www.kaggle.com/datasets/syed3000/vqcc-own-circuit-portfolio
+
+1. Inverse Square Root (`invsqrt/cleanroom_r24_slot1_r23_7_ch0x3cc3_q36.kmb`, 36Q, 59,357.14 pts):
+   - Clean-room from-source construction (`invsqrt/builder/`) with 33-rotation HiGHS LP angles
+     and prototype `m = 7` `U19` modules (`invsqrt/frontier_m7_u19_wip/`), verified on unmodified
+     `verify_submission_invsqrt.py` over dual salts (100,270,464 shots each, 0 failures).
+   - Upstream portfolio & community lineage: Syed Asad Ali, Team ThemBones, Elias T.-H. Shieh,
+     Aaron Flouro, and contributors.
+
+Source: maoxin123/qcc-33-795-open-challenge-falsification-ledger
+Licensed under Apache-2.0; see UPSTREAM_LICENSE.txt.
+Relevant InvSqrt section preserved from upstream NOTICE, SHA-256 a9128e3c3549b6b5ece09360e2901f4d74f7305dcb825c7aa0787921684ba1be.

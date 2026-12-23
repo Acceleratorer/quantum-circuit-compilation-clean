@@ -1,0 +1,24 @@
+{
+  "source_member": "google-verifiable-quantum-circuit-compilation-publicleaderboard-2026-12-21T15:22:08.csv",
+  "total_teams": 5355,
+  "total_csv_rows": 5356,
+  "excluded_rank_zero_rows": 1,
+  "leader": {
+    "Rank": "1",
+    "TeamId": "17180610",
+    "TeamName": "Entangled Team",
+    "LastSubmissionDate": "2026-12-19 18:41:25",
+    "Score": "36.97325",
+    "SubmissionCount": "163",
+    "TeamMemberUserNames": "jackvd,jsday96,maciejsypetkowski,tonylica,yeoyunsianggeremie"
+  },
+  "our_team": {
+    "Rank": "378",
+    "TeamId": "17349145",
+    "TeamName": "Accelra",
+    "LastSubmissionDate": "2026-12-21 13:50:11",
+    "Score": "33.67782",
+    "SubmissionCount": "78",
+    "TeamMemberUserNames": "accelra,finnvnoi"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "recorded_utc": "2026-12-22T05:21:28.627461+00:00",
+  "syed": {
+    "url": "https://www.kaggle.com/datasets/syed3000/vqcc-own-circuit-portfolio",
+    "files": [
+      {
+        "path": "tmp\\public_safe_refresh\\syed_chem_generator_20261222\\dfthcsos_generator\\dfthcsos_generator\\rebuild.py",
+        "sha256": "b26833d6baa662df2d24b58ad98ded7d26be08602e5996e316f584e73d26f879",
+        "bytes": 3730,
+        "top_level_imports": [
+          "pathlib",
+          "argparse",
+          "hashlib",
+          "json",
+          "os",
+          "sys",
+          "numpy",
+          "kickmix",
+          "emit_k0c",
+          "emit_plan"
+        ],
+        "parsed_not_executed": true
+      },
+      {
+        "path": "tmp\\public_safe_refresh\\syed_chem_generator_20261222\\dfthcsos_generator\\dfthcsos_generator\\compiler\\stream_compact.py",
+        "sha256": "074807f37a58fb69e0c4ce7a36a01fa690daf9ac32a69a030b64dc28f2a2d614",
+        "bytes": 14394,
+        "top_level_imports": [
+          "own_guard",
+          "extract_matching"
+        ],
+        "parsed_not_executed": true
+      }
+    ],
+    "comparison_sha256": "f2741a8c05b5f08e75e96f912903efefa31913870a049f208f8b9e7490490b85",
+    "upstream_reported_cost": 295006518.9699476,
+    "upstream_loader_toffoli_per_pass": 4028,
+    "upstream_rows": 1220,
+    "upstream_word_bits": 8,
+    "retained_rows": 1219,
+    "retained_word_bits": 7,
+    "retained_loader_toffoli_per_pass": 3220,
+    "decision": "Not a drop-in generator for retained shape/word width; code not executed"
+  },
+  "thembones": {
+    "url": "https://www.kaggle.com/datasets/danishlynxthembones/vqcc-thembones-milestone-generators",
+    "files": [
+      {
+        "path": "tmp\\public_safe_refresh\\thembones_chem_full_20261222\\chem\\tools\\chem_ld2_engine.py",
+        "sha256": "ee079b4d50b89fcd2df27bbdbebe1c7510de839be34f34210576ecbfee4ac24b",
+        "bytes": 12227,
+        "top_level_imports": [
+          "__future__",
+          "os",
+          "sys",
+          "chem_loaders_core"
+        ],
+        "parsed_not_executed": true
+      },
+      {
+        "path": "tmp\\public_safe_refresh\\thembones_chem_full_20261222\\chem\\tools\\chem_ld2_engx.py",
+        "sha256": "5bf1c63d857d3ace57d7d04ebb784400384d5d1a176d4c1b65cac6f46b9d78c0",
+        "bytes": 65792,
+        "top_level_imports": [
+          "__future__",
+          "os",
+          "random",
+          "sys",
+          "time",
+          "numpy",
+          "numba",
+          "chem_loaders_core",
+          "chem_loaders_core"
+        ],
+        "parsed_not_executed": true
+      },
+      {
+        "path": "tmp\\public_safe_refresh\\thembones_chem_full_20261222\\chem\\tools\\chem_c3_emit5dead.py",
+        "sha256": "4c59a913a9f91abbbdfb09ef9cb2f1c9093429eb7ed497f5fb3d298c70423f98",
+        "bytes": 14481,
+        "top_level_imports": [
+          "argparse",
+          "json",
+          "os",
+          "sys",
+          "numpy",
+          "chem_loaders_core",
+          "chem_ld2_wwidth",
+          "chem_ld2_c4"
+        ],
+        "parsed_not_executed": true
+      }
+    ],
+    "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "decision": "Richer source than the existing wrapper; imports, helper dependencies, input-plan compatibility and bounded execution remain to be established before use"
+  },
+  "scope": "Selective Chemistry source downloads and inert AST inspection only. No downloaded generator imported/executed, no output circuit, native verifier run, archive or submission. This does not identify a generator matching the retained staged loader."
+}

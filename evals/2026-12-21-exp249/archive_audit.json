@@ -1,0 +1,21 @@
+{
+  "baseline_archive_sha256": "6799c3f521c5bc1722c8a225df00aefb31fc972390394cd2b6fa1fcc98c04ba1",
+  "archive_sha256": "efc0bf917d6622fc22b2fc78d7d3db683e3e3e9bf03af07c58fe44797bc5d824",
+  "member_count": 18,
+  "crc_checked_by_streaming": true,
+  "changed_members": [
+    "invsqrt.kmb"
+  ],
+  "unchanged_member_count": 17,
+  "old_inv_sha256": "25090d7b9d851fea509636d12b3aa514a6856923ec01f1d42b2f7fe68f9376d2",
+  "new_inv_sha256": "56938053beb580577bfbd63c43619f4cb80f5b9ed845e6838626166d17e809e5",
+  "full_receipt_provenance": "upstream",
+  "full_receipt_costs": {
+    "default": 60004.05626249892,
+    "alternate": 60004.04555944184
+  },
+  "local_functional_check_shots": 1254400,
+  "conservative_cost": 60004.05626249892,
+  "baseline_inv_cost": 60049.04091136321,
+  "projected_score": 33.6571666513738
+}

@@ -1,0 +1,10 @@
+{
+  "directory": "tmp/exp315/all_x_one_shot_batch4",
+  "status": "incomplete_not_verified",
+  "observation": "No matching audit/verifier process found after session loss; no process receipt, empty metrics and stderr. Original directory retained. This is not a native PASS.",
+  "files": {
+    "identity.json": 816,
+    "metrics.json": 0,
+    "stderr.log": 0
+  }
+}

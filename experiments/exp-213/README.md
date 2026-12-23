@@ -1,0 +1,7 @@
+# Exp-213 • Bounds on the final InvSqrt routing network
+
+The input is [KozyKappa's public notebook](https://www.kaggle.com/code/kozykappa/vqcc-33-64876-early-carry-reuse) as downloaded on 20 December 2026, titled *Searching for a 27-switch inverse circuit*. Its data describe the exp-208 InvSqrt ending. Run `python experiments/exp-213/switch_bounds.py notebook.ipynb`. The script parses the literal routing data without executing the notebook.
+
+For any subset of the 11 routing patterns, fix one pattern as the anchor. Stack the differences between each other data map and the anchor over GF(2). When a switch setting is common to the subset, the same invertible row operation applies throughout and preserves stacked rank. A varying rank-one switch adds at most one new row direction, since every changed data map can be written as the common update plus a multiple of the same parity evaluated on the anchor. The number of varying switches must therefore cover that rank.
+
+We minimize total control counts with all 63 nonzero XOR combinations of the source control patterns, using one inequality per subset of at least two patterns. [The results](../../evals/2026-12-20-exp213/summary.json) reproduce the pairwise bounds and extend 55 constraints to 2,036. The last 20 switches still need at least 19, and all 28 need at least 27 under this model. Reaching either bound requires constructing the actual ordered switches and verifying the resulting circuit.

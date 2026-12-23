@@ -1,0 +1,74 @@
+{
+  "comparisons": [
+    {
+      "salt": "",
+      "exact_entire_metrics_equal": true,
+      "metrics": {
+        "status": "PASS",
+        "score": 59875.89598670107,
+        "toffoli_equivalent": 1663.2193329639185,
+        "toffoli_count": 1426.255385044643,
+        "max_toffoli_count": 1621,
+        "t_count": 4.4926171875,
+        "rotation_count": 33.0,
+        "rotation_eps": 3.0347130770273516e-13,
+        "num_qubits": 36,
+        "reaction_depth": 1491,
+        "num_ops": 31585,
+        "verified_shots": 1254400,
+        "worst_error_over_tolerance": 0.9988234118645649,
+        "worst_x": 484,
+        "circuit_sha256": "2dc42c7a14a29cb806efc456e1f0eee5ce9c2dc44d1471572c69fbb2ca1781a2"
+      }
+    },
+    {
+      "salt": "exp280-alternate",
+      "exact_entire_metrics_equal": true,
+      "metrics": {
+        "status": "PASS",
+        "score": 59875.9467767202,
+        "toffoli_equivalent": 1663.2207437977834,
+        "toffoli_count": 1426.2561415816326,
+        "max_toffoli_count": 1621,
+        "t_count": 4.495234375,
+        "rotation_count": 33.0,
+        "rotation_eps": 3.0347130770273516e-13,
+        "num_qubits": 36,
+        "reaction_depth": 1491,
+        "num_ops": 31585,
+        "verified_shots": 1254400,
+        "worst_error_over_tolerance": 0.9988234118645649,
+        "worst_x": 484,
+        "circuit_sha256": "2dc42c7a14a29cb806efc456e1f0eee5ce9c2dc44d1471572c69fbb2ca1781a2"
+      }
+    }
+  ],
+  "manifests": {
+    "default": {
+      "state": "complete",
+      "workers": 2,
+      "settings_sha256": "6ae1fd2329f5c74fa9bccc2a62ae7ee1f788d8fb3490963b51f81568831a980b",
+      "note": "Own-job checkpoint only; no auto-resume or background service",
+      "child_pids": [
+        27348,
+        36312
+      ],
+      "task_count": 77,
+      "task_sha256": "78fe760bcabb942fdf030199615da7d156b4ca53d77550da2f7c7e88818abdd2",
+      "validated_task_count": 77
+    },
+    "alternate": {
+      "state": "complete",
+      "workers": 2,
+      "settings_sha256": "7e61efb4fc7956169339c14fad2f2a59a13db84f782fb46fd406ea24c727654e",
+      "note": "Own-job checkpoint only; no auto-resume or background service",
+      "child_pids": [
+        2440,
+        43900
+      ],
+      "task_count": 77,
+      "task_sha256": "45f614dd228294421c4bdbc693d22eaa30b13b039fbff5014e16cf63325a1abe",
+      "validated_task_count": 77
+    }
+  }
+}

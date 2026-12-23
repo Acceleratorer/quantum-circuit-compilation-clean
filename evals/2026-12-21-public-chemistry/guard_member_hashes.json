@@ -1,0 +1,82 @@
+[
+  {
+    "name": "dfthcsos/angle_k_0.kmb",
+    "bytes": 439088,
+    "sha256": "5cde5113cfa99b0279a4e33db643edc36db456ece9ad7dfc49ca09a25897e321"
+  },
+  {
+    "name": "dfthcsos/angle_k_1.kmb",
+    "bytes": 444196,
+    "sha256": "a8e3887ddc64a48960892cf0e66aba6387926739643cca129d35e01787ab6757"
+  },
+  {
+    "name": "dfthcsos/angle_k_10.kmb",
+    "bytes": 257389,
+    "sha256": "284a0d95043dfbce8b7d8325fc9d3a5507f6a449d14707107786d21f48c2dd78"
+  },
+  {
+    "name": "dfthcsos/angle_k_11.kmb",
+    "bytes": 429673,
+    "sha256": "1464b7766d2f78a9df5367e88a8d66da09dd02b1e06aad3673ddd43aeb503141"
+  },
+  {
+    "name": "dfthcsos/angle_k_12.kmb",
+    "bytes": 267228,
+    "sha256": "61f2033af7fc73a6421ba27cf76482ed42d07e3ce36114c748e56d5d10bedc41"
+  },
+  {
+    "name": "dfthcsos/angle_k_13.kmb",
+    "bytes": 264005,
+    "sha256": "20597a039702a355395f5965e69eda274cc7ad61af5d8786dfc47cf2dedf5d00"
+  },
+  {
+    "name": "dfthcsos/angle_k_14.kmb",
+    "bytes": 266573,
+    "sha256": "3c16cb3d0b8133337438f08c2f9a9e0ebf9b9bfc14809472780aec7fa559a4ff"
+  },
+  {
+    "name": "dfthcsos/angle_k_2.kmb",
+    "bytes": 259766,
+    "sha256": "b47a2e3b45f3b013473988e26de163bb9553464aa18dcd1953ebe6a46bcf3f0e"
+  },
+  {
+    "name": "dfthcsos/angle_k_3.kmb",
+    "bytes": 266433,
+    "sha256": "6029aadffaceba2e26abf4cc6cca48bf184206be5417330f4bb90676ea4f1c32"
+  },
+  {
+    "name": "dfthcsos/angle_k_4.kmb",
+    "bytes": 265987,
+    "sha256": "f34175f44fcc1dbcfef9589922309de88c7bff1bd1a68bde0f58b00488b4f90e"
+  },
+  {
+    "name": "dfthcsos/angle_k_5.kmb",
+    "bytes": 439207,
+    "sha256": "f7df225e8ec74f6e217d41d5b60e8240345374c7b16ee508708e69eb66180223"
+  },
+  {
+    "name": "dfthcsos/angle_k_6.kmb",
+    "bytes": 261270,
+    "sha256": "d2ee6bba9069694738a461be110f41dd0d084b8bceb1dbc72f5e79edde87a017"
+  },
+  {
+    "name": "dfthcsos/angle_k_7.kmb",
+    "bytes": 442808,
+    "sha256": "2d7e5c2a13d2bc8fcec78e85f538b1ed6340ca9760c9ca90045a146b396cbcf2"
+  },
+  {
+    "name": "dfthcsos/angle_k_8.kmb",
+    "bytes": 264884,
+    "sha256": "101a6d06f430a4f030c79e7154946cc433aea7564cbf44eeb3ff3f02026a284b"
+  },
+  {
+    "name": "dfthcsos/angle_k_9.kmb",
+    "bytes": 257470,
+    "sha256": "148918a66945528c22ecb0e4de06ffc3663193cdcc94fc13715d1cc1fe6b8528"
+  },
+  {
+    "name": "dfthcsos/submission.npz",
+    "bytes": 1855700,
+    "sha256": "26a41601d2379abb7186e513e5d9777fe17d2c664dd2b53438940138567fa3dd"
+  }
+]

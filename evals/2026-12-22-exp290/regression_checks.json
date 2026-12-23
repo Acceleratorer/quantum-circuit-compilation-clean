@@ -1,0 +1,43 @@
+{
+  "observed_utc": "2026-12-22T03:38:52.061241+00:00",
+  "checks": [
+    {
+      "path": "experiments/exp-282/test_grid.py",
+      "status": "PASS"
+    },
+    {
+      "path": "experiments/exp-284/test_chunks.py",
+      "status": "PASS"
+    },
+    {
+      "path": "experiments/exp-285/test_ranking.py",
+      "status": "PASS"
+    },
+    {
+      "path": "experiments/exp-286/test_alternate.py",
+      "status": "PASS"
+    },
+    {
+      "path": "experiments/exp-287/test_build.py",
+      "status": "PASS"
+    },
+    {
+      "path": "experiments/exp-288/test_adaptive.py",
+      "status": "PASS"
+    },
+    {
+      "path": "experiments/exp-289/test_covariance.py",
+      "status": "PASS"
+    },
+    {
+      "path": "experiments/exp-290/test_span_gate.py",
+      "status": "PASS"
+    },
+    {
+      "path": "experiments/exp-280/test_windows_runner.py",
+      "status": "PASS"
+    }
+  ],
+  "powershell_launchers_parse": "PASS",
+  "scope": "Small regression checks executed locally; full verifier evidence is separate"
+}

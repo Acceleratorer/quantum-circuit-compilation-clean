@@ -1,0 +1,16 @@
+[
+  {
+    "original": 20,
+    "cuts": 63,
+    "constraints": 2036,
+    "pairs": 19,
+    "all_subsets": 19
+  },
+  {
+    "original": 28,
+    "cuts": 63,
+    "constraints": 2036,
+    "pairs": 27,
+    "all_subsets": 27
+  }
+]

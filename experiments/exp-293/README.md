@@ -1,0 +1,13 @@
+# Exp-293: Resource bound for positive group scaling
+
+With the retained words/loaders and the other two components fixed, positive group scaling with inverse native offsets cannot reach the recorded leader under this numerical calculation. Its relaxed aggregate upper bound is **33.68775554**, versus **36.97325**. This is an upper bound for a specified class, not an achieved score or a general Chemistry exclusion.
+
+The full quadratic two-body accuracy ellipsoid from exp-292 supplies a necessary scalar interval for every a=s². Every lower endpoint is positive. For each group, minimize the exact normalization contribution independently over that interval. Between zero crossings of native_offset+a*sum(weights), the contribution has form A*a+B+C/a. Endpoints, crossings and any stationary sqrt(C/A) therefore cover its scalar minimum. Summing independent minima relaxes all coupling between groups and gives **Lambda >= 282.2936936542**.
+
+Inverse-offset compensation preserves the one-body shift/eigenvalues. The official strict floor imposes **E_gap > 3.914898**. Scalar intervals also bound E_gap above by **4.41357**, below the relaxed Lambda lower bound. Thus E_gap*(2*Lambda-E_gap) is increasing in both quantities throughout the relevant relaxed range. This yields **lambda_eff >= 46.8505667740**, versus the retained 46.8621070417. Applying the unchanged resource factors and the three-component geometric mean gives the stated conditional aggregate upper bound.
+
+These are floating-point bounds, not a formal interval/rational certificate. The source NPZ, cached exact-model file and official verifier hashes are in [the evidence](../../evals/2026-12-22-exp293/summary.json). The calculation covers positive group scalings of the current factorization, inverse native offsets, fixed angle words/loaders and fixed other portfolio components. It leaves different vectors, grouping, independent offset changes, general coefficient changes and joint-family improvements open.
+
+The aggregate figure is conditional on treating the displayed incumbent 33.68499 as the exact baseline. Allowing an additional 0.00001 for display precision raises it only to approximately **33.68777**, still far below the recorded leader. [Display allowance check](../../evals/2026-12-22-exp293/display_allowance.json) records both values; neither is a submitted score.
+
+`test_scaling_bound.py` checks 30 piecewise minima against 300,030 scalar samples and the reported minimizers against direct norm values. It also checks 240 independent ellipsoid coordinate extrema. The cached model is reused without another reference-data fit or simulation. Exp-292's rejected point is explicitly identified as violating the strict energy-gap floor. No archive or submission is produced.

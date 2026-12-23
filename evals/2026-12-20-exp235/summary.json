@@ -1,0 +1,29 @@
+{
+  "archive_sha256": "86efdc313cf19bacb5289ff42ccb7d0d27c7959d5afac0d6ef571ea576b2dfbb",
+  "member_count": 18,
+  "crc_checked_by_streaming": true,
+  "changed": [
+    {
+      "name": "dfthcsos/submission.npz",
+      "before": "1c5364527d422b65eb8f27e00b7be2fdb1f258fb432b0a6333e5052a39a54294",
+      "after": "46f017eb93410874f6abb275e1115b8aa9eba254b0c83f26b2007e826a0cebde"
+    }
+  ],
+  "changed_arrays": [
+    "W",
+    "H2_I"
+  ],
+  "metrics": {
+    "error_1": 0.01999999998709975,
+    "error_2": 0.019999999987099868,
+    "Lambda": 282.4322348432427,
+    "E_SOS": -22144.188248000024,
+    "E_gap": 3.91489800002455,
+    "lambda_eff": 46.86214203714928,
+    "gap_in_domain": true
+  },
+  "cost": 244110052.7071347,
+  "baseline_cost": 244110051.09578738,
+  "improves": false,
+  "projected_score": 33.64875992596258
+}

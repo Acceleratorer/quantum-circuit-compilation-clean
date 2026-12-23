@@ -1,0 +1,15 @@
+{
+  "experiment": "exp-177-live-leaderboard-refresh",
+  "created_utc": "2026-12-14T11:22:56Z",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "leaderboard_snapshot": {
+    "rows": 4823,
+    "top1_score": 36.40105,
+    "top1_team": "Entangled Team",
+    "our_team": "Accelra",
+    "our_score": 33.63508,
+    "our_rank": 312,
+    "top1_gap": 2.76597
+  },
+  "source": "Kaggle CLI full public leaderboard download"
+}

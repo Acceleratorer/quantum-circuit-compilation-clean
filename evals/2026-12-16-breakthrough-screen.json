@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-16",
+  "champion": {
+    "experiment": "exp-186",
+    "public_score": 33.63898,
+    "kaggle_ref": 59958690
+  },
+  "screen": {
+    "chemistry": {
+      "result": "submitted_tie",
+      "cost": 244110463.5413599,
+      "public_score_change": 0.0
+    },
+    "dqi": {
+      "new_source_candidate": {
+        "qubits": 890,
+        "diagnostic_bill": 339035243514,
+        "result": "rejected_worse_than_ecf0e293"
+      },
+      "retained_cost": 305001573287.28357
+    },
+    "invsqrt": {
+      "retained_cost": 60094.03164783273,
+      "result": "no_new_verified_improvement"
+    }
+  },
+  "leaderboard": {
+    "snapshot": "2026-12-16T02:46:38Z",
+    "rank": 317,
+    "total_teams": 4947,
+    "rank_1_score": 36.40105
+  },
+  "decision": "keep_exp185_as_verified_tie_and_continue_source_level_DQI_research"
+}

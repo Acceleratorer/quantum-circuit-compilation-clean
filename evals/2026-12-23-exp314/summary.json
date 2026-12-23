@@ -1,0 +1,192 @@
+{
+  "status": "complete",
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "official_verifier_sha256": "0775be7a528922367caebe9e4d051d6199811f1aefeaa4b793eaaa4621b8ec9d",
+  "target_shape": [
+    2926,
+    2926
+  ],
+  "baseline_tensor_error": 0.01999999998100001,
+  "target_asymmetry": 0.0,
+  "minimum_eigenvalue": -0.00029764978429244515,
+  "maximum_eigenvalue": 7.2374916703334,
+  "negative_spectrum_floor": 0.00029764978429244515,
+  "numerical_minimum_rank_20mHa": 290,
+  "numerical_comparison_margin": 1e-08,
+  "certified_interval_bound": false,
+  "numerical_rank_floors": [
+    {
+      "rank": 256,
+      "error_Ha": 0.03376848165684019
+    },
+    {
+      "rank": 288,
+      "error_Ha": 0.020514349808452775
+    },
+    {
+      "rank": 320,
+      "error_Ha": 0.011743128105747156
+    },
+    {
+      "rank": 352,
+      "error_Ha": 0.007361139556542436
+    },
+    {
+      "rank": 384,
+      "error_Ha": 0.00498411676477359
+    },
+    {
+      "rank": 405,
+      "error_Ha": 0.0038954995794563754
+    },
+    {
+      "rank": 416,
+      "error_Ha": 0.003423388030485212
+    },
+    {
+      "rank": 448,
+      "error_Ha": 0.002349458220578836
+    },
+    {
+      "rank": 480,
+      "error_Ha": 0.0016295335877221236
+    },
+    {
+      "rank": 512,
+      "error_Ha": 0.0011395875376776939
+    }
+  ],
+  "assumptions": "Arbitrary real symmetric factors; shared rank-one dictionary, grouping, unit-vector geometry and 7-bit quantization relaxed. Passing this gate is not a feasible candidate.",
+  "current_measured_portfolio_score": 33.81236,
+  "shape_proxies": [
+    {
+      "R": 9,
+      "B": 127,
+      "C": 45,
+      "latent_rank": 405,
+      "addresses": 1219,
+      "selection_qubits": 11,
+      "relaxed_psd_rank_floor": 0.0038954995794563754,
+      "numerical_rank_gate": "passes_relaxation_only",
+      "hypothetical_total_toffoli": 12862.0,
+      "hypothetical_total_qubits": 405,
+      "hypothetical_component_cost": 244109870.41215408,
+      "hypothetical_aggregate_score": 33.81236,
+      "assumptions": "Retained lambda_eff and 3220 loader Toffolis/pass assumed; no new vectors, weights or loaders constructed",
+      "candidate": false
+    },
+    {
+      "R": 9,
+      "B": 95,
+      "C": 32,
+      "latent_rank": 288,
+      "addresses": 931,
+      "selection_qubits": 10,
+      "relaxed_psd_rank_floor": 0.020514349808452775,
+      "numerical_rank_gate": "excluded",
+      "hypothetical_total_toffoli": 11189.0,
+      "hypothetical_total_qubits": 404,
+      "hypothetical_component_cost": 211833406.73873332,
+      "hypothetical_aggregate_score": 35.4491462968884,
+      "assumptions": "Retained lambda_eff and 3220 loader Toffolis/pass assumed; no new vectors, weights or loaders constructed",
+      "candidate": false
+    },
+    {
+      "R": 10,
+      "B": 94,
+      "C": 32,
+      "latent_rank": 320,
+      "addresses": 1016,
+      "selection_qubits": 10,
+      "relaxed_psd_rank_floor": 0.011743128105747156,
+      "numerical_rank_gate": "passes_relaxation_only",
+      "hypothetical_total_toffoli": 11405.0,
+      "hypothetical_total_qubits": 404,
+      "hypothetical_component_cost": 215922781.647623,
+      "hypothetical_aggregate_score": 35.22392725211185,
+      "assumptions": "Retained lambda_eff and 3220 loader Toffolis/pass assumed; no new vectors, weights or loaders constructed",
+      "candidate": false
+    },
+    {
+      "R": 11,
+      "B": 85,
+      "C": 32,
+      "latent_rank": 352,
+      "addresses": 1011,
+      "selection_qubits": 10,
+      "relaxed_psd_rank_floor": 0.007361139556542436,
+      "numerical_rank_gate": "passes_relaxation_only",
+      "hypothetical_total_toffoli": 11605.0,
+      "hypothetical_total_qubits": 405,
+      "hypothetical_component_cost": 220253074.6488142,
+      "hypothetical_aggregate_score": 34.99155729026432,
+      "assumptions": "Retained lambda_eff and 3220 loader Toffolis/pass assumed; no new vectors, weights or loaders constructed",
+      "candidate": false
+    },
+    {
+      "R": 12,
+      "B": 78,
+      "C": 32,
+      "latent_rank": 384,
+      "addresses": 1012,
+      "selection_qubits": 10,
+      "relaxed_psd_rank_floor": 0.00498411676477359,
+      "numerical_rank_gate": "passes_relaxation_only",
+      "hypothetical_total_toffoli": 11425.0,
+      "hypothetical_total_qubits": 404,
+      "hypothetical_component_cost": 216301427.47252023,
+      "hypothetical_aggregate_score": 35.20336153308724,
+      "assumptions": "Retained lambda_eff and 3220 loader Toffolis/pass assumed; no new vectors, weights or loaders constructed",
+      "candidate": false
+    },
+    {
+      "R": 13,
+      "B": 72,
+      "C": 32,
+      "latent_rank": 416,
+      "addresses": 1012,
+      "selection_qubits": 10,
+      "relaxed_psd_rank_floor": 0.003423388030485212,
+      "numerical_rank_gate": "passes_relaxation_only",
+      "hypothetical_total_toffoli": 11599.0,
+      "hypothetical_total_qubits": 405,
+      "hypothetical_component_cost": 220139199.7287028,
+      "hypothetical_aggregate_score": 34.997589797459135,
+      "assumptions": "Retained lambda_eff and 3220 loader Toffolis/pass assumed; no new vectors, weights or loaders constructed",
+      "candidate": false
+    },
+    {
+      "R": 14,
+      "B": 67,
+      "C": 32,
+      "latent_rank": 448,
+      "addresses": 1014,
+      "selection_qubits": 10,
+      "relaxed_psd_rank_floor": 0.002349458220578836,
+      "numerical_rank_gate": "passes_relaxation_only",
+      "hypothetical_total_toffoli": 11788.0,
+      "hypothetical_total_qubits": 407,
+      "hypothetical_component_cost": 224831080.74782804,
+      "hypothetical_aggregate_score": 34.75242768297761,
+      "assumptions": "Retained lambda_eff and 3220 loader Toffolis/pass assumed; no new vectors, weights or loaders constructed",
+      "candidate": false
+    },
+    {
+      "R": 15,
+      "B": 63,
+      "C": 32,
+      "latent_rank": 480,
+      "addresses": 1021,
+      "selection_qubits": 10,
+      "relaxed_psd_rank_floor": 0.0016295335877221236,
+      "numerical_rank_gate": "passes_relaxation_only",
+      "hypothetical_total_toffoli": 11460.0,
+      "hypothetical_total_qubits": 388,
+      "hypothetical_component_cost": 208371421.7189184,
+      "hypothetical_aggregate_score": 35.64439212192602,
+      "assumptions": "Retained lambda_eff and 3220 loader Toffolis/pass assumed; no new vectors, weights or loaders constructed",
+      "candidate": false
+    }
+  ],
+  "seconds": 43.75
+}

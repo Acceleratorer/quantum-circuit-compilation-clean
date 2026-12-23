@@ -1,0 +1,20 @@
+{
+  "experiment": "exp-173-live-leaderboard-refresh",
+  "created_utc": "2026-12-12T06:30:00Z",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "observed": {
+    "rank_1_team": "Entangled Team",
+    "rank_1_score": 36.02735,
+    "rank_1_team_id": 17180610,
+    "rank_2_score": 35.83665,
+    "own_best_score": 33.63199,
+    "own_best_ref": 59729427
+  },
+  "derived_gate": {
+    "incumbent_dqi_cost": 305026837208.251,
+    "fixed_other_tasks_assumption": true,
+    "dqi_cost_to_tie_rank_1": 248141150364.28748,
+    "required_reduction_fraction": 0.18649
+  },
+  "decision": "keep_incumbent; no new submission without a privately salt-stable DQI materially below 305B"
+}

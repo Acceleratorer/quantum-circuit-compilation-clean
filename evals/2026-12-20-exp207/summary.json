@@ -1,0 +1,82 @@
+{
+  "sha256": "6b4fea0dd9f213401097b9ac8caee5293ed24acb5604a502c2dee14a98b92d42",
+  "samples": 8192,
+  "witnesses": [
+    64,
+    256,
+    1024,
+    4096,
+    16384,
+    65536,
+    262144,
+    1048576
+  ],
+  "spans": [
+    {
+      "start": 6550,
+      "stop": 9145,
+      "codes": [
+        7,
+        5,
+        3,
+        1,
+        6,
+        4,
+        2,
+        0
+      ],
+      "first_observed_overflow": {
+        "end_exclusive": 7302,
+        "wires": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          25,
+          28,
+          29,
+          31,
+          32,
+          33
+        ],
+        "observed": 2352,
+        "capacity": 2048
+      }
+    },
+    {
+      "start": 11625,
+      "stop": 34703,
+      "codes": [
+        7,
+        5,
+        3,
+        1,
+        6,
+        4,
+        2,
+        0
+      ],
+      "first_observed_overflow": {
+        "end_exclusive": 12065,
+        "wires": [
+          0,
+          1,
+          2,
+          15,
+          16,
+          24,
+          25,
+          28,
+          29,
+          31,
+          32,
+          33
+        ],
+        "observed": 2231,
+        "capacity": 2048
+      }
+    }
+  ]
+}

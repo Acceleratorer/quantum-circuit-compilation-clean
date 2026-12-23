@@ -1,0 +1,7 @@
+{
+  "label": "signed_digit",
+  "declared_qubits": 91,
+  "distinct_all_wires": 91,
+  "distinct_gate_wires": 91,
+  "holes": []
+}

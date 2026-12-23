@@ -1,0 +1,11 @@
+# Exp-292: Direct support step on the scaling accuracy ellipsoid
+
+Exp-291's generic constrained solver returned points just outside the accuracy cap. This experiment instead solves the linearized normalization objective on the exact nine-variable quadratic accuracy model directly. It does not treat the earlier solver failures as an exclusion.
+
+Write the anchored two-body squared error as e0+2bᵀd+dᵀGd, where d=a-1. For positive-definite G the feasible ellipsoid has center -G⁻¹b and squared radius limit-e0+bᵀG⁻¹b in the G metric. For objective gradient g, its support minimizer is that center minus sqrt(radius²/(gᵀG⁻¹g))*G⁻¹g. An explicit spectral condition check rejects rank-deficient or poorly conditioned models.
+
+The support formula minimizes the linearized objective only. Actual nonlinear normalization is evaluated at seven declared line fractions, keeping only accuracy/domain-feasible decreases. Any selected point is independently checked with the official word evaluator, including unchanged one-body accuracy, fixed symmetry shifts and inverse-offset compensation. It preserves all angle words and existing loaders. Source/reference identities remain pinned to the exp-291 baseline.
+
+`test_ellipsoid.py` checks 30 random boundary/KKT systems and 3,000 independently generated feasible comparisons. Production requires a fresh `tmp/exp292` directory; source numerical arrays and its cached model remain ignored. A word-level improvement would still require native verification and a complete archive audit before submission. No global nonlinear optimality claim follows from this support step or the finite line search.
+
+The [terminal run](../../evals/2026-12-22-exp292/summary.json) takes 177.17 seconds. It selects a 0.999 line fraction under its quadratic-error/domain prefilter. Official evaluation confirms error_1=0.019999999980000387 Ha and error_2=0.019999999998980823 Ha, but rejects **E_gap=3.9148979898054677**, below the strict **3.914898** floor. The prefilter's positive-gap condition is insufficient; the final official check correctly rejects the point. No candidate is saved, built or submitted. Its hypothetical aggregate gain 1.47e-8 is not an achieved score. Exp-293 includes the strict energy-gap floor in a numerical bound over the whole positive group-scaling class.

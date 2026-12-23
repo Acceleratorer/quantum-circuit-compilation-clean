@@ -1,0 +1,121 @@
+{
+  "status": "complete",
+  "source_npz_sha256": "211faa9feb189a81b5b1d58c28d9cf05c474a55f91db23f1a1197fd3fb53eee2",
+  "source_directory": "tmp\\exp245",
+  "initial_error": 0.07281927588125386,
+  "weight_scale": 0.03925839282542766,
+  "maxiter": 100,
+  "arms": {
+    "unit": {
+      "initial_error": 0.07281927588125386,
+      "iterations": [
+        {
+          "iteration": 10,
+          "error": 0.07267661754838582
+        },
+        {
+          "iteration": 20,
+          "error": 0.07253648896899463
+        },
+        {
+          "iteration": 30,
+          "error": 0.07239510481995542
+        },
+        {
+          "iteration": 40,
+          "error": 0.07226702592879708
+        },
+        {
+          "iteration": 50,
+          "error": 0.072128449001638
+        },
+        {
+          "iteration": 60,
+          "error": 0.07198379346329578
+        },
+        {
+          "iteration": 70,
+          "error": 0.07186465866771202
+        },
+        {
+          "iteration": 80,
+          "error": 0.0717403859888624
+        },
+        {
+          "iteration": 90,
+          "error": 0.07162020922206183
+        },
+        {
+          "iteration": 100,
+          "error": 0.07151201126062193
+        }
+      ],
+      "evaluations": 102,
+      "initial_radius_min": 1.0,
+      "initial_radius_max": 1.0,
+      "checkpoint_error": 0.07151201126062193,
+      "final_error": 0.07151201126083812,
+      "iteration_count": 100,
+      "reason": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "final_radius_min": 1.0000357986897528,
+      "final_radius_max": 1.0003717824543856,
+      "seconds": 37.540762500000255
+    },
+    "row_scaled": {
+      "initial_error": 0.07281927588125385,
+      "iterations": [
+        {
+          "iteration": 10,
+          "error": 0.07250816246089577
+        },
+        {
+          "iteration": 20,
+          "error": 0.0722323600101323
+        },
+        {
+          "iteration": 30,
+          "error": 0.07199062552457484
+        },
+        {
+          "iteration": 40,
+          "error": 0.07179764121919884
+        },
+        {
+          "iteration": 50,
+          "error": 0.07161918847243343
+        },
+        {
+          "iteration": 60,
+          "error": 0.07144844731814542
+        },
+        {
+          "iteration": 70,
+          "error": 0.07128397741499312
+        },
+        {
+          "iteration": 80,
+          "error": 0.07111591132782412
+        },
+        {
+          "iteration": 90,
+          "error": 0.07093988176508047
+        },
+        {
+          "iteration": 100,
+          "error": 0.07076834091082206
+        }
+      ],
+      "evaluations": 102,
+      "initial_radius_min": 0.4175694390727418,
+      "initial_radius_max": 1.6702777562909672,
+      "checkpoint_error": 0.07076834091082206,
+      "final_error": 0.07076834091074717,
+      "iteration_count": 100,
+      "reason": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "final_radius_min": 0.4181081301740238,
+      "final_radius_max": 1.6705227094470911,
+      "seconds": 97.81728500000008
+    }
+  },
+  "scaled_to_unit_error_ratio": 0.9896007630469457
+}

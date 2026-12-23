@@ -1,0 +1,14 @@
+{
+  "notebook": "atakanaldemir/qcc-one-borrowed-qubit-17-adders",
+  "last_run_utc": "2026-12-21T13:59:47.337000",
+  "notebook_version": null,
+  "license": "Apache-2.0",
+  "license_file_sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+  "archive_sha256": "308fce34e4f674fbab82d06757c08e9197c1d3ca10885def88a19548392a05f2",
+  "selected_replacement": "invsqrt.kmb",
+  "circuit_sha256": "2dc42c7a14a29cb806efc456e1f0eee5ce9c2dc44d1471572c69fbb2ca1781a2",
+  "notebook_code_executed": false,
+  "notebook_log_inspected": false,
+  "downloaded_notice_inspected": false,
+  "chemistry_choice": "Retain own exp258 Chemistry; source Chemistry receipt is more expensive"
+}

@@ -1,0 +1,86 @@
+{
+  "source_npz_sha256": "bd0ab88237b77ce3c8e614d4fed14f5415bfae9e0a9852bfb5a0830d27533783",
+  "augmented_shape": [
+    9,
+    128,
+    45
+  ],
+  "groups": [
+    {
+      "group": 0,
+      "conflicting_ordered_pairs": 0,
+      "nonzero_entries": 4844,
+      "current_h2": 32.70492406107447,
+      "gram_lower_h2": 32.70492406107447,
+      "attains_bound_exactly": true
+    },
+    {
+      "group": 1,
+      "conflicting_ordered_pairs": 0,
+      "nonzero_entries": 4916,
+      "current_h2": 31.284382743946576,
+      "gram_lower_h2": 31.284382743946573,
+      "attains_bound_exactly": true
+    },
+    {
+      "group": 2,
+      "conflicting_ordered_pairs": 0,
+      "nonzero_entries": 5215,
+      "current_h2": 47.42171014704176,
+      "gram_lower_h2": 47.42171014704175,
+      "attains_bound_exactly": true
+    },
+    {
+      "group": 3,
+      "conflicting_ordered_pairs": 0,
+      "nonzero_entries": 4642,
+      "current_h2": 24.317085954292846,
+      "gram_lower_h2": 24.31708595429285,
+      "attains_bound_exactly": true
+    },
+    {
+      "group": 4,
+      "conflicting_ordered_pairs": 0,
+      "nonzero_entries": 4827,
+      "current_h2": 27.937958008326017,
+      "gram_lower_h2": 27.937958008326028,
+      "attains_bound_exactly": true
+    },
+    {
+      "group": 5,
+      "conflicting_ordered_pairs": 0,
+      "nonzero_entries": 4620,
+      "current_h2": 21.70004432722174,
+      "gram_lower_h2": 21.700044327221747,
+      "attains_bound_exactly": true
+    },
+    {
+      "group": 6,
+      "conflicting_ordered_pairs": 0,
+      "nonzero_entries": 4690,
+      "current_h2": 25.110270756565594,
+      "gram_lower_h2": 25.110270756565598,
+      "attains_bound_exactly": true
+    },
+    {
+      "group": 7,
+      "conflicting_ordered_pairs": 0,
+      "nonzero_entries": 4941,
+      "current_h2": 29.79598883818712,
+      "gram_lower_h2": 29.795988838187114,
+      "attains_bound_exactly": true
+    },
+    {
+      "group": 8,
+      "conflicting_ordered_pairs": 0,
+      "nonzero_entries": 4716,
+      "current_h2": 28.269855875700646,
+      "gram_lower_h2": 28.269855875700646,
+      "attains_bound_exactly": true
+    }
+  ],
+  "all_groups_attain_bound_exactly": true,
+  "current_h2": 268.54222071235677,
+  "gram_lower_h2": 268.54222071235677,
+  "scope": "Minimum H2 normalization at fixed augmented per-group row Gram matrices; not global Chemistry optimality"
+}

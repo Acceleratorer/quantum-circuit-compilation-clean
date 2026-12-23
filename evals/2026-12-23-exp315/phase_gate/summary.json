@@ -1,0 +1,169 @@
+{
+  "source_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+  "verifier_sha256": "ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a",
+  "sample_seed": 315,
+  "input_count": 39395,
+  "rotations": 33,
+  "baseline_sampled_slack_turns": 2.2332048319959052e-12,
+  "trials": [
+    {
+      "min_slack_turns": 1.1942432458041824e-11,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5319,
+          "solver_status": 0,
+          "proposed_slack_units": 3.282710837892223,
+          "full_domain_slack_units": -113.67806720299279,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 5815,
+          "solver_status": 0,
+          "proposed_slack_units": 3.282710837892136,
+          "full_domain_slack_units": 0.5147951230526644,
+          "worst_x": 19680
+        },
+        {
+          "iteration": 2,
+          "constraints": 5878,
+          "solver_status": 0,
+          "proposed_slack_units": 3.28271083789211,
+          "full_domain_slack_units": 3.2827108378866257,
+          "worst_x": 22445
+        }
+      ],
+      "name": "control",
+      "dropped_rotation_indices": [],
+      "domain": "39395 sampled x; all HMR outcomes zero",
+      "solver_feature_domain_status": "full_feature_domain_checked",
+      "predicted_sampled_rotation_t_gain": 44.70144256249898,
+      "max_coefficient_change_turns": 1.8683489909590555e-10,
+      "candidate_file": "control.kmb",
+      "candidate_sha256": "d3dec2cdabb9d5fb2640063f2728ca52c698efc7806b908a3e5b449e2cc97b6a",
+      "native_verified": false
+    },
+    {
+      "min_slack_turns": 5.810419070223033e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5319,
+          "solver_status": 0,
+          "proposed_slack_units": 1.597155832490462,
+          "full_domain_slack_units": -73.94247294038371,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 6094,
+          "solver_status": 0,
+          "proposed_slack_units": 1.597155832490479,
+          "full_domain_slack_units": -97.5609454737338,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 6168,
+          "solver_status": 0,
+          "proposed_slack_units": 1.5971558324904807,
+          "full_domain_slack_units": 1.5971558324904098,
+          "worst_x": 37740
+        }
+      ],
+      "name": "drop_30",
+      "dropped_rotation_indices": [
+        30
+      ],
+      "domain": "39395 sampled x; all HMR outcomes zero",
+      "solver_feature_domain_status": "full_feature_domain_checked",
+      "predicted_sampled_rotation_t_gain": 54.39093490689038,
+      "max_coefficient_change_turns": 6.169893594626619e-10,
+      "candidate_file": "drop_30.kmb",
+      "candidate_sha256": "c93441ac28234fadb32df26802a10efbe66e27663be2f297ab251e69c0dbad13",
+      "native_verified": false
+    },
+    {
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5319,
+          "solver_status": 2
+        }
+      ],
+      "name": "drop_18",
+      "dropped_rotation_indices": [
+        18
+      ],
+      "domain": "39395 sampled x; all HMR outcomes zero",
+      "solver_feature_domain_status": "lp_failed"
+    },
+    {
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5319,
+          "solver_status": 2
+        }
+      ],
+      "name": "drop_10",
+      "dropped_rotation_indices": [
+        10
+      ],
+      "domain": "39395 sampled x; all HMR outcomes zero",
+      "solver_feature_domain_status": "lp_failed"
+    },
+    {
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5319,
+          "solver_status": 2
+        }
+      ],
+      "name": "drop_0",
+      "dropped_rotation_indices": [
+        0
+      ],
+      "domain": "39395 sampled x; all HMR outcomes zero",
+      "solver_feature_domain_status": "lp_failed"
+    },
+    {
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5319,
+          "solver_status": 2
+        }
+      ],
+      "name": "drop_27",
+      "dropped_rotation_indices": [
+        27
+      ],
+      "domain": "39395 sampled x; all HMR outcomes zero",
+      "solver_feature_domain_status": "lp_failed"
+    },
+    {
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5319,
+          "solver_status": 2
+        }
+      ],
+      "name": "drop_19",
+      "dropped_rotation_indices": [
+        19
+      ],
+      "domain": "39395 sampled x; all HMR outcomes zero",
+      "solver_feature_domain_status": "lp_failed"
+    }
+  ],
+  "scope": "Sampled HMR0 phase-feature LP only. Solver domain means only these sampled rows; no whole-input-domain or measurement-history proof. Candidates require independent validation."
+}

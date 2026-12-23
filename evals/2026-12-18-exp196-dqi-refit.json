@@ -1,0 +1,54 @@
+{
+  "experiment": "exp-196",
+  "date": "2026-12-18",
+  "status": "complete",
+  "baseline": {
+    "submission_ref": 60019461,
+    "public_score": 33.64305,
+    "rank_at_last_export": 469
+  },
+  "submission": {
+    "submission_ref": 60037389,
+    "status_at_record": "COMPLETE",
+    "description": "exp196: zero-failure DQI refit 480869d9 + DFTHC refit; verified locally",
+    "public_score": 33.64318,
+    "rank_at_export": 336
+  },
+  "selected_archive": {
+    "source": "katsudonchan/road-to-259th-33-64305-quantum-verified-lab",
+    "path": "tmp/research_20261218_exp196/1/submission.zip",
+    "sha256": "66340b19c4868729e583afd71e403b48ffcd98f359ba0900c4d19e9eee9e119d",
+    "members": 18,
+    "circuits": {
+      "invsqrt": "f926b359206ae809acbf7fd62ea7c4f178004359bb5292421210dd84182d5452",
+      "dqi": "480869d9e6ed9f17d94a5aee3a760892b7b7183d11da229b01c8f28a87893f64",
+      "chemistry": "e6984b4a57882ac0bbbfe8cc5bd08cd8b9f196714688770ce0efdb4a4f190b02"
+    }
+  },
+  "verification": {
+    "dqi_default": {
+      "status": "PASS",
+      "cost": 304980703516.5587,
+      "verified_shots": 102400,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "dqi_alternate": {
+      "status": "PASS",
+      "cost": 304984314441.19855,
+      "verified_shots": 102400,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "chemistry": {
+      "status": "PASS",
+      "cost": 244110294.20256537,
+      "lambda_eff": 46.86218839735874
+    }
+  },
+  "leaderboard_top1_at_record": {
+    "team": "Entangled Team",
+    "submission_ref": 60001642,
+    "score": 36.64949
+  }
+}

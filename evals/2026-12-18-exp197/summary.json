@@ -1,0 +1,21 @@
+{
+  "experiment": "exp-197",
+  "date": "2026-12-18",
+  "source_dqi": "e24f98be90451fdf6f7a60732d029b47a27f02b6c07ff32382e66dc9e084a27e",
+  "candidate_dqi": "6c718bf4dc78dd4e605cab17e1fcea277a4d3354b8fb8741dc69d7946bb84820",
+  "candidate_instructions": 129132106,
+  "candidate_max_toffoli_like": 318899,
+  "cancelled_cx": 2915180,
+  "cancelled_ccx": 0,
+  "flag_smoke_shots": 32768,
+  "flag_phase_errors": 0,
+  "smoke_verifier": [
+    {"salt": "exp197-primary", "shots": 1024, "value_errors": 0, "phase_errors": 0, "toffoli_count": 316097.2119140625},
+    {"salt": "exp197-independent", "shots": 1024, "value_errors": 0, "phase_errors": 0, "toffoli_count": 316092.37109375}
+  ],
+  "decision": "REJECTED_COST_GATE",
+  "best_verified_archive": "66340b19c4868729e583afd71e403b48ffcd98f359ba0900c4d19e9eee9e119d",
+  "best_verified_public_score": 33.64318,
+  "submission_ref": 60043262,
+  "submission_status_at_recording": "PENDING"
+}

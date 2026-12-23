@@ -1,0 +1,22 @@
+{
+  "experiment":"exp-182",
+  "competition":"google-verifiable-quantum-circuit-compilation",
+  "kaggle_ref":"59910143",
+  "status":"COMPLETE",
+  "public_score":33.63550,
+  "delta_vs_previous_champion":0.00041,
+  "archive":"tmp/exp182_e7528_chem9114/submission.zip",
+  "archive_sha256":"b76d04b4d85d9070c197a2bd49566f4fcb168c495bc82427509fff99fd7f4c04",
+  "archive_members":18,
+  "zip_test":"PASS",
+  "components":{
+    "dqi":"de246c6aac93e971d46258b0a556933ad56beb9ef889d8310aa628b28a2ac470",
+    "invsqrt":"e7528f5df418e43af5d96ec6ec9d5ce75d55db99e742542df5db71f0e0e28e40",
+    "chemistry":"9114b43ba50e0727ca2920a5f417e2bed48d261c13a205ce2e6db6d71ae33ccf"
+  },
+  "verified_costs":{
+    "invsqrt":60111.996809323355,
+    "chemistry":244110464.1406
+  },
+  "decision":"promote as current champion"
+}

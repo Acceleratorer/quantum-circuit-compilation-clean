@@ -1,0 +1,45 @@
+{
+  "experiment": "exp-175-public-kaliden-apex-adaptive-invsqrt-dqi",
+  "created_utc": "2026-12-13T09:19:02Z",
+  "objective": "Submit a newer publicly reproducible frontier archive after exp-174.",
+  "source_kernel": {
+    "ref": "kalidenaiarys/vqcc-33-63281-lb-apex-adaptive-invsqrt-dqi",
+    "claimed_public_score": 33.63281,
+    "source_url": "https://www.kaggle.com/code/kalidenaiarys/vqcc-33-63281-lb-apex-adaptive-invsqrt-dqi"
+  },
+  "archive": {
+    "path": "tmp/kaliden_3363281/submission.zip",
+    "members": 18,
+    "testzip": "PASS",
+    "bytes": 200862708,
+    "sha256": "73369d04abfb34c67f7d226cba04808de50991c548bde9ba0d4f7eef310f3247"
+  },
+  "components": {
+    "dqi_sha256": "46b9e67f142f48ab017828748d49ee99da311db3592d8801a910b2755ec05ae8",
+    "dqi_score": 305004048328.4344,
+    "dqi_status": "PASS",
+    "dqi_value_errors": 0,
+    "dqi_phase_errors": 0,
+    "invsqrt_sha256": "316ef8cfe6649921ff1459765ca98537da7a93bd72807747c5616d356411cedf",
+    "invsqrt_score": 60125.508322529284,
+    "invsqrt_status": "PASS",
+    "chemistry_sha256": "72da60cf17f28bba0564ecc44a23f6bd9625c02eec7550f5dd6325a87ed2b589",
+    "chemistry_score": 244110494.5252704,
+    "chemistry_status": "PASS",
+    "chemistry_toffolis": 12862,
+    "chemistry_qubits": 405
+  },
+  "submission": {
+    "competition": "google-verifiable-quantum-circuit-compilation",
+    "ref": 59798436,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": 33.63287,
+    "description": "exp-175 public Kaliden apex adaptive invsqrt + DQI + chemistry; all 3 official verifiers PASS; kernel claimed 33.63281; archive sha256 73369d04abfb34c67f7d226cba04808de50991c548bde9ba0d4f7eef310f3247"
+  },
+  "comparison": {
+    "prior_best_ref": 59729427,
+    "prior_best_score": 33.63199,
+    "delta_public_score": 0.00088,
+    "decision": "new_champion"
+  }
+}

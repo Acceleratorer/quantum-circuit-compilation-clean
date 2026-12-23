@@ -1,0 +1,518 @@
+{
+  "source_npz_sha256": "bd0ab88237b77ce3c8e614d4fed14f5415bfae9e0a9852bfb5a0830d27533783",
+  "compiler_sha256": "b183352b347455bd121c2e3cd5587f72b82ebfb1c94b0ccce494c5c16465f04f",
+  "baseline_metrics": {
+    "error_1": 0.019999999957999705,
+    "error_2": 0.019999999958000027,
+    "Lambda": 282.43222203280953,
+    "E_SOS": -22144.18824800002,
+    "E_gap": 3.914898000020912,
+    "lambda_eff": 46.86214096693458,
+    "gap_in_domain": true
+  },
+  "baseline_cost": 244110047.1322686,
+  "baseline_loader": 3220,
+  "seed": 0,
+  "effort": 1,
+  "low_bits": 4,
+  "proxy_slots": [
+    0,
+    7,
+    14
+  ],
+  "variants": [
+    {
+      "name": "identity",
+      "slots": [
+        {
+          "slot": 0,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 1,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true
+        },
+        {
+          "slot": 2,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true
+        },
+        {
+          "slot": 3,
+          "toffoli": 226,
+          "qubits": 121,
+          "exact_replay": true
+        },
+        {
+          "slot": 4,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true
+        },
+        {
+          "slot": 5,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true
+        },
+        {
+          "slot": 6,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true
+        },
+        {
+          "slot": 7,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true
+        },
+        {
+          "slot": 8,
+          "toffoli": 230,
+          "qubits": 121,
+          "exact_replay": true
+        },
+        {
+          "slot": 9,
+          "toffoli": 226,
+          "qubits": 121,
+          "exact_replay": true
+        },
+        {
+          "slot": 10,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true
+        },
+        {
+          "slot": 11,
+          "toffoli": 264,
+          "qubits": 121,
+          "exact_replay": true
+        },
+        {
+          "slot": 12,
+          "toffoli": 231,
+          "qubits": 121,
+          "exact_replay": true
+        },
+        {
+          "slot": 13,
+          "toffoli": 226,
+          "qubits": 121,
+          "exact_replay": true
+        },
+        {
+          "slot": 14,
+          "toffoli": 229,
+          "qubits": 121,
+          "exact_replay": true
+        }
+      ],
+      "status": "complete",
+      "proxy_total": 762,
+      "seconds": 1.706505100000868,
+      "metrics": {
+        "error_1": 0.019999999957999705,
+        "error_2": 0.019999999958000027,
+        "Lambda": 282.43222203280953,
+        "E_SOS": -22144.18824800002,
+        "E_gap": 3.914898000020912,
+        "lambda_eff": 46.86214096693458,
+        "gap_in_domain": true
+      },
+      "loader": 3612,
+      "projected_cost": 258989714.13208964,
+      "improves": false,
+      "order_sha256": "33e2531a2d346925aa7307ec42379b93df1a02df521e0f40f7a2f87c870c7253"
+    },
+    {
+      "name": "reverse",
+      "slots": [
+        {
+          "slot": 0,
+          "toffoli": 295,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 7,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 14,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        }
+      ],
+      "status": "proxy",
+      "proxy_total": 833,
+      "seconds": 1.8075504999997065,
+      "order_sha256": "98fd98fe76f87bc8a1b4abbaa819b22931cf618c7e866619b283b3e07a0513b0"
+    },
+    {
+      "name": "roll_1",
+      "slots": [
+        {
+          "slot": 0,
+          "toffoli": 298,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 7,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 14,
+          "toffoli": 272,
+          "qubits": 126,
+          "exact_replay": true
+        }
+      ],
+      "status": "proxy",
+      "proxy_total": 839,
+      "seconds": 2.6876254999988305,
+      "order_sha256": "a1cd85df2ecfae6c71d6aa2dd166734c9f92f34d381bbe9ee1baee36186e24ef"
+    },
+    {
+      "name": "roll_16",
+      "slots": [
+        {
+          "slot": 0,
+          "toffoli": 297,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 7,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 14,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        }
+      ],
+      "status": "proxy",
+      "proxy_total": 835,
+      "seconds": 1.907611700000416,
+      "order_sha256": "2a9300217e89ccbe97d5af89d76e0bf4921b2ff767fa15598fe153697afcfc62"
+    },
+    {
+      "name": "roll_64",
+      "slots": [
+        {
+          "slot": 0,
+          "toffoli": 292,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 1,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 2,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 3,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 4,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 5,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 6,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 7,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 8,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 9,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 10,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 11,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 12,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 13,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 14,
+          "toffoli": 270,
+          "qubits": 126,
+          "exact_replay": true
+        }
+      ],
+      "status": "complete",
+      "proxy_total": 831,
+      "seconds": 1.7918965999997454,
+      "metrics": {
+        "error_1": 0.019999999958000177,
+        "error_2": 0.019999999958000034,
+        "Lambda": 282.43222203280953,
+        "E_SOS": -22144.18824800002,
+        "E_gap": 3.914898000020912,
+        "lambda_eff": 46.86214096693458,
+        "gap_in_domain": true
+      },
+      "loader": 4059,
+      "projected_cost": 275957089.5119877,
+      "improves": false,
+      "order_sha256": "0ca444516d3a5ab4c63780f159cb26a5887a4ef54c9d9fcde3dadb6904b6a8b6"
+    },
+    {
+      "name": "lex_0",
+      "slots": [
+        {
+          "slot": 0,
+          "toffoli": 302,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 7,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 14,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        }
+      ],
+      "status": "proxy",
+      "proxy_total": 840,
+      "seconds": 1.8881368999991537,
+      "order_sha256": "e4121b5b03d435793ce9dc5ecdb996cec271a37b8fb0dad7209ab9d3fc9ad14c"
+    },
+    {
+      "name": "lex_5",
+      "slots": [
+        {
+          "slot": 0,
+          "toffoli": 300,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 7,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 14,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        }
+      ],
+      "status": "proxy",
+      "proxy_total": 838,
+      "seconds": 1.806311000000278,
+      "order_sha256": "9c33fcc3995a3c03db3143a2e08469bd00f28d6fe74dfa7e997cb3d4e7bed12b"
+    },
+    {
+      "name": "lex_25",
+      "slots": [
+        {
+          "slot": 0,
+          "toffoli": 300,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 7,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 14,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        }
+      ],
+      "status": "proxy",
+      "proxy_total": 838,
+      "seconds": 1.880323600000338,
+      "order_sha256": "ee1d83b9a2cd7216c27e99715195cc9ab462ed0f87124645c4e5bbfff01c3639"
+    },
+    {
+      "name": "lex_50",
+      "slots": [
+        {
+          "slot": 0,
+          "toffoli": 302,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 7,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 14,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        }
+      ],
+      "status": "proxy",
+      "proxy_total": 840,
+      "seconds": 1.9057219000005716,
+      "order_sha256": "0939aeafe1926f54f1b84f7d057747e71786cd128884194a364a04832045e079"
+    },
+    {
+      "name": "hamming_first",
+      "slots": [
+        {
+          "slot": 0,
+          "toffoli": 300,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 7,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 14,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        }
+      ],
+      "status": "proxy",
+      "proxy_total": 838,
+      "seconds": 2.077511699999377,
+      "order_sha256": "fda90d7cacca8a2fc450b781170dfacc51d98f08e9f5567a177c25107b26bbf3"
+    },
+    {
+      "name": "hamming_lightest",
+      "slots": [
+        {
+          "slot": 0,
+          "toffoli": 302,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 7,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 14,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        }
+      ],
+      "status": "proxy",
+      "proxy_total": 840,
+      "seconds": 1.8178361000009318,
+      "order_sha256": "6987b3deafdebcd0b7de64634c0be0c53444095d590ec78fd9a515a393455fe2"
+    },
+    {
+      "name": "random_control",
+      "slots": [
+        {
+          "slot": 0,
+          "toffoli": 301,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 7,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        },
+        {
+          "slot": 14,
+          "toffoli": 269,
+          "qubits": 126,
+          "exact_replay": true
+        }
+      ],
+      "status": "proxy",
+      "proxy_total": 839,
+      "seconds": 1.7836002000003646,
+      "order_sha256": "17a62b426ea15ecb2580139a98b58aff2729b8fdfa49b5dadbb927711a491a72"
+    }
+  ],
+  "status": "complete"
+}

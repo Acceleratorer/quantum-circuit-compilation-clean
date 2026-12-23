@@ -1,0 +1,2552 @@
+{
+  "source_kmb_sha256": "41ac27107e5494356d00fc8f5533ee6ef4729b0d3546183e10b5016c8806f18b",
+  "source_kmx_sha256": "be09b25a3bbfb4b0904558130dd88d1497859db68a11faa6261cfaf553a556b0",
+  "audited_region_zero_based_half_open": [
+    30887,
+    31363
+  ],
+  "untouched_suffix_zero_based_half_open": [
+    31363,
+    31438
+  ],
+  "flag_wire_order": [
+    25,
+    26,
+    28,
+    29,
+    31,
+    32,
+    33
+  ],
+  "original_phase_terms": [
+    {
+      "line": 31078,
+      "instruction": "CZ q32 q14 if b528"
+    },
+    {
+      "line": 31089,
+      "instruction": "CZ q32 q12 if b528"
+    },
+    {
+      "line": 31183,
+      "instruction": "CZ q32 q15 if b528"
+    },
+    {
+      "line": 31184,
+      "instruction": "CZ q32 q15 if b526"
+    },
+    {
+      "line": 31195,
+      "instruction": "CZ q32 q13 if b528"
+    },
+    {
+      "line": 31196,
+      "instruction": "CZ q32 q13 if b526"
+    },
+    {
+      "line": 31210,
+      "instruction": "CZ q32 q13 if b520"
+    },
+    {
+      "line": 31224,
+      "instruction": "CZ q32 q13 if b520"
+    }
+  ],
+  "class_profiles": [
+    75,
+    50,
+    2,
+    117,
+    69,
+    60,
+    4,
+    112,
+    64,
+    40,
+    0
+  ],
+  "guards": {
+    "b528": {
+      "output_coefficient_truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15375,
+        15375,
+        246000,
+        246000,
+        999375,
+        999375,
+        984000,
+        984000,
+        246000,
+        246000,
+        15375,
+        15375,
+        984000,
+        984000,
+        999375,
+        999375,
+        1036275,
+        1036275,
+        790275,
+        790275,
+        246000,
+        246000,
+        15375,
+        15375,
+        790275,
+        790275,
+        1036275,
+        1036275,
+        15375,
+        15375,
+        246000,
+        246000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1036275,
+        1036275,
+        790275,
+        790275,
+        246000,
+        246000,
+        15375,
+        15375,
+        790275,
+        790275,
+        1036275,
+        1036275,
+        15375,
+        15375,
+        246000,
+        246000,
+        15375,
+        15375,
+        246000,
+        246000,
+        999375,
+        999375,
+        984000,
+        984000,
+        246000,
+        246000,
+        15375,
+        15375,
+        984000,
+        984000,
+        999375,
+        999375
+      ],
+      "exact_anf": [
+        {
+          "flag_monomial_mask": 32,
+          "output_coefficient_mask": 15375
+        },
+        {
+          "flag_monomial_mask": 34,
+          "output_coefficient_mask": 261375
+        },
+        {
+          "flag_monomial_mask": 36,
+          "output_coefficient_mask": 984000
+        },
+        {
+          "flag_monomial_mask": 38,
+          "output_coefficient_mask": 246000
+        },
+        {
+          "flag_monomial_mask": 40,
+          "output_coefficient_mask": 261375
+        },
+        {
+          "flag_monomial_mask": 44,
+          "output_coefficient_mask": 246000
+        },
+        {
+          "flag_monomial_mask": 48,
+          "output_coefficient_mask": 1045500
+        },
+        {
+          "flag_monomial_mask": 50,
+          "output_coefficient_mask": 15375
+        },
+        {
+          "flag_monomial_mask": 52,
+          "output_coefficient_mask": 199875
+        },
+        {
+          "flag_monomial_mask": 54,
+          "output_coefficient_mask": 261375
+        },
+        {
+          "flag_monomial_mask": 56,
+          "output_coefficient_mask": 15375
+        },
+        {
+          "flag_monomial_mask": 60,
+          "output_coefficient_mask": 261375
+        },
+        {
+          "flag_monomial_mask": 96,
+          "output_coefficient_mask": 1045500
+        },
+        {
+          "flag_monomial_mask": 98,
+          "output_coefficient_mask": 15375
+        },
+        {
+          "flag_monomial_mask": 100,
+          "output_coefficient_mask": 199875
+        },
+        {
+          "flag_monomial_mask": 102,
+          "output_coefficient_mask": 261375
+        },
+        {
+          "flag_monomial_mask": 104,
+          "output_coefficient_mask": 15375
+        },
+        {
+          "flag_monomial_mask": 108,
+          "output_coefficient_mask": 261375
+        }
+      ],
+      "all_128_profiles": {
+        "free_Z_CZ_possible": false,
+        "minimum_total_phase_degree": 5,
+        "coefficients": [
+          {
+            "output_bit": 0,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              32,
+              34,
+              40,
+              50,
+              98,
+              52,
+              100,
+              56,
+              104,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 1,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              32,
+              34,
+              40,
+              50,
+              98,
+              52,
+              100,
+              56,
+              104,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 2,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              32,
+              34,
+              40,
+              48,
+              96,
+              50,
+              98,
+              56,
+              104,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 3,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              32,
+              34,
+              40,
+              48,
+              96,
+              50,
+              98,
+              56,
+              104,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 4,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              34,
+              40,
+              48,
+              96,
+              38,
+              44,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 5,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              34,
+              40,
+              48,
+              96,
+              38,
+              44,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 6,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              34,
+              36,
+              40,
+              48,
+              96,
+              38,
+              44,
+              52,
+              100,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 7,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              34,
+              36,
+              40,
+              48,
+              96,
+              38,
+              44,
+              52,
+              100,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 8,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              36,
+              48,
+              96
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 9,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              36,
+              48,
+              96
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 10,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              32,
+              34,
+              40,
+              50,
+              98,
+              52,
+              100,
+              56,
+              104,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 11,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              32,
+              34,
+              40,
+              50,
+              98,
+              52,
+              100,
+              56,
+              104,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 12,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              32,
+              34,
+              40,
+              48,
+              96,
+              50,
+              98,
+              56,
+              104,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 13,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              32,
+              34,
+              40,
+              48,
+              96,
+              50,
+              98,
+              56,
+              104,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 14,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              34,
+              40,
+              48,
+              96,
+              38,
+              44,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 15,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              34,
+              40,
+              48,
+              96,
+              38,
+              44,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 16,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              34,
+              36,
+              40,
+              48,
+              96,
+              38,
+              44,
+              52,
+              100,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 17,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              34,
+              36,
+              40,
+              48,
+              96,
+              38,
+              44,
+              52,
+              100,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 18,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              36,
+              48,
+              96
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 19,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              36,
+              48,
+              96
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 20,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 21,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": "constant",
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          }
+        ]
+      },
+      "legal_11_profiles_full_output": {
+        "free_Z_CZ_possible": false,
+        "minimum_total_phase_degree": 3,
+        "coefficients": [
+          {
+            "output_bit": 0,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 1,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 2,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 3,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 4,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16,
+              32
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 5,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16,
+              32
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 6,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              32,
+              17
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 7,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              32,
+              17
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 8,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              17,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 9,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              17,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 10,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 11,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 12,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 13,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 14,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16,
+              32
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 15,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16,
+              32
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 16,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              32,
+              17
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 17,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              32,
+              17
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 18,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              17,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 19,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              17,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 20,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 21,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": "constant",
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          }
+        ]
+      },
+      "legal_11_profiles_actual_domains": {
+        "free_Z_CZ_possible": false,
+        "minimum_total_phase_degree": 3,
+        "coefficients": [
+          {
+            "output_bit": 0,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 1,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 2,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 3,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 4,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16,
+              32
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 5,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16,
+              32
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 6,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              32,
+              17
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 7,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              32,
+              17
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 8,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 9,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 10,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 11,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 12,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 13,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 14,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              8
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 15,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              8
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 16,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              8
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 17,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              8
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 18,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 19,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 20,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 21,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": "constant",
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          }
+        ]
+      },
+      "actual_legal_inputs_all_free_Z_CZ": {
+        "free_Z_CZ_possible": false,
+        "permitted_feature_count": 436,
+        "constant_phase_allowed": true,
+        "contradiction_legal_x": [
+          8,
+          12,
+          24,
+          28,
+          32,
+          36,
+          48,
+          52,
+          64,
+          68,
+          128,
+          132,
+          192,
+          196,
+          256,
+          260,
+          512,
+          516,
+          768,
+          772
+        ],
+        "certificate": "Every constant/Z/CZ feature XORs to0 over witness; target phase XORs to1."
+      }
+    },
+    "b526": {
+      "output_coefficient_truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10250,
+        10250,
+        164000,
+        164000,
+        666250,
+        666250,
+        656000,
+        656000,
+        164000,
+        164000,
+        10250,
+        10250,
+        656000,
+        656000,
+        666250,
+        666250,
+        690850,
+        690850,
+        526850,
+        526850,
+        164000,
+        164000,
+        10250,
+        10250,
+        526850,
+        526850,
+        690850,
+        690850,
+        10250,
+        10250,
+        164000,
+        164000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        690850,
+        690850,
+        526850,
+        526850,
+        164000,
+        164000,
+        10250,
+        10250,
+        526850,
+        526850,
+        690850,
+        690850,
+        10250,
+        10250,
+        164000,
+        164000,
+        10250,
+        10250,
+        164000,
+        164000,
+        666250,
+        666250,
+        656000,
+        656000,
+        164000,
+        164000,
+        10250,
+        10250,
+        656000,
+        656000,
+        666250,
+        666250
+      ],
+      "exact_anf": [
+        {
+          "flag_monomial_mask": 32,
+          "output_coefficient_mask": 10250
+        },
+        {
+          "flag_monomial_mask": 34,
+          "output_coefficient_mask": 174250
+        },
+        {
+          "flag_monomial_mask": 36,
+          "output_coefficient_mask": 656000
+        },
+        {
+          "flag_monomial_mask": 38,
+          "output_coefficient_mask": 164000
+        },
+        {
+          "flag_monomial_mask": 40,
+          "output_coefficient_mask": 174250
+        },
+        {
+          "flag_monomial_mask": 44,
+          "output_coefficient_mask": 164000
+        },
+        {
+          "flag_monomial_mask": 48,
+          "output_coefficient_mask": 697000
+        },
+        {
+          "flag_monomial_mask": 50,
+          "output_coefficient_mask": 10250
+        },
+        {
+          "flag_monomial_mask": 52,
+          "output_coefficient_mask": 133250
+        },
+        {
+          "flag_monomial_mask": 54,
+          "output_coefficient_mask": 174250
+        },
+        {
+          "flag_monomial_mask": 56,
+          "output_coefficient_mask": 10250
+        },
+        {
+          "flag_monomial_mask": 60,
+          "output_coefficient_mask": 174250
+        },
+        {
+          "flag_monomial_mask": 96,
+          "output_coefficient_mask": 697000
+        },
+        {
+          "flag_monomial_mask": 98,
+          "output_coefficient_mask": 10250
+        },
+        {
+          "flag_monomial_mask": 100,
+          "output_coefficient_mask": 133250
+        },
+        {
+          "flag_monomial_mask": 102,
+          "output_coefficient_mask": 174250
+        },
+        {
+          "flag_monomial_mask": 104,
+          "output_coefficient_mask": 10250
+        },
+        {
+          "flag_monomial_mask": 108,
+          "output_coefficient_mask": 174250
+        }
+      ],
+      "all_128_profiles": {
+        "free_Z_CZ_possible": false,
+        "minimum_total_phase_degree": 5,
+        "coefficients": [
+          {
+            "output_bit": 0,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 1,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              32,
+              34,
+              40,
+              50,
+              98,
+              52,
+              100,
+              56,
+              104,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 2,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 3,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              32,
+              34,
+              40,
+              48,
+              96,
+              50,
+              98,
+              56,
+              104,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 4,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 5,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              34,
+              40,
+              48,
+              96,
+              38,
+              44,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 6,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 7,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              34,
+              36,
+              40,
+              48,
+              96,
+              38,
+              44,
+              52,
+              100,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 8,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 9,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              36,
+              48,
+              96
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 10,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 11,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              32,
+              34,
+              40,
+              50,
+              98,
+              52,
+              100,
+              56,
+              104,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 12,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 13,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              32,
+              34,
+              40,
+              48,
+              96,
+              50,
+              98,
+              56,
+              104,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 14,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 15,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              34,
+              40,
+              48,
+              96,
+              38,
+              44,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 16,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 17,
+            "minimum_flag_degree": 4,
+            "monomials": [
+              34,
+              36,
+              40,
+              48,
+              96,
+              38,
+              44,
+              52,
+              100,
+              54,
+              102,
+              60,
+              108
+            ],
+            "phase_degree": 5
+          },
+          {
+            "output_bit": 18,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 19,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              36,
+              48,
+              96
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 20,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 21,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": "constant",
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          }
+        ]
+      },
+      "legal_11_profiles_full_output": {
+        "free_Z_CZ_possible": false,
+        "minimum_total_phase_degree": 3,
+        "coefficients": [
+          {
+            "output_bit": 0,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 1,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 2,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 3,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 4,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 5,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16,
+              32
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 6,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 7,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              32,
+              17
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 8,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 9,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              17,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 10,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 11,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 12,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 13,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 14,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 15,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16,
+              32
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 16,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 17,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              32,
+              17
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 18,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 19,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              17,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 20,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 21,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": "constant",
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          }
+        ]
+      },
+      "legal_11_profiles_actual_domains": {
+        "free_Z_CZ_possible": false,
+        "minimum_total_phase_degree": 3,
+        "coefficients": [
+          {
+            "output_bit": 0,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 1,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 2,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 3,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 4,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 5,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16,
+              32
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 6,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 7,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              16,
+              32,
+              17
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 8,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 9,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 10,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 11,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 12,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 13,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 14,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 15,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              8
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 16,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 17,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              8
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 18,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 19,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 20,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 21,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": "constant",
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          }
+        ]
+      },
+      "actual_legal_inputs_all_free_Z_CZ": {
+        "free_Z_CZ_possible": false,
+        "permitted_feature_count": 436,
+        "constant_phase_allowed": true,
+        "contradiction_legal_x": [
+          4,
+          12,
+          20,
+          28,
+          32,
+          40,
+          48,
+          56,
+          64,
+          72,
+          128,
+          136,
+          192,
+          200,
+          256,
+          264,
+          512,
+          520,
+          768,
+          776
+        ],
+        "certificate": "Every constant/Z/CZ feature XORs to0 over witness; target phase XORs to1."
+      }
+    },
+    "b520": {
+      "output_coefficient_truth_table": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000,
+        41000
+      ],
+      "exact_anf": [
+        {
+          "flag_monomial_mask": 32,
+          "output_coefficient_mask": 41000
+        },
+        {
+          "flag_monomial_mask": 48,
+          "output_coefficient_mask": 41000
+        },
+        {
+          "flag_monomial_mask": 96,
+          "output_coefficient_mask": 41000
+        }
+      ],
+      "all_128_profiles": {
+        "free_Z_CZ_possible": false,
+        "minimum_total_phase_degree": 3,
+        "coefficients": [
+          {
+            "output_bit": 0,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 1,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 2,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 3,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              32,
+              48,
+              96
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 4,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 5,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              32,
+              48,
+              96
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 6,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 7,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 8,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 9,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 10,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 11,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 12,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 13,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              32,
+              48,
+              96
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 14,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 15,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              32,
+              48,
+              96
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 16,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 17,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 18,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 19,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 20,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 21,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": "constant",
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          }
+        ]
+      },
+      "legal_11_profiles_full_output": {
+        "free_Z_CZ_possible": false,
+        "minimum_total_phase_degree": 3,
+        "coefficients": [
+          {
+            "output_bit": 0,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 1,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 2,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 3,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              8,
+              16,
+              3,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 4,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 5,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              8,
+              16,
+              3,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 6,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 7,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 8,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 9,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 10,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 11,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 12,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 13,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              8,
+              16,
+              3,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 14,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 15,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              8,
+              16,
+              3,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 16,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 17,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 18,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 19,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 20,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 21,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": "constant",
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          }
+        ]
+      },
+      "legal_11_profiles_actual_domains": {
+        "free_Z_CZ_possible": false,
+        "minimum_total_phase_degree": 3,
+        "coefficients": [
+          {
+            "output_bit": 0,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 1,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 2,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 3,
+            "minimum_flag_degree": 2,
+            "monomials": [
+              8,
+              16,
+              18
+            ],
+            "phase_degree": 3
+          },
+          {
+            "output_bit": 4,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 5,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              8,
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 6,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 7,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 8,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 9,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 10,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 11,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 12,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 13,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              8,
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 14,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 15,
+            "minimum_flag_degree": 1,
+            "monomials": [
+              8,
+              16
+            ],
+            "phase_degree": 2
+          },
+          {
+            "output_bit": 16,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 17,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 18,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 19,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 20,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": 21,
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          },
+          {
+            "output_bit": "constant",
+            "minimum_flag_degree": 0,
+            "monomials": [],
+            "phase_degree": 0
+          }
+        ]
+      },
+      "actual_legal_inputs_all_free_Z_CZ": {
+        "free_Z_CZ_possible": false,
+        "permitted_feature_count": 436,
+        "constant_phase_allowed": true,
+        "contradiction_legal_x": [
+          4,
+          12,
+          20,
+          28,
+          32,
+          40,
+          48,
+          56,
+          64,
+          72,
+          128,
+          136,
+          192,
+          200,
+          256,
+          264,
+          512,
+          520,
+          768,
+          776
+        ],
+        "certificate": "Every constant/Z/CZ feature XORs to0 over witness; target phase XORs to1."
+      }
+    }
+  },
+  "exact": true,
+  "phase_arithmetic": "Boolean GF(2); phase (-1)^polynomial",
+  "claim": "Only the eight interior CZ terms; each classical measurement guard kept separate."
+}

@@ -1,0 +1,89 @@
+{
+  "initial_error": 0.02054588114671537,
+  "shape": [
+    9,
+    127,
+    44
+  ],
+  "iterations": [
+    {
+      "iteration": 25,
+      "error": 0.02054585629726656,
+      "gradient_inf": 2.0929560792079213e-06,
+      "seconds": 40.730489800000214
+    },
+    {
+      "iteration": 50,
+      "error": 0.020545836985793,
+      "gradient_inf": 2.4731183520673845e-07,
+      "seconds": 42.717388400000345
+    },
+    {
+      "iteration": 75,
+      "error": 0.020545826301164218,
+      "gradient_inf": 3.6399699350788993e-07,
+      "seconds": 44.67603339999914
+    },
+    {
+      "iteration": 100,
+      "error": 0.020545819322957112,
+      "gradient_inf": 9.176899428677993e-07,
+      "seconds": 46.498725400000694
+    },
+    {
+      "iteration": 125,
+      "error": 0.02054581429042424,
+      "gradient_inf": 2.2071522085790094e-07,
+      "seconds": 48.34409669999877
+    },
+    {
+      "iteration": 150,
+      "error": 0.02054581107147049,
+      "gradient_inf": 1.3502255801647258e-07,
+      "seconds": 50.247989399998914
+    },
+    {
+      "iteration": 175,
+      "error": 0.02054580889423271,
+      "gradient_inf": 1.7490005813710314e-07,
+      "seconds": 52.08280580000064
+    },
+    {
+      "iteration": 200,
+      "error": 0.02054580739955351,
+      "gradient_inf": 1.0574127955681525e-07,
+      "seconds": 53.98757639999894
+    },
+    {
+      "iteration": 225,
+      "error": 0.020545806392370223,
+      "gradient_inf": 1.3532823918736988e-07,
+      "seconds": 56.067658299998584
+    },
+    {
+      "iteration": 250,
+      "error": 0.02054580563957446,
+      "gradient_inf": 9.65822969430689e-08,
+      "seconds": 58.08322390000103
+    },
+    {
+      "iteration": 275,
+      "error": 0.020545805098003602,
+      "gradient_inf": 6.742198983023094e-08,
+      "seconds": 60.07453949999763
+    },
+    {
+      "iteration": 300,
+      "error": 0.020545804709748452,
+      "gradient_inf": 1.0181735427499441e-07,
+      "seconds": 62.117360799999005
+    }
+  ],
+  "evaluations": 312,
+  "final_error": 0.020545804709748487,
+  "anchored_error": 0.020545804709748452,
+  "iteration_count": 300,
+  "reason": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+  "success": false,
+  "seconds": 62.42335230000026
+}

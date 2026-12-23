@@ -1,0 +1,11 @@
+[
+  {
+    "ref": "60222171",
+    "fileName": "submission.zip",
+    "date": "2026-12-21 13:50:11.250000",
+    "description": "exp258: varianceofx Apache InvSqrt41ac2710+Chem06e259ba; upstream200M PASS, local all-x1shot and two64shot limited PASS, ownChem78016 PASS;18members SHA/CRC, other16 unchanged",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.67782",
+    "privateScore": null
+  }
+]

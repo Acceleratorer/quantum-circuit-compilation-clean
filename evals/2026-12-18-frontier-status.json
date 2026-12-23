@@ -1,0 +1,45 @@
+{
+  "timestamp_utc": "2026-12-18T13:50:35Z",
+  "leaderboard": {
+    "top_score": 36.81243,
+    "top_team": "Entangled Team",
+    "team_id": 17180610,
+    "submission_ref": 60062363,
+    "archive_access": "HTTP_403"
+  },
+  "own_submissions": {
+    "60063233": {
+      "status": "COMPLETE",
+      "public_score": 33.64356
+    },
+    "60063405": {
+      "status": "COMPLETE",
+      "public_score": 33.64372
+    }
+  },
+  "quota": {
+    "submissions_today": 5,
+    "remaining_today": 0,
+    "lifetime_submissions": 71
+  },
+  "exp202": {
+    "status": "STAGED",
+    "sha256": "002d33b0f41b9de18aec07bcac32f89228d4d86b4059485fca3d002dc48aedf7",
+    "chemistry_score": 244110076.88692507,
+    "zip_crc": "PASS"
+  },
+  "exp203": {
+    "status": "STAGED_QUOTA_EXHAUSTED",
+    "sha256": "72cd2b877f49b94a4ced046f18586edb9587405818506d08ac83e1a0c1d1a938",
+    "projected_local_gm": 33.643335394272746,
+    "dqi_sha256": "16df213c902d7e8d36fea9ea3435459aa7a181e3c83b9402dd0f7e82dff274d6",
+    "dqi_zero_error_receipts": 2,
+    "zip_crc": "PASS"
+  },
+  "latest_screen": {
+    "kernel": "woguoat/veriqcompile-r318-hedge",
+    "public_score": 33.63239,
+    "status": "not_promoted",
+    "dqi_sha256": "0af13d330e757dbf0acf8f1fd1a44a04483191877a1f359dff1463cb06e84c44"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "experiment": "exp-194",
+  "status": "closed_no_go_public_artifact",
+  "leaderboard_top1": {
+    "team": "Entangled Team",
+    "submission_ref": 60001642,
+    "score": 36.64949
+  },
+  "public_submission_access": "metadata_only; raw download returned HTTP 403",
+  "visible_member_kernel_scan": [
+    "maciejsypetkowski",
+    "jsday96",
+    "yeoyunsianggeremie",
+    "jackvd",
+    "tonylica"
+  ],
+  "candidate_found": false,
+  "retained_candidate": {
+    "experiment": "exp-193",
+    "score": 33.64305,
+    "rank": 316
+  }
+}

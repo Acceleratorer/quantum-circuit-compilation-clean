@@ -1,0 +1,183 @@
+{
+  "lambda_eff": 46.86214172781673,
+  "target_cost": 184005147.828907,
+  "shapes": 2212,
+  "parent": {
+    "R": 9,
+    "B": 127,
+    "C": 45,
+    "rows": 1219,
+    "qubits": 405,
+    "heuristic_toffoli": 6422,
+    "max_loader_per_pass": 1636,
+    "cost_at_3220": 244110051.09578738,
+    "projected_score": 33.64876
+  },
+  "bltc_tile": {
+    "R": 22,
+    "B": 63,
+    "C": 19,
+    "rows": 1462,
+    "qubits": 387,
+    "heuristic_toffoli": 4710,
+    "max_loader_per_pass": 2718,
+    "cost_at_3220": 202212484.66261557,
+    "projected_score": 35.828472795410185
+  },
+  "best_at_fixed_loader": [
+    {
+      "R": 7,
+      "B": 47,
+      "C": 42,
+      "rows": 405,
+      "qubits": 384,
+      "heuristic_toffoli": 3788,
+      "max_loader_per_pass": 3218,
+      "cost_at_3220": 184053498.46737003,
+      "projected_score": 36.9700121066306
+    },
+    {
+      "R": 8,
+      "B": 47,
+      "C": 37,
+      "rows": 452,
+      "qubits": 384,
+      "heuristic_toffoli": 3795,
+      "max_loader_per_pass": 3215,
+      "cost_at_3220": 184179463.9043344,
+      "projected_score": 36.96158191268577
+    },
+    {
+      "R": 10,
+      "B": 47,
+      "C": 29,
+      "rows": 546,
+      "qubits": 385,
+      "heuristic_toffoli": 3772,
+      "max_loader_per_pass": 3213,
+      "cost_at_3220": 184244133.65991879,
+      "projected_score": 36.95725689721069
+    },
+    {
+      "R": 14,
+      "B": 47,
+      "C": 21,
+      "rows": 734,
+      "qubits": 385,
+      "heuristic_toffoli": 3788,
+      "max_loader_per_pass": 3205,
+      "cost_at_3220": 184532804.45296216,
+      "projected_score": 36.937975684947645
+    },
+    {
+      "R": 7,
+      "B": 47,
+      "C": 43,
+      "rows": 405,
+      "qubits": 384,
+      "heuristic_toffoli": 3815,
+      "max_loader_per_pass": 3205,
+      "cost_at_3220": 184539365.15280405,
+      "projected_score": 36.9375379430365
+    },
+    {
+      "R": 8,
+      "B": 47,
+      "C": 38,
+      "rows": 452,
+      "qubits": 384,
+      "heuristic_toffoli": 3825,
+      "max_loader_per_pass": 3200,
+      "cost_at_3220": 184719315.77703887,
+      "projected_score": 36.92553939161802
+    },
+    {
+      "R": 29,
+      "B": 47,
+      "C": 10,
+      "rows": 1439,
+      "qubits": 386,
+      "heuristic_toffoli": 3772,
+      "max_loader_per_pass": 3200,
+      "cost_at_3220": 184722689.85124326,
+      "projected_score": 36.92531456764246
+    },
+    {
+      "R": 9,
+      "B": 47,
+      "C": 33,
+      "rows": 499,
+      "qubits": 385,
+      "heuristic_toffoli": 3800,
+      "max_loader_per_pass": 3199,
+      "cost_at_3220": 184749307.54774466,
+      "projected_score": 36.92354114823559
+    },
+    {
+      "R": 11,
+      "B": 47,
+      "C": 27,
+      "rows": 593,
+      "qubits": 385,
+      "heuristic_toffoli": 3800,
+      "max_loader_per_pass": 3199,
+      "cost_at_3220": 184749307.54774466,
+      "projected_score": 36.92354114823559
+    },
+    {
+      "R": 13,
+      "B": 47,
+      "C": 23,
+      "rows": 687,
+      "qubits": 385,
+      "heuristic_toffoli": 3807,
+      "max_loader_per_pass": 3195,
+      "cost_at_3220": 184875601.01970112,
+      "projected_score": 36.915131413187204
+    },
+    {
+      "R": 10,
+      "B": 47,
+      "C": 30,
+      "rows": 546,
+      "qubits": 385,
+      "heuristic_toffoli": 3810,
+      "max_loader_per_pass": 3194,
+      "cost_at_3220": 184929726.79339677,
+      "projected_score": 36.9115295855311
+    },
+    {
+      "R": 12,
+      "B": 47,
+      "C": 25,
+      "rows": 640,
+      "qubits": 385,
+      "heuristic_toffoli": 3810,
+      "max_loader_per_pass": 3194,
+      "cost_at_3220": 184929726.79339677,
+      "projected_score": 36.9115295855311
+    }
+  ],
+  "table_rank": {
+    "slots": [
+      30,
+      30,
+      24,
+      23,
+      24,
+      30,
+      24,
+      30,
+      24,
+      23,
+      23,
+      30,
+      24,
+      23,
+      23
+    ],
+    "total": 385,
+    "joint": 385,
+    "partial_bank": true
+  }
+}

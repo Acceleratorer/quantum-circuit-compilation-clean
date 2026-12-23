@@ -1,0 +1,26 @@
+{
+  "observed_utc": "2026-12-22T16:38:32.725450+00:00",
+  "source": "Kaggle CLI full public leaderboard download after exp308 COMPLETE",
+  "csv_sha256": "fc166eec63db7f1791cb4eaf0973cb9e2e90e94268afd926a95d855b4121551e",
+  "competing_teams": 5426,
+  "rank_zero_sample_excluded": true,
+  "leader": {
+    "Rank": "1",
+    "TeamId": "17180610",
+    "TeamName": "Entangled Team",
+    "LastSubmissionDate": "2026-12-19 18:41:25",
+    "Score": "36.97325",
+    "SubmissionCount": "163",
+    "TeamMemberUserNames": "jackvd,jsday96,maciejsypetkowski,tonylica,yeoyunsianggeremie"
+  },
+  "our_team": {
+    "Rank": "228",
+    "TeamId": "17349145",
+    "TeamName": "AnhBaChaCu",
+    "LastSubmissionDate": "2026-12-22 16:03:16",
+    "Score": "33.81236",
+    "SubmissionCount": "81",
+    "TeamMemberUserNames": "accelra,finnvnoi"
+  },
+  "matches_confirmed_exp308_score": true
+}

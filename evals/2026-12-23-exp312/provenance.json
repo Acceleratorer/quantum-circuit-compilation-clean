@@ -1,0 +1,19 @@
+{
+  "experiment": "exp-312",
+  "raw_receipts_preserved": true,
+  "notes": "Finite-table Chemistry audit only; no candidate.",
+  "files": [
+    {
+      "source_path": "tmp/exp312/preflight.json",
+      "archived_path": "preflight.json",
+      "sha256": "aab2a6d77b299d91e03814eeb1b91e669a79ba8aa53eb17eb2dda256fba2bdbb",
+      "bytes": 39869
+    },
+    {
+      "source_path": "tmp/exp312/high_profiles_annotated.json",
+      "archived_path": "high_profiles_annotated.json",
+      "sha256": "6ae6aab91ecff0b6256eabdd8dc68a113bceb24cf722c677e045fb431647c73a",
+      "bytes": 17117
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "experiment": "exp-198",
+  "source_kernel": "areebbb/qai-beyond-the-quantum-frontier-33-64355",
+  "archive_sha256": "00f32aa7d8c087081c81c5a31722f73f4479a553d24a8daa6427cfaa2c4b4148",
+  "dqi_sha256": "16df213c902d7e8d36fea9ea3435459aa7a181e3c83b9402dd0f7e82dff274d6",
+  "invsqrt_sha256": "f926b359206ae809acbf7fd62ea7c4f178004359bb5292421210dd84182d5452",
+  "chemistry_sha256": "d0911166d9b66be378e72072ec42b1cf3c6673b69fd52d84d7bf1c4c19f9c329",
+  "official_verification": {
+    "dqi_score": 304976967953.1518,
+    "dqi_value_errors": 0,
+    "dqi_phase_errors": 0,
+    "chemistry_score": 244110089.223224,
+    "invsqrt_score": 60076.02695518964,
+    "verified_shots": 102400
+  },
+  "projected_public_score": {
+    "default": 33.64333482754177,
+    "alternate": 33.64343720558114,
+    "source_notebook_public": 33.64355
+  },
+  "submission_ref": 60044059,
+  "submission_status": "COMPLETE",
+  "public_score": 33.6434,
+  "rank": 309,
+  "leaderboard_snapshot": "2026-12-18T05:47:26Z",
+  "measured_at": "2026-12-18T12:53:00+07:00"
+}

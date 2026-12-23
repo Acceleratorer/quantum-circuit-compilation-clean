@@ -1,0 +1,22 @@
+[
+  {
+    "variant": "default",
+    "shard": 0,
+    "sha256": "0b92733dfef480f9267ac3309300cc6a66134cdc69642d629204776dcf0798ad"
+  },
+  {
+    "variant": "default",
+    "shard": 1,
+    "sha256": "dfb5112dcc95e30d899a305bc0b53e4b738cf9f267944848290e8e4eabd44b5d"
+  },
+  {
+    "variant": "alternate",
+    "shard": 0,
+    "sha256": "70f0d34ba1ebaf90df9a4587a7c7ea6eb96d67e63cd513a243f67902d881f6e5"
+  },
+  {
+    "variant": "alternate",
+    "shard": 1,
+    "sha256": "2ca6eab95d9acd64492ffbe722f38ca8a9af77c3d500267b41fd4cba85359ca3"
+  }
+]

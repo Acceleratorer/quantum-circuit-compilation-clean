@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "baseline_cost": 244109870.41215408,
+  "baseline_metrics": {
+    "error_1": 0.019999999979999645,
+    "error_2": 0.01999999998099996,
+    "Lambda": 282.4318159396873,
+    "E_SOS": -22144.188248000042,
+    "E_gap": 3.91489800004274,
+    "lambda_eff": 46.86210704173153,
+    "gap_in_domain": true
+  },
+  "retained_native_receipt_shots": 78016,
+  "loader_simulation_repeated": false,
+  "sources": [
+    {
+      "notebook": "kozykappa/vqcc-q33-delayed-phase-lean-chemistry",
+      "npz_sha256": "c51abff3caf0990fb15321a042ac9dd2abde6b84297b7da042033d7dbe216272",
+      "metrics": {
+        "error_1": 0.019999999988993697,
+        "error_2": 0.019999999989950192,
+        "Lambda": 282.43164250921205,
+        "E_SOS": -22144.188248000017,
+        "E_gap": 3.914898000017274,
+        "lambda_eff": 46.86209255305696,
+        "gap_in_domain": true
+      },
+      "passes_accuracy": true,
+      "score": 244109794.93905452,
+      "rejection_reason": null,
+      "identical_loader_hashes": 15,
+      "conditional_aggregate_gain": 3.4715394397428455e-06,
+      "below_half_display_unit": true,
+      "simulation_resource_provenance": "Identical retained loader bytes, shapes and native resource receipt; no simulation repeated",
+      "aggregate_gain_is_projection": true
+    },
+    {
+      "notebook": "wellkilo/lb-33-82498-vqcc-v11-inverse-square-root",
+      "npz_sha256": "bb494b9d1fb55e7f03760abcd182ffe98b25ff7c43bc7522589c7888289b0a1a",
+      "metrics": {
+        "error_1": 0.01999999999199985,
+        "error_2": 0.01999999999200026,
+        "Lambda": 282.43181532302094,
+        "E_SOS": -22144.188248000013,
+        "E_gap": 3.914898000013636,
+        "lambda_eff": 46.86210699004175,
+        "gap_in_domain": true
+      },
+      "passes_accuracy": true,
+      "score": 244109870.14289638,
+      "rejection_reason": null,
+      "identical_loader_hashes": 15,
+      "conditional_aggregate_gain": 1.238505395495304e-08,
+      "below_half_display_unit": true,
+      "simulation_resource_provenance": "Identical retained loader bytes, shapes and native resource receipt; no simulation repeated",
+      "aggregate_gain_is_projection": true
+    }
+  ]
+}

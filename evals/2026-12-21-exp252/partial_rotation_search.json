@@ -1,0 +1,91 @@
+{
+  "status": "cancelled_after_exact_sign_certificate",
+  "schedule": [
+    [
+      4,
+      20
+    ],
+    [
+      8,
+      5
+    ]
+  ],
+  "seed": 252,
+  "restarts": 2,
+  "descent_limit": 150,
+  "completed_stages": [
+    {
+      "group": 0,
+      "width": 4,
+      "trials": 20,
+      "attempts": 40,
+      "accepted": [],
+      "best_local_delta": -3.552713678800501e-15,
+      "unique_blocks": 20,
+      "seconds": 5.153084300000046
+    },
+    {
+      "group": 0,
+      "width": 8,
+      "trials": 5,
+      "attempts": 10,
+      "accepted": [],
+      "best_local_delta": 1.1545119349420929e-07,
+      "unique_blocks": 5,
+      "seconds": 28.314041999999972
+    },
+    {
+      "group": 1,
+      "width": 4,
+      "trials": 20,
+      "attempts": 40,
+      "accepted": [],
+      "best_local_delta": -1.7763568394002505e-15,
+      "unique_blocks": 20,
+      "seconds": 8.051241699999082
+    },
+    {
+      "group": 1,
+      "width": 8,
+      "trials": 5,
+      "attempts": 10,
+      "accepted": [],
+      "best_local_delta": 1.2452552486941215e-06,
+      "unique_blocks": 5,
+      "seconds": 29.416253700001107
+    },
+    {
+      "group": 2,
+      "width": 4,
+      "trials": 20,
+      "attempts": 40,
+      "accepted": [],
+      "best_local_delta": 0.0,
+      "unique_blocks": 20,
+      "seconds": 6.128893300001437
+    },
+    {
+      "group": 2,
+      "width": 8,
+      "trials": 5,
+      "attempts": 10,
+      "accepted": [],
+      "best_local_delta": 0.00010315834865348705,
+      "unique_blocks": 5,
+      "seconds": 30.03420829999959
+    },
+    {
+      "group": 3,
+      "width": 4,
+      "trials": 20,
+      "attempts": 40,
+      "accepted": [],
+      "best_local_delta": 2.6645352591003757e-15,
+      "unique_blocks": 20,
+      "seconds": 4.401559599999018
+    }
+  ],
+  "completed_logged_starts": 190,
+  "accepted_logged_moves": 0,
+  "note": "An interrupted stage may have unrecorded starts; this is not a complete search or native verification."
+}

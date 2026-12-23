@@ -1,0 +1,168 @@
+{
+  "initialization_checks": [
+    {
+      "name": "legacy_22",
+      "shape": [
+        22,
+        63,
+        19
+      ],
+      "expected_error": 0.6444166027525444,
+      "direct_error": 0.644416602752543
+    },
+    {
+      "name": "new_18",
+      "shape": [
+        18,
+        63,
+        23
+      ],
+      "expected_error": 0.7483992722419391,
+      "direct_error": 0.7483992722419381
+    }
+  ],
+  "within_group_sort_preserves_error": true,
+  "compiler_sha256": "b183352b347455bd121c2e3cd5587f72b82ebfb1c94b0ccce494c5c16465f04f",
+  "capacity": [
+    {
+      "name": "score_order",
+      "rows": 1210,
+      "splits": [
+        {
+          "low_bits": 4,
+          "fits": true,
+          "infrastructure": 79,
+          "mixed_columns": 35
+        },
+        {
+          "low_bits": 5,
+          "fits": true,
+          "infrastructure": 57,
+          "mixed_columns": 35
+        }
+      ],
+      "first_slot": {
+        "toffoli": 299,
+        "qubits": 125,
+        "exact_replay": true
+      }
+    },
+    {
+      "name": "source_order",
+      "rows": 1210,
+      "splits": [
+        {
+          "low_bits": 4,
+          "fits": true,
+          "infrastructure": 79,
+          "mixed_columns": 35
+        },
+        {
+          "low_bits": 5,
+          "fits": true,
+          "infrastructure": 57,
+          "mixed_columns": 35
+        }
+      ],
+      "first_slot": {
+        "toffoli": 299,
+        "qubits": 125,
+        "exact_replay": true
+      }
+    },
+    {
+      "name": "trained_22",
+      "rows": 1462,
+      "splits": [
+        {
+          "low_bits": 4,
+          "fits": false,
+          "error": "caches do not fit: 84 high monomials, 82 slots (lb=4)"
+        },
+        {
+          "low_bits": 5,
+          "fits": true,
+          "infrastructure": 65,
+          "mixed_columns": 35
+        }
+      ]
+    }
+  ],
+  "conditional_prices": [
+    {
+      "shape": [
+        9,
+        127,
+        45
+      ],
+      "rows": 1219,
+      "qubits": 405,
+      "heuristic_toffoli": 6422,
+      "conditional_score_at_loader_3220": 33.64876,
+      "max_loader_to_beat_recorded_leader": 1636
+    },
+    {
+      "shape": [
+        22,
+        63,
+        19
+      ],
+      "rows": 1462,
+      "qubits": 387,
+      "heuristic_toffoli": 4710,
+      "conditional_score_at_loader_3220": 35.828472795410185,
+      "max_loader_to_beat_recorded_leader": 2718
+    },
+    {
+      "shape": [
+        18,
+        63,
+        23
+      ],
+      "rows": 1210,
+      "qubits": 387,
+      "heuristic_toffoli": 4691,
+      "conditional_score_at_loader_3220": 35.848846946308846,
+      "max_loader_to_beat_recorded_leader": 2727
+    },
+    {
+      "shape": [
+        17,
+        63,
+        24
+      ],
+      "rows": 1147,
+      "qubits": 387,
+      "heuristic_toffoli": 4662,
+      "conditional_score_at_loader_3220": 35.88003389953379,
+      "max_loader_to_beat_recorded_leader": 2742
+    },
+    {
+      "shape": [
+        16,
+        63,
+        26
+      ],
+      "rows": 1084,
+      "qubits": 386,
+      "heuristic_toffoli": 4700,
+      "conditional_score_at_loader_3220": 35.87011278359783,
+      "max_loader_to_beat_recorded_leader": 2736
+    },
+    {
+      "shape": [
+        20,
+        63,
+        21
+      ],
+      "rows": 1336,
+      "qubits": 387,
+      "heuristic_toffoli": 4719,
+      "conditional_score_at_loader_3220": 35.818838031734245,
+      "max_loader_to_beat_recorded_leader": 2713
+    }
+  ],
+  "assumed_lambda": 46.86214096693458,
+  "baseline_score": 33.64876,
+  "recorded_leader_score": 36.97325
+}

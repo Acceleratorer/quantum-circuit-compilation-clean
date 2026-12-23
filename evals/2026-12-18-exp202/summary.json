@@ -1,0 +1,40 @@
+{
+  "experiment": "exp-202",
+  "date": "2026-12-18",
+  "kind": "exp201_dqi_invsqrt_plus_kozy_chemistry_hybrid",
+  "source_components": {
+    "portfolio_base": "tmp/cand_youichwada_64372/submission.zip",
+    "chemistry_refit": "kozykappa/vqcc-33-6435605-lb-constrained-chemistry-refit"
+  },
+  "archive_path": "tmp/cand_exp202_hybrid/submission.zip",
+  "archive_sha256": "002d33b0f41b9de18aec07bcac32f89228d4d86b4059485fca3d002dc48aedf7",
+  "archive_bytes": 151366892,
+  "members": 18,
+  "zip_crc": "PASS",
+  "component_sha256": {
+    "dqi": "52c16613d889092c5937286a5695a327f1a294c956f85ae341ce6ffb4e54c340",
+    "invsqrt": "f926b359206ae809acbf7fd62ea7c4f178004359bb5292421210dd84182d5452",
+    "chemistry_npz": "0dcd8740fc245032e37ae88d4412994bc8d9c2b4135a646e22fb4536bbc965e6"
+  },
+  "official_verification": {
+    "chemistry_status": "PASS",
+    "chemistry_score": 244110076.88692507,
+    "chemistry_verified_shots": 78016,
+    "chemistry_submission_sha256": "0a1fa8a198228ecc4b9c7c4f16284abef8b3009be7b16396dff6b85a154101d7",
+    "dqi": "inherited unchanged from exp-201 source receipt: PASS, 102400 shots, 1 value error, 0 phase errors",
+    "invsqrt": "inherited unchanged from exp-201 source receipt: PASS, 200540928 shots"
+  },
+  "local_projected_gm": 33.592177649186084,
+  "source_chemistry_projection": 33.64356056673477,
+  "submission_status": "REJECTED_QUOTA_EXHAUSTED",
+  "submission_attempt": {
+    "timestamp_utc": "2026-12-18T13:50:35Z",
+    "status": "HTTP_400_CREATE_SUBMISSION",
+    "submission_ref": null,
+    "submission_limits": {
+      "submissions_today": 5,
+      "remaining_today": 0,
+      "lifetime_submissions": 71
+    }
+  }
+}

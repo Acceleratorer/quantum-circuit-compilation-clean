@@ -1,0 +1,16 @@
+{
+  "relaxed_span_floor_Ha": 0.08066777456702803,
+  "smallest_singular": 0.008818924648081056,
+  "largest_singular": 4.642176687016757,
+  "dictionary_rank": 1386,
+  "dictionary_reconstruction_error": 1.0246303319599005e-13,
+  "projected_residual_norm": 4.7690602878266597e-14,
+  "source_body_sha256": "cf9c82a8f22ce9da57d72963d508ad599467cfd3d6ac23824e07146b2470263b",
+  "fixed_baseline_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "target_pair_tensor_sha256": "ebf93a164b67d5e2aed426c0302c9cedb0a7ccb785c394e71d2cf0653ab9814e",
+  "actual_error2_Ha": 0.15909263830699935,
+  "excludes_fixed_dictionary_numerically": true,
+  "elapsed_seconds": 19.11269450000009,
+  "source_unchanged": true,
+  "scope": "Floating-point necessary span gate only; grouping, PSD and rank relaxed. No exclusion of other angle dictionaries, no formal proof, fit or compile."
+}

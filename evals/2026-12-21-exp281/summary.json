@@ -1,0 +1,622 @@
+{
+  "sources": [
+    {
+      "kmb_sha256": "41ac27107e5494356d00fc8f5533ee6ef4729b0d3546183e10b5016c8806f18b",
+      "kmx_sha256": "c484e999fa82f04fcf7a5285038c30b7dee1e4e9d6e66f241b7d957fe87016f2",
+      "operation_counts": {
+        "APPEND_TO_REGISTER": 22,
+        "REGISTER": 1,
+        "X": 5444,
+        "CX": 17963,
+        "SWAP": 100,
+        "CCX": 1539,
+        "HMR": 1377,
+        "Z": 837,
+        "CZ": 1673,
+        "CSWAP": 54,
+        "NEG": 31,
+        "BIT_INVERT": 953,
+        "Z_POW": 46,
+        "CCZ": 28,
+        "PUSH_CONDITION": 810,
+        "POP_CONDITION": 810
+      },
+      "histories": [
+        {
+          "fixed_measurement_pattern": 0,
+          "active_toffolis": 1363
+        },
+        {
+          "fixed_measurement_pattern": 1,
+          "active_toffolis": 1485
+        }
+      ]
+    },
+    {
+      "kmb_sha256": "2dc42c7a14a29cb806efc456e1f0eee5ce9c2dc44d1471572c69fbb2ca1781a2",
+      "kmx_sha256": "18094703caff7c291cbb7c5d40ed80dbbe6acf4490d43d1da8ae66400adca81c",
+      "operation_counts": {
+        "APPEND_TO_REGISTER": 22,
+        "REGISTER": 1,
+        "X": 5439,
+        "CX": 17941,
+        "SWAP": 100,
+        "CCX": 1539,
+        "HMR": 1374,
+        "Z": 836,
+        "CZ": 1623,
+        "CSWAP": 54,
+        "NEG": 30,
+        "BIT_INVERT": 953,
+        "Z_POW": 46,
+        "CCZ": 28,
+        "PUSH_CONDITION": 811,
+        "POP_CONDITION": 811
+      },
+      "histories": [
+        {
+          "fixed_measurement_pattern": 0,
+          "active_toffolis": 1362
+        },
+        {
+          "fixed_measurement_pattern": 1,
+          "active_toffolis": 1485
+        }
+      ]
+    }
+  ],
+  "operation_count_changes": {
+    "X": -5,
+    "HMR": -3,
+    "CX": -22,
+    "Z": -1,
+    "CZ": -50,
+    "PUSH_CONDITION": 1,
+    "NEG": -1,
+    "POP_CONDITION": 1
+  },
+  "text_diff_regions": [
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        15854,
+        15857
+      ],
+      "new_zero_based": [
+        15854,
+        15869
+      ]
+    },
+    {
+      "kind": "delete",
+      "old_zero_based": [
+        15858,
+        15859
+      ],
+      "new_zero_based": [
+        15870,
+        15870
+      ]
+    },
+    {
+      "kind": "delete",
+      "old_zero_based": [
+        15860,
+        15861
+      ],
+      "new_zero_based": [
+        15871,
+        15871
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        15862,
+        15863
+      ],
+      "new_zero_based": [
+        15872,
+        15877
+      ]
+    },
+    {
+      "kind": "delete",
+      "old_zero_based": [
+        15864,
+        15865
+      ],
+      "new_zero_based": [
+        15878,
+        15878
+      ]
+    },
+    {
+      "kind": "delete",
+      "old_zero_based": [
+        15866,
+        15867
+      ],
+      "new_zero_based": [
+        15879,
+        15879
+      ]
+    },
+    {
+      "kind": "delete",
+      "old_zero_based": [
+        15868,
+        15871
+      ],
+      "new_zero_based": [
+        15880,
+        15880
+      ]
+    },
+    {
+      "kind": "delete",
+      "old_zero_based": [
+        15872,
+        15873
+      ],
+      "new_zero_based": [
+        15881,
+        15881
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        15874,
+        15877
+      ],
+      "new_zero_based": [
+        15882,
+        15889
+      ]
+    },
+    {
+      "kind": "delete",
+      "old_zero_based": [
+        15878,
+        15879
+      ],
+      "new_zero_based": [
+        15890,
+        15890
+      ]
+    },
+    {
+      "kind": "insert",
+      "old_zero_based": [
+        15880,
+        15880
+      ],
+      "new_zero_based": [
+        15891,
+        15912
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        15882,
+        15884
+      ],
+      "new_zero_based": [
+        15914,
+        15916
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        15885,
+        15890
+      ],
+      "new_zero_based": [
+        15917,
+        15934
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        15891,
+        15893
+      ],
+      "new_zero_based": [
+        15935,
+        15937
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        15895,
+        15896
+      ],
+      "new_zero_based": [
+        15939,
+        15949
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        15897,
+        15904
+      ],
+      "new_zero_based": [
+        15950,
+        15957
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        15905,
+        15906
+      ],
+      "new_zero_based": [
+        15958,
+        15983
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        15907,
+        15908
+      ],
+      "new_zero_based": [
+        15984,
+        15985
+      ]
+    },
+    {
+      "kind": "delete",
+      "old_zero_based": [
+        15909,
+        15910
+      ],
+      "new_zero_based": [
+        15986,
+        15986
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        15911,
+        15914
+      ],
+      "new_zero_based": [
+        15987,
+        15989
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        15915,
+        15917
+      ],
+      "new_zero_based": [
+        15990,
+        15992
+      ]
+    },
+    {
+      "kind": "delete",
+      "old_zero_based": [
+        15921,
+        15922
+      ],
+      "new_zero_based": [
+        15996,
+        15996
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        15923,
+        15930
+      ],
+      "new_zero_based": [
+        15997,
+        16015
+      ]
+    },
+    {
+      "kind": "delete",
+      "old_zero_based": [
+        15931,
+        16108
+      ],
+      "new_zero_based": [
+        16016,
+        16016
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        16113,
+        16123
+      ],
+      "new_zero_based": [
+        16021,
+        16039
+      ]
+    },
+    {
+      "kind": "insert",
+      "old_zero_based": [
+        16128,
+        16128
+      ],
+      "new_zero_based": [
+        16044,
+        16080
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        16129,
+        16133
+      ],
+      "new_zero_based": [
+        16081,
+        16083
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        16134,
+        16141
+      ],
+      "new_zero_based": [
+        16084,
+        16088
+      ]
+    },
+    {
+      "kind": "insert",
+      "old_zero_based": [
+        16142,
+        16142
+      ],
+      "new_zero_based": [
+        16089,
+        16093
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        16143,
+        16147
+      ],
+      "new_zero_based": [
+        16094,
+        16104
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        16148,
+        16196
+      ],
+      "new_zero_based": [
+        16105,
+        16108
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        16809,
+        16810
+      ],
+      "new_zero_based": [
+        16721,
+        16724
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        16829,
+        16833
+      ],
+      "new_zero_based": [
+        16743,
+        16744
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        16853,
+        16854
+      ],
+      "new_zero_based": [
+        16764,
+        16768
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        16876,
+        16881
+      ],
+      "new_zero_based": [
+        16790,
+        16794
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        16894,
+        16895
+      ],
+      "new_zero_based": [
+        16807,
+        16811
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        16901,
+        16903
+      ],
+      "new_zero_based": [
+        16817,
+        16820
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        17942,
+        17944
+      ],
+      "new_zero_based": [
+        17859,
+        17861
+      ]
+    },
+    {
+      "kind": "replace",
+      "old_zero_based": [
+        17956,
+        17960
+      ],
+      "new_zero_based": [
+        17873,
+        17876
+      ]
+    },
+    {
+      "kind": "insert",
+      "old_zero_based": [
+        17988,
+        17988
+      ],
+      "new_zero_based": [
+        17904,
+        17907
+      ]
+    },
+    {
+      "kind": "insert",
+      "old_zero_based": [
+        18007,
+        18007
+      ],
+      "new_zero_based": [
+        17926,
+        17927
+      ]
+    }
+  ],
+  "toffoli_sequence_replacements": [
+    {
+      "kind": "replace",
+      "old_instructions": [
+        [
+          15863,
+          "CCX q21 q15 q22"
+        ],
+        [
+          15876,
+          "CCX q20 q18 q27"
+        ],
+        [
+          15888,
+          "CCX q19 q17 q34"
+        ],
+        [
+          15901,
+          "CCX q21 q17 q35"
+        ],
+        [
+          15937,
+          "CCX q18 q15 q22"
+        ],
+        [
+          15992,
+          "CCX q17 q15 q35"
+        ],
+        [
+          16055,
+          "CCX q15 q21 q22"
+        ],
+        [
+          16081,
+          "CCX q27 q15 q34"
+        ],
+        [
+          16114,
+          "CCX q20 q15 q35"
+        ],
+        [
+          16145,
+          "CCX q15 q17 q35"
+        ]
+      ],
+      "new_instructions": [
+        [
+          15862,
+          "CCX q17 q19 q22"
+        ],
+        [
+          15875,
+          "CCX q15 q20 q27"
+        ],
+        [
+          15886,
+          "CCX q20 q16 q34"
+        ],
+        [
+          15900,
+          "CCX q16 q17 q35"
+        ],
+        [
+          15926,
+          "CCX q19 q15 q22"
+        ],
+        [
+          15954,
+          "CCX q22 q17 q35"
+        ],
+        [
+          15962,
+          "CCX q30 q15 q35"
+        ],
+        [
+          15974,
+          "CCX q27 q16 q35"
+        ],
+        [
+          16028,
+          "CCX q15 q16 q35"
+        ],
+        [
+          16073,
+          "CCX q17 q19 q22"
+        ]
+      ]
+    }
+  ],
+  "ordered_Z_POW_instructions_identical": true,
+  "scope": "Text/static-count and two fixed-history comparisons; no equivalence proof or hybrid circuit"
+}

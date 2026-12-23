@@ -1,0 +1,12 @@
+{
+  "license_file_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "notice_file_sha256": "a9128e3c3549b6b5ece09360e2901f4d74f7305dcb825c7aa0787921684ba1be",
+  "inv_notice_excerpt_sha256": "e5b1d3d9f5ab697643fb90e313749f5fe1ee7c363763b12e930a7c49c44cf847",
+  "verify_report_file_sha256": "80c2b4d454349bca14ce2b6f70a96059a3f30d35f25d8bf767fd3ec0b3576bfb",
+  "upstream_chemistry_cost": 244111998.1215994,
+  "retained_chemistry_cost": 244109870.41215408,
+  "decision": "Retain independently verified incumbent Chemistry and all other incumbent members; only InvSqrt is a candidate replacement",
+  "notebook_code_executed": false,
+  "notebook_algorithm_content_inspected": false,
+  "licensing_metadata_inspected": true
+}

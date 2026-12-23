@@ -1,0 +1,92 @@
+{
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "cached_model_sha256": "c4a8ee45a085dd0c1f707a9e834b88ec52112f3bc5e1d0200833671a702ead16",
+  "verifier_sha256": "0775be7a528922367caebe9e4d051d6199811f1aefeaa4b793eaaa4621b8ec9d",
+  "baseline_lambda_eff": 46.86210704173153,
+  "baseline_metrics": {
+    "error_1": 0.019999999979999645,
+    "error_2": 0.019999999981000056,
+    "Lambda": 282.4318159396873,
+    "E_SOS": -22144.188248000042,
+    "E_gap": 3.91489800004274,
+    "lambda_eff": 46.86210704173153,
+    "gap_in_domain": true
+  },
+  "groups": [
+    {
+      "group": 0,
+      "lower_a": 0.9994506682068566,
+      "upper_a": 1.0005726514082944,
+      "relaxed_minimum_lambda_h2": 32.68753558873645,
+      "argmin_a": 1.0005726514082944
+    },
+    {
+      "group": 1,
+      "lower_a": 0.9992540014718359,
+      "upper_a": 1.0008070391661674,
+      "relaxed_minimum_lambda_h2": 31.262427816949742,
+      "argmin_a": 1.0008070391661674
+    },
+    {
+      "group": 2,
+      "lower_a": 0.9994413156322017,
+      "upper_a": 1.0003334189360626,
+      "relaxed_minimum_lambda_h2": 47.4062009577825,
+      "argmin_a": 1.0003334189360626
+    },
+    {
+      "group": 3,
+      "lower_a": 0.9993985598528691,
+      "upper_a": 1.0004913492209069,
+      "relaxed_minimum_lambda_h2": 24.305248633410248,
+      "argmin_a": 1.0004913492209069
+    },
+    {
+      "group": 4,
+      "lower_a": 0.9993938335912966,
+      "upper_a": 1.0004454784820629,
+      "relaxed_minimum_lambda_h2": 27.92588109827407,
+      "argmin_a": 1.0004454784820629
+    },
+    {
+      "group": 5,
+      "lower_a": 0.9994515164961504,
+      "upper_a": 1.0005518424581017,
+      "relaxed_minimum_lambda_h2": 21.68748702108911,
+      "argmin_a": 1.0005518424581017
+    },
+    {
+      "group": 6,
+      "lower_a": 0.9993678862376199,
+      "upper_a": 1.0004651049044684,
+      "relaxed_minimum_lambda_h2": 25.099213809130298,
+      "argmin_a": 1.0004651049044684
+    },
+    {
+      "group": 7,
+      "lower_a": 0.9993434594426155,
+      "upper_a": 1.000443149250749,
+      "relaxed_minimum_lambda_h2": 29.780261087989043,
+      "argmin_a": 1.000443149250749
+    },
+    {
+      "group": 8,
+      "lower_a": 0.9963854692439927,
+      "upper_a": 1.0006786230236357,
+      "relaxed_minimum_lambda_h2": 28.249838914974926,
+      "argmin_a": 1.0006786230236357
+    }
+  ],
+  "lambda_lower_bound": 282.2936936542093,
+  "energy_gap_lower_floor": 3.914898,
+  "energy_gap_relaxed_upper": 4.4135699730619535,
+  "lambda_eff_lower_bound": 46.850566774037524,
+  "conditional_aggregate_upper_from_33_68499": 33.687755543836246,
+  "comparison_leader_score": 36.97325,
+  "cannot_reach_recorded_leader_by_this_class_alone": true,
+  "numerical_bound_not_formal_proof": true,
+  "rejected_exp292_reason": [
+    "E_gap = 3.9148979898054677 must be finite and > 3.914898 (strict floor)"
+  ],
+  "scope": "All positive per-group scalings with inverse native offsets, same words/loaders and other portfolio components. Necessary scalar intervals from the full quadratic accuracy ellipsoid; coordinate norm minima relax coupling. Strict official energy-gap floor enforced in the bound. No general Chemistry or joint-family exclusion."
+}

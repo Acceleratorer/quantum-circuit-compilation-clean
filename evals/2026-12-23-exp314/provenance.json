@@ -1,0 +1,13 @@
+{
+  "experiment": "exp-314",
+  "raw_receipts_preserved": true,
+  "notes": "Original current_measured_portfolio_score=33.81236 is the historical exp-308 reference, not the latest account best. Shape scores are hypothetical; no candidate.",
+  "files": [
+    {
+      "source_path": "tmp/exp314/summary.json",
+      "archived_path": "summary.json",
+      "sha256": "8699bf6f7012da2e255d24294c840044d09333817168dfa6043e40ba25dc0afc",
+      "bytes": 6602
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "observed_utc": "2026-12-22T04:40:11.577598+00:00",
+  "source_hashes": {
+    "partition.py": "ccaca569254b402b1c777b1dbf4acf70845269ba643e0dff3d9c723ec30f7680",
+    "proxy.py": "09cead9682839283bd49310b36fd55d8f9e42bd47d8c0c85524d2bf68ec7fc7a",
+    "test_partition.py": "616a275cd10c26f0c000f4b16f293d96667c4575939485881881420ba9dd8544"
+  },
+  "unit_check": "PASS",
+  "production_status": "COMPLETE",
+  "native_verifier_run": false,
+  "submission_made": false
+}

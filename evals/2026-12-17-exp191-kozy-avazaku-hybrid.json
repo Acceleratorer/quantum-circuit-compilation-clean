@@ -1,0 +1,33 @@
+{
+  "experiment": "exp-191",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "source_kernels": [
+    "kozykappa/vqcc-33-63900-lb-chemistry-refit-1-073e-6",
+    "avazaku/gauge-prox-sign-copy-qrom",
+    "areebbb/qai-beyond-the-quantum-frontier-33-63900"
+  ],
+  "base_experiment": "exp-188",
+  "changed_members": ["invsqrt.kmb", "dfthcsos/submission.npz"],
+  "archive_sha256": "e34995d8de6c77d70fe6a43f6e616b967bdb6346ae2e03778e60f51dfe9b99ba",
+  "archive_members": 18,
+  "zip_crc": "PASS",
+  "checkpoint_sha256": "d13722338b62a37171918da8306307d87e3156c6a6e797745168db7d3c321f69",
+  "reconstructed_npz_sha256": "14dff1e5885e1e432f937e3c7ce476f3471663e3d7244ad9bf6a121",
+  "official_chemistry_verifier": {
+    "status": "PASS",
+    "cost": 244110440.1842824,
+    "lambda_eff": 46.862216421669416,
+    "toffolis": 12862,
+    "qubits": 405,
+    "shots": 78016
+  },
+  "invsqrt_source_cost_approx": 60094.02181,
+  "dqi_cost_from_exp188": 305004909445.0215,
+  "projected_local_gm_approx": 33.638932977847325,
+  "kaggle_ref": 59997928,
+  "public_score": 33.63900,
+  "terminal_status": "COMPLETE",
+  "rank_1_score_at_terminal_poll": 36.41418,
+  "status": "COMPLETE",
+  "local_evidence": "tmp/exp191_kozy_hybrid/build-receipt.json"
+}

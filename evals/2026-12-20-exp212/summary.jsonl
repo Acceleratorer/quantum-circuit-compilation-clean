@@ -1,0 +1,15 @@
+{"slot":0,"common_rows":2437,"groups":{"3":0,"4":0},"best_rank":{"3":0,"4":0},"candidates":[]}
+{"slot":1,"common_rows":2406,"groups":{"3":0,"4":0},"best_rank":{"3":0,"4":0},"candidates":[]}
+{"slot":2,"common_rows":2302,"groups":{"3":37,"4":339},"best_rank":{"3":0,"4":0},"candidates":[]}
+{"slot":3,"common_rows":2196,"groups":{"3":32,"4":356},"best_rank":{"3":0,"4":2},"candidates":[]}
+{"slot":4,"common_rows":2233,"groups":{"3":39,"4":333},"best_rank":{"3":0,"4":0},"candidates":[]}
+{"slot":5,"common_rows":2337,"groups":{"3":0,"4":0},"best_rank":{"3":0,"4":0},"candidates":[]}
+{"slot":6,"common_rows":2312,"groups":{"3":27,"4":330},"best_rank":{"3":0,"4":0},"candidates":[]}
+{"slot":7,"common_rows":2236,"groups":{"3":0,"4":0},"best_rank":{"3":0,"4":0},"candidates":[]}
+{"slot":8,"common_rows":2046,"groups":{"3":41,"4":325},"best_rank":{"3":0,"4":1},"candidates":[]}
+{"slot":9,"common_rows":1990,"groups":{"3":34,"4":325},"best_rank":{"3":0,"4":1},"candidates":[]}
+{"slot":10,"common_rows":2187,"groups":{"3":35,"4":348},"best_rank":{"3":0,"4":0},"candidates":[]}
+{"slot":11,"common_rows":2201,"groups":{"3":0,"4":0},"best_rank":{"3":0,"4":0},"candidates":[]}
+{"slot":12,"common_rows":2116,"groups":{"3":31,"4":336},"best_rank":{"3":0,"4":0},"candidates":[]}
+{"slot":13,"common_rows":2103,"groups":{"3":41,"4":348},"best_rank":{"3":0,"4":3},"candidates":[[66,78,87,128]],"first_step":{"slot":13,"common_rows":2103,"groups":{"3":0,"4":1},"best_rank":{"3":0,"4":0},"candidates":[]},"first_step_all_rows":{"slot":13,"common_rows":2438,"groups":{"3":0,"4":1},"best_rank":{"3":0,"4":0},"candidates":[]}}
+{"slot":14,"common_rows":2091,"groups":{"3":42,"4":355},"best_rank":{"3":0,"4":2},"candidates":[]}

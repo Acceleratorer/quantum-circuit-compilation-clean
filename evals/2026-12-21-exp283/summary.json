@@ -1,0 +1,172 @@
+{
+  "source_new_grid_npz_sha256": "13e07e10a3aa6376a1352546103ee4f368734e74c70a1145dc2fc707dbaa3110",
+  "fixed_baseline_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "fixed_target_pair_tensor_sha256": "ebf93a164b67d5e2aed426c0302c9cedb0a7ccb785c394e71d2cf0653ab9814e",
+  "output_npz_sha256": "60e7f97c365b2ce7ad636586282a73d1b15aefbc911f98a77a1cff04edf99749",
+  "gradient_model_sha256": "798b5d7d3871155c24bab256a040877c79a9cbc9a75c79ac2f2c7b2defe3ea7c",
+  "initial_error2_Ha": 0.3034965651599125,
+  "final_direct_error2_Ha": 0.19588442281727747,
+  "best_expanded_error2_Ha": 0.19588442281738855,
+  "two_body_gate_pass": false,
+  "words_fixed": true,
+  "U_fixed": true,
+  "source_unchanged": true,
+  "W_shape": [
+    22,
+    63,
+    19
+  ],
+  "parameters": 26334,
+  "weight_scale": 0.03925839282542766,
+  "iterations": 98,
+  "evaluations": 104,
+  "reason": "time_limit_guard",
+  "optimizer_success": false,
+  "iteration_limit": 100,
+  "objective_budget_seconds": 90,
+  "optimization_seconds": 87.7272148000011,
+  "setup_seconds": 28.814430399999765,
+  "total_seconds": 117.30733859999964,
+  "checkpoints": [
+    {
+      "iteration": 0,
+      "evaluation": 0,
+      "direct_error2_Ha": 0.3034965651599125,
+      "elapsed_seconds": 0.4285485000000335,
+      "reason": "initial"
+    },
+    {
+      "iteration": 10,
+      "evaluation": 12,
+      "direct_error2_Ha": 0.23372827247795527,
+      "elapsed_seconds": 12.88050530000146,
+      "reason": "iteration"
+    },
+    {
+      "iteration": 20,
+      "evaluation": 23,
+      "direct_error2_Ha": 0.22012484684624148,
+      "elapsed_seconds": 21.656698000000688,
+      "reason": "iteration"
+    },
+    {
+      "iteration": 30,
+      "evaluation": 33,
+      "direct_error2_Ha": 0.21352078530832744,
+      "elapsed_seconds": 29.59067160000086,
+      "reason": "iteration"
+    },
+    {
+      "iteration": 40,
+      "evaluation": 43,
+      "direct_error2_Ha": 0.2083689713334992,
+      "elapsed_seconds": 37.75968160000048,
+      "reason": "iteration"
+    },
+    {
+      "iteration": 50,
+      "evaluation": 54,
+      "direct_error2_Ha": 0.20477753240399427,
+      "elapsed_seconds": 46.60749830000168,
+      "reason": "iteration"
+    },
+    {
+      "iteration": 60,
+      "evaluation": 64,
+      "direct_error2_Ha": 0.20190899025464737,
+      "elapsed_seconds": 54.77692410000054,
+      "reason": "iteration"
+    },
+    {
+      "iteration": 70,
+      "evaluation": 74,
+      "direct_error2_Ha": 0.19979558719399285,
+      "elapsed_seconds": 62.76530690000072,
+      "reason": "iteration"
+    },
+    {
+      "iteration": 80,
+      "evaluation": 85,
+      "direct_error2_Ha": 0.19802276439100838,
+      "elapsed_seconds": 71.7855324000011,
+      "reason": "iteration"
+    },
+    {
+      "iteration": 90,
+      "evaluation": 96,
+      "direct_error2_Ha": 0.19676441599948122,
+      "elapsed_seconds": 81.39987340000152,
+      "reason": "iteration"
+    },
+    {
+      "iteration": 98,
+      "evaluation": 104,
+      "direct_error2_Ha": 0.19588442281727747,
+      "elapsed_seconds": 88.10116780000135,
+      "reason": "terminal"
+    }
+  ],
+  "history": [
+    {
+      "iteration": 10,
+      "best_expanded_error2_Ha": 0.23372827247804465,
+      "checkpoint_direct_error2_Ha": 0.23372827247795527,
+      "elapsed_seconds": 12.881042500001058
+    },
+    {
+      "iteration": 20,
+      "best_expanded_error2_Ha": 0.22012484684614106,
+      "checkpoint_direct_error2_Ha": 0.22012484684624148,
+      "elapsed_seconds": 21.657410400001027
+    },
+    {
+      "iteration": 30,
+      "best_expanded_error2_Ha": 0.2135207853083074,
+      "checkpoint_direct_error2_Ha": 0.21352078530832744,
+      "elapsed_seconds": 29.591122600000745
+    },
+    {
+      "iteration": 40,
+      "best_expanded_error2_Ha": 0.20836897133347365,
+      "checkpoint_direct_error2_Ha": 0.2083689713334992,
+      "elapsed_seconds": 37.760481000001164
+    },
+    {
+      "iteration": 50,
+      "best_expanded_error2_Ha": 0.20477753240405072,
+      "checkpoint_direct_error2_Ha": 0.20477753240399427,
+      "elapsed_seconds": 46.60805100000107
+    },
+    {
+      "iteration": 60,
+      "best_expanded_error2_Ha": 0.20190899025463055,
+      "checkpoint_direct_error2_Ha": 0.20190899025464737,
+      "elapsed_seconds": 54.77755370000159
+    },
+    {
+      "iteration": 70,
+      "best_expanded_error2_Ha": 0.1997955871941695,
+      "checkpoint_direct_error2_Ha": 0.19979558719399285,
+      "elapsed_seconds": 62.76584550000007
+    },
+    {
+      "iteration": 80,
+      "best_expanded_error2_Ha": 0.1980227643911549,
+      "checkpoint_direct_error2_Ha": 0.19802276439100838,
+      "elapsed_seconds": 71.78605490000155
+    },
+    {
+      "iteration": 90,
+      "best_expanded_error2_Ha": 0.19676441599964967,
+      "checkpoint_direct_error2_Ha": 0.19676441599948122,
+      "elapsed_seconds": 81.40043960000003
+    }
+  ],
+  "scope": "W-only continuous refit on NEW exp-282 integer words; no further grid moves",
+  "limitations": "Two-body objective only; no one-body, lambda, score, compiler or native evaluation",
+  "full_metrics_run": false,
+  "compiler_run": false,
+  "native_run": false,
+  "still_improving_at_limit": true,
+  "converged": false
+}

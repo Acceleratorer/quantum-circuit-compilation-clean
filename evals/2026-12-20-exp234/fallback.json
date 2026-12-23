@@ -1,0 +1,98 @@
+[
+  {
+    "batch": 7,
+    "mixed_ranks": [
+      42,
+      42,
+      39,
+      42,
+      42,
+      40,
+      39,
+      40,
+      41,
+      39,
+      40
+    ],
+    "sum_ranks": 446,
+    "qubits": 419,
+    "improving_loader_budget": 3005,
+    "slots": [
+      {
+        "slot": 0,
+        "toffoli": 560,
+        "qubits": 118,
+        "replay": true
+      },
+      {
+        "slot": 1,
+        "toffoli": 560,
+        "qubits": 118,
+        "replay": true
+      },
+      {
+        "slot": 2,
+        "toffoli": 523,
+        "qubits": 118,
+        "replay": true
+      },
+      {
+        "slot": 3,
+        "toffoli": 561,
+        "qubits": 118,
+        "replay": true
+      },
+      {
+        "slot": 4,
+        "toffoli": 558,
+        "qubits": 118,
+        "replay": true
+      },
+      {
+        "slot": 5,
+        "toffoli": 536,
+        "qubits": 118,
+        "replay": true
+      },
+      {
+        "slot": 6,
+        "toffoli": 523,
+        "qubits": 118,
+        "replay": true
+      },
+      {
+        "slot": 7,
+        "toffoli": 539,
+        "qubits": 118,
+        "replay": true
+      },
+      {
+        "slot": 8,
+        "toffoli": 548,
+        "qubits": 118,
+        "replay": true
+      },
+      {
+        "slot": 9,
+        "toffoli": 526,
+        "qubits": 118,
+        "replay": true
+      },
+      {
+        "slot": 10,
+        "toffoli": 538,
+        "qubits": 118,
+        "replay": true
+      }
+    ],
+    "source_sha256": "b183352b347455bd121c2e3cd5587f72b82ebfb1c94b0ccce494c5c16465f04f",
+    "seed": 0,
+    "effort": 1,
+    "low_bits": 5,
+    "status": "complete",
+    "loader_per_pass": 5972,
+    "cost_ratio": 1.4772876748619246,
+    "chemistry_only_projection": 29.54477632324473,
+    "seconds": 20.979548700001033
+  }
+]

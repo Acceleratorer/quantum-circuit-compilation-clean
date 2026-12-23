@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "limited_native_cost": 58867.29060296836,
+  "whole_input_one_shot_cost": 58867.64184247379,
+  "reference_v11_limited_cost": 59181.70700594633,
+  "limited_component_cost_reduction_percent": 0.5312729538983763,
+  "full_domain_64shot_checked": false,
+  "new_candidate": false,
+  "new_submission": false,
+  "scope": "Existing account circuit independently screened; phase opportunities rejected. No new aggregate-score or leaderboard claim."
+}

@@ -1,0 +1,29 @@
+{
+  "experiment": "exp-189",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "archive_count_screened": 8,
+  "scope_note": "This screen predates the Avazaku V27 chemistry evidence evaluated in exp-190.",
+  "all_archives_member_count": 18,
+  "all_archives_crc": "PASS",
+  "baseline": {
+    "experiment": "exp-186",
+    "invsqrt_cost": 60094.03164783273,
+    "dqi_cost": 305001573287.28357,
+    "chemistry_cost": 244110462.7139651
+  },
+  "new_best_costs": {
+    "dennis_chemistry": 244110463.4562183,
+    "kuto_chemistry": 244110463.5413599,
+    "kaliden_invsqrt": 60094.03987735982,
+    "liuzewen_dqi": 305003204795.2706,
+    "v25_e671_dqi": 305004909445.0215
+  },
+  "complete_source_decoder_beating_baseline": false,
+  "decision": "closed_no_go_local_cost_gate",
+  "submission_created": false,
+  "evidence": [
+    "tmp/research_frontier_local/screen.json",
+    "tmp/research_frontier_local/zip_components.json",
+    "tmp/research_dqi_engineering/evidence.json"
+  ]
+}

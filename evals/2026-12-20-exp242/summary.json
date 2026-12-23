@@ -1,0 +1,93 @@
+{
+  "before": {
+    "error_1": 0.019999999957999705,
+    "error_2": 0.019999999958000027,
+    "Lambda": 282.43222203280953,
+    "E_SOS": -22144.18824800002,
+    "E_gap": 3.914898000020912,
+    "lambda_eff": 46.86214096693458,
+    "gap_in_domain": true
+  },
+  "after": {
+    "error_1": 0.019999999957999705,
+    "error_2": 0.019999999958000027,
+    "Lambda": 282.43222203280953,
+    "E_SOS": -22144.18824800002,
+    "E_gap": 3.914898000020912,
+    "lambda_eff": 46.86214096693458,
+    "gap_in_domain": true
+  },
+  "initial_norm": 268.54222071235677,
+  "final_norm": 268.54222071235677,
+  "identical_parameter_arrays": true,
+  "after_metrics_reused": true,
+  "groups": [
+    {
+      "group": 0,
+      "initial_norm": 32.70492406107447,
+      "final_norm": 32.70492406107447,
+      "accepted": [],
+      "best_remaining_gain": 0.0
+    },
+    {
+      "group": 1,
+      "initial_norm": 31.284382743946576,
+      "final_norm": 31.284382743946576,
+      "accepted": [],
+      "best_remaining_gain": 0.0
+    },
+    {
+      "group": 2,
+      "initial_norm": 47.42171014704176,
+      "final_norm": 47.42171014704176,
+      "accepted": [],
+      "best_remaining_gain": 0.0
+    },
+    {
+      "group": 3,
+      "initial_norm": 24.317085954292846,
+      "final_norm": 24.317085954292846,
+      "accepted": [],
+      "best_remaining_gain": 0.0
+    },
+    {
+      "group": 4,
+      "initial_norm": 27.937958008326017,
+      "final_norm": 27.937958008326017,
+      "accepted": [],
+      "best_remaining_gain": 0.0
+    },
+    {
+      "group": 5,
+      "initial_norm": 21.70004432722174,
+      "final_norm": 21.70004432722174,
+      "accepted": [],
+      "best_remaining_gain": 0.0
+    },
+    {
+      "group": 6,
+      "initial_norm": 25.110270756565594,
+      "final_norm": 25.110270756565594,
+      "accepted": [],
+      "best_remaining_gain": 0.0
+    },
+    {
+      "group": 7,
+      "initial_norm": 29.79598883818712,
+      "final_norm": 29.79598883818712,
+      "accepted": [],
+      "best_remaining_gain": 0.0
+    },
+    {
+      "group": 8,
+      "initial_norm": 28.269855875700646,
+      "final_norm": 28.269855875700646,
+      "accepted": [],
+      "best_remaining_gain": 0.0
+    }
+  ],
+  "accuracy_pass": true,
+  "changed_entries": 0,
+  "changed_augmented_entries": 0,
+  "improves": false
+}

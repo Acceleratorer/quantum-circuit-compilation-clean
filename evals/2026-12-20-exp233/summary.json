@@ -1,0 +1,363 @@
+{
+  "detected": 28,
+  "rejected": [
+    {
+      "start": 341,
+      "end": 412,
+      "status": "random_outcome_dependence"
+    },
+    {
+      "start": 905,
+      "end": 912,
+      "status": "not_known_zero"
+    },
+    {
+      "start": 947,
+      "end": 954,
+      "status": "not_known_zero"
+    },
+    {
+      "start": 1527,
+      "end": 1534,
+      "status": "not_known_zero"
+    },
+    {
+      "start": 11714,
+      "end": 11765,
+      "status": "not_known_zero"
+    },
+    {
+      "start": 23366,
+      "end": 23381,
+      "status": "not_known_zero"
+    },
+    {
+      "start": 26836,
+      "end": 26843,
+      "status": "not_known_zero"
+    },
+    {
+      "start": 34725,
+      "end": 34744,
+      "status": "random_outcome_dependence"
+    },
+    {
+      "start": 35493,
+      "end": 35500,
+      "status": "not_known_zero"
+    }
+  ],
+  "qualified": [
+    {
+      "start": 1021,
+      "end": 1028,
+      "status": {
+        "temporary": 27,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          22,
+          24,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "start": 1116,
+      "end": 1123,
+      "status": {
+        "temporary": 22,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          22,
+          24,
+          34
+        ]
+      }
+    },
+    {
+      "start": 1232,
+      "end": 1239,
+      "status": {
+        "temporary": 24,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          24,
+          34
+        ]
+      }
+    },
+    {
+      "start": 1369,
+      "end": 1376,
+      "status": {
+        "temporary": 34,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          34
+        ]
+      }
+    },
+    {
+      "start": 1706,
+      "end": 1713,
+      "status": {
+        "temporary": 35,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          35
+        ]
+      }
+    },
+    {
+      "start": 29598,
+      "end": 29608,
+      "status": {
+        "temporary": 35,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          27,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "start": 29663,
+      "end": 29673,
+      "status": {
+        "temporary": 35,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          27,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "start": 29727,
+      "end": 29737,
+      "status": {
+        "temporary": 35,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          27,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "start": 29789,
+      "end": 29799,
+      "status": {
+        "temporary": 35,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          27,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "start": 29849,
+      "end": 29859,
+      "status": {
+        "temporary": 35,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          27,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "start": 29910,
+      "end": 29920,
+      "status": {
+        "temporary": 35,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          27,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "start": 33854,
+      "end": 33861,
+      "status": {
+        "temporary": 35,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          30,
+          35
+        ]
+      }
+    },
+    {
+      "start": 34034,
+      "end": 34041,
+      "status": {
+        "temporary": 35,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          30,
+          35
+        ]
+      }
+    },
+    {
+      "start": 34193,
+      "end": 34200,
+      "status": {
+        "temporary": 34,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          30,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "start": 34331,
+      "end": 34338,
+      "status": {
+        "temporary": 24,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          24,
+          30,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "start": 34448,
+      "end": 34455,
+      "status": {
+        "temporary": 22,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          22,
+          24,
+          30,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "start": 34544,
+      "end": 34551,
+      "status": {
+        "temporary": 27,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          22,
+          24,
+          27,
+          30,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "start": 34619,
+      "end": 34626,
+      "status": {
+        "temporary": 23,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          22,
+          23,
+          24,
+          27,
+          30,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "start": 34662,
+      "end": 34669,
+      "status": {
+        "temporary": 29,
+        "before": 1,
+        "after": 1,
+        "known_zero": [
+          22,
+          23,
+          24,
+          25,
+          27,
+          29,
+          30,
+          34,
+          35
+        ]
+      }
+    }
+  ],
+  "improving": [],
+  "checked": {
+    "windows": 19,
+    "samples_per_window": 256,
+    "accepted": [
+      1021,
+      1116,
+      1232,
+      1369,
+      1706,
+      29598,
+      29663,
+      29727,
+      29789,
+      29849,
+      29910,
+      33854,
+      34034,
+      34193,
+      34331,
+      34448,
+      34544,
+      34619,
+      34662
+    ],
+    "before_lines": 35554,
+    "after_lines": 35470,
+    "resource_stats": {
+      "before": 36,
+      "after": 36,
+      "lifetimes": 960,
+      "pinned": 22
+    },
+    "sha256": "676279159aa564b3cb28300d11328b24c47de17beed4e01f257e14795afdc284"
+  }
+}

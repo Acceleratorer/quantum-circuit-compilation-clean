@@ -1,0 +1,19 @@
+{
+  "notebook": "atakanaldemir/qcc-one-borrowed-qubit-17-adders",
+  "url": "https://www.kaggle.com/code/atakanaldemir/qcc-one-borrowed-qubit-17-adders",
+  "last_run_utc": "2026-12-21T23:45:52.123000",
+  "notebook_version": null,
+  "license": "Apache-2.0",
+  "license_file_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "archive_sha256": "2a2738cc683f411994f4073b23e5a4eacf4a24fd2235626af06034fc9a821377",
+  "selected_replacement": "invsqrt.kmb",
+  "circuit_sha256": "5091a7c4db40bbcc553773503e8f5bab0498a99d95124fd73b14287022051883",
+  "receipt_sha256": {
+    "invsqrt-full.json": "ee6fd38e90ac3dc0bb3631f9c79771132a706a1f66232db794b0a026ca490630",
+    "invsqrt-alternate-full.json": "4bb10a7ee7226346a616228f11359b34bcff849ad41029b9e99467941eedbcd2"
+  },
+  "notebook_code_executed": false,
+  "notebook_log_inspected": false,
+  "downloaded_notice_inspected": false,
+  "other_members": "Copy all 17 incumbent members unchanged; no code execution or analysis"
+}

@@ -1,0 +1,8 @@
+{
+  "source_label": "kozy_q33",
+  "archive_sha256": "e330bfc413aa9cd5001ad458509b2fb8b98697f0514cc500de30185c35ca1e71",
+  "candidate_sha256": "bf15b42d8c00f8624ee48afaf29764510fa4de91c2dd02a47bdcd6f8a1ccc130",
+  "qubits": 36,
+  "static_toffoli": 1544,
+  "source_bytes": 93289528
+}

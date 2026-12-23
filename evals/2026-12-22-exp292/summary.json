@@ -1,0 +1,98 @@
+{
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "baseline_metrics": {
+    "error_1": 0.019999999979999645,
+    "error_2": 0.019999999981000056,
+    "Lambda": 282.4318159396873,
+    "E_SOS": -22144.188248000042,
+    "E_gap": 3.91489800004274,
+    "lambda_eff": 46.86210704173153,
+    "gap_in_domain": true
+  },
+  "candidate_metrics": {
+    "error_1": 0.019999999980000387,
+    "error_2": 0.019999999998980823,
+    "Lambda": 282.4318159345698,
+    "E_SOS": -22144.188247989805,
+    "E_gap": 3.9148979898054677,
+    "lambda_eff": 46.862106980460524,
+    "gap_in_domain": true
+  },
+  "diagnostics": {
+    "condition_number": 27.407631577012253,
+    "ellipsoid_radius_squared": 3.533084468450457e-06,
+    "center": [
+      1.1659807575367106e-05,
+      3.052031900167736e-05,
+      -0.00011263271586786235,
+      -5.5045463112034275e-05,
+      -8.03439633202644e-05,
+      1.6794771260131836e-06,
+      -8.350442895593819e-05,
+      -0.00010669565331769804,
+      -0.0014679538661856863
+    ],
+    "linear_objective_change": -6.6237523401262675e-06
+  },
+  "trials": [
+    {
+      "fraction": 1.0,
+      "predicted_error2_Ha": 0.01999999999900001,
+      "lambda_eff": 46.86210698041212,
+      "feasible": false
+    },
+    {
+      "fraction": 0.999,
+      "predicted_error2_Ha": 0.01999999999898082,
+      "lambda_eff": 46.86210698047336,
+      "feasible": true
+    },
+    {
+      "fraction": 0.99,
+      "predicted_error2_Ha": 0.019999999998808134,
+      "lambda_eff": 46.86210698102519,
+      "feasible": true
+    },
+    {
+      "fraction": 0.9,
+      "predicted_error2_Ha": 0.019999999997092108,
+      "lambda_eff": 46.86210698654345,
+      "feasible": true
+    },
+    {
+      "fraction": 0.5,
+      "predicted_error2_Ha": 0.019999999989700343,
+      "lambda_eff": 46.86210701107012,
+      "feasible": true
+    },
+    {
+      "fraction": 0.25,
+      "predicted_error2_Ha": 0.01999999998527525,
+      "lambda_eff": 46.86210702640014,
+      "feasible": true
+    },
+    {
+      "fraction": 0.125,
+      "predicted_error2_Ha": 0.019999999983118903,
+      "lambda_eff": 46.862107034065154,
+      "feasible": true
+    }
+  ],
+  "scales_squared": [
+    0.9999999895031322,
+    0.9999999108371282,
+    0.9999999942408605,
+    1.0000000074624067,
+    0.9999999946016961,
+    0.9999999995338367,
+    1.0000000057906742,
+    1.0000000136026181,
+    1.000000100458077
+  ],
+  "feasible": false,
+  "improved": false,
+  "elapsed_seconds": 177.1722708000002,
+  "projected_aggregate_gain_from_33_68499": 1.4680750986473257e-08,
+  "projection_not_server_score": true,
+  "scope": "Exact support solution for the linearized normalization objective on the quadratic accuracy ellipsoid. Nonlinear normalization only checked at listed feasible line fractions; no global optimality, native or score claim."
+}

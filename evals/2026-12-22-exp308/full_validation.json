@@ -1,0 +1,37 @@
+{
+  "candidate_sha256": "3366a5da95bb4a8001f0c694056252d2ff05eb66c43d5482131431588d046b0a",
+  "source_archive_sha256": "6bd03794a60f8943fa0c405b73daf65795ad71ccb4dc362432397b056cab96f0",
+  "source_notebook": "wellkilo/lb-33-82498-vqcc-v11-inverse-square-root",
+  "runner_sha256": "137aa2fe3b1a342e4812dada26876164c80d76dc20eb6a15bb30dbeb46b837e2",
+  "verifier_sha256": "ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a",
+  "all_x_one_shot_pass": true,
+  "limited_two_salts_pass": true,
+  "bounded_scheduler_exact": true,
+  "native_checkpoint_reuse_exact": true,
+  "other_members_preserved_unchanged": 17,
+  "source_notebook_title_is_not_our_score": true,
+  "explicit_license_declaration_found_by_narrow_screen": false,
+  "full_local_checks": [
+    {
+      "salt": "",
+      "verified_shots": 200540928,
+      "unique_tasks": 12241,
+      "cost": 59181.65408871519,
+      "settings_sha256": "49ab62d9ba347d91091ded7a2ed605f62dfc9b6b35c5c9d46f5e85dac8f9ca19",
+      "raw_results_reaggregated": true
+    },
+    {
+      "salt": "exp306-independent",
+      "verified_shots": 200540928,
+      "unique_tasks": 12241,
+      "cost": 59181.689304967906,
+      "settings_sha256": "7ff16d86df7e4282219b98a3cd16fa1d44f815f7f959422cc417882f9dc7ce86",
+      "raw_results_reaggregated": true
+    }
+  ],
+  "submitted_archive_sha256": "73d766435b3c32b88f16399316e98b63a4d9a1d5ee1d037a26b406bb0f7e4ceb",
+  "submission_ref": "60284485",
+  "confirmed_kaggle_score": 33.81236,
+  "local_full_completed_after_upload": true,
+  "upload_scope_audit_preserved": true
+}

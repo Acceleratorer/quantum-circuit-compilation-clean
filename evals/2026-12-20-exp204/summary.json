@@ -1,0 +1,27 @@
+{
+  "experiment": "exp-204",
+  "source_kernel": "kozykappa/vqcc-33-6470800742-lb-chemistry-refinement",
+  "source_archive_sha256": "e2bb97cfcc023db83d5d2ca4b89eec9164c86723377a88fc112eec4ec3e20b14",
+  "archive_path": "tmp/dec20_hybrid/submission.zip",
+  "archive_sha256": "9172f8129f96d2025e1fefdc8fdeff37c02e2f208fc4da5bb0360f1f1eed69c1",
+  "archive_bytes": 200808282,
+  "members": 18,
+  "zip_crc": "PASS",
+  "component_sha256": {
+    "dqi": "16df213c902d7e8d36fea9ea3435459aa7a181e3c83b9402dd0f7e82dff274d6",
+    "invsqrt": "6b4fea0dd9f213401097b9ac8caee5293ed24acb5604a502c2dee14a98b92d42",
+    "chemistry_npz": "1c5364527d422b65eb8f27e00b7be2fdb1f258fb432b0a6333e5052a39a54294"
+  },
+  "official_component_costs": {
+    "dqi": 304974183798.0585,
+    "invsqrt": 60058.02409431228,
+    "chemistry": 244110051.09578738
+  },
+  "projected_local_gm": 33.64669786075,
+  "submission": {
+    "ref": 60160007,
+    "submitted_utc": "2026-12-20T09:42:29.720Z",
+    "status": "COMPLETE",
+    "public_score": 33.64676
+  }
+}

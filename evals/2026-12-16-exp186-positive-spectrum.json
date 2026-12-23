@@ -1,0 +1,33 @@
+{
+  "experiment": "exp-186",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "kaggle_ref": 59958690,
+  "status_at_receipt": "COMPLETE",
+  "public_score": 33.63898,
+  "predicted_local_verifier_score": 33.639052756271234,
+  "archive": "tmp/new_variance/submission.zip",
+  "archive_sha256": "b2f310cb2a741fe598cc968686d31418862150d447a78855cf62598b8ec2000b",
+  "archive_members": 18,
+  "zip_test": "PASS",
+  "components": {
+    "invsqrt": "eea0b104",
+    "dqi": "ecf0e293",
+    "chemistry": "positive-spectrum-refit"
+  },
+  "verified_costs": {
+    "invsqrt": 60094.03164783273,
+    "dqi": 305001573287.28357,
+    "chemistry": 244110462.7139651
+  },
+  "chemistry_delta_vs_exp185": -0.8273948,
+  "dqi_failed_shots": {
+    "diagnostic_values": 0,
+    "diagnostic_phases": 0
+  },
+  "decision": "submitted and completed; strict local improvement, public-score tie",
+  "status": "COMPLETE",
+  "leaderboard_snapshot": "2026-12-16T12:10:01Z",
+  "leaderboard_rank_snapshot": 341,
+  "leaderboard_total_teams": 4980,
+  "leaderboard_rank_1_score": 36.40105
+}

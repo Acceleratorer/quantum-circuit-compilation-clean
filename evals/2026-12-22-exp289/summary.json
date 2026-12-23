@@ -1,0 +1,135 @@
+{
+  "source_body_sha256": "46b26fea566fea5f6f29c550bcdb6fc6cbe921e879c800d1c82b24df553cf0d7",
+  "fixed_baseline_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "target_pair_tensor_sha256": "ebf93a164b67d5e2aed426c0302c9cedb0a7ccb785c394e71d2cf0653ab9814e",
+  "initial_error2_Ha": 0.16024443474151925,
+  "final_direct_error2_Ha": 0.15909263830699935,
+  "output_body_sha256": "cf9c82a8f22ce9da57d72963d508ad599467cfd3d6ac23824e07146b2470263b",
+  "sweeps": 100,
+  "max_sweeps": 100,
+  "phase_cap_seconds": 60,
+  "reason": "sweep_limit",
+  "setup_seconds": 59.93669630000022,
+  "phase_seconds": 22.556695599999784,
+  "total_seconds": 82.49364300000025,
+  "ranks": [
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63
+  ],
+  "conditions": [
+    45.54747752623523,
+    3.7341692477022757,
+    53.81042878460164,
+    21.261185598331377,
+    27.546066930727207,
+    13.653721187763137,
+    17.456627530498533,
+    49.74965255881218,
+    36.304984354759945,
+    10.139376827620875,
+    66.65682452071053,
+    37.23716334950279,
+    5.572448552709158,
+    38.85787827892211,
+    13.52361912338057,
+    49.130710366325886,
+    18.89350619247796,
+    17.762852678005878,
+    50.564044200372315,
+    47.88448369189916,
+    8.86625934583398,
+    7.914235514158809
+  ],
+  "history": [
+    {
+      "sweep": 1,
+      "direct_error2_Ha": 0.15973820879948072,
+      "expanded_error2_Ha": 0.15973820879989464,
+      "phase_seconds": 1.070615000000089
+    },
+    {
+      "sweep": 10,
+      "direct_error2_Ha": 0.15944814293866807,
+      "expanded_error2_Ha": 0.15944814293919876,
+      "phase_seconds": 3.6680645999999797
+    },
+    {
+      "sweep": 20,
+      "direct_error2_Ha": 0.1593462730547897,
+      "expanded_error2_Ha": 0.15934627305370264,
+      "phase_seconds": 5.820548900000176
+    },
+    {
+      "sweep": 30,
+      "direct_error2_Ha": 0.15928254715851708,
+      "expanded_error2_Ha": 0.1592825471597731,
+      "phase_seconds": 8.557594400000198
+    },
+    {
+      "sweep": 40,
+      "direct_error2_Ha": 0.1592370339086461,
+      "expanded_error2_Ha": 0.1592370339093191,
+      "phase_seconds": 11.01054639999984
+    },
+    {
+      "sweep": 50,
+      "direct_error2_Ha": 0.15920203440829908,
+      "expanded_error2_Ha": 0.15920203440818703,
+      "phase_seconds": 13.586917999999969
+    },
+    {
+      "sweep": 60,
+      "direct_error2_Ha": 0.15917349909585501,
+      "expanded_error2_Ha": 0.15917349909758693,
+      "phase_seconds": 17.60067650000019
+    },
+    {
+      "sweep": 70,
+      "direct_error2_Ha": 0.15914923171989687,
+      "expanded_error2_Ha": 0.1591492317197144,
+      "phase_seconds": 20.625665500000196
+    },
+    {
+      "sweep": 80,
+      "direct_error2_Ha": 0.15912803863442276,
+      "expanded_error2_Ha": 0.1591280386349289,
+      "phase_seconds": 21.181103299999904
+    },
+    {
+      "sweep": 90,
+      "direct_error2_Ha": 0.1591092874371006,
+      "expanded_error2_Ha": 0.1591092874378424,
+      "phase_seconds": 21.715096299999914
+    },
+    {
+      "sweep": 100,
+      "direct_error2_Ha": 0.15909263830699935,
+      "expanded_error2_Ha": 0.15909263830611917,
+      "phase_seconds": 22.20483729999978
+    }
+  ],
+  "words_U_tree_fixed": true,
+  "source_unchanged": true,
+  "two_body_gate_pass": false,
+  "scope": "Fixed-grid rank19 PSD block refit, extending exp228 covariance method; no offsets, one-body, normalization, score or compile"
+}

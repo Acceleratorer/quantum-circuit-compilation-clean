@@ -1,0 +1,151 @@
+{
+  "encoding": "first_msb_zero",
+  "npz_sha256": "441d5fdb6fff5cb7172389575c2230eccf84bcb08abda9e87cc097341fec4e52",
+  "source_npz_sha256": "bd0ab88237b77ce3c8e614d4fed14f5415bfae9e0a9852bfb5a0830d27533783",
+  "compiler_sha256": "b183352b347455bd121c2e3cd5587f72b82ebfb1c94b0ccce494c5c16465f04f",
+  "seed": 0,
+  "effort": 1,
+  "low_bits": 4,
+  "slots": [
+    {
+      "slot": 0,
+      "reused_parent": false,
+      "parent_replay_reason": "word q17 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 244,
+      "selected_toffoli": 269,
+      "sha256": "2683a2942b0016fe37951f46b45976fb20bfc255dfe2fa422a1091faa4dcf63c"
+    },
+    {
+      "slot": 1,
+      "reused_parent": false,
+      "parent_replay_reason": "word q11 wrong",
+      "exact_replay": true,
+      "parent_toffoli": 239,
+      "selected_toffoli": 271,
+      "sha256": "dac4a0e04d3542f5af0c3df1ff17224022b86901e46a930caa758c1ed7b4e2c6"
+    },
+    {
+      "slot": 2,
+      "reused_parent": true,
+      "parent_replay_reason": "ok",
+      "exact_replay": true,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "sha256": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6"
+    },
+    {
+      "slot": 3,
+      "reused_parent": true,
+      "parent_replay_reason": "ok",
+      "exact_replay": true,
+      "parent_toffoli": 200,
+      "selected_toffoli": 200,
+      "sha256": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1"
+    },
+    {
+      "slot": 4,
+      "reused_parent": true,
+      "parent_replay_reason": "ok",
+      "exact_replay": true,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "sha256": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2"
+    },
+    {
+      "slot": 5,
+      "reused_parent": true,
+      "parent_replay_reason": "ok",
+      "exact_replay": true,
+      "parent_toffoli": 239,
+      "selected_toffoli": 239,
+      "sha256": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329"
+    },
+    {
+      "slot": 6,
+      "reused_parent": true,
+      "parent_replay_reason": "ok",
+      "exact_replay": true,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "sha256": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a"
+    },
+    {
+      "slot": 7,
+      "reused_parent": true,
+      "parent_replay_reason": "ok",
+      "exact_replay": true,
+      "parent_toffoli": 239,
+      "selected_toffoli": 239,
+      "sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd"
+    },
+    {
+      "slot": 8,
+      "reused_parent": true,
+      "parent_replay_reason": "ok",
+      "exact_replay": true,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "sha256": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b"
+    },
+    {
+      "slot": 9,
+      "reused_parent": true,
+      "parent_replay_reason": "ok",
+      "exact_replay": true,
+      "parent_toffoli": 199,
+      "selected_toffoli": 199,
+      "sha256": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176"
+    },
+    {
+      "slot": 10,
+      "reused_parent": true,
+      "parent_replay_reason": "ok",
+      "exact_replay": true,
+      "parent_toffoli": 199,
+      "selected_toffoli": 199,
+      "sha256": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2"
+    },
+    {
+      "slot": 11,
+      "reused_parent": true,
+      "parent_replay_reason": "ok",
+      "exact_replay": true,
+      "parent_toffoli": 238,
+      "selected_toffoli": 238,
+      "sha256": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af"
+    },
+    {
+      "slot": 12,
+      "reused_parent": true,
+      "parent_replay_reason": "ok",
+      "exact_replay": true,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "sha256": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e"
+    },
+    {
+      "slot": 13,
+      "reused_parent": true,
+      "parent_replay_reason": "ok",
+      "exact_replay": true,
+      "parent_toffoli": 199,
+      "selected_toffoli": 199,
+      "sha256": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15"
+    },
+    {
+      "slot": 14,
+      "reused_parent": true,
+      "parent_replay_reason": "ok",
+      "exact_replay": true,
+      "parent_toffoli": 199,
+      "selected_toffoli": 199,
+      "sha256": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4"
+    }
+  ],
+  "status": "complete",
+  "parent_loader": 3220,
+  "selected_loader": 3277,
+  "improves": false,
+  "seconds": 4.4019358999998985
+}

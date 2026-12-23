@@ -1,0 +1,32 @@
+{
+  "scope": "Conditional resource planning from upstream full recorded means, Kaggle-confirmed aggregate33.67782 and leader36.97325 recorded2026-12-21T14:29:13UTC; not achieved future scores or a global lower bound",
+  "parent_inv_cost": 59893.773200875556,
+  "parent_mean_toffoli_equivalent": 1663.7159222465432,
+  "mean_based_cost_if_all_arbitrary_rotations_were_free": 51403.50461006643,
+  "conditional_aggregate_if_only_phase_cost_removed": 35.43836031619256,
+  "conditional_inv_cost_needed_if_it_alone_closes_gap": 45263.76818700543,
+  "conditional_chemistry_cost_needed_if_it_alone_closes_gap": 184482158.92890438,
+  "width_tradeoffs": [
+    {
+      "qubits": 35,
+      "max_extra_mean_toffoli_equivalent_for_strict_improvement": 47.534740635615435,
+      "conditional_aggregate_without_extra_arithmetic": 33.995554047621006
+    },
+    {
+      "qubits": 34,
+      "max_extra_mean_toffoli_equivalent_for_strict_improvement": 97.8656424850908,
+      "conditional_aggregate_without_extra_arithmetic": 34.325628613131364
+    },
+    {
+      "qubits": 33,
+      "max_extra_mean_toffoli_equivalent_for_strict_improvement": 151.246902022413,
+      "conditional_aggregate_without_extra_arithmetic": 34.668907671991505
+    },
+    {
+      "qubits": 32,
+      "max_extra_mean_toffoli_equivalent_for_strict_improvement": 207.96449028081793,
+      "conditional_aggregate_without_extra_arithmetic": 35.026344288826934
+    }
+  ],
+  "aggregate_submission_ref": 60222171
+}

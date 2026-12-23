@@ -1,0 +1,130 @@
+{
+  "experiment": "exp-315",
+  "scope": "Independent numerical inverse square root only",
+  "raw_receipts_preserved": true,
+  "full_domain_64shot_checked": false,
+  "new_submission": false,
+  "notes": [
+    "Failed default-batch receipt has exit_code=1 and is not a full-domain check regardless of its original intent flag.",
+    "Batch4 partial output is not counted as completion.",
+    "Original sampled LP nested full_domain fields refer only to supplied sample rows. Worst_x there is sample row index plus one. Current reproduction script clarifies these labels.",
+    "Source code hashes in code_validation are current reproduction identities, not claims about exact source bytes for every preceding run."
+  ],
+  "files": [
+    {
+      "path": "account_result.json",
+      "sha256": "49db4b12a7ab6a96abec3fb34d2ccb24821c5ce3686cd751000a7f85b79abc36",
+      "bytes": 242
+    },
+    {
+      "path": "width_gate.json",
+      "sha256": "5bd87d91013c75ec72bc9cdae3ac11e56bb63aef5739654b63b3a10d6b5bca1c",
+      "bytes": 1725
+    },
+    {
+      "path": "feature_comparison.json",
+      "sha256": "696c500d3097b02f657ee7fb1ff541fc35bad8b4cbf33727d41739d590cb07a7",
+      "bytes": 5742
+    },
+    {
+      "path": "measurement_sample.json",
+      "sha256": "488eb8772957e02a2ca65c629e41f77aed4f81504fde83d95b37581ffeb8a4e9",
+      "bytes": 701
+    },
+    {
+      "path": "phase_gate/summary.json",
+      "sha256": "40603ec9219af604d8c245b60eb4a5c0fa8384db7f82e704b03ca227b336e178",
+      "bytes": 5603
+    },
+    {
+      "path": "full_phase/summary.json",
+      "sha256": "a9c2c0d6d4a2f3fa987d9dfdcf3cd062b270a25429d7602f730271e94e9ba9b9",
+      "bytes": 2125
+    },
+    {
+      "path": "rewrites/summary.json",
+      "sha256": "2b3fd699dc62b231ce439e4fddbe89373ff34b84444ae6c53296a36304a323bb",
+      "bytes": 1116
+    },
+    {
+      "path": "checked_results.json",
+      "sha256": "f21dc10d53defaf977420083d3e391535113d43b8fc65fdec5c54fb6addab6f0",
+      "bytes": 475
+    },
+    {
+      "path": "code_validation.json",
+      "sha256": "204203bb135fb128c5f6afc62021e677cfe9c6335f0c97e85817e7497f23a63d",
+      "bytes": 1570
+    },
+    {
+      "path": "limited/metrics.json",
+      "sha256": "6f01b702be2454107a8a44cbaf093501b514f241f663dc677db92b02849bfacd",
+      "bytes": 534
+    },
+    {
+      "path": "limited/process.json",
+      "sha256": "7552dfd7226b338842eaffb726d3306dc6055fcc616372e14be6892884c4ca7c",
+      "bytes": 412
+    },
+    {
+      "path": "limited/stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "all_x_one_shot/metrics.json",
+      "sha256": "43f0178aa39d4856700f47b79ffb443463e751160b2fad4383d57504b9847d3a",
+      "bytes": 102
+    },
+    {
+      "path": "all_x_one_shot/process.json",
+      "sha256": "6f54d4e93bb4b38b138326cb575567f49d17d0418d74ba0c22d6e27cfadcaf1d",
+      "bytes": 500
+    },
+    {
+      "path": "all_x_one_shot/stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "all_x_one_shot_batch2044/metrics.json",
+      "sha256": "6096208db59ff3a37b64735661e3f1254e0b2cda3e900081933aa05e9a5abb52",
+      "bytes": 535
+    },
+    {
+      "path": "all_x_one_shot_batch2044/process.json",
+      "sha256": "e8d14ea20a66bfb6951893405dcb9866acf3f7aba7993fe32000220ffc0c9202",
+      "bytes": 536
+    },
+    {
+      "path": "all_x_one_shot_batch2044/stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "batch2044_probe/metrics.json",
+      "sha256": "8815d3b1ee971d8b32df246ae96ea1bbe764a94432caba6636f5b4305b74776b",
+      "bytes": 532
+    },
+    {
+      "path": "batch2044_probe/process.json",
+      "sha256": "160f9aa28ddca99b47709265b7ae5ae48bc376aadae958797466eef453a2a25f",
+      "bytes": 404
+    },
+    {
+      "path": "batch2044_probe/stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "limited/identity.json",
+      "sha256": "33c8b55c319c312f3b19ec92577073b41dbbdfdcd66316cb2420fdd2b4c72c2a",
+      "bytes": 816
+    },
+    {
+      "path": "all_x_one_shot_batch2044/identity.json",
+      "sha256": "33c8b55c319c312f3b19ec92577073b41dbbdfdcd66316cb2420fdd2b4c72c2a",
+      "bytes": 816
+    }
+  ]
+}

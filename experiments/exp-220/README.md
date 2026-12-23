@@ -1,0 +1,9 @@
+# Exp-220 • Magnitude flag erasure and routing compatibility
+
+Run `python encodings_scan.py submission.zip` with the exp-208 hybrid and Kickmix. [Results](../../evals/2026-12-20-exp220/summary.json) are expected Toffoli-like counts for the suffix starting at zero-based KMX line 35327. The original cost is computed separately by enumerating 4,096 equally weighted assignments to condition bits.
+
+Write F_j for x below 4^j. The model assumes the seven incoming wires q31, q29, q28, q25, q26, q33, q32 encode F5 XOR F1, F3, F8 XOR F4 XOR F2, F6, F7, F9, F10 respectively. The first three coordinates are truth tables on magnitude classes 0 through 4 and 7 after removing the independent upper flags. Multiplication by F6 masks to the first five classes. The search requires distinct codes on classes 0 through 5 and a nonzero last coordinate somewhere to distinguish 7 from 8.
+
+The dynamic program considers every linear basis change followed by a measurement, free linear and quadratic phase corrections, up to three extra flag products on each path and direct phase corrections via pairs of input bits. It accounts for sharing intermediate thresholds. Upper flags are erased by the parent's schedule. Costs are model estimates. Workspace, earlier preparation, full phase equivalence and emission have not been verified for alternative codes.
+
+The original suffix averages 7.0625, matching the model with two or three extra products. Of 105 incoming subspaces, 21 have cheaper erasure in isolation. The lowest is 6.75. Back-propagating the flag components through the final routing layer gives a three-dimensional space of required switch controls. Only the original encoding spans it. Changing the code while retaining all those controls with flag-only XORs cannot realize the saving. A joint routing redesign remains open. No submission produced.

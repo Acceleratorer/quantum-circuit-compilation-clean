@@ -1,0 +1,366 @@
+{
+  "source_sha256": "b183352b347455bd121c2e3cd5587f72b82ebfb1c94b0ccce494c5c16465f04f",
+  "credit": "ThemBones, chem/tools/chem_loaders_core.py, Kaggle dataset danishlynxthembones/vqcc-thembones-milestone-generators v2 (Apache-2.0), unmodified",
+  "npz_sha256": "bd0ab88237b77ce3c8e614d4fed14f5415bfae9e0a9852bfb5a0830d27533783",
+  "seeds": [
+    0,
+    1
+  ],
+  "effort": 4,
+  "low_bits": 5,
+  "batch": 5,
+  "slots": [
+    {
+      "slot": 0,
+      "parent_toffoli": 244,
+      "selected_toffoli": 244,
+      "selected_seed": null,
+      "sha256": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 417,
+          "qubits": 104,
+          "exact_replay": true,
+          "seconds": 12.856608100002632
+        },
+        {
+          "seed": 1,
+          "toffoli": 417,
+          "qubits": 104,
+          "exact_replay": true,
+          "seconds": 14.67266279999967
+        }
+      ]
+    },
+    {
+      "slot": 1,
+      "parent_toffoli": 239,
+      "selected_toffoli": 239,
+      "selected_seed": null,
+      "sha256": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 411,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 15.073553500002163
+        },
+        {
+          "seed": 1,
+          "toffoli": 412,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 15.31245090000084
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "selected_seed": null,
+      "sha256": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 347,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 9.037608099999488
+        },
+        {
+          "seed": 1,
+          "toffoli": 347,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 8.878377400000318
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "parent_toffoli": 200,
+      "selected_toffoli": 200,
+      "selected_seed": null,
+      "sha256": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 338,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 30.83062290000089
+        },
+        {
+          "seed": 1,
+          "toffoli": 337,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 21.54660159999912
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "selected_seed": null,
+      "sha256": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 347,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 12.561654700002691
+        },
+        {
+          "seed": 1,
+          "toffoli": 347,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 12.383110399998259
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "parent_toffoli": 239,
+      "selected_toffoli": 239,
+      "selected_seed": null,
+      "sha256": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 413,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 18.130560599998716
+        },
+        {
+          "seed": 1,
+          "toffoli": 412,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 17.010252600000968
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "selected_seed": null,
+      "sha256": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 347,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 11.204322000001412
+        },
+        {
+          "seed": 1,
+          "toffoli": 347,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 9.983448499999213
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "parent_toffoli": 239,
+      "selected_toffoli": 239,
+      "selected_seed": null,
+      "sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 413,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 21.367565900000045
+        },
+        {
+          "seed": 1,
+          "toffoli": 413,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 32.94336160000239
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "selected_seed": null,
+      "sha256": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 348,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 10.54792839999999
+        },
+        {
+          "seed": 1,
+          "toffoli": 347,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 5.259461600000009
+        }
+      ]
+    },
+    {
+      "slot": 9,
+      "parent_toffoli": 199,
+      "selected_toffoli": 199,
+      "selected_seed": null,
+      "sha256": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 336,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 96.36303959999998
+        },
+        {
+          "seed": 1,
+          "toffoli": 335,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 72.89513550000004
+        }
+      ]
+    },
+    {
+      "slot": 10,
+      "parent_toffoli": 199,
+      "selected_toffoli": 199,
+      "selected_seed": null,
+      "sha256": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 338,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 105.84134569999998
+        },
+        {
+          "seed": 1,
+          "toffoli": 335,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 81.8803901
+        }
+      ]
+    },
+    {
+      "slot": 11,
+      "parent_toffoli": 238,
+      "selected_toffoli": 238,
+      "selected_seed": null,
+      "sha256": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 413,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 36.63769430000002
+        },
+        {
+          "seed": 1,
+          "toffoli": 413,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 22.57827020000002
+        }
+      ]
+    },
+    {
+      "slot": 12,
+      "parent_toffoli": 205,
+      "selected_toffoli": 205,
+      "selected_seed": null,
+      "sha256": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 347,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 8.824250099999972
+        },
+        {
+          "seed": 1,
+          "toffoli": 347,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 8.322233499999925
+        }
+      ]
+    },
+    {
+      "slot": 13,
+      "parent_toffoli": 199,
+      "selected_toffoli": 199,
+      "selected_seed": null,
+      "sha256": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 338,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 9.088256099999967
+        },
+        {
+          "seed": 1,
+          "toffoli": 338,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 11.143959800000061
+        }
+      ]
+    },
+    {
+      "slot": 14,
+      "parent_toffoli": 199,
+      "selected_toffoli": 199,
+      "selected_seed": null,
+      "sha256": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+      "trials": [
+        {
+          "seed": 0,
+          "toffoli": 335,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 19.66323209999996
+        },
+        {
+          "seed": 1,
+          "toffoli": 335,
+          "qubits": 99,
+          "exact_replay": true,
+          "seconds": 85.9792392999999
+        }
+      ]
+    }
+  ],
+  "status": "complete",
+  "resumes": 1,
+  "parent_loader": 3220,
+  "selected_loader": 3220,
+  "final_session_seconds": 575.4094703000001,
+  "recorded_trial_seconds": 838.8171979000086,
+  "improves": false
+}

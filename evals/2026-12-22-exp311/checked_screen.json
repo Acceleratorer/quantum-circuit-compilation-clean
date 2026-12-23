@@ -1,0 +1,47 @@
+{
+  "reference_limited_cost": 59181.70700594633,
+  "sources": [
+    {
+      "label": "signed_digit",
+      "source_sha256": "ee3bf648fc6242f549079bec687d1b1c30d85307717c7b48037dd2194f06496a",
+      "source_type": "standalone_kmb",
+      "invsqrt_sha256": "ee3bf648fc6242f549079bec687d1b1c30d85307717c7b48037dd2194f06496a",
+      "qubits": 91,
+      "static_toffoli": 1584,
+      "same_as_submitted_v11": false,
+      "limited_native_cost": 169795.31698694944,
+      "lower_than_v11_in_limited_check": false,
+      "all_x_one_shot_cost": 173002.65919244167,
+      "all_x_one_shot_pass": true,
+      "full_domain_64shot_checked": false,
+      "adopted": false
+    },
+    {
+      "label": "exact_lab",
+      "source_sha256": "9a1a241bfbedb2ed580b12bab4315309c7f7f4ad0a2069ed99b67a3d4a1d86b7",
+      "source_type": "archive",
+      "invsqrt_sha256": "8db8c8f287d99c20608088e431109cc2361a3bf32fdbf84d6a8f31f770d1368f",
+      "qubits": 36,
+      "static_toffoli": 1545,
+      "same_as_submitted_v11": false,
+      "limited_native_cost": 59285.2052266096,
+      "lower_than_v11_in_limited_check": false,
+      "all_x_one_shot_cost": 59285.25955131682,
+      "all_x_one_shot_pass": true,
+      "full_domain_64shot_checked": false,
+      "adopted": false
+    },
+    {
+      "label": "audited",
+      "source_sha256": "36aaf03383ccc4c52f3cf6bb502985ae1c2f369b64f7903f4a5d80da3edfc96c",
+      "source_type": "archive",
+      "invsqrt_sha256": "bf15b42d8c00f8624ee48afaf29764510fa4de91c2dd02a47bdcd6f8a1ccc130",
+      "qubits": 36,
+      "static_toffoli": 1544,
+      "same_as_submitted_v11": false,
+      "duplicate_of": "exp306/kozy_q33",
+      "native_check_repeated": false
+    }
+  ],
+  "scope": "Completed limited64shot and full-domain1shot checks. Neither is a full-domain64shot proof. No exhaustive frontier or general width claim."
+}

@@ -1,0 +1,19 @@
+{
+  "status": "static_rewrite_complete",
+  "removed_gates": {
+    "X": 2818,
+    "CX": 1628
+  },
+  "source_sha256": "56938053beb580577bfbd63c43619f4cb80f5b9ed845e6838626166d17e809e5",
+  "candidate_sha256": "c990685d5d4bdc35d1702d3509e91c2b29cc28a706ef72f54a0a890c1e5f3446",
+  "parent_static_toffoli": 1780,
+  "candidate_static_toffoli": 1780,
+  "parent_qubits": 36,
+  "candidate_qubits": 36,
+  "has_toffoli_or_width_improvement": false,
+  "functional_verification": {
+    "status": "PASS",
+    "scope": "limited domain x=1..19600,64shots perx; not full competition validation",
+    "verified_shots": 1254400
+  }
+}

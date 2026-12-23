@@ -1,0 +1,128 @@
+{
+  "scope": "Feature-domain LP only; requires independent native validation",
+  "source_kmx_sha256": "d7e351b20fcb864b47721d351ce624e5d97471bf57d54e6e1938ba67825b9b02",
+  "input_count": 3133452,
+  "baseline_margin_turns": 3.1877308952210637e-12,
+  "trials": [
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 3.187732836393007e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.8762373299643984,
+          "full_domain_slack_units": -54.3363033514799,
+          "worst_x": 12998
+        },
+        {
+          "iteration": 1,
+          "constraints": 5818,
+          "solver_status": 0,
+          "proposed_slack_units": 0.8762373299643805,
+          "full_domain_slack_units": 0.8762373299643702,
+          "worst_x": 1572670
+        }
+      ],
+      "name": "control",
+      "dropped_rotation_indices": [],
+      "predicted_rotation_t_gain": 1.6235240536843776e-05,
+      "remaining_rotations": 33
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "drop_16",
+      "dropped_rotation_indices": [
+        16
+      ]
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "drop_27",
+      "dropped_rotation_indices": [
+        27
+      ]
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "drop_10",
+      "dropped_rotation_indices": [
+        10
+      ]
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "drop_0",
+      "dropped_rotation_indices": [
+        0
+      ]
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "drop_17",
+      "dropped_rotation_indices": [
+        17
+      ]
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "drop_28",
+      "dropped_rotation_indices": [
+        28
+      ]
+    }
+  ],
+  "coefficient_change_bounds_turns": [
+    -1.862645149230957e-09,
+    1.862645149230957e-09
+  ]
+}

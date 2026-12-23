@@ -1,0 +1,31 @@
+{
+  "experiment": "exp-313",
+  "raw_receipts_preserved": true,
+  "notes": "Original candidate_lines is last-priced-proposal instrumentation, not a selected-state certificate. No cap-compliant improvement.",
+  "files": [
+    {
+      "source_path": "tmp/exp313/summary.json",
+      "archived_path": "random_summary.json",
+      "sha256": "e294cd119cb65a5e8321491cf63b675722a6996d321be24125634344c4080b58",
+      "bytes": 3678
+    },
+    {
+      "source_path": "tmp/exp313/process.json",
+      "archived_path": "random_process.json",
+      "sha256": "c1695ff6fac54bd1c217f6fdcaeab5b5ca4b450d38f8b6f94aa53042fa58473a",
+      "bytes": 46
+    },
+    {
+      "source_path": "tmp/exp313_structured/summary.json",
+      "archived_path": "structured_summary.json",
+      "sha256": "bf8c68bcab939e92be11ca89293fae13dfafc951681381051021b627246df5d4",
+      "bytes": 2332
+    },
+    {
+      "source_path": "tmp/exp313_structured/process.json",
+      "archived_path": "structured_process.json",
+      "sha256": "c1695ff6fac54bd1c217f6fdcaeab5b5ca4b450d38f8b6f94aa53042fa58473a",
+      "bytes": 46
+    }
+  ]
+}

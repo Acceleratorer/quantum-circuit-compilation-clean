@@ -1,0 +1,42 @@
+{
+  "experiment": "exp-174-hybrid-compact-submission",
+  "created_utc": "2026-12-12T17:30:48Z",
+  "objective": "Submit the strongest locally verified compact hybrid archive after the exp-173 live leaderboard refresh.",
+  "archive": {
+    "path": "tmp/submit_003282_1e3077_hybrid_compact/submission.zip",
+    "members": 18,
+    "testzip": "PASS",
+    "bytes": 146935251,
+    "sha256": "4ade2478a3a8f04607515a0467851f7dc7a41c7a024e006dde5039a555a9155b"
+  },
+  "components": {
+    "dqi_sha256": "0af13d330e757dbf0acf8f1fd1a44a04483191877a1f359dff1463cb06e84c44",
+    "dqi_default_score": 305026837208.251,
+    "invsqrt_sha256": "1e3077c34b0888390dbaeff60eda4748d7e47a14359cff04137bda3495743019",
+    "invsqrt_public_full_domain_score": 60127.72656482887,
+    "chemistry_sha256": "003282c480bf94a7ea25dfbd0a0756bdfa974224daee7f07eca8fabd03236072",
+    "chemistry_score": 244111025.1125839,
+    "chemistry_toffolis": 12862,
+    "chemistry_qubits": 405,
+    "local_geomean_projection": 33.63181350956645,
+    "public_score_projection": 33.63200169396919
+  },
+  "submission": {
+    "competition": "google-verifiable-quantum-circuit-compilation",
+    "ref": 59762036,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": 33.63198,
+    "description": "exp-174 hybrid: retained salt-tested DQI + 1e3077 invsqrt + 003282c chemistry refit; projected 33.63200"
+  },
+  "gate": {
+    "official_local_verifier": "PASS",
+    "zip_integrity": "PASS",
+    "decision": "submitted_and_complete"
+  },
+  "comparison": {
+    "prior_best_ref": 59729427,
+    "prior_best_score": 33.63199,
+    "delta_public_score": -0.00001,
+    "decision": "retain_prior_champion"
+  }
+}

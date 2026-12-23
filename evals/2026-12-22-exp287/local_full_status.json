@@ -1,0 +1,23 @@
+{
+  "observed_utc": "2026-12-22T03:35:24.5862521Z",
+  "jobs": [
+    {
+      "variant": "default",
+      "pid": 8220,
+      "started_utc": "2026-12-22T03:10:13.1890001Z",
+      "live": false,
+      "state": "complete",
+      "receipt_bytes": 489,
+      "stderr_bytes": 0
+    },
+    {
+      "variant": "alternate",
+      "pid": 16476,
+      "started_utc": "2026-12-22T03:10:13.238948Z",
+      "live": false,
+      "state": "complete",
+      "receipt_bytes": 488,
+      "stderr_bytes": 0
+    }
+  ]
+}

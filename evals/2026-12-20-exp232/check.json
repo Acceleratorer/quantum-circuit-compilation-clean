@@ -1,0 +1,34 @@
+{
+  "windows": 19,
+  "samples_per_window": 256,
+  "accepted": [
+    1021,
+    1116,
+    1232,
+    1369,
+    1706,
+    29598,
+    29663,
+    29727,
+    29789,
+    29849,
+    29910,
+    33854,
+    34034,
+    34193,
+    34331,
+    34448,
+    34544,
+    34619,
+    34662
+  ],
+  "before_lines": 35554,
+  "after_lines": 35441,
+  "resource_stats": {
+    "before": 36,
+    "after": 36,
+    "lifetimes": 958,
+    "pinned": 22
+  },
+  "sha256": "5029bacd9b150e33a9050e83df6930e7e281c03e82ac0dc4dfa0dcefcbe15175"
+}

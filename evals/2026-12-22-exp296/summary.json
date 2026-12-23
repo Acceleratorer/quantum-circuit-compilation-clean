@@ -1,0 +1,441 @@
+{
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "status": "complete",
+  "slots": [
+    {
+      "slot": 0,
+      "circuit_sha256": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+      "qubits": 128,
+      "toffoli": 244,
+      "exact_replay": true,
+      "classifications": [
+        {
+          "low_bits": 3,
+          "ccx_classes": {
+            "low_only": 4,
+            "high_only": 143,
+            "mixed": 97
+          },
+          "fresh_zero_target_and_allocations": {
+            "low_only": 4,
+            "high_only": 143
+          },
+          "peak_simultaneous_tracked_and": {
+            "all": 82,
+            "low_only": 4,
+            "high_only": 80
+          },
+          "completed_lifetimes": 147,
+          "cumulative_high_allocations_exceed_82_at_op": 13949,
+          "high_lifetime_samples": [
+            {
+              "start": 6774,
+              "wire": 116,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 13134
+            },
+            {
+              "start": 7383,
+              "wire": 119,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 13448
+            },
+            {
+              "start": 7979,
+              "wire": 122,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 13797
+            },
+            {
+              "start": 8201,
+              "wire": 123,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 14084
+            },
+            {
+              "start": 8624,
+              "wire": 125,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 14442
+            },
+            {
+              "start": 8841,
+              "wire": 126,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 14729
+            },
+            {
+              "start": 9041,
+              "wire": 127,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 15113
+            },
+            {
+              "start": 14238,
+              "wire": 123,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 15432
+            }
+          ]
+        },
+        {
+          "low_bits": 4,
+          "ccx_classes": {
+            "low_only": 6,
+            "mixed": 234,
+            "high_only": 4
+          },
+          "fresh_zero_target_and_allocations": {
+            "low_only": 4,
+            "mixed": 139,
+            "high_only": 4
+          },
+          "peak_simultaneous_tracked_and": {
+            "all": 82,
+            "low_only": 4,
+            "mixed": 76,
+            "high_only": 4
+          },
+          "completed_lifetimes": 147,
+          "cumulative_high_allocations_exceed_82_at_op": null,
+          "high_lifetime_samples": [
+            {
+              "start": 363,
+              "wire": 55,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 47471
+            },
+            {
+              "start": 527,
+              "wire": 61,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 47557
+            },
+            {
+              "start": 501,
+              "wire": 60,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 47636
+            },
+            {
+              "start": 335,
+              "wire": 54,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 47957
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "circuit_sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+      "qubits": 128,
+      "toffoli": 239,
+      "exact_replay": true,
+      "classifications": [
+        {
+          "low_bits": 3,
+          "ccx_classes": {
+            "low_only": 1,
+            "high_only": 143,
+            "mixed": 95
+          },
+          "fresh_zero_target_and_allocations": {
+            "low_only": 1,
+            "high_only": 143
+          },
+          "peak_simultaneous_tracked_and": {
+            "all": 82,
+            "low_only": 1,
+            "high_only": 81
+          },
+          "completed_lifetimes": 144,
+          "cumulative_high_allocations_exceed_82_at_op": 14014,
+          "high_lifetime_samples": [
+            {
+              "start": 8302,
+              "wire": 122,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 13416
+            },
+            {
+              "start": 7883,
+              "wire": 120,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 13863
+            },
+            {
+              "start": 8504,
+              "wire": 123,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 14337
+            },
+            {
+              "start": 8706,
+              "wire": 124,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 14638
+            },
+            {
+              "start": 8935,
+              "wire": 125,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 14946
+            },
+            {
+              "start": 9168,
+              "wire": 126,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 15222
+            },
+            {
+              "start": 9384,
+              "wire": 127,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 15549
+            },
+            {
+              "start": 13566,
+              "wire": 122,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 15826
+            }
+          ]
+        },
+        {
+          "low_bits": 4,
+          "ccx_classes": {
+            "low_only": 1,
+            "mixed": 235,
+            "high_only": 3
+          },
+          "fresh_zero_target_and_allocations": {
+            "low_only": 1,
+            "mixed": 140,
+            "high_only": 3
+          },
+          "peak_simultaneous_tracked_and": {
+            "all": 82,
+            "low_only": 1,
+            "mixed": 78,
+            "high_only": 3
+          },
+          "completed_lifetimes": 144,
+          "cumulative_high_allocations_exceed_82_at_op": null,
+          "high_lifetime_samples": [
+            {
+              "start": 410,
+              "wire": 56,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 48046
+            },
+            {
+              "start": 191,
+              "wire": 49,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 48244
+            },
+            {
+              "start": 164,
+              "wire": 48,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 48295
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot": 14,
+      "circuit_sha256": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+      "qubits": 128,
+      "toffoli": 199,
+      "exact_replay": true,
+      "classifications": [
+        {
+          "low_bits": 3,
+          "ccx_classes": {
+            "mixed": 151,
+            "low_only": 1,
+            "high_only": 47
+          },
+          "fresh_zero_target_and_allocations": {
+            "mixed": 34,
+            "low_only": 1,
+            "high_only": 47
+          },
+          "peak_simultaneous_tracked_and": {
+            "all": 82,
+            "mixed": 34,
+            "low_only": 1,
+            "high_only": 47
+          },
+          "completed_lifetimes": 82,
+          "cumulative_high_allocations_exceed_82_at_op": null,
+          "high_lifetime_samples": [
+            {
+              "start": 2094,
+              "wire": 98,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 33994
+            },
+            {
+              "start": 2017,
+              "wire": 97,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 34072
+            },
+            {
+              "start": 1948,
+              "wire": 96,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 34142
+            },
+            {
+              "start": 1880,
+              "wire": 95,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 34211
+            },
+            {
+              "start": 1815,
+              "wire": 94,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 34277
+            },
+            {
+              "start": 1754,
+              "wire": 93,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 34339
+            },
+            {
+              "start": 1692,
+              "wire": 92,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 34402
+            },
+            {
+              "start": 1627,
+              "wire": 91,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 34468
+            }
+          ]
+        },
+        {
+          "low_bits": 4,
+          "ccx_classes": {
+            "low_only": 6,
+            "high_only": 47,
+            "mixed": 146
+          },
+          "fresh_zero_target_and_allocations": {
+            "low_only": 6,
+            "high_only": 47,
+            "mixed": 29
+          },
+          "peak_simultaneous_tracked_and": {
+            "all": 82,
+            "low_only": 6,
+            "high_only": 47,
+            "mixed": 29
+          },
+          "completed_lifetimes": 82,
+          "cumulative_high_allocations_exceed_82_at_op": null,
+          "high_lifetime_samples": [
+            {
+              "start": 2094,
+              "wire": 98,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 33994
+            },
+            {
+              "start": 2017,
+              "wire": 97,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 34072
+            },
+            {
+              "start": 1948,
+              "wire": 96,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 34142
+            },
+            {
+              "start": 1880,
+              "wire": 95,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 34211
+            },
+            {
+              "start": 1815,
+              "wire": 94,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 34277
+            },
+            {
+              "start": 1754,
+              "wire": 93,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 34339
+            },
+            {
+              "start": 1692,
+              "wire": 92,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 34402
+            },
+            {
+              "start": 1627,
+              "wire": 91,
+              "kind": "high_only",
+              "target_is_scratch": true,
+              "end": 34468
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Census of existing valid Chemistry circuits, not a generated improvement. Data classifications cover both passes; independent replay covers phase/scratch. No compiler cap is lifted and no other circuit family is inspected."
+}

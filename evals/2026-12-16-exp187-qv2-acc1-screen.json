@@ -1,0 +1,25 @@
+{
+  "experiment": "exp-187",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "scope": ["QV2", "ACC1", "BM", "decoder source"],
+  "decision": "closed_no_go_score_gate",
+  "retained_champion": {
+    "experiment": "exp-186",
+    "kaggle_ref": 59958690,
+    "public_score": 33.63898,
+    "dqi_hash": "ecf0e293",
+    "dqi_cost": 305001573287.28357
+  },
+  "findings": {
+    "complete_decoder_beating_champion": false,
+    "acc1_claim": "approximately 31600 Toffoli savings with additional qubits",
+    "acc1_complete_decoder_available": false,
+    "qv2_shared_scale_already_present": true,
+    "submission_created": false
+  },
+  "evidence": [
+    "tmp/research_qv2_acc1/",
+    "tmp/davidpiln_acc1_pull/",
+    "tmp/davidpiln_cells.txt"
+  ]
+}

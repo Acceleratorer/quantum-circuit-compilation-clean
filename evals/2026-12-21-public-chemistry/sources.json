@@ -1,0 +1,25 @@
+{
+  "baseline_cost": 244110047.1322686,
+  "baseline_npz_sha256": "bd0ab88237b77ce3c8e614d4fed14f5415bfae9e0a9852bfb5a0830d27533783",
+  "version_numbers_obtained": false,
+  "sources": [
+    {
+      "ref": "varianceofx/qcc-chemistry-assignment-refit",
+      "api_last_run_utc": "2026-12-20 12:11:56.717",
+      "upstream_chemistry_cost": 244110047.1322686,
+      "finding": "Receipt matches retained baseline"
+    },
+    {
+      "ref": "omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u",
+      "api_last_run_utc": "2026-12-20 14:09:52.340",
+      "upstream_chemistry_cost": 244110051.08436158,
+      "finding": "Claimed cost worse; different raw loader hashes are an X/CX rewrite; same ordered CCX/HMR/Z/CZ and reachable CCX control/product truths"
+    },
+    {
+      "ref": "ghazarosbarseghyan91/vqcc-leaf-port-chemistry-swap",
+      "api_last_run_utc": "2026-12-21 00:16:51.520",
+      "known_identical_chemistry_cost": 244110051.09578738,
+      "finding": "All15 loader bytes match retained baseline; NPZ matches verified exp208 old coefficients"
+    }
+  ]
+}
