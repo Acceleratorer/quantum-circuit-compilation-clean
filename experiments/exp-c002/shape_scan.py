@@ -1,19 +1,20 @@
 """exp-c002: joint u+w chemistry fits at cheaper shapes, then gradual 7-bit quantization.
 
-Kaggle GPU script. The parent process starts one worker per GPU; each worker
-fits its queue of shapes. Only error_2 is optimized here: one-body rows, W,
+Kaggle script. On GPUs the parent process starts one worker per queue; without a
+GPU the queues run in turn on all CPU cores. push_cpu.py makes one-shape CPU kernels. Only error_2 is optimized here: one-body rows, W,
 lambda_eff and loaders are outside this screen.
 """
-import glob, json, os, subprocess, sys, time
+import glob, hashlib, json, os, subprocess, sys, time
 from pathlib import Path
 
 OUT = Path("/kaggle/working")
 STEP_BITS = 6                       # theta / pi = word / 2**6 at brot = 7
-FIT_S, QUANT_S = 600, 240           # per-shape time budgets
-# (R, B, C, init). The 9x127x45 rows calibrate the method on the known shape.
+RETAINED_SHA = "8e7ed8f4ff8026f6b580470ccc80ffa3c16ea42cef5996cf2cc9f4bba5e08fd1"
+FIT_S, QUANT_S = 1500, 700          # per-shape time budgets
+# (R, B, C, init). The 9x127x45 row calibrates the method on the known shape.
 QUEUES = [
-    [(9, 63, 45, "parent"), (18, 63, 17, "parent"), (15, 63, 22, "parent"), (9, 127, 45, "parent")],
-    [(9, 95, 45, "parent"), (12, 63, 34, "parent"), (22, 63, 19, "parent"), (9, 63, 45, "random")],
+    [(9, 63, 45, "parent"), (8, 63, 45, "parent")],
+    [(9, 127, 45, "parent"), (9, 63, 63, "parent")],
 ]
 
 
@@ -24,17 +25,27 @@ def find(pattern):
     return hits[0]
 
 
+def retained_npz():
+    """The team factorization, by hash: the competition sample has the same file name."""
+    for path in glob.glob("/kaggle/input/**/submission.npz", recursive=True):
+        if hashlib.sha256(Path(path).read_bytes()).hexdigest() == RETAINED_SHA:
+            return path
+    raise SystemExit("retained submission.npz not found")
+
+
 def worker(queue):
     import numpy as np
     import torch
     torch.set_default_dtype(torch.float64)
-    dev = torch.device("cuda")
+    dev = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    if dev.type == "cpu":
+        torch.set_num_threads(os.cpu_count())
     vdir = Path(find("dfthcsos/verify.py")).parent
     sys.path.insert(0, str(vdir.parent))
     from dfthcsos import verify
     from dfthcsos.scoreinfra.dfthc_math import reconstruct_u_vectors
 
-    p = dict(np.load(find("submission.npz")))
+    p = dict(np.load(retained_npz()))
     inputs = verify.load_inputs(p)
     edges = [tuple(map(int, e)) for e in p["tree_edges"]]
     n = 76
@@ -109,6 +120,8 @@ def worker(queue):
         while time.time() - start < seconds:
             opt.step(closure)
             trace.append([round(time.time() - start, 1), max(best, 0.0) ** 0.5])
+            if len(trace) % 10 == 0:
+                print("  ", evals, *trace[-1], flush=True)
             if not last - best > 1e-7 * abs(best):
                 break
             last = best
@@ -204,18 +217,20 @@ if __name__ == "__main__":
     else:
         import torch
         gpus = torch.cuda.device_count()
-        print("gpus", gpus, [torch.cuda.get_device_name(k) for k in range(gpus)], flush=True)
-        assert gpus, "needs a GPU"
-        # A Kaggle script kernel has no reliable __file__, so workers run a saved copy.
-        src = OUT / "shape_scan.py"
-        if "__file__" in globals() and Path(__file__).exists():
+        print("gpus", gpus, "cpus", os.cpu_count(), flush=True)
+        codes = []
+        if gpus:
+            # The saved copy is what the per-GPU workers run.
+            src = OUT / "worker.py"
             src.write_text(Path(__file__).read_text())
+            procs = [subprocess.Popen([sys.executable, str(src), str(k)],
+                                      env={**os.environ, "CUDA_VISIBLE_DEVICES": str(k % gpus)})
+                     for k in range(len(QUEUES))]
+            codes = [q.wait() for q in procs]
         else:
-            src = Path(find("shape_scan.py"))
-        procs = [subprocess.Popen([sys.executable, str(src), str(k)],
-                                  env={**os.environ, "CUDA_VISIBLE_DEVICES": str(k % gpus)}) for k in range(len(QUEUES))]
-        codes = [q.wait() for q in procs]
+            for queue in QUEUES:
+                worker(queue)
         runs = [json.loads(f.read_text()) for f in sorted(OUT.glob("*x*x*.json"))]
         (OUT / "summary.json").write_text(json.dumps(runs, indent=1))
         print("exit codes", codes, flush=True)
-        sys.exit(max(map(abs, codes)))
+        sys.exit(max(map(abs, codes), default=0))

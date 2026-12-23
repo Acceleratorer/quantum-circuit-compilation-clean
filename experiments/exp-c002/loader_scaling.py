@@ -4,10 +4,11 @@ Kaggle CPU script. Compiles all 15 J = 5 slots with the Apache-2.0 ThemBones
 compiler vendored in the public BLTC kit and replays each circuit exactly.
 The retained table is the control (exp-234 recorded 3,612 at lb = 4).
 """
-import glob, json, multiprocessing as mp, os, sys, time
+import glob, hashlib, json, multiprocessing as mp, os, sys, time
 from pathlib import Path
 import numpy as np
 
+RETAINED_SHA = "8e7ed8f4ff8026f6b580470ccc80ffa3c16ea42cef5996cf2cc9f4bba5e08fd1"
 ROWS = (517, 643, 832, 1021, 1219)      # N + R*B for RB = 441, 567, 756, 945, 1143
 
 
@@ -18,12 +19,20 @@ def find(pattern):
     return hits[0]
 
 
+def retained_npz():
+    """The team factorization, by hash: the competition sample has the same file name."""
+    for path in glob.glob("/kaggle/input/**/submission.npz", recursive=True):
+        if hashlib.sha256(Path(path).read_bytes()).hexdigest() == RETAINED_SHA:
+            return path
+    raise SystemExit("retained submission.npz not found")
+
+
 sys.path[:0] = [str(Path(find("kickmix/kickmix.so")).parent), str(Path(find("bltc/builders.py")).parent)]
 
 
 def table(name):
     if name == "retained":
-        return np.load(find("submission.npz"))["angle_words"].astype(np.int64)
+        return np.load(retained_npz())["angle_words"].astype(np.int64)
     return np.random.default_rng(1002).integers(0, 128, (int(name), 75))
 
 
@@ -31,10 +40,11 @@ def job(args):
     name, k, lb = args
     import builders, replay
     words, t = table(name), time.time()
+    replay.SEL = (len(words) - 1).bit_length()   # the kit fixes 11 address bits; the compiler emits fewer
     dom = replay.Domain(nv=len(words), J=5, brot=7)
     rec = dict(table=name, slot=k, low_bits=lb)
     try:
-        st = builders.thembones_module(7).compile_circuit((words, k, lb, 0, 1, True))
+        st = builders.thembones_module(7).compile_circuit((words, k, lb, 0, 4, True))
         ok, why = replay.check_ops(replay._ops_from_text(st["kmx"]), replay.table_batches(words, dom), k, dom)
         rec.update(toffoli=int(st["toffoli"]), replay=bool(ok), why=str(why)[:120])
     except Exception as exc:

@@ -1,0 +1,136 @@
+[
+ {
+  "table": "retained",
+  "low_bits": 3,
+  "slots_ok": 0,
+  "ccx_per_pass": null,
+  "errors": [
+   "ValueError: caches do not fit: 144 high monomials, 82 slots (lb=3)"
+  ]
+ },
+ {
+  "table": "retained",
+  "low_bits": 4,
+  "slots_ok": 15,
+  "ccx_per_pass": 3615,
+  "errors": []
+ },
+ {
+  "table": "retained",
+  "low_bits": 5,
+  "slots_ok": 15,
+  "ccx_per_pass": 5486,
+  "errors": []
+ },
+ {
+  "table": "517",
+  "low_bits": 3,
+  "slots_ok": 15,
+  "ccx_per_pass": 2490,
+  "errors": []
+ },
+ {
+  "table": "517",
+  "low_bits": 4,
+  "slots_ok": 15,
+  "ccx_per_pass": 3633,
+  "errors": []
+ },
+ {
+  "table": "517",
+  "low_bits": 5,
+  "slots_ok": 15,
+  "ccx_per_pass": 4278,
+  "errors": []
+ },
+ {
+  "table": "643",
+  "low_bits": 3,
+  "slots_ok": 15,
+  "ccx_per_pass": 2731,
+  "errors": []
+ },
+ {
+  "table": "643",
+  "low_bits": 4,
+  "slots_ok": 15,
+  "ccx_per_pass": 3806,
+  "errors": []
+ },
+ {
+  "table": "643",
+  "low_bits": 5,
+  "slots_ok": 15,
+  "ccx_per_pass": 5055,
+  "errors": []
+ },
+ {
+  "table": "832",
+  "low_bits": 3,
+  "slots_ok": 0,
+  "ccx_per_pass": null,
+  "errors": [
+   "ValueError: caches do not fit: 96 high monomials, 83 slots (lb=3)"
+  ]
+ },
+ {
+  "table": "832",
+  "low_bits": 4,
+  "slots_ok": 15,
+  "ccx_per_pass": 3926,
+  "errors": []
+ },
+ {
+  "table": "832",
+  "low_bits": 5,
+  "slots_ok": 15,
+  "ccx_per_pass": 6444,
+  "errors": []
+ },
+ {
+  "table": "1021",
+  "low_bits": 3,
+  "slots_ok": 0,
+  "ccx_per_pass": null,
+  "errors": [
+   "ValueError: caches do not fit: 120 high monomials, 83 slots (lb=3)"
+  ]
+ },
+ {
+  "table": "1021",
+  "low_bits": 4,
+  "slots_ok": 15,
+  "ccx_per_pass": 4231,
+  "errors": []
+ },
+ {
+  "table": "1021",
+  "low_bits": 5,
+  "slots_ok": 15,
+  "ccx_per_pass": 6649,
+  "errors": []
+ },
+ {
+  "table": "1219",
+  "low_bits": 3,
+  "slots_ok": 0,
+  "ccx_per_pass": null,
+  "errors": [
+   "ValueError: caches do not fit: 144 high monomials, 82 slots (lb=3)"
+  ]
+ },
+ {
+  "table": "1219",
+  "low_bits": 4,
+  "slots_ok": 15,
+  "ccx_per_pass": 4485,
+  "errors": []
+ },
+ {
+  "table": "1219",
+  "low_bits": 5,
+  "slots_ok": 15,
+  "ccx_per_pass": 7132,
+  "errors": []
+ }
+]
