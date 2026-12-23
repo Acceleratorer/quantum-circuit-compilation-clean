@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "source_sha256": "f242c80292c007638618799191bfb8e65c37cb71a0f6ef260f69d51f8d13c660",
+  "sample_inputs": 41894,
+  "cases": 34,
+  "rotation_deletions_infeasible": 33,
+  "control_estimated_gain": 1.6975031940091867e-06,
+  "candidate_count": 0,
+  "new_submission": false,
+  "scope": "Selected HMR0 numerical feature LP only"
+}
