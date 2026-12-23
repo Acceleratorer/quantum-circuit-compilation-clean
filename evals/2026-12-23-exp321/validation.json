@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "python": "3.12.0",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "sample_inputs": 41894,
+  "complete_cases": 34,
+  "targeted_rotations": 33,
+  "numerically_infeasible_deletions": 33,
+  "control_estimated_t_gain": 1.6968440377240768e-06,
+  "candidate_count": 0,
+  "new_submission": false,
+  "new_native_simulation": false,
+  "scope": "Selected-input fixed-HMR0 numerical LP only; no exact certificate or global circuit bound",
+  "files": [
+    {
+      "path": "basis.json",
+      "sha256": "8d41d763b5b2fb927e1aaded1fc2ecaaaaa6841772d26f05e8386c266ba644b2",
+      "bytes": 6347
+    },
+    {
+      "path": "fit.json",
+      "sha256": "3545e05e60bb3a50a259ddaca92bad4e0863e8b4a5960268fac3098291d1c6a7",
+      "bytes": 15590
+    }
+  ],
+  "code": [
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-321\\sample_basis.py",
+      "sha256": "fb4fe5ca51fa8f44cafc9be7cb39f9edbb12f5d99163d2e1add227732d314d21"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-321\\screen_rotations.py",
+      "sha256": "e14782e4d236c707ff90b6888f746a3fd146c0c248c26194b226a41c9e69105b"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-257\\fit.py",
+      "sha256": "70e7daf1fdf756899da763bcd8c78d14bd4ff187bca3ed10fb3ccfc1e9313c64"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-257\\features.py",
+      "sha256": "51d47ffeac7a5d5a52f0ba09ff1f6a0a0468ac1f671447e81d209f55b8bdbcee"
+    }
+  ]
+}
