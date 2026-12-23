@@ -1,0 +1,86 @@
+{
+  "status": "complete",
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "upstream_engine_sha256": "5bf1c63d857d3ace57d7d04ebb784400384d5d1a176d4c1b65cac6f46b9d78c0",
+  "derived_engine_sha256": "bb0f0b987e8b64b847f047af288aee5c5289ad148d624f7ac12a62b799f645ca",
+  "extension_sha256": "ee079b4d50b89fcd2df27bbdbebe1c7510de839be34f34210576ecbfee4ac24b",
+  "hypothesis": "Point-vanishing structured relations instead of random Grassmann starts",
+  "degenerate_relation_basis_dimensions": [
+    60
+  ],
+  "rows": [
+    {
+      "requested_codim": 15,
+      "actual_codim": [
+        15
+      ],
+      "price": 100,
+      "proxy_total": 248,
+      "parent_toffoli": 244,
+      "candidate_lines": 32973,
+      "line_capacity_reached": false,
+      "extracted": false
+    },
+    {
+      "requested_codim": 20,
+      "actual_codim": [
+        20
+      ],
+      "price": 162,
+      "proxy_total": 310,
+      "parent_toffoli": 244,
+      "candidate_lines": 11907,
+      "line_capacity_reached": false,
+      "extracted": false
+    },
+    {
+      "requested_codim": 24,
+      "actual_codim": [
+        24
+      ],
+      "price": 158,
+      "proxy_total": 306,
+      "parent_toffoli": 244,
+      "candidate_lines": 4800,
+      "line_capacity_reached": false,
+      "extracted": false
+    },
+    {
+      "requested_codim": 32,
+      "actual_codim": [
+        32
+      ],
+      "price": 172,
+      "proxy_total": 320,
+      "parent_toffoli": 244,
+      "candidate_lines": 63,
+      "line_capacity_reached": false,
+      "extracted": false
+    },
+    {
+      "requested_codim": 40,
+      "actual_codim": [
+        40
+      ],
+      "price": 172,
+      "proxy_total": 320,
+      "parent_toffoli": 244,
+      "candidate_lines": 0,
+      "line_capacity_reached": false,
+      "extracted": false
+    },
+    {
+      "requested_codim": 48,
+      "actual_codim": [
+        48
+      ],
+      "price": 164,
+      "proxy_total": 312,
+      "parent_toffoli": 244,
+      "candidate_lines": 0,
+      "line_capacity_reached": false,
+      "extracted": false
+    }
+  ],
+  "scope": "Unbounded-cache analysis; a favorable finite-field price is only a proxy until exact extraction and replay. No 128-qubit candidate or submission."
+}

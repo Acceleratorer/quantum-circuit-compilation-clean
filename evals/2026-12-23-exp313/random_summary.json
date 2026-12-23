@@ -1,0 +1,123 @@
+{
+  "status": "complete",
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "upstream_engine_sha256": "5bf1c63d857d3ace57d7d04ebb784400384d5d1a176d4c1b65cac6f46b9d78c0",
+  "derived_engine_sha256": "bb0f0b987e8b64b847f047af288aee5c5289ad148d624f7ac12a62b799f645ca",
+  "compiler_sha256": "b183352b347455bd121c2e3cd5587f72b82ebfb1c94b0ccce494c5c16465f04f",
+  "change": "CMAX6 -> CMAX7 only",
+  "compatibility": {
+    "old_price": [
+      189,
+      1162
+    ],
+    "new_price": [
+      189,
+      1162
+    ],
+    "exact_forward_reverse_phase_scratch_replay": true,
+    "table_addresses": 1219,
+    "emitted": {
+      "k": 0,
+      "infra": 80,
+      "products": 189,
+      "toffoli": 269,
+      "qubits": 126,
+      "phases": 1,
+      "carriers": 0,
+      "clean_wires": 0,
+      "outputs": 30,
+      "ops": 37023
+    }
+  },
+  "levels": [
+    {
+      "level": 0,
+      "codim": [
+        15
+      ],
+      "price": 100,
+      "proxy_total": 248,
+      "infra": 148,
+      "parent_toffoli": 244,
+      "evals": 61,
+      "candidate_lines": 7878,
+      "line_capacity": 60000,
+      "line_capacity_reached": false,
+      "block_sizes": [
+        7
+      ]
+    },
+    {
+      "level": 1,
+      "codim": [
+        16
+      ],
+      "price": 99,
+      "proxy_total": 247,
+      "infra": 148,
+      "parent_toffoli": 244,
+      "evals": 225,
+      "candidate_lines": 2010,
+      "line_capacity": 60000,
+      "line_capacity_reached": false,
+      "block_sizes": [
+        7
+      ]
+    },
+    {
+      "level": 2,
+      "codim": [
+        17
+      ],
+      "price": 99,
+      "proxy_total": 247,
+      "infra": 148,
+      "parent_toffoli": 244,
+      "evals": 389,
+      "candidate_lines": 435,
+      "line_capacity": 60000,
+      "line_capacity_reached": false,
+      "block_sizes": [
+        7
+      ]
+    }
+  ],
+  "scope": "Unbounded-cache analysis only. Restricted candidate lines and finite randomized search are not a general lower bound; no cap-compliant candidate or submission.",
+  "extracted": true,
+  "exact_unbounded_replay": true,
+  "unbounded_emitted": {
+    "k": 0,
+    "infra": 148,
+    "products": 99,
+    "toffoli": 247,
+    "qubits": 194,
+    "phases": 1,
+    "carriers": 0,
+    "clean_wires": 0,
+    "outputs": 32,
+    "ops": 36673
+  },
+  "beats_parent_toffoli": false,
+  "cap_compliant": false,
+  "best_price": 99,
+  "best_spans": [
+    [
+      1468901175336557218065211790942418754690632216848123016337274058,
+      5956160213135426794626581673453782998135971640775785587169464576,
+      2080169548355195808717505971597801207680974234623569469065602377,
+      1249693122988254598630215480002917327829679917796353753959428919,
+      234552935980299165206762581466155653075554139646047534183671912,
+      1944445771783312394891531951447693079458021367463290914617615958,
+      2226564062250421425461173260568696905149162738912162778471082901,
+      2427435693346435325846300245940537391699567642249331239586129642,
+      4821177336940319794714875272155111880177102782911302723715872515,
+      5271525404131959758929218558788647783771491948772590153948431275,
+      5193959497984995422548729127355644506119379956101450503830698009,
+      2458374786875358769576556860928330997300541388394591272953121015,
+      4655594403843038026200081500583021505255496901076684545986431865,
+      6177575930582535682777423705850071240512467653920389124199334273,
+      3528754240672387438133103182768448138666238271847784218123175063,
+      3111953281956059635519014266001889229968544827187948751268358827
+    ]
+  ]
+}

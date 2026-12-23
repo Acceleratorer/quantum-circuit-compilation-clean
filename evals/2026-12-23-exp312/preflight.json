@@ -1,0 +1,1603 @@
+{
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "compiler_sha256": "b183352b347455bd121c2e3cd5587f72b82ebfb1c94b0ccce494c5c16465f04f",
+  "status": "complete",
+  "slots": [
+    {
+      "slot": 0,
+      "parent_toffoli": 244,
+      "stock_low3_rejection": "caches do not fit: 144 high monomials, 82 slots (lb=3)",
+      "high_monomials": 144,
+      "computed_low_monomials": 4,
+      "all_low_cached_high_slots": 78,
+      "unbounded_infrastructure": 148,
+      "unbounded_product_count": 107,
+      "unbounded_toffoli_proxy": 255,
+      "no_extra_toffoli_headroom": -11,
+      "max_high_support_per_product": 119,
+      "products_exceeding_available_high_slots": 105,
+      "product_high_support": [
+        {
+          "product": 0,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 1,
+          "phase": 0,
+          "canonical_high_monomials": 115
+        },
+        {
+          "product": 2,
+          "phase": 0,
+          "canonical_high_monomials": 101
+        },
+        {
+          "product": 3,
+          "phase": 0,
+          "canonical_high_monomials": 103
+        },
+        {
+          "product": 4,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 5,
+          "phase": 0,
+          "canonical_high_monomials": 117
+        },
+        {
+          "product": 6,
+          "phase": 0,
+          "canonical_high_monomials": 100
+        },
+        {
+          "product": 7,
+          "phase": 0,
+          "canonical_high_monomials": 114
+        },
+        {
+          "product": 8,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 9,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 10,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 11,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 12,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 13,
+          "phase": 0,
+          "canonical_high_monomials": 115
+        },
+        {
+          "product": 14,
+          "phase": 0,
+          "canonical_high_monomials": 116
+        },
+        {
+          "product": 15,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 16,
+          "phase": 0,
+          "canonical_high_monomials": 115
+        },
+        {
+          "product": 17,
+          "phase": 0,
+          "canonical_high_monomials": 115
+        },
+        {
+          "product": 18,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 19,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 20,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 21,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 22,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 23,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 24,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 25,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 26,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 27,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 28,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 29,
+          "phase": 0,
+          "canonical_high_monomials": 115
+        },
+        {
+          "product": 30,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 31,
+          "phase": 0,
+          "canonical_high_monomials": 114
+        },
+        {
+          "product": 32,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 33,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 34,
+          "phase": 0,
+          "canonical_high_monomials": 103
+        },
+        {
+          "product": 35,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 36,
+          "phase": 0,
+          "canonical_high_monomials": 103
+        },
+        {
+          "product": 37,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 38,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 39,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 40,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 41,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 42,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 43,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 44,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 45,
+          "phase": 0,
+          "canonical_high_monomials": 118
+        },
+        {
+          "product": 46,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 47,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 48,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 49,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 50,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 51,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 52,
+          "phase": 0,
+          "canonical_high_monomials": 96
+        },
+        {
+          "product": 53,
+          "phase": 0,
+          "canonical_high_monomials": 101
+        },
+        {
+          "product": 54,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 55,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 56,
+          "phase": 0,
+          "canonical_high_monomials": 112
+        },
+        {
+          "product": 57,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 58,
+          "phase": 0,
+          "canonical_high_monomials": 114
+        },
+        {
+          "product": 59,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 60,
+          "phase": 0,
+          "canonical_high_monomials": 98
+        },
+        {
+          "product": 61,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 62,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 63,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 64,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 65,
+          "phase": 0,
+          "canonical_high_monomials": 101
+        },
+        {
+          "product": 66,
+          "phase": 0,
+          "canonical_high_monomials": 103
+        },
+        {
+          "product": 67,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 68,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 69,
+          "phase": 0,
+          "canonical_high_monomials": 103
+        },
+        {
+          "product": 70,
+          "phase": 0,
+          "canonical_high_monomials": 100
+        },
+        {
+          "product": 71,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 72,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 73,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 74,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 75,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 76,
+          "phase": 0,
+          "canonical_high_monomials": 117
+        },
+        {
+          "product": 77,
+          "phase": 0,
+          "canonical_high_monomials": 116
+        },
+        {
+          "product": 78,
+          "phase": 0,
+          "canonical_high_monomials": 119
+        },
+        {
+          "product": 79,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 80,
+          "phase": 0,
+          "canonical_high_monomials": 112
+        },
+        {
+          "product": 81,
+          "phase": 0,
+          "canonical_high_monomials": 101
+        },
+        {
+          "product": 82,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 83,
+          "phase": 0,
+          "canonical_high_monomials": 97
+        },
+        {
+          "product": 84,
+          "phase": 0,
+          "canonical_high_monomials": 100
+        },
+        {
+          "product": 85,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 86,
+          "phase": 0,
+          "canonical_high_monomials": 117
+        },
+        {
+          "product": 87,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 88,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 89,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 90,
+          "phase": 0,
+          "canonical_high_monomials": 100
+        },
+        {
+          "product": 91,
+          "phase": 0,
+          "canonical_high_monomials": 95
+        },
+        {
+          "product": 92,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 93,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 94,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 95,
+          "phase": 0,
+          "canonical_high_monomials": 112
+        },
+        {
+          "product": 96,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 97,
+          "phase": 0,
+          "canonical_high_monomials": 112
+        },
+        {
+          "product": 98,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 99,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 100,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 101,
+          "phase": 0,
+          "canonical_high_monomials": 114
+        },
+        {
+          "product": 102,
+          "phase": 0,
+          "canonical_high_monomials": 115
+        },
+        {
+          "product": 103,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 104,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 105,
+          "phase": 0,
+          "canonical_high_monomials": 0
+        },
+        {
+          "product": 106,
+          "phase": 0,
+          "canonical_high_monomials": 0
+        }
+      ],
+      "compiler_log": [
+        "blocks [4, 3] cells [121, 91] rowspace [121, 91] codim [0, 0] pairs 105 singles 2 -> 107",
+        "level1 b=2 a=3 kills=(0,0) dimW=1 amb=6 bonus=1 -> 2",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "engine: blocks"
+      ]
+    },
+    {
+      "slot": 7,
+      "parent_toffoli": 239,
+      "stock_low3_rejection": "caches do not fit: 144 high monomials, 82 slots (lb=3)",
+      "high_monomials": 144,
+      "computed_low_monomials": 1,
+      "all_low_cached_high_slots": 81,
+      "unbounded_infrastructure": 145,
+      "unbounded_product_count": 105,
+      "unbounded_toffoli_proxy": 250,
+      "no_extra_toffoli_headroom": -11,
+      "max_high_support_per_product": 123,
+      "products_exceeding_available_high_slots": 105,
+      "product_high_support": [
+        {
+          "product": 0,
+          "phase": 0,
+          "canonical_high_monomials": 101
+        },
+        {
+          "product": 1,
+          "phase": 0,
+          "canonical_high_monomials": 97
+        },
+        {
+          "product": 2,
+          "phase": 0,
+          "canonical_high_monomials": 115
+        },
+        {
+          "product": 3,
+          "phase": 0,
+          "canonical_high_monomials": 102
+        },
+        {
+          "product": 4,
+          "phase": 0,
+          "canonical_high_monomials": 112
+        },
+        {
+          "product": 5,
+          "phase": 0,
+          "canonical_high_monomials": 116
+        },
+        {
+          "product": 6,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 7,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 8,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 9,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 10,
+          "phase": 0,
+          "canonical_high_monomials": 112
+        },
+        {
+          "product": 11,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 12,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 13,
+          "phase": 0,
+          "canonical_high_monomials": 95
+        },
+        {
+          "product": 14,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 15,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 16,
+          "phase": 0,
+          "canonical_high_monomials": 103
+        },
+        {
+          "product": 17,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 18,
+          "phase": 0,
+          "canonical_high_monomials": 101
+        },
+        {
+          "product": 19,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 20,
+          "phase": 0,
+          "canonical_high_monomials": 112
+        },
+        {
+          "product": 21,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 22,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 23,
+          "phase": 0,
+          "canonical_high_monomials": 115
+        },
+        {
+          "product": 24,
+          "phase": 0,
+          "canonical_high_monomials": 112
+        },
+        {
+          "product": 25,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 26,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 27,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 28,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 29,
+          "phase": 0,
+          "canonical_high_monomials": 117
+        },
+        {
+          "product": 30,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 31,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 32,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 33,
+          "phase": 0,
+          "canonical_high_monomials": 114
+        },
+        {
+          "product": 34,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 35,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 36,
+          "phase": 0,
+          "canonical_high_monomials": 101
+        },
+        {
+          "product": 37,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 38,
+          "phase": 0,
+          "canonical_high_monomials": 112
+        },
+        {
+          "product": 39,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 40,
+          "phase": 0,
+          "canonical_high_monomials": 112
+        },
+        {
+          "product": 41,
+          "phase": 0,
+          "canonical_high_monomials": 122
+        },
+        {
+          "product": 42,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 43,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 44,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 45,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 46,
+          "phase": 0,
+          "canonical_high_monomials": 102
+        },
+        {
+          "product": 47,
+          "phase": 0,
+          "canonical_high_monomials": 103
+        },
+        {
+          "product": 48,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 49,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 50,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 51,
+          "phase": 0,
+          "canonical_high_monomials": 101
+        },
+        {
+          "product": 52,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 53,
+          "phase": 0,
+          "canonical_high_monomials": 115
+        },
+        {
+          "product": 54,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 55,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 56,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 57,
+          "phase": 0,
+          "canonical_high_monomials": 103
+        },
+        {
+          "product": 58,
+          "phase": 0,
+          "canonical_high_monomials": 118
+        },
+        {
+          "product": 59,
+          "phase": 0,
+          "canonical_high_monomials": 102
+        },
+        {
+          "product": 60,
+          "phase": 0,
+          "canonical_high_monomials": 114
+        },
+        {
+          "product": 61,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 62,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 63,
+          "phase": 0,
+          "canonical_high_monomials": 99
+        },
+        {
+          "product": 64,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 65,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 66,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 67,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 68,
+          "phase": 0,
+          "canonical_high_monomials": 102
+        },
+        {
+          "product": 69,
+          "phase": 0,
+          "canonical_high_monomials": 102
+        },
+        {
+          "product": 70,
+          "phase": 0,
+          "canonical_high_monomials": 123
+        },
+        {
+          "product": 71,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 72,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 73,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 74,
+          "phase": 0,
+          "canonical_high_monomials": 102
+        },
+        {
+          "product": 75,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 76,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 77,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 78,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 79,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 80,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 81,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 82,
+          "phase": 0,
+          "canonical_high_monomials": 101
+        },
+        {
+          "product": 83,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 84,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 85,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 86,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 87,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 88,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 89,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 90,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 91,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 92,
+          "phase": 0,
+          "canonical_high_monomials": 101
+        },
+        {
+          "product": 93,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 94,
+          "phase": 0,
+          "canonical_high_monomials": 115
+        },
+        {
+          "product": 95,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 96,
+          "phase": 0,
+          "canonical_high_monomials": 97
+        },
+        {
+          "product": 97,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 98,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 99,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 100,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 101,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 102,
+          "phase": 0,
+          "canonical_high_monomials": 101
+        },
+        {
+          "product": 103,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 104,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        }
+      ],
+      "compiler_log": [
+        "blocks [4, 3] cells [120, 90] rowspace [120, 90] codim [0, 0] pairs 105 singles 0 -> 105",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "engine: blocks"
+      ]
+    },
+    {
+      "slot": 14,
+      "parent_toffoli": 199,
+      "stock_low3_rejection": "caches do not fit: 144 high monomials, 82 slots (lb=3)",
+      "high_monomials": 144,
+      "computed_low_monomials": 1,
+      "all_low_cached_high_slots": 81,
+      "unbounded_infrastructure": 145,
+      "unbounded_product_count": 86,
+      "unbounded_toffoli_proxy": 231,
+      "no_extra_toffoli_headroom": -32,
+      "max_high_support_per_product": 119,
+      "products_exceeding_available_high_slots": 80,
+      "product_high_support": [
+        {
+          "product": 0,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 1,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 2,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 3,
+          "phase": 0,
+          "canonical_high_monomials": 105
+        },
+        {
+          "product": 4,
+          "phase": 0,
+          "canonical_high_monomials": 112
+        },
+        {
+          "product": 5,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 6,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 7,
+          "phase": 0,
+          "canonical_high_monomials": 98
+        },
+        {
+          "product": 8,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 9,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 10,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 11,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 12,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 13,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 14,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 15,
+          "phase": 0,
+          "canonical_high_monomials": 102
+        },
+        {
+          "product": 16,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 17,
+          "phase": 0,
+          "canonical_high_monomials": 103
+        },
+        {
+          "product": 18,
+          "phase": 0,
+          "canonical_high_monomials": 102
+        },
+        {
+          "product": 19,
+          "phase": 0,
+          "canonical_high_monomials": 103
+        },
+        {
+          "product": 20,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 21,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 22,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 23,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 24,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 25,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 26,
+          "phase": 0,
+          "canonical_high_monomials": 102
+        },
+        {
+          "product": 27,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 28,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 29,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 30,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 31,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 32,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 33,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 34,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 35,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 36,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 37,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 38,
+          "phase": 0,
+          "canonical_high_monomials": 103
+        },
+        {
+          "product": 39,
+          "phase": 0,
+          "canonical_high_monomials": 117
+        },
+        {
+          "product": 40,
+          "phase": 0,
+          "canonical_high_monomials": 114
+        },
+        {
+          "product": 41,
+          "phase": 0,
+          "canonical_high_monomials": 114
+        },
+        {
+          "product": 42,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 43,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 44,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 45,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 46,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 47,
+          "phase": 0,
+          "canonical_high_monomials": 112
+        },
+        {
+          "product": 48,
+          "phase": 0,
+          "canonical_high_monomials": 73
+        },
+        {
+          "product": 49,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 50,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 51,
+          "phase": 0,
+          "canonical_high_monomials": 114
+        },
+        {
+          "product": 52,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 53,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 54,
+          "phase": 0,
+          "canonical_high_monomials": 110
+        },
+        {
+          "product": 55,
+          "phase": 0,
+          "canonical_high_monomials": 119
+        },
+        {
+          "product": 56,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 57,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 58,
+          "phase": 0,
+          "canonical_high_monomials": 99
+        },
+        {
+          "product": 59,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 60,
+          "phase": 0,
+          "canonical_high_monomials": 113
+        },
+        {
+          "product": 61,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 62,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 63,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 64,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 65,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 66,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 67,
+          "phase": 0,
+          "canonical_high_monomials": 107
+        },
+        {
+          "product": 68,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 69,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 70,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 71,
+          "phase": 0,
+          "canonical_high_monomials": 69
+        },
+        {
+          "product": 72,
+          "phase": 0,
+          "canonical_high_monomials": 96
+        },
+        {
+          "product": 73,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 74,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 75,
+          "phase": 0,
+          "canonical_high_monomials": 0
+        },
+        {
+          "product": 76,
+          "phase": 0,
+          "canonical_high_monomials": 116
+        },
+        {
+          "product": 77,
+          "phase": 0,
+          "canonical_high_monomials": 109
+        },
+        {
+          "product": 78,
+          "phase": 0,
+          "canonical_high_monomials": 106
+        },
+        {
+          "product": 79,
+          "phase": 0,
+          "canonical_high_monomials": 108
+        },
+        {
+          "product": 80,
+          "phase": 0,
+          "canonical_high_monomials": 111
+        },
+        {
+          "product": 81,
+          "phase": 0,
+          "canonical_high_monomials": 115
+        },
+        {
+          "product": 82,
+          "phase": 0,
+          "canonical_high_monomials": 104
+        },
+        {
+          "product": 83,
+          "phase": 0,
+          "canonical_high_monomials": 0
+        },
+        {
+          "product": 84,
+          "phase": 0,
+          "canonical_high_monomials": 0
+        },
+        {
+          "product": 85,
+          "phase": 0,
+          "canonical_high_monomials": 64
+        }
+      ],
+      "compiler_log": [
+        "blocks [4, 3] cells [97, 74] rowspace [93, 70] codim [0, 0] pairs 85 singles 1 -> 86",
+        "level1 b=2 a=3 kills=(0,0) dimW=1 amb=6 bonus=1 -> 2",
+        "level2 b=1 a=6 kills=(0,0) dimW=1 amb=6 bonus=4 -> 1",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=8 amb=14 bonus=5 -> 5",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "generic b=2 a=7 kills=(0,0) dimW=14 amb=14 bonus=5 -> 8",
+        "engine: blocks"
+      ]
+    }
+  ],
+  "scope": "Benign Chemistry only. Raising the cap inside this isolated analysis process produces resource proxies, not an accepted circuit. The unchanged canonical-control template is the capacity model."
+}
