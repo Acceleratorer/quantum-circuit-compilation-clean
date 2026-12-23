@@ -1,0 +1,30 @@
+{
+  "python": "3.12.0",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "solver": "HiGHS via scipy.optimize.linprog",
+  "scope": "Finite-precision numerical LP; infeasibility is not an exact certificate",
+  "code": [
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-316\\parity_fit.py",
+      "sha256": "522943e157beb646660c6912ececcf93f526fe9d53e25c81aca945d386b2b35c"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-316\\test_parity.py",
+      "sha256": "663e0af60c3d1afa561dd03749fba894bb24e0676bef9e24bc85d9ce3e09169b"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-257\\fit.py",
+      "sha256": "70e7daf1fdf756899da763bcd8c78d14bd4ff187bca3ed10fb3ccfc1e9313c64"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-257\\features.py",
+      "sha256": "51d47ffeac7a5d5a52f0ba09ff1f6a0a0468ac1f671447e81d209f55b8bdbcee"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-260\\fit_inputs.py",
+      "sha256": "b111ebc309fc199a8f8843cc86babbb874ebe2a89baf3e86526bce1481281659"
+    }
+  ],
+  "parity_test": "PASS on complete two-bit domain; both signs, restoration, zero, no scratch/Toffoli, T/rotation classification"
+}
