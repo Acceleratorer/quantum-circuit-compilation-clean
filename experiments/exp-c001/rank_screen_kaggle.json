@@ -1,0 +1,48 @@
+{
+  "source": "exp-302 inputs submission.npz (SHA-256 8e7ed8f4...5e08fd1)",
+  "shape": [
+    9,
+    127,
+    45
+  ],
+  "brot": 7,
+  "submitted_error_2": 0.0199986821076146,
+  "gate": 0.02,
+  "fits": [
+    {
+      "C": 45,
+      "error_2": 0.019582079964787648,
+      "iterations": 3000,
+      "seconds": 919.0,
+      "columns_with_mixed_signs": 405
+    },
+    {
+      "C": 44,
+      "error_2": 0.02055529859922966,
+      "iterations": 3000,
+      "seconds": 928.2,
+      "columns_with_mixed_signs": 396
+    },
+    {
+      "C": 43,
+      "error_2": 0.02192382519317456,
+      "iterations": 3000,
+      "seconds": 919.2,
+      "columns_with_mixed_signs": 387
+    },
+    {
+      "C": 42,
+      "error_2": 0.023662135836449227,
+      "iterations": 3000,
+      "seconds": 882.8,
+      "columns_with_mixed_signs": 378
+    },
+    {
+      "C": 40,
+      "error_2": 0.02760822526290011,
+      "iterations": 3000,
+      "seconds": 914.4,
+      "columns_with_mixed_signs": 360
+    }
+  ]
+}
