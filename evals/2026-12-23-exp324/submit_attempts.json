@@ -4,7 +4,7 @@
   "base_submission": "60324981",
   "attempts": 2,
   "upload_transferred": true,
-  "create_submission_result": "HTTP 400 Bad Request",
+  "create_submission_result": "HTTP 400 Bad Request: daily Submission allowance (5) exhausted; try again tomorrow UTC",
   "submission_refs_created": [],
   "retry_policy": "Stopped after two identical API failures; no repeated upload loop",
   "score_claim": false

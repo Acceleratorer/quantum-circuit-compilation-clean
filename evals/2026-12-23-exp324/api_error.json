@@ -1,0 +1,9 @@
+{
+  "status": 400,
+  "code": "FAILED_PRECONDITION",
+  "message": "Submission not allowed: Your team has used its daily Submission allowance (5) today, please try again tomorrow UTC (10 hours from now).",
+  "upload_transferred": true,
+  "submission_ref": null,
+  "candidate_archive_sha256": "5249ee033816b75566cdfc66b23a216481ba970daeb712de440cc301eb929c9e",
+  "retry_stopped": true
+}
