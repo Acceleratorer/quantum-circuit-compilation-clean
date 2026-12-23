@@ -1,0 +1,36 @@
+{
+  "python_syntax": "PASS",
+  "current_reproduction_scripts": [
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-315\\audit_invsqrt.py",
+      "sha256": "ac7a96f53a642373bca89bef0c0f3038c924376f5d323a84e4f3e6d0a3569fa9"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-315\\check_results.py",
+      "sha256": "3f9b304e6864de020615dc1390e9d20c2461a21c6bcfa4541e3036a884278947"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-315\\full_phase.py",
+      "sha256": "9e2de2824df72789db6747d5aaeebc5a4c16123f20373bef15e21183aa725247"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-315\\phase_gate.py",
+      "sha256": "03a49a1b482af63113270e013fc8f8ebe0bd9f2c0bb0ba187d1798113c4007af"
+    },
+    {
+      "path": "tmp\\github_publish\\experiments\\exp-315\\width_gate.py",
+      "sha256": "4821af6c4d9e340c235d3cb33d4a0a2253aaef21d16ccf0f712b486e04bdc597"
+    }
+  ],
+  "reused_checks": [
+    {
+      "path": "experiments/exp-257/test_features.py",
+      "result": "PASS: exact features/phase, HMR assignments, guards, rounding, dirty-scratch rejection"
+    },
+    {
+      "path": "experiments/exp-257/test_fit.py",
+      "result": "PASS: minimax fit, residual scan, exact serialization, deletion"
+    }
+  ],
+  "note": "Receipts were generated during this work. Later script edits clarify sample-domain labels and add the tested batch2044 configuration; current script hashes are reproduction identities, not an assertion that every earlier run used identical source bytes."
+}

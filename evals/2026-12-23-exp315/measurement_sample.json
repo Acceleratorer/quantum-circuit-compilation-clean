@@ -1,0 +1,33 @@
+{
+  "source_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+  "input_count": 39395,
+  "input_seed": 315,
+  "rows": [
+    {
+      "pattern": 1,
+      "same_features": true,
+      "same_phase": true
+    },
+    {
+      "pattern": 315,
+      "same_features": true,
+      "same_phase": true
+    },
+    {
+      "pattern": 316,
+      "same_features": true,
+      "same_phase": true
+    },
+    {
+      "pattern": 317,
+      "same_features": true,
+      "same_phase": true
+    },
+    {
+      "pattern": 318,
+      "same_features": true,
+      "same_phase": true
+    }
+  ],
+  "scope": "Five sampled global HMR assignments only, not all histories"
+}

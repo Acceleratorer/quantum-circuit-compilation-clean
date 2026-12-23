@@ -1,0 +1,28 @@
+{
+  "submission_ref": "60321813",
+  "archive_sha256": "a25129df0132db72577ddbba416e45feb334d6022e93fb86030b8b964d229179",
+  "member": "invsqrt.kmb",
+  "circuit_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+  "verifier_sha256": "ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a",
+  "num_qubits": 36,
+  "static_toffoli": 1559,
+  "operation_tokens": {
+    "APPEND_TO_REGISTER": 22,
+    "REGISTER": 1,
+    "X": 4435,
+    "CX": 18224,
+    "CCX": 1483,
+    "HMR": 1292,
+    "PUSH_CONDITION": 1491,
+    "CZ": 1769,
+    "POP_CONDITION": 1491,
+    "CSWAP": 60,
+    "Z": 1240,
+    "Z_POW": 1635,
+    "NEG": 23,
+    "BIT_INVERT": 255,
+    "CCZ": 16,
+    "SWAP": 8
+  },
+  "scope": "Numerical inverse square root only; no other archive member opened."
+}

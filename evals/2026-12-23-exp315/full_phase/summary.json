@@ -1,0 +1,60 @@
+{
+  "source_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+  "source_kmx_sha256": "066a31784d1d7bd8a022611af20027fde0b2fd0b9fc71eb4ed8a0409bef681af",
+  "verifier_sha256": "ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a",
+  "feature_sha256": "1c60e2ad4bb6e87377290abeda827d2fb210c0e9cfbf954ce77732f7036f7e26",
+  "input_count": 3133452,
+  "baseline_margin_turns": 2.233204723575688e-12,
+  "trials": [
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2332048657428063e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6138586792809282,
+          "full_domain_slack_units": -78.9696551878393,
+          "worst_x": 6911
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6138586792813001,
+          "full_domain_slack_units": -2299.766134788234,
+          "worst_x": 957
+        },
+        {
+          "iteration": 2,
+          "constraints": 8461,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6138586792810928,
+          "full_domain_slack_units": 0.6138586792725391,
+          "worst_x": 3401
+        }
+      ],
+      "name": "control",
+      "dropped_rotation_indices": [],
+      "predicted_rotation_t_gain": 1.6972550156424404e-06,
+      "max_coefficient_change_turns": 5.512910849912792e-10
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "drop_30",
+      "dropped_rotation_indices": [
+        30
+      ]
+    }
+  ],
+  "scope": "All legal x on the fixed HMR0 branch only; numerical feature LP is not a native proof for every measurement history. No submission authorized by this result alone."
+}
