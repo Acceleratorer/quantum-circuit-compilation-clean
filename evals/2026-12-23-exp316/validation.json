@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "process_exit_code": 0,
+  "experiment_terminal_status": "budget_complete",
+  "completed_pairs": 78,
+  "planned_pairs": 231,
+  "unsearched_pairs": 153,
+  "cases": 156,
+  "input_rows": 3133452,
+  "candidate_count": 0,
+  "new_submission": false,
+  "full_native_candidate_check": false,
+  "checks": [
+    "Unique trial names and pair counts",
+    "78 feasible controls all have negative estimated savings",
+    "78 targeted deletions have HiGHS status2 on constraint subsets",
+    "No emitted candidate references"
+  ],
+  "scope": "Fixed-HMR0 numerical model; no exact infeasibility or global lower-bound claim",
+  "raw_files": [
+    {
+      "path": "summary.json",
+      "sha256": "92c628bde61a7817e57a413bce9a48f1ba3575b9ca984a632a58c8fd8f7e63c3",
+      "bytes": 127063
+    },
+    {
+      "path": "runtime.json",
+      "sha256": "dada0853506c549ec34b117096ca2e61c66825ba186bfe79cbd2775e5d7ac4fd",
+      "bytes": 1219
+    }
+  ]
+}

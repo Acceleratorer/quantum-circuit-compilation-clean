@@ -1,0 +1,4512 @@
+{
+  "status": "budget_complete",
+  "source_sha256": "469dd662a7d2662da7f806f0dc5a5ad8ed24f79ff3118f3f921f7f257f6b513b",
+  "feature_sha256": "1c60e2ad4bb6e87377290abeda827d2fb210c0e9cfbf954ce77732f7036f7e26",
+  "input_count": 3133452,
+  "pair_order_seed": 316,
+  "baseline_margin_turns": 2.233204723575688e-12,
+  "budget_seconds": 300,
+  "planned_pairs": 231,
+  "trials": [
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2412622890399653e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6160734869239124,
+          "full_domain_slack_units": -2316.4087930436012,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6160734869238603,
+          "full_domain_slack_units": -138.98336364134155,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 7619,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6160734869239031,
+          "full_domain_slack_units": 0.616073486923824,
+          "worst_x": 183
+        }
+      ],
+      "name": "xor0_1_control",
+      "parity_bits": [
+        0,
+        1
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.59537197557586,
+      "static_t_count_change": 0,
+      "added_phase_turns": -1.320831259677819e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor0_1_drop30",
+      "parity_bits": [
+        0,
+        1
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2577305862954225e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6206002580160671,
+          "full_domain_slack_units": -2268.73874826001,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6206002580161166,
+          "full_domain_slack_units": -92.0275066167336,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 9421,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6206002580162143,
+          "full_domain_slack_units": 0.6206002580043357,
+          "worst_x": 1098252
+        }
+      ],
+      "name": "xor0_2_control",
+      "parity_bits": [
+        0,
+        2
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.39427441128123,
+      "static_t_count_change": 0,
+      "added_phase_turns": 3.198117684674322e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor0_2_drop30",
+      "parity_bits": [
+        0,
+        2
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2719337679889962e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6245043988808588,
+          "full_domain_slack_units": -2592.7389272708365,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6245043988807438,
+          "full_domain_slack_units": -42.8687596656311,
+          "worst_x": 33591
+        },
+        {
+          "iteration": 2,
+          "constraints": 9420,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6245043988807065,
+          "full_domain_slack_units": 0.6245043988602106,
+          "worst_x": 10595
+        }
+      ],
+      "name": "xor0_3_control",
+      "parity_bits": [
+        0,
+        3
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.222011206503225,
+      "static_t_count_change": 0,
+      "added_phase_turns": 8.386241116802098e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor0_3_drop30",
+      "parity_bits": [
+        0,
+        3
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2520348392713855e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6190346225567008,
+          "full_domain_slack_units": -79.01152327442492,
+          "worst_x": 6911
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6190346229844013,
+          "full_domain_slack_units": -2425.7399186847692,
+          "worst_x": 957
+        },
+        {
+          "iteration": 2,
+          "constraints": 9594,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6190346229851308,
+          "full_domain_slack_units": 0.6190346229838859,
+          "worst_x": 274563
+        }
+      ],
+      "name": "xor0_4_control",
+      "parity_bits": [
+        0,
+        4
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.463659867593606,
+      "static_t_count_change": 0,
+      "added_phase_turns": 5.474167294198932e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor0_4_drop30",
+      "parity_bits": [
+        0,
+        4
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.263499412696477e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6221859809307648,
+          "full_domain_slack_units": -2316.8707184512814,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.622185980931102,
+          "full_domain_slack_units": 0.6221859809309809,
+          "worst_x": 1535796
+        }
+      ],
+      "name": "xor0_5_control",
+      "parity_bits": [
+        0,
+        5
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.32417690246632,
+      "static_t_count_change": 0,
+      "added_phase_turns": -6.402299133882298e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor0_5_drop30",
+      "parity_bits": [
+        0,
+        5
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2789303629948803e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6264276084527917,
+          "full_domain_slack_units": -2592.9162104608663,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6264276084552591,
+          "full_domain_slack_units": 0.6264276082511628,
+          "worst_x": 3041787
+        }
+      ],
+      "name": "xor1_2_control",
+      "parity_bits": [
+        1,
+        2
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.137548559650895,
+      "static_t_count_change": 0,
+      "added_phase_turns": 8.135073689164335e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor1_2_drop30",
+      "parity_bits": [
+        1,
+        2
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2971137913765798e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6314258309917894,
+          "full_domain_slack_units": -2269.136540074864,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 6822,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6314258309917469,
+          "full_domain_slack_units": -79.06816123357194,
+          "worst_x": 10699
+        },
+        {
+          "iteration": 2,
+          "constraints": 8080,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6314258309916538,
+          "full_domain_slack_units": -63.353241885389934,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 3,
+          "constraints": 8283,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6314258309916596,
+          "full_domain_slack_units": 0.6314258309857905,
+          "worst_x": 957
+        }
+      ],
+      "name": "xor1_3_control",
+      "parity_bits": [
+        1,
+        3
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.91924574839686,
+      "static_t_count_change": 0,
+      "added_phase_turns": -8.450956625739806e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor1_3_drop30",
+      "parity_bits": [
+        1,
+        3
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2841153933004913e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6278528585292181,
+          "full_domain_slack_units": -2268.947479098472,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6278528585292347,
+          "full_domain_slack_units": 0.6278528585290104,
+          "worst_x": 50071
+        }
+      ],
+      "name": "xor1_4_control",
+      "parity_bits": [
+        1,
+        4
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.07512218118609,
+      "static_t_count_change": 0,
+      "added_phase_turns": -5.795792093110923e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor1_4_drop30",
+      "parity_bits": [
+        1,
+        4
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2792992470388923e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.626529006333252,
+          "full_domain_slack_units": -310.039506644045,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6265290063328592,
+          "full_domain_slack_units": -21.77863553964619,
+          "worst_x": 8918
+        },
+        {
+          "iteration": 2,
+          "constraints": 7641,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6265290063328391,
+          "full_domain_slack_units": -79.09171397952491,
+          "worst_x": 10699
+        },
+        {
+          "iteration": 3,
+          "constraints": 8905,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6265290063329266,
+          "full_domain_slack_units": 0.6265290063250859,
+          "worst_x": 957
+        }
+      ],
+      "name": "xor1_5_control",
+      "parity_bits": [
+        1,
+        5
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.13310260373612,
+      "static_t_count_change": 0,
+      "added_phase_turns": 4.052566550950283e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor1_5_drop30",
+      "parity_bits": [
+        1,
+        5
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2681301100053816e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6234588573251915,
+          "full_domain_slack_units": -2316.2203278717916,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6234588573249408,
+          "full_domain_slack_units": -139.30565263602693,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 7668,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6234588573253674,
+          "full_domain_slack_units": 0.6234588573149438,
+          "worst_x": 50071
+        }
+      ],
+      "name": "xor2_3_control",
+      "parity_bits": [
+        2,
+        3
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.268038037705423,
+      "static_t_count_change": 0,
+      "added_phase_turns": -3.7037155966082095e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor2_3_drop30",
+      "parity_bits": [
+        2,
+        3
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2811300017102836e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6270322420570121,
+          "full_domain_slack_units": -2269.513878250575,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6270322403377272,
+          "full_domain_slack_units": -58.116122403057915,
+          "worst_x": 8918
+        },
+        {
+          "iteration": 2,
+          "constraints": 8040,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6270322403375559,
+          "full_domain_slack_units": -22.486524534573874,
+          "worst_x": 33591
+        },
+        {
+          "iteration": 3,
+          "constraints": 8238,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6270322403373487,
+          "full_domain_slack_units": -64.40882929114747,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 4,
+          "constraints": 8283,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6270322403374633,
+          "full_domain_slack_units": 0.6270322403372859,
+          "worst_x": 2144795
+        }
+      ],
+      "name": "xor2_4_control",
+      "parity_bits": [
+        2,
+        4
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.11104816902821,
+      "static_t_count_change": 0,
+      "added_phase_turns": -7.400507288608697e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor2_4_drop30",
+      "parity_bits": [
+        2,
+        4
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.241524099492642e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6161454528333229,
+          "full_domain_slack_units": -2269.176915060715,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6161454528333296,
+          "full_domain_slack_units": 0.6161454528330719,
+          "worst_x": 1535796
+        }
+      ],
+      "name": "xor2_5_control",
+      "parity_bits": [
+        2,
+        5
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.592163413720186,
+      "static_t_count_change": 0,
+      "added_phase_turns": 2.1890792553306935e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor2_5_drop30",
+      "parity_bits": [
+        2,
+        5
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.4433618513132595e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6716261915959196,
+          "full_domain_slack_units": -2269.362642121546,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 6840,
+          "solver_status": 0,
+          "proposed_slack_units": 0.671626191596013,
+          "full_domain_slack_units": 0.6716261915958057,
+          "worst_x": 27
+        }
+      ],
+      "name": "xor3_4_control",
+      "parity_bits": [
+        3,
+        4
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -27.223824921088635,
+      "static_t_count_change": 0,
+      "added_phase_turns": 1.464669984435724e-12
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor3_4_drop30",
+      "parity_bits": [
+        3,
+        4
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.253483261386223e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6194327622401262,
+          "full_domain_slack_units": -2268.9396089874285,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6194327622404785,
+          "full_domain_slack_units": -79.4402983813086,
+          "worst_x": 6911
+        },
+        {
+          "iteration": 2,
+          "constraints": 9594,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6194327622400515,
+          "full_domain_slack_units": -63.72792401600225,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 3,
+          "constraints": 9683,
+          "solver_status": 0,
+          "proposed_slack_units": 0.619432762241452,
+          "full_domain_slack_units": 0.6194327622231839,
+          "worst_x": 50071
+        }
+      ],
+      "name": "xor3_5_control",
+      "parity_bits": [
+        3,
+        5
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.445998598731876,
+      "static_t_count_change": 0,
+      "added_phase_turns": 3.293766895680145e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor3_5_drop30",
+      "parity_bits": [
+        3,
+        5
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2375486277442164e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6150526834898358,
+          "full_domain_slack_units": -351.52189481373875,
+          "worst_x": 1797
+        },
+        {
+          "iteration": 1,
+          "constraints": 7306,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6150526834898926,
+          "full_domain_slack_units": -79.61100065908667,
+          "worst_x": 10595
+        },
+        {
+          "iteration": 2,
+          "constraints": 8599,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6150526834899523,
+          "full_domain_slack_units": -21.43603690262738,
+          "worst_x": 27230
+        },
+        {
+          "iteration": 3,
+          "constraints": 8739,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6150526834908158,
+          "full_domain_slack_units": 0.6150526834797496,
+          "worst_x": 2103217
+        }
+      ],
+      "name": "xor4_5_control",
+      "parity_bits": [
+        4,
+        5
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.6409243627902,
+      "static_t_count_change": 0,
+      "added_phase_turns": 2.9123863245673686e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor4_5_drop30",
+      "parity_bits": [
+        4,
+        5
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2341998015880472e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6141321651556342,
+          "full_domain_slack_units": -2316.5622053649745,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6141321651555851,
+          "full_domain_slack_units": 0.6141321651552225,
+          "worst_x": 3041787
+        }
+      ],
+      "name": "xor2_16_control",
+      "parity_bits": [
+        2,
+        16
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.682066495414006,
+      "static_t_count_change": 0,
+      "added_phase_turns": 7.480184407610232e-14
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor2_16_drop30",
+      "parity_bits": [
+        2,
+        16
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2332614490737085e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6138742327829146,
+          "full_domain_slack_units": -2639.8183494725013,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6138742327824459,
+          "full_domain_slack_units": -79.49628062785268,
+          "worst_x": 10595
+        },
+        {
+          "iteration": 2,
+          "constraints": 8850,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6138742327816793,
+          "full_domain_slack_units": 0.6138742327801054,
+          "worst_x": 2889302
+        }
+      ],
+      "name": "xor2_6_control",
+      "parity_bits": [
+        2,
+        6
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.693605722306188,
+      "static_t_count_change": 0,
+      "added_phase_turns": -2.277303509076745e-14
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor2_6_drop30",
+      "parity_bits": [
+        2,
+        6
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.3337279744032967e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6414902610713312,
+          "full_domain_slack_units": -2315.994283276913,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.641490260980795,
+          "full_domain_slack_units": 0.641490260980639,
+          "worst_x": 1570945
+        }
+      ],
+      "name": "xor13_16_control",
+      "parity_bits": [
+        13,
+        16
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.484865633983077,
+      "static_t_count_change": 0,
+      "added_phase_turns": 7.780550224409338e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor13_16_drop30",
+      "parity_bits": [
+        13,
+        16
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2602706163805235e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6212984562664648,
+          "full_domain_slack_units": -58.34778483699981,
+          "worst_x": 8918
+        },
+        {
+          "iteration": 1,
+          "constraints": 5965,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6212984562665114,
+          "full_domain_slack_units": -2326.330389158043,
+          "worst_x": 957
+        },
+        {
+          "iteration": 2,
+          "constraints": 6970,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6212984562665725,
+          "full_domain_slack_units": -79.1487313148777,
+          "worst_x": 10699
+        },
+        {
+          "iteration": 3,
+          "constraints": 8231,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6212984562655556,
+          "full_domain_slack_units": 0.6212984561577031,
+          "worst_x": 33591
+        }
+      ],
+      "name": "xor4_16_control",
+      "parity_bits": [
+        4,
+        16
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.36338824232496,
+      "static_t_count_change": 0,
+      "added_phase_turns": -5.744082036803684e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor4_16_drop30",
+      "parity_bits": [
+        4,
+        16
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.3135028253785238e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6359308143503727,
+          "full_domain_slack_units": -2269.4504068974197,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6359308143507806,
+          "full_domain_slack_units": 0.6359308143490789,
+          "worst_x": 1934101
+        }
+      ],
+      "name": "xor3_9_control",
+      "parity_bits": [
+        3,
+        9
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.723961302877,
+      "static_t_count_change": 0,
+      "added_phase_turns": -8.652838190007157e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor3_9_drop30",
+      "parity_bits": [
+        3,
+        9
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.3189947250300228e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6374404176926303,
+          "full_domain_slack_units": -2639.1148357797388,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6374404176940097,
+          "full_domain_slack_units": -79.72179033781464,
+          "worst_x": 10595
+        },
+        {
+          "iteration": 2,
+          "constraints": 8851,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6374404177588329,
+          "full_domain_slack_units": 0.6374404162304295,
+          "worst_x": 2598233
+        }
+      ],
+      "name": "xor6_16_control",
+      "parity_bits": [
+        6,
+        16
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.65883160299427,
+      "static_t_count_change": 0,
+      "added_phase_turns": 8.444853413132519e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor6_16_drop30",
+      "parity_bits": [
+        6,
+        16
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.3173506365838207e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6369884926396591,
+          "full_domain_slack_units": -2268.154012517625,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6369884926395102,
+          "full_domain_slack_units": -80.18237188014848,
+          "worst_x": 6911
+        },
+        {
+          "iteration": 2,
+          "constraints": 9594,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6369884926396293,
+          "full_domain_slack_units": 0.6369884926395066,
+          "worst_x": 887406
+        }
+      ],
+      "name": "xor1_19_control",
+      "parity_bits": [
+        1,
+        19
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.67831303581022,
+      "static_t_count_change": 0,
+      "added_phase_turns": -6.673571568912575e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor1_19_drop30",
+      "parity_bits": [
+        1,
+        19
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.238395378135175e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6152854364539262,
+          "full_domain_slack_units": -2316.71525866383,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6152854364551881,
+          "full_domain_slack_units": 0.6152854364549203,
+          "worst_x": 3055001
+        }
+      ],
+      "name": "xor0_12_control",
+      "parity_bits": [
+        0,
+        12
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.6305313312605,
+      "static_t_count_change": 0,
+      "added_phase_turns": 2.1457172634872894e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor0_12_drop30",
+      "parity_bits": [
+        0,
+        12
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.262594403027092e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6219372137679341,
+          "full_domain_slack_units": -2269.6998585779747,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6219372137676696,
+          "full_domain_slack_units": 0.6219372137672963,
+          "worst_x": 3525
+        }
+      ],
+      "name": "xor15_17_control",
+      "parity_bits": [
+        15,
+        17
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.335161930059485,
+      "static_t_count_change": 0,
+      "added_phase_turns": 6.322027849063444e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor15_17_drop30",
+      "parity_bits": [
+        15,
+        17
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2547041122406026e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6197683479074383,
+          "full_domain_slack_units": -2592.143862640814,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6197683479065462,
+          "full_domain_slack_units": -79.53142017099628,
+          "worst_x": 10595
+        },
+        {
+          "iteration": 2,
+          "constraints": 8834,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6197683479061766,
+          "full_domain_slack_units": -29.909633177575955,
+          "worst_x": 27230
+        },
+        {
+          "iteration": 3,
+          "constraints": 9247,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6197683479354423,
+          "full_domain_slack_units": 0.6197683471507265,
+          "worst_x": 1440834
+        }
+      ],
+      "name": "xor1_12_control",
+      "parity_bits": [
+        1,
+        12
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.431121023932292,
+      "static_t_count_change": 0,
+      "added_phase_turns": 4.671659519424786e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor1_12_drop30",
+      "parity_bits": [
+        1,
+        12
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.246760182313608e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6175847363195507,
+          "full_domain_slack_units": -79.41580389467589,
+          "worst_x": 10699
+        },
+        {
+          "iteration": 1,
+          "constraints": 6791,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6175847363195826,
+          "full_domain_slack_units": -309.9202819550735,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 7980,
+          "solver_status": 0,
+          "proposed_slack_units": 0.61758473631955,
+          "full_domain_slack_units": 0.6175847363194844,
+          "worst_x": 1690854
+        }
+      ],
+      "name": "xor0_6_control",
+      "parity_bits": [
+        0,
+        6
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.528072298844904,
+      "static_t_count_change": 0,
+      "added_phase_turns": -1.9387916601090641e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor0_6_drop30",
+      "parity_bits": [
+        0,
+        6
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2350589930657524e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6143683379142915,
+          "full_domain_slack_units": -2268.8798540397743,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6143683379109955,
+          "full_domain_slack_units": -139.1123168169471,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 7607,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6143683379097716,
+          "full_domain_slack_units": -51.4416820471985,
+          "worst_x": 6911
+        },
+        {
+          "iteration": 3,
+          "constraints": 9545,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6143683379112924,
+          "full_domain_slack_units": 0.6143683379102782,
+          "worst_x": 1901971
+        }
+      ],
+      "name": "xor10_13_control",
+      "parity_bits": [
+        10,
+        13
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.67150498719809,
+      "static_t_count_change": 0,
+      "added_phase_turns": 1.128311726146755e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor10_13_drop30",
+      "parity_bits": [
+        10,
+        13
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2469255807844016e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6176302007056788,
+          "full_domain_slack_units": -2268.9633339803027,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6176302007065286,
+          "full_domain_slack_units": -78.77922262288791,
+          "worst_x": 6911
+        },
+        {
+          "iteration": 2,
+          "constraints": 9594,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6176302007064464,
+          "full_domain_slack_units": 0.6176302007049479,
+          "worst_x": 1741833
+        }
+      ],
+      "name": "xor15_19_control",
+      "parity_bits": [
+        15,
+        19
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.526050209832988,
+      "static_t_count_change": 0,
+      "added_phase_turns": -6.10486677033689e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor15_19_drop30",
+      "parity_bits": [
+        15,
+        19
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.299880680688674e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6321863877343368,
+          "full_domain_slack_units": -2268.8582492108385,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 6820,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6321863877299702,
+          "full_domain_slack_units": -79.66444707118077,
+          "worst_x": 10595
+        },
+        {
+          "iteration": 2,
+          "constraints": 8116,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6321863877294533,
+          "full_domain_slack_units": 0.6321863877286447,
+          "worst_x": 421084
+        }
+      ],
+      "name": "xor5_18_control",
+      "parity_bits": [
+        5,
+        18
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.88617916411647,
+      "static_t_count_change": 0,
+      "added_phase_turns": 5.55608578914414e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor5_18_drop30",
+      "parity_bits": [
+        5,
+        18
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2357824008358775e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6145671867203747,
+          "full_domain_slack_units": -2591.3416012263046,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6145671867262441,
+          "full_domain_slack_units": -43.02619153350648,
+          "worst_x": 27230
+        },
+        {
+          "iteration": 2,
+          "constraints": 9443,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6145671867260734,
+          "full_domain_slack_units": 0.6145671867239972,
+          "worst_x": 1763898
+        }
+      ],
+      "name": "xor3_12_control",
+      "parity_bits": [
+        3,
+        12
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.66261573171255,
+      "static_t_count_change": 0,
+      "added_phase_turns": -2.9892360086743697e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor3_12_drop30",
+      "parity_bits": [
+        3,
+        12
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2515476245632513e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6189006984247207,
+          "full_domain_slack_units": -2316.266408018103,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6189006984250934,
+          "full_domain_slack_units": -79.1907176139635,
+          "worst_x": 10595
+        },
+        {
+          "iteration": 2,
+          "constraints": 8830,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6189006984248914,
+          "full_domain_slack_units": 0.6189006984246817,
+          "worst_x": 202169
+        }
+      ],
+      "name": "xor16_18_control",
+      "parity_bits": [
+        16,
+        18
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.46960325105408,
+      "static_t_count_change": 0,
+      "added_phase_turns": 4.3222904131306343e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor16_18_drop30",
+      "parity_bits": [
+        16,
+        18
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.3835824900446673e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6551941658932526,
+          "full_domain_slack_units": -2639.380728808757,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6551941658932698,
+          "full_domain_slack_units": -18.300204620369925,
+          "worst_x": 8918
+        },
+        {
+          "iteration": 2,
+          "constraints": 7767,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6551941658934691,
+          "full_domain_slack_units": 0.6551941658918459,
+          "worst_x": 421084
+        }
+      ],
+      "name": "xor4_21_control",
+      "parity_bits": [
+        4,
+        21
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -27.904238015482747,
+      "static_t_count_change": 0,
+      "added_phase_turns": 1.011004965025689e-12
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor4_21_drop30",
+      "parity_bits": [
+        4,
+        21
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.311590266896652e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6354050942864229,
+          "full_domain_slack_units": -2317.30712854158,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6354050942847906,
+          "full_domain_slack_units": 0.635405094276674,
+          "worst_x": 1741833
+        }
+      ],
+      "name": "xor11_17_control",
+      "parity_bits": [
+        11,
+        17
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.74667907551361,
+      "static_t_count_change": 0,
+      "added_phase_turns": -1.126941280335615e-12
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor11_17_drop30",
+      "parity_bits": [
+        11,
+        17
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.3318449838152084e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6409726684766723,
+          "full_domain_slack_units": -2267.740212457299,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 6834,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6409726684766817,
+          "full_domain_slack_units": -61.18320317255768,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 7199,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6409726684766446,
+          "full_domain_slack_units": -29.11862207424487,
+          "worst_x": 33591
+        },
+        {
+          "iteration": 3,
+          "constraints": 7553,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6409726684761641,
+          "full_domain_slack_units": 0.64097266846899,
+          "worst_x": 759769
+        }
+      ],
+      "name": "xor8_12_control",
+      "parity_bits": [
+        8,
+        12
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.50703813412622,
+      "static_t_count_change": 0,
+      "added_phase_turns": -1.5637785535277807e-12
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor8_12_drop30",
+      "parity_bits": [
+        8,
+        12
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2598773056247675e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6211903437341719,
+          "full_domain_slack_units": -2317.2700743356277,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6211903437212403,
+          "full_domain_slack_units": 0.6211903437203823,
+          "worst_x": 305412
+        }
+      ],
+      "name": "xor10_16_control",
+      "parity_bits": [
+        10,
+        16
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.368168536851954,
+      "static_t_count_change": 0,
+      "added_phase_turns": 7.886331222720635e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor10_16_drop30",
+      "parity_bits": [
+        10,
+        16
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2380063249713673e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.615178494341239,
+          "full_domain_slack_units": -2316.237774399937,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6151784943404174,
+          "full_domain_slack_units": -58.44187183734002,
+          "worst_x": 8918
+        },
+        {
+          "iteration": 2,
+          "constraints": 7964,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6151784943405314,
+          "full_domain_slack_units": 0.6151784943355629,
+          "worst_x": 2898210
+        }
+      ],
+      "name": "xor6_18_control",
+      "parity_bits": [
+        6,
+        18
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.635306089411984,
+      "static_t_count_change": 0,
+      "added_phase_turns": -2.8967157304178366e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor6_18_drop30",
+      "parity_bits": [
+        6,
+        18
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2545920046902885e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6197375313173856,
+          "full_domain_slack_units": -2316.374249400521,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6197375313163245,
+          "full_domain_slack_units": -58.22827998405674,
+          "worst_x": 8918
+        },
+        {
+          "iteration": 2,
+          "constraints": 8006,
+          "solver_status": 0,
+          "proposed_slack_units": 0.619737531320966,
+          "full_domain_slack_units": 0.6197375312619435,
+          "worst_x": 274563
+        }
+      ],
+      "name": "xor7_9_control",
+      "parity_bits": [
+        7,
+        9
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.432486856883656,
+      "static_t_count_change": 0,
+      "added_phase_turns": 3.9877918115165853e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor7_9_drop30",
+      "parity_bits": [
+        7,
+        9
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2411992889394718e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6160561695896265,
+          "full_domain_slack_units": -2316.242856998058,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6160561695882342,
+          "full_domain_slack_units": 0.6160561695880631,
+          "worst_x": 10595
+        }
+      ],
+      "name": "xor6_17_control",
+      "parity_bits": [
+        6,
+        17
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.59614411574296,
+      "static_t_count_change": 0,
+      "added_phase_turns": 4.642220207552324e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor6_17_drop30",
+      "parity_bits": [
+        6,
+        17
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2434209044982056e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6166668426264423,
+          "full_domain_slack_units": -2316.4958621342894,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6166668426261662,
+          "full_domain_slack_units": -79.25206622215586,
+          "worst_x": 10595
+        },
+        {
+          "iteration": 2,
+          "constraints": 8833,
+          "solver_status": 0,
+          "proposed_slack_units": 0.616666842626214,
+          "full_domain_slack_units": 0.6166668426228821,
+          "worst_x": 1452191
+        }
+      ],
+      "name": "xor13_14_control",
+      "parity_bits": [
+        13,
+        14
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.56892871370337,
+      "static_t_count_change": 0,
+      "added_phase_turns": 1.9550355534893592e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor13_14_drop30",
+      "parity_bits": [
+        13,
+        14
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.266134915306742e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.622910422371707,
+          "full_domain_slack_units": -2268.655574956159,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6229104223720725,
+          "full_domain_slack_units": -139.2267275845785,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 7741,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6229104224048835,
+          "full_domain_slack_units": -30.248354574932563,
+          "worst_x": 8918
+        },
+        {
+          "iteration": 3,
+          "constraints": 7796,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6229104223725175,
+          "full_domain_slack_units": -42.611885809555304,
+          "worst_x": 27230
+        },
+        {
+          "iteration": 4,
+          "constraints": 9670,
+          "solver_status": 0,
+          "proposed_slack_units": 0.622910422372531,
+          "full_domain_slack_units": 0.6229104223722359,
+          "worst_x": 210881
+        }
+      ],
+      "name": "xor12_20_control",
+      "parity_bits": [
+        12,
+        20
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.292212113980327,
+      "static_t_count_change": 0,
+      "added_phase_turns": 5.605160569912542e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor12_20_drop30",
+      "parity_bits": [
+        12,
+        20
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2347846705027016e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6142929326993389,
+          "full_domain_slack_units": -2269.0908792099913,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.614292932699525,
+          "full_domain_slack_units": 0.6142929326983193,
+          "worst_x": 1658355
+        }
+      ],
+      "name": "xor12_13_control",
+      "parity_bits": [
+        12,
+        13
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.674876623144996,
+      "static_t_count_change": 0,
+      "added_phase_turns": -8.961426944654952e-14
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor12_13_drop30",
+      "parity_bits": [
+        12,
+        13
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2927266389120136e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6302198996981725,
+          "full_domain_slack_units": -2316.4887769424563,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6302198996995512,
+          "full_domain_slack_units": 0.6302198996988864,
+          "worst_x": 183
+        }
+      ],
+      "name": "xor3_21_control",
+      "parity_bits": [
+        3,
+        21
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.971757529769548,
+      "static_t_count_change": 0,
+      "added_phase_turns": 8.134271063044193e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor3_21_drop30",
+      "parity_bits": [
+        3,
+        21
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2442087336503017e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6168833994721662,
+          "full_domain_slack_units": -2269.838633732168,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6168833994724909,
+          "full_domain_slack_units": 0.6168833994512397,
+          "worst_x": 957
+        }
+      ],
+      "name": "xor9_18_control",
+      "parity_bits": [
+        9,
+        18
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.559284062579877,
+      "static_t_count_change": 0,
+      "added_phase_turns": -4.580362736743997e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor9_18_drop30",
+      "parity_bits": [
+        9,
+        18
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.3005488868438843e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6323700628386415,
+          "full_domain_slack_units": -2316.699095963512,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6323700628386617,
+          "full_domain_slack_units": 0.632370062837996,
+          "worst_x": 1098252
+        }
+      ],
+      "name": "xor11_15_control",
+      "parity_bits": [
+        11,
+        15
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.878199519176974,
+      "static_t_count_change": 0,
+      "added_phase_turns": -6.539996527901023e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor11_15_drop30",
+      "parity_bits": [
+        11,
+        15
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2423597532461318e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.616375155591585,
+          "full_domain_slack_units": -2269.1612625592234,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6163751555916206,
+          "full_domain_slack_units": -76.77206076679624,
+          "worst_x": 1797
+        },
+        {
+          "iteration": 2,
+          "constraints": 7975,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6163751555928978,
+          "full_domain_slack_units": -30.111784748287988,
+          "worst_x": 27230
+        },
+        {
+          "iteration": 3,
+          "constraints": 8380,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6163751555928375,
+          "full_domain_slack_units": 0.616375155587761,
+          "worst_x": 1618017
+        }
+      ],
+      "name": "xor18_20_control",
+      "parity_bits": [
+        18,
+        20
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.58192474485361,
+      "static_t_count_change": 0,
+      "added_phase_turns": -3.5138494038922797e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor18_20_drop30",
+      "parity_bits": [
+        18,
+        20
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2366048589813655e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6147932623049421,
+          "full_domain_slack_units": -2316.336390266788,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6147932623021052,
+          "full_domain_slack_units": -76.78809113190312,
+          "worst_x": 1797
+        },
+        {
+          "iteration": 2,
+          "constraints": 7983,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6147932623022102,
+          "full_domain_slack_units": 0.614793262297578,
+          "worst_x": 1440834
+        }
+      ],
+      "name": "xor10_21_control",
+      "parity_bits": [
+        10,
+        21
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.65251283558007,
+      "static_t_count_change": 0,
+      "added_phase_turns": 1.2790641232331056e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor10_21_drop30",
+      "parity_bits": [
+        10,
+        21
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2491229261405355e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6182342023994974,
+          "full_domain_slack_units": -2269.252436519459,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6182342023999041,
+          "full_domain_slack_units": -138.79765173304747,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 7609,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6182342023998036,
+          "full_domain_slack_units": 0.6182342023972751,
+          "worst_x": 957
+        }
+      ],
+      "name": "xor18_19_control",
+      "parity_bits": [
+        18,
+        19
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.499200546444172,
+      "static_t_count_change": 0,
+      "added_phase_turns": -3.039297360146956e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor18_19_drop30",
+      "parity_bits": [
+        18,
+        19
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2347567097603283e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.614285246877351,
+          "full_domain_slack_units": -2638.956133889903,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6142852469141502,
+          "full_domain_slack_units": 0.6142852469079791,
+          "worst_x": 305412
+        }
+      ],
+      "name": "xor4_11_control",
+      "parity_bits": [
+        4,
+        11
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.675220305483094,
+      "static_t_count_change": 0,
+      "added_phase_turns": -7.982135914147944e-14
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor4_11_drop30",
+      "parity_bits": [
+        4,
+        11
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.241065500793623e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6160193941992967,
+          "full_domain_slack_units": -2269.2855524830525,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6160193941995602,
+          "full_domain_slack_units": 0.6160193941825582,
+          "worst_x": 3525
+        }
+      ],
+      "name": "xor14_18_control",
+      "parity_bits": [
+        14,
+        18
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.597783918472032,
+      "static_t_count_change": 0,
+      "added_phase_turns": 2.9708699447458404e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor14_18_drop30",
+      "parity_bits": [
+        14,
+        18
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2768311273448207e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6258505747504504,
+          "full_domain_slack_units": -2268.5100555658464,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6258505747503298,
+          "full_domain_slack_units": 0.6258505747494922,
+          "worst_x": 2623769
+        }
+      ],
+      "name": "xor9_14_control",
+      "parity_bits": [
+        9,
+        14
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.162863197766114,
+      "static_t_count_change": 0,
+      "added_phase_turns": 3.846806171119524e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor9_14_drop30",
+      "parity_bits": [
+        9,
+        14
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.3014866800336855e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6326278414677124,
+          "full_domain_slack_units": -2315.094968579959,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6326278414681162,
+          "full_domain_slack_units": -135.71590597515535,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 7775,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6326278414680045,
+          "full_domain_slack_units": 0.6326278414671549,
+          "worst_x": 33591
+        }
+      ],
+      "name": "xor17_21_control",
+      "parity_bits": [
+        17,
+        21
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.867004403421106,
+      "static_t_count_change": 0,
+      "added_phase_turns": 6.952970903407681e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor17_21_drop30",
+      "parity_bits": [
+        17,
+        21
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.234894957596418e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6143232481850646,
+          "full_domain_slack_units": -2316.508407686378,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6143232481852576,
+          "full_domain_slack_units": -139.06134450820457,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 7608,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6143232481852176,
+          "full_domain_slack_units": 0.614323248183803,
+          "worst_x": 1658355
+        }
+      ],
+      "name": "xor2_20_control",
+      "parity_bits": [
+        2,
+        20
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.673521059928362,
+      "static_t_count_change": 0,
+      "added_phase_turns": -1.1549111209371665e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor2_20_drop30",
+      "parity_bits": [
+        2,
+        20
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.234759555461154e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6142860291586034,
+          "full_domain_slack_units": -2316.495087226514,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6142860291591979,
+          "full_domain_slack_units": 0.6142860291282659,
+          "worst_x": 957
+        }
+      ],
+      "name": "xor5_16_control",
+      "parity_bits": [
+        5,
+        16
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.675185327062422,
+      "static_t_count_change": 0,
+      "added_phase_turns": -1.873133124170893e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor5_16_drop30",
+      "parity_bits": [
+        5,
+        16
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2459004775182397e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6173484224663665,
+          "full_domain_slack_units": -2315.9002041668773,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6173484224663192,
+          "full_domain_slack_units": -79.43760430630692,
+          "worst_x": 10699
+        },
+        {
+          "iteration": 2,
+          "constraints": 8836,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6173484224529142,
+          "full_domain_slack_units": -61.740109590041016,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 3,
+          "constraints": 8895,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6173484224663406,
+          "full_domain_slack_units": 0.6173484224647439,
+          "worst_x": 2144795
+        }
+      ],
+      "name": "xor0_10_control",
+      "parity_bits": [
+        0,
+        10
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.538585070141608,
+      "static_t_count_change": 0,
+      "added_phase_turns": -3.144823743779966e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor0_10_drop30",
+      "parity_bits": [
+        0,
+        10
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2692445263613696e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6237651857705431,
+          "full_domain_slack_units": -2268.7347180553706,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.623765185770354,
+          "full_domain_slack_units": -139.11344778864913,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 7690,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6237651857720046,
+          "full_domain_slack_units": 0.6237651857503419,
+          "worst_x": 1834294
+        }
+      ],
+      "name": "xor16_21_control",
+      "parity_bits": [
+        16,
+        21
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.25454485733485,
+      "static_t_count_change": 0,
+      "added_phase_turns": 5.314710855390651e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor16_21_drop30",
+      "parity_bits": [
+        16,
+        21
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.261420997815907e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6216146706012938,
+          "full_domain_slack_units": -78.92728821589327,
+          "worst_x": 6911
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6216146706013446,
+          "full_domain_slack_units": -2425.061834722173,
+          "worst_x": 957
+        },
+        {
+          "iteration": 2,
+          "constraints": 9594,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6216146706012218,
+          "full_domain_slack_units": 0.6216146705988486,
+          "worst_x": 684679
+        }
+      ],
+      "name": "xor10_20_control",
+      "parity_bits": [
+        10,
+        20
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.349411292276613,
+      "static_t_count_change": 0,
+      "added_phase_turns": 4.621743877940958e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor10_20_drop30",
+      "parity_bits": [
+        10,
+        20
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2836137104953124e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6277149570132474,
+          "full_domain_slack_units": -2268.842160719768,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.62771495701316,
+          "full_domain_slack_units": 0.627714957009573,
+          "worst_x": 2053014
+        }
+      ],
+      "name": "xor1_8_control",
+      "parity_bits": [
+        1,
+        8
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.0811561124292,
+      "static_t_count_change": 0,
+      "added_phase_turns": -3.9211353396410773e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor1_8_drop30",
+      "parity_bits": [
+        1,
+        8
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2510313305462964e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6187587806060251,
+          "full_domain_slack_units": 0.6187587806059334,
+          "worst_x": 274563
+        }
+      ],
+      "name": "xor3_15_control",
+      "parity_bits": [
+        3,
+        15
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.475902767813864,
+      "static_t_count_change": 0,
+      "added_phase_turns": -2.2286833002104052e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor3_15_drop30",
+      "parity_bits": [
+        3,
+        15
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2338200777968502e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6140277874704173,
+          "full_domain_slack_units": -2316.507288189462,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6140277874765143,
+          "full_domain_slack_units": -79.4333779606252,
+          "worst_x": 10595
+        },
+        {
+          "iteration": 2,
+          "constraints": 8838,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6140277874764896,
+          "full_domain_slack_units": -64.40369054583266,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 3,
+          "constraints": 8840,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6140277874761053,
+          "full_domain_slack_units": 0.6140277874742814,
+          "worst_x": 2144795
+        }
+      ],
+      "name": "xor2_8_control",
+      "parity_bits": [
+        2,
+        8
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.686735498825215,
+      "static_t_count_change": 0,
+      "added_phase_turns": 6.219435996547908e-14
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor2_8_drop30",
+      "parity_bits": [
+        2,
+        8
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2706174505056093e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.624142572265545,
+          "full_domain_slack_units": -42.452640413273485,
+          "worst_x": 33591
+        },
+        {
+          "iteration": 1,
+          "constraints": 7403,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6241425722655469,
+          "full_domain_slack_units": -2269.171287471509,
+          "worst_x": 957
+        },
+        {
+          "iteration": 2,
+          "constraints": 9451,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6241425722655475,
+          "full_domain_slack_units": 0.6241425722655034,
+          "worst_x": 2623769
+        }
+      ],
+      "name": "xor13_21_control",
+      "parity_bits": [
+        13,
+        21
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.237930812233913,
+      "static_t_count_change": 0,
+      "added_phase_turns": -5.16493713672589e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor13_21_drop30",
+      "parity_bits": [
+        13,
+        21
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.234247554881845e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6141452914839298,
+          "full_domain_slack_units": -2268.998174666661,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6141452914830635,
+          "full_domain_slack_units": 0.6141452914806713,
+          "worst_x": 2144795
+        }
+      ],
+      "name": "xor14_15_control",
+      "parity_bits": [
+        14,
+        15
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.681479387187892,
+      "static_t_count_change": 0,
+      "added_phase_turns": -1.8533931058987276e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor14_15_drop30",
+      "parity_bits": [
+        14,
+        15
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2355266926055574e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6144968982379165,
+          "full_domain_slack_units": -2316.325669124741,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6144968982380246,
+          "full_domain_slack_units": -139.03991120275487,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 7612,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6144968982292945,
+          "full_domain_slack_units": 0.6144968981808585,
+          "worst_x": 2898210
+        }
+      ],
+      "name": "xor9_19_control",
+      "parity_bits": [
+        9,
+        19
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.665757553107937,
+      "static_t_count_change": 0,
+      "added_phase_turns": 1.915330272703315e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor9_19_drop30",
+      "parity_bits": [
+        9,
+        19
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.325907768303618e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6393406589546634,
+          "full_domain_slack_units": -2269.1884556883388,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.639340659096146,
+          "full_domain_slack_units": 0.6393406590960886,
+          "worst_x": 274563
+        }
+      ],
+      "name": "xor0_19_control",
+      "parity_bits": [
+        0,
+        19
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.577067161769378,
+      "static_t_count_change": 0,
+      "added_phase_turns": 6.607048954672492e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor0_19_drop30",
+      "parity_bits": [
+        0,
+        19
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.238121322390572e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6152101045858498,
+          "full_domain_slack_units": -2269.218781043678,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6152101045862978,
+          "full_domain_slack_units": -42.67253700646049,
+          "worst_x": 33591
+        },
+        {
+          "iteration": 2,
+          "constraints": 9426,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6152101045862757,
+          "full_domain_slack_units": 0.6152101045854579,
+          "worst_x": 183
+        }
+      ],
+      "name": "xor7_14_control",
+      "parity_bits": [
+        7,
+        14
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.633894666673655,
+      "static_t_count_change": 0,
+      "added_phase_turns": 5.780324712611115e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor7_14_drop30",
+      "parity_bits": [
+        7,
+        14
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.255733856411094e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6200514010818136,
+          "full_domain_slack_units": -2269.2982027847875,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6200514010809548,
+          "full_domain_slack_units": -139.10788256128592,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 7671,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6200514010807615,
+          "full_domain_slack_units": 0.6200514010729989,
+          "worst_x": 3525
+        }
+      ],
+      "name": "xor5_7_control",
+      "parity_bits": [
+        5,
+        7
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.418578581572888,
+      "static_t_count_change": 0,
+      "added_phase_turns": 3.881829513590133e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor5_7_drop30",
+      "parity_bits": [
+        5,
+        7
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.234293008722482e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6141577857452328,
+          "full_domain_slack_units": -2268.9694461241634,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6141577857453344,
+          "full_domain_slack_units": -42.53309540912596,
+          "worst_x": 33591
+        },
+        {
+          "iteration": 2,
+          "constraints": 9411,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6141577857454871,
+          "full_domain_slack_units": 0.6141577857372482,
+          "worst_x": 1658355
+        }
+      ],
+      "name": "xor8_18_control",
+      "parity_bits": [
+        8,
+        18
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.680920561503058,
+      "static_t_count_change": 0,
+      "added_phase_turns": 1.2145647697261915e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor8_18_drop30",
+      "parity_bits": [
+        8,
+        18
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2753004545581566e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6254298266177806,
+          "full_domain_slack_units": -2269.223202492595,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6254298266178692,
+          "full_domain_slack_units": 0.6254298266176779,
+          "worst_x": 2053014
+        }
+      ],
+      "name": "xor13_19_control",
+      "parity_bits": [
+        13,
+        19
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.18133626662268,
+      "static_t_count_change": 0,
+      "added_phase_turns": -4.271880866165966e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor13_19_drop30",
+      "parity_bits": [
+        13,
+        19
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.3735033275203024e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.652423626790225,
+          "full_domain_slack_units": -2268.723377419508,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.65242362679333,
+          "full_domain_slack_units": -43.37093959621993,
+          "worst_x": 33591
+        },
+        {
+          "iteration": 2,
+          "constraints": 9458,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6524236267934742,
+          "full_domain_slack_units": 0.6524236267934,
+          "worst_x": 210881
+        }
+      ],
+      "name": "xor9_21_control",
+      "parity_bits": [
+        9,
+        21
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.020638715088012,
+      "static_t_count_change": 0,
+      "added_phase_turns": -7.342393373720975e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor9_21_drop30",
+      "parity_bits": [
+        9,
+        21
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.3211747604849014e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6380396598147772,
+          "full_domain_slack_units": -2316.3970223505976,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6380396598148627,
+          "full_domain_slack_units": -18.643568870058402,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 7746,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6380396598148419,
+          "full_domain_slack_units": 0.6380396598133302,
+          "worst_x": 8918
+        }
+      ],
+      "name": "xor12_18_control",
+      "parity_bits": [
+        12,
+        18
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.633020817374813,
+      "static_t_count_change": 0,
+      "added_phase_turns": 1.06991624130011e-12
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor12_18_drop30",
+      "parity_bits": [
+        12,
+        18
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2333428253595278e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6138966013218337,
+          "full_domain_slack_units": -311.0220485655607,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 1,
+          "constraints": 6691,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6138966013236996,
+          "full_domain_slack_units": -79.42001837739465,
+          "worst_x": 10595
+        },
+        {
+          "iteration": 2,
+          "constraints": 7996,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6138966013237704,
+          "full_domain_slack_units": -30.275449521773396,
+          "worst_x": 8918
+        },
+        {
+          "iteration": 3,
+          "constraints": 8049,
+          "solver_status": 0,
+          "proposed_slack_units": 0.613896601323774,
+          "full_domain_slack_units": 0.6138966013232263,
+          "worst_x": 139682
+        }
+      ],
+      "name": "xor2_13_control",
+      "parity_bits": [
+        2,
+        13
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.69260481959543,
+      "static_t_count_change": 0,
+      "added_phase_turns": -1.1958047476078034e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor2_13_drop30",
+      "parity_bits": [
+        2,
+        13
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2385975313859385e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6153410039191112,
+          "full_domain_slack_units": -2592.283428173035,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6153410039193768,
+          "full_domain_slack_units": -30.204670070521445,
+          "worst_x": 33591
+        },
+        {
+          "iteration": 2,
+          "constraints": 7965,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6153410039188062,
+          "full_domain_slack_units": 0.6153410039173721,
+          "worst_x": 1659550
+        }
+      ],
+      "name": "xor7_18_control",
+      "parity_bits": [
+        7,
+        18
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.62805067949671,
+      "static_t_count_change": 0,
+      "added_phase_turns": -1.742101905354522e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor7_18_drop30",
+      "parity_bits": [
+        7,
+        18
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2517643005631413e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6189602578710964,
+          "full_domain_slack_units": -2269.0878427300577,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6189602578678334,
+          "full_domain_slack_units": -138.93168791648782,
+          "worst_x": 3401
+        },
+        {
+          "iteration": 2,
+          "constraints": 7623,
+          "solver_status": 0,
+          "proposed_slack_units": 0.61896025787022,
+          "full_domain_slack_units": 0.6189602578700164,
+          "worst_x": 1374530
+        }
+      ],
+      "name": "xor6_13_control",
+      "parity_bits": [
+        6,
+        13
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.466959927909215,
+      "static_t_count_change": 0,
+      "added_phase_turns": 2.0624345084055625e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor6_13_drop30",
+      "parity_bits": [
+        6,
+        13
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2415523997933935e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.616153231963082,
+          "full_domain_slack_units": -2269.1446993289323,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.616153231962828,
+          "full_domain_slack_units": -57.90342853177049,
+          "worst_x": 8918
+        },
+        {
+          "iteration": 2,
+          "constraints": 7976,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6161532319630176,
+          "full_domain_slack_units": -29.439344528076333,
+          "worst_x": 33591
+        },
+        {
+          "iteration": 3,
+          "constraints": 8350,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6161532319628744,
+          "full_domain_slack_units": 0.6161532319605083,
+          "worst_x": 1440834
+        }
+      ],
+      "name": "xor1_16_control",
+      "parity_bits": [
+        1,
+        16
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.591816607898068,
+      "static_t_count_change": 0,
+      "added_phase_turns": 3.2842345308820435e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor1_16_drop30",
+      "parity_bits": [
+        1,
+        16
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.373069516313519e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.652304381666454,
+          "full_domain_slack_units": -2639.6120648015135,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6523043816813346,
+          "full_domain_slack_units": -17.884308496216704,
+          "worst_x": 8918
+        },
+        {
+          "iteration": 2,
+          "constraints": 7758,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6523043816815112,
+          "full_domain_slack_units": 0.6523043816768705,
+          "worst_x": 3055001
+        }
+      ],
+      "name": "xor5_6_control",
+      "parity_bits": [
+        5,
+        6
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -28.025659736769967,
+      "static_t_count_change": 0,
+      "added_phase_turns": 8.860842568008514e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor5_6_drop30",
+      "parity_bits": [
+        5,
+        6
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.251845591432927e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6189826029358343,
+          "full_domain_slack_units": 0.6189826029341567,
+          "worst_x": 1741833
+        }
+      ],
+      "name": "xor6_10_control",
+      "parity_bits": [
+        6,
+        10
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.465968291452782,
+      "static_t_count_change": 0,
+      "added_phase_turns": 5.636065936281356e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor6_10_drop30",
+      "parity_bits": [
+        6,
+        10
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.2332649954019802e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6138752075879026,
+          "full_domain_slack_units": -2316.4844038856,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6138752075882934,
+          "full_domain_slack_units": 0.6138752075873981,
+          "worst_x": 183
+        }
+      ],
+      "name": "xor4_8_control",
+      "parity_bits": [
+        4,
+        8
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.693562102824217,
+      "static_t_count_change": 0,
+      "added_phase_turns": 3.0102939806871547e-14
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor4_8_drop30",
+      "parity_bits": [
+        4,
+        8
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.244841388371721e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6170573022597232,
+          "full_domain_slack_units": -2269.1189336460284,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 6818,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6170573022592374,
+          "full_domain_slack_units": -20.26354994659448,
+          "worst_x": 27230
+        },
+        {
+          "iteration": 2,
+          "constraints": 7027,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6170573022596639,
+          "full_domain_slack_units": 0.6170573022568817,
+          "worst_x": 8918
+        }
+      ],
+      "name": "xor4_6_control",
+      "parity_bits": [
+        4,
+        6
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.551541516824955,
+      "static_t_count_change": 0,
+      "added_phase_turns": 6.532911992582397e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor4_6_drop30",
+      "parity_bits": [
+        4,
+        6
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    },
+    {
+      "status": "full_feature_domain_checked",
+      "min_slack_turns": 2.237369489369676e-12,
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6150034422989785,
+          "full_domain_slack_units": -2268.83391478263,
+          "worst_x": 957
+        },
+        {
+          "iteration": 1,
+          "constraints": 7546,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6150034422988284,
+          "full_domain_slack_units": -42.71380569153138,
+          "worst_x": 33591
+        },
+        {
+          "iteration": 2,
+          "constraints": 9442,
+          "solver_status": 0,
+          "proposed_slack_units": 0.6150034422988319,
+          "full_domain_slack_units": 0.6150034422983026,
+          "worst_x": 183
+        }
+      ],
+      "name": "xor0_13_control",
+      "parity_bits": [
+        0,
+        13
+      ],
+      "dropped_rotation_indices": [],
+      "rotations": 34,
+      "predicted_rotation_t_gain": -29.64312361488942,
+      "static_t_count_change": 0,
+      "added_phase_turns": 2.0372568730671425e-13
+    },
+    {
+      "status": "lp_failed",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "iterations": [
+        {
+          "iteration": 0,
+          "constraints": 5498,
+          "solver_status": 2
+        }
+      ],
+      "name": "xor0_13_drop30",
+      "parity_bits": [
+        0,
+        13
+      ],
+      "dropped_rotation_indices": [
+        30
+      ]
+    }
+  ],
+  "scope": "Full legal-input fixed-HMR0 feature LP only; numerical feasibility is not a proof for every measurement history. Targeted controls and drop30 only; no exhaustive arithmetic claim.",
+  "elapsed_seconds": 300.1870000000001
+}
