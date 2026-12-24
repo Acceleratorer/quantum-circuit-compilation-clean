@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "experiment": "exp334",
+  "base_archive_sha256": "3770620fdd22ac9d8ab65e719dbf70602db599e2058fcd6b46abf1de663386ed",
+  "source_dqi_sha256": "e00da566299216a372e6b42a43ab6b503a93b694082234d1f8cdf17cd3baa60b",
+  "candidate_archive_sha256": "196afb31a22d854920f8faa3319d170d25dccbedabbea1734255151dd861f720",
+  "official_public_dqi_score": 304334620737.55756,
+  "chemistry_score": 243995920.0541506,
+  "invsqrt_score": 58597.547163981886,
+  "expected_projection": 33.95311,
+  "submission_ref_pending": 60398584
+}
