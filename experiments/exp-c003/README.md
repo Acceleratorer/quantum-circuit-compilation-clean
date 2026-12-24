@@ -43,6 +43,6 @@ Vladislav Lavrentev's [266 fewer Toffolis on 900 qubits](https://www.kaggle.com/
 
 One failed shot costs 0.46% of DQI, about 0.05 points, which is eight times what the shorter decoder gains. Two failed draws in four, plus one in the author's two, against none in our two draws of `f49a1192`. These samples are too small to rank the two decoders by failure rate.
 
-The bundle with `e00da566` and the unchanged inverse and chemistry was submitted as 60398584 on 2026-12-24 (projected 33.95311 with no failed shot, about 33.901 with one). Result: pending.
+The bundle with `e00da566` and the unchanged inverse and chemistry was submitted as 60398584 on 2026-12-24 (projected 33.95311 with no failed shot, about 33.901 with one). Result: **33.85737**, below 33.94667. That matches about two failed shots on the board draw (33.95311 with none, about 33.90 with one), so the board drew this decoder badly. The team best stays 33.94667 (60396723, `f49a1192`).
 
 The private evaluation draws new shots, so the final selection should rest on failure rates, not on one board draw. Private CPU kernels `accelra/qcc-exp-c003-salts-f49a1192` and `accelra/qcc-exp-c003-salts-e00da566` run 12 more salts each (`exp-c003-s00` to `s11`).
