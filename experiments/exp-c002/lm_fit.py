@@ -23,6 +23,17 @@ def find(pattern, sha=None):
     raise SystemExit(f"missing input {pattern}")
 
 
+def spd_inverse(a):
+    """Batched Gauss-Jordan inverse of SPD blocks. torch.linalg.inv crashes in MAGMA on Kaggle's T4 image."""
+    out, a = a, a.double().clone()
+    for k in range(a.shape[-1]):
+        pivot, row, col = a[..., k, k].clone(), a[..., k, :].clone(), a[..., :, k].clone()
+        a -= col[..., :, None] * row[..., None, :] / pivot[..., None, None]
+        a[..., k, :], a[..., :, k] = row / pivot[..., None], -col / pivot[..., None]
+        a[..., k, k] = 1 / pivot
+    return a.to(out.dtype)
+
+
 class Problem:
     """Two-body model x[r,c] = sum_b w[r,b,c] dyad(u[r,b]), loss 0.5 * ||x^T x - T||^2."""
 
@@ -117,7 +128,7 @@ class Problem:
 
             ok = False
             for _ in range(8):
-                inv = t.linalg.inv(hw + lam * t.diag_embed(dw))
+                inv = spd_inverse(hw + lam * t.diag_embed(dw))
                 prec = lambda a, b: (tangent(a / ((1 + lam) * dp)), (inv @ b[..., None])[..., 0])
                 xp, xw = t.zeros_like(gp, dtype=t.float32), t.zeros_like(w1)
                 rp, rw = tangent(-gp.float()), -gw.float()
@@ -246,6 +257,9 @@ def smoke():
     """Small planted problem on the CPU: LM must recover it, and rounding must run end to end."""
     import torch
     torch.manual_seed(0)
+    m = torch.randn(5, 45, 60, dtype=torch.float64)
+    m = m @ m.transpose(1, 2)
+    assert float((spd_inverse(m) @ m - torch.eye(45)).abs().max()) < 1e-8, "block inverse"
     n, dev = 8, torch.device("cpu")
     edges = [(k, k + 1) for k in range(n - 1)]
     u = torch.randn(2, 6, n, dtype=torch.float64)

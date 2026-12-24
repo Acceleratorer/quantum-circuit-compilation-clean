@@ -1,0 +1,53 @@
+{
+ "dfthcsos": {
+  "exit_code": 0,
+  "seconds": 28,
+  "status": "PASS",
+  "score": 243995920.0541506,
+  "lambda_eff": 46.86209255305696,
+  "toffoli_count": 12856.0,
+  "num_qubits": 405,
+  "num_ops": 602269,
+  "verified_shots": 78016,
+  "submission_sha256": "bb15288cc8cf265bf23ecabf03f639aebc2dc8632438195a64f09843cde4d661"
+ },
+ "dqi-default": {
+  "exit_code": 0,
+  "seconds": 358,
+  "status": "PASS",
+  "score": 304509667136.7114,
+  "verified_shots": 102400,
+  "value_errors": 0,
+  "phase_errors": 0,
+  "toffoli_count": 315579.90193359373,
+  "num_ops": 165298194,
+  "num_qubits": 900,
+  "circuit_sha256": "f49a11922191ac96babec2aff5e42f61efa242c877b688cd8ce1cdfeb6e23170"
+ },
+ "dqi-salt": {
+  "exit_code": 0,
+  "seconds": 357,
+  "status": "PASS",
+  "score": 304508145831.36914,
+  "verified_shots": 102400,
+  "value_errors": 0,
+  "phase_errors": 0,
+  "toffoli_count": 315578.3253222656,
+  "num_ops": 165298194,
+  "num_qubits": 900,
+  "circuit_sha256": "f49a11922191ac96babec2aff5e42f61efa242c877b688cd8ce1cdfeb6e23170"
+ },
+ "invsqrt": {
+  "exit_code": 0,
+  "seconds": 1263,
+  "status": "PASS",
+  "score": 58597.438634510036,
+  "toffoli_equivalent": 1627.7066287363898,
+  "toffoli_count": 1388.655630994188,
+  "num_qubits": 36,
+  "num_ops": 33447,
+  "verified_shots": 200540928,
+  "worst_error_over_tolerance": 0.9987437422238269,
+  "circuit_sha256": "064a11bfb481ac0cfb3edc58b718b83d3b5194c1b5b1aaff5d2207570f2d6beb"
+ }
+}
