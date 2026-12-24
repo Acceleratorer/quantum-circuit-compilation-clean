@@ -2,7 +2,7 @@
 id: exp-c002
 title: GPU shape scan for smaller chemistry factorizations with gradual 7-bit quantization
 task: dfthcsos
-status: running
+status: done
 date: 2026-12-23
 ---
 
@@ -109,11 +109,18 @@ The error follows the number of leaves (R * B). None is below 20 mHa before roun
 - From the submitted table, keeping its quadrant code: 19.999 to 19.396 mHa in 49 sweeps, then no improving move of this kind is left. `w` alone reaches 19.58 mHa (exp-c001), so new words add about 0.2 mHa.
 - From the 86.0 mHa grid point of Result 2, with no code constraint: 38.1 mHa after 40 minutes, still falling slowly. Local moves after a poor rounding do not recover the 20 mHa level.
 
-## Next: Gauss-Newton fit and rounding (running)
+## Result 5: Gauss-Newton helps a lot, and 22, 63, 19 still misses
 
-The public [negative-results ledger](https://www.kaggle.com/datasets/manwithacat/vqcc-chemistry-negative-results) leaves 22, 63, 19 open (NR-0653, NR-0654): it prices the shape about 7.6% below the current table with loaders of the published quality, and says its own fitter was too weak to settle it (33 mHa at 9, 127, 45, where ours reaches 13.0).
+The public [negative-results ledger](https://www.kaggle.com/datasets/manwithacat/vqcc-chemistry-negative-results) leaves 22, 63, 19 open (NR-0653, NR-0654): it prices the shape about 7.6% below the current table with loaders of the published quality, and says its own fitter was too weak to settle it. [`lm_fit.py`](lm_fit.py) replaces L-BFGS with Levenberg-Marquardt steps for the fit and the staged rounding, on one T4 per shape ([`lm_fit.json`](lm_fit.json)):
 
-[`lm_fit.py`](lm_fit.py) replaces L-BFGS with Levenberg-Marquardt steps for both the fit and the staged rounding. Kernel `accelra/qcc-exp-c002-lm-fit` runs two cases:
+| R, B, C | L-BFGS start, mHa | After LM, mHa | On the 7-bit grid, mHa |
+|---|---:|---:|---:|
+| 22, 63, 19 | 28.93 | 22.26 (55 minutes) | not run |
+| 9, 127, 45 | 13.03 | 12.47 (12 minutes) | 93.2 |
 
-- 22, 63, 19 from the 28.9 mHa point of Result 2, 55 minutes. Continuous error near 13 mHa is needed to leave room for rounding.
-- 9, 127, 45 from 13.0 mHa, then rounding for 43 minutes. This is the control: the submitted table shows that about 20 mHa is reachable on the grid.
+- 22, 63, 19 stalls above the gate before any rounding: the last 10 minutes gained 0.1 mHa. The submitted table sits at 20.0 mHa on the grid at a shape whose continuous fit reaches 12.5, so a new shape needs about 13 mHa. One start only, so this is not a proof that the shape is impossible.
+- The staged rounding holds 19.1 mHa with 84% of the angles on the grid and loses everything on the last 16%. Newton steps alone do not fix the rounding.
+
+## Conclusion
+
+No shape tried here is both cheaper than 9, 127, 45 and close to accurate enough. At B = 63 the error follows the leaf count, and adding leaves until the fit reaches about 13 mHa costs more in loaders than the shape saves. Reopen with a fitter that starts from a different basin, or a rounding method that reproduces 20 mHa at 9, 127, 45 from its continuous fit.
