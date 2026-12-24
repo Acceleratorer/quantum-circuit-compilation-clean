@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "submission_ref": 60396723,
+  "public_score": 33.94667,
+  "archive_sha256": "aeb4a9650b2167e71a88c00c2dc7313d9d256e86bc66aecdda04f254de70f25f",
+  "source": "areebbb/qai-hidden-costs-of-quantum-circuits-33-94667",
+  "previous_incumbent": {"submission_ref": 60388247, "public_score": 33.94354}
+}
