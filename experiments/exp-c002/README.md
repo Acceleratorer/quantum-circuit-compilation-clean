@@ -89,7 +89,31 @@ One-hour CPU fits from [`push_cpu.py`](push_cpu.py) agree ([`cpu_fits.json`](cpu
 
 Six times more fitting time takes 9, 63, 45 from 94.9 to only 91.2 mHa. Raising C from 45 to 55 changes almost nothing (90.9 mHa), so with 9 groups of 63 the number of leaves is the limit, not the number of columns.
 
-## Next: more columns, and a better quantizer (running)
+## Result 3: more columns at B = 63 do not reach the gate either
 
-- **More columns at small B.** If a structured table keeps the saving seen on the retained one (3,615 against 4,485 for random words), shapes such as 18, 63, 37 and 16, 63, 46 cost about 2% less than the current solution and so does 12, 63, 73, with nearly as many coefficients as 9, 127, 45. Kernel `accelra/qcc-exp-c002-wide-scan` fits 18, 63, 37; 16, 63, 46; 14, 63, 57 and 12, 63, 73 for 25 minutes each.
-- **Exact grid descent.** [`grid_descent.py`](grid_descent.py) prices every +-1 and +-2 word change exactly and alternates sweeps with `w` refits. It starts from the submitted table (keeping its quadrant code) and from the 86.0 mHa grid point above.
+If a structured table keeps the saving seen on the retained one (3,615 against 4,485 for random words), these four shapes would cost about 2% less than the current solution, a score near 34.1. L-BFGS for 25 minutes each on a T4 ([`wide_scan.json`](wide_scan.json)):
+
+| R, B, C | Rows | Continuous, mHa | On the 7-bit grid, mHa |
+|---|---:|---:|---:|
+| 18, 63, 37 | 1,210 | 26.6 | 118.1 |
+| 16, 63, 46 | 1,084 | 29.9 | 129.2 |
+| 14, 63, 57 | 958 | 35.1 | 146.6 |
+| 12, 63, 73 | 832 | 49.9 | 169.6 |
+
+The error follows the number of leaves (R * B). None is below 20 mHa before rounding.
+
+## Result 4: the submitted table has almost no spare accuracy on the grid
+
+[`grid_descent.py`](grid_descent.py) prices every +-1 and +-2 word change exactly and alternates sweeps with `w` refits ([`grid_descent.json`](grid_descent.json)).
+
+- From the submitted table, keeping its quadrant code: 19.999 to 19.396 mHa in 49 sweeps, then no improving move of this kind is left. `w` alone reaches 19.58 mHa (exp-c001), so new words add about 0.2 mHa.
+- From the 86.0 mHa grid point of Result 2, with no code constraint: 38.1 mHa after 40 minutes, still falling slowly. Local moves after a poor rounding do not recover the 20 mHa level.
+
+## Next: Gauss-Newton fit and rounding (running)
+
+The public [negative-results ledger](https://www.kaggle.com/datasets/manwithacat/vqcc-chemistry-negative-results) leaves 22, 63, 19 open (NR-0653, NR-0654): it prices the shape about 7.6% below the current table with loaders of the published quality, and says its own fitter was too weak to settle it (33 mHa at 9, 127, 45, where ours reaches 13.0).
+
+[`lm_fit.py`](lm_fit.py) replaces L-BFGS with Levenberg-Marquardt steps for both the fit and the staged rounding. Kernel `accelra/qcc-exp-c002-lm-fit` runs two cases:
+
+- 22, 63, 19 from the 28.9 mHa point of Result 2, 55 minutes. Continuous error near 13 mHa is needed to leave room for rounding.
+- 9, 127, 45 from 13.0 mHa, then rounding for 43 minutes. This is the control: the submitted table shows that about 20 mHa is reachable on the grid.
