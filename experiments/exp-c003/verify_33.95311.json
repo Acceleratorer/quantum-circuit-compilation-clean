@@ -1,0 +1,54 @@
+{
+ "dqi-default": {
+  "exit_code": 0,
+  "seconds": 355,
+  "status": "PASS",
+  "score": 304334620737.55756,
+  "verified_shots": 102400,
+  "value_errors": 0,
+  "phase_errors": 0,
+  "toffoli_count": 315398.4918457031,
+  "num_ops": 171773696,
+  "num_qubits": 900,
+  "circuit_sha256": "e00da566299216a372e6b42a43ab6b503a93b694082234d1f8cdf17cd3baa60b"
+ },
+ "dqi-exp-c003": {
+  "exit_code": 0,
+  "seconds": 349,
+  "status": "PASS",
+  "score": 305729257278.3568,
+  "verified_shots": 102400,
+  "value_errors": 1,
+  "phase_errors": 0,
+  "toffoli_count": 315395.331171875,
+  "num_ops": 171773696,
+  "num_qubits": 900,
+  "circuit_sha256": "e00da566299216a372e6b42a43ab6b503a93b694082234d1f8cdf17cd3baa60b"
+ },
+ "dqi-exp-c003-b": {
+  "exit_code": 0,
+  "seconds": 357,
+  "status": "PASS",
+  "score": 305733019218.08234,
+  "verified_shots": 102400,
+  "value_errors": 1,
+  "phase_errors": 0,
+  "toffoli_count": 315399.21205078124,
+  "num_ops": 171773696,
+  "num_qubits": 900,
+  "circuit_sha256": "e00da566299216a372e6b42a43ab6b503a93b694082234d1f8cdf17cd3baa60b"
+ },
+ "dqi-exp-c003-c": {
+  "exit_code": 0,
+  "seconds": 343,
+  "status": "PASS",
+  "score": 304332926274.1307,
+  "verified_shots": 102400,
+  "value_errors": 0,
+  "phase_errors": 0,
+  "toffoli_count": 315396.73578125,
+  "num_ops": 171773696,
+  "num_qubits": 900,
+  "circuit_sha256": "e00da566299216a372e6b42a43ab6b503a93b694082234d1f8cdf17cd3baa60b"
+ }
+}

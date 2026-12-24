@@ -30,6 +30,19 @@ All four runs of the unmodified verifiers pass ([`verify_33.94667.json`](verify_
 
 Codex had already submitted this bundle on 2026-12-24 13:46 UTC (submission 60396723, exp-331): **33.94667**. It was not submitted again from here.
 
-## Next: a cheaper public decoder (running)
+## A cheaper public decoder
 
-Vladislav Lavrentev's [266 fewer Toffolis on 900 qubits](https://www.kaggle.com/code/lightningv08/33-94229-15-loaders-6-fewer-toffolis) decoder `e00da566` averages 315,398 Toffolis per shot against 315,580 for `f49a1192`, a projected 33.95311 with no failed shot. Its author saw one value error on a second draw (33.90133), so version 2 of the kernel checks four salts before anything is submitted.
+Vladislav Lavrentev's [266 fewer Toffolis on 900 qubits](https://www.kaggle.com/code/lightningv08/33-94229-15-loaders-6-fewer-toffolis) decoder `e00da566` averages 315,398 Toffolis per shot against 315,580 for `f49a1192`. Version 2 of the kernel ran it on four salts ([`verify_33.95311.json`](verify_33.95311.json)); all pass:
+
+| Salt | DQI cost | Failed shots |
+|---|---:|---:|
+| default | 304,334,620,738 | 0 |
+| `exp-c003` | 305,729,257,278 | 1 |
+| `exp-c003-b` | 305,733,019,218 | 1 |
+| `exp-c003-c` | 304,332,926,274 | 0 |
+
+One failed shot costs 0.46% of DQI, about 0.05 points, which is eight times what the shorter decoder gains. Two failed draws in four, plus one in the author's two, against none in our two draws of `f49a1192`. These samples are too small to rank the two decoders by failure rate.
+
+The bundle with `e00da566` and the unchanged inverse and chemistry was submitted as 60398584 on 2026-12-24 (projected 33.95311 with no failed shot, about 33.901 with one). Result: pending.
+
+The private evaluation draws new shots, so the final selection should rest on failure rates, not on one board draw. Private CPU kernels `accelra/qcc-exp-c003-salts-f49a1192` and `accelra/qcc-exp-c003-salts-e00da566` run 12 more salts each (`exp-c003-s00` to `s11`).
