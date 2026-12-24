@@ -2,7 +2,7 @@
 id: exp-c003
 title: Official verifier checks of public portfolios above 33.94354
 task: all
-status: running
+status: done
 date: 2026-12-24
 ---
 
@@ -54,6 +54,6 @@ Twelve more salts (`exp-c003-s00` to `s11`), 102,400 shots each:
 | Decoder | Failed shots per run | Mean |
 |---|---|---:|
 | `e00da566` | 1, 1, 2, 1, 1, 1, 1, 3, 0, 0, 1, 2 | 1.17 |
-| `f49a1192` | running | |
+| `f49a1192` | 2, 0, 0, 3, 2, 0, 0, 1, 0, 1, 2, 2 | 1.08 |
 
-At about 0.46% of DQI cost per failed shot, `e00da566` loses about 0.54% on average against a 0.06% Toffoli saving. Keep `f49a1192` unless its own rate turns out as high.
+With the earlier salts, `f49a1192` has 13 failed shots in 14 runs (0.93 per run) and `e00da566` 16 in 16 (1.00). The two rates are equal within sampling noise (about 4 counts either way), so the expected costs differ by under 0.05%, less than the noise. The board scores (33.94667 against 33.85737) come from one draw each and do not rank the decoders. Either is a fair final choice; selecting both submissions as the final pair covers the draw.
