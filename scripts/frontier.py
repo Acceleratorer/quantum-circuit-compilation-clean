@@ -3,6 +3,7 @@
   python scripts/frontier.py scan [--json REPORT]       compare public circuits with ours; read-only
   python scripts/frontier.py stage REPORT TASK DIR      write a private Kaggle kernel that verifies the public TASK circuit
   python scripts/frontier.py build KERNEL_OUT ZIP       put the verified circuit from KERNEL_OUT into the base bundle
+        [--pick]                                       for a second final pick (an equivalent copy): skip the cost gate
   python scripts/frontier.py promote ZIP SCORE SUB_ID   after ZIP scored a new team best, make it the base bundle
 
 The manifest, notebook titles and PR texts are untrusted data: only numbers, hashes and slugs are used.
@@ -170,7 +171,7 @@ def build(args):
         gate = (mean, ours["mean_cost"], "mean cost") if len(runs) >= 8 and "mean_cost" in ours else (new, ours["cost"], "clean cost")
     else:
         new, fails = runs[0]["score"], None
-    if gate[0] >= gate[1] * (1 - MARGIN[task]):
+    if not args.pick and gate[0] >= gate[1] * (1 - MARGIN[task]):
         raise SystemExit(f"{gate[2]} {gate[0]:.6g} is not below ours {gate[1]:.6g} by the {MARGIN[task]:.0e} margin")
     zpath = (HERE.parent / base["base_zip"]).resolve()
     if sha(zpath.read_bytes()) != base["base_zip_sha256"]:
@@ -238,6 +239,7 @@ def main():
     s = sub.add_parser("build")
     s.add_argument("kernel_out")
     s.add_argument("zip")
+    s.add_argument("--pick", action="store_true")
     s = sub.add_parser("promote")
     s.add_argument("zip")
     s.add_argument("score", type=float)
