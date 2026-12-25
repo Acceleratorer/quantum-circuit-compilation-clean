@@ -167,7 +167,7 @@ def build(args):
     else:
         new, fails = runs[0]["score"], None
     if new >= ours["cost"] * (1 - MARGIN[task]):
-        raise SystemExit(f"measured cost {new} is not below ours {ours['cost']}")
+        raise SystemExit(f"measured cost {new:.6g} is not below ours {ours['cost']:.6g} by the {MARGIN[task]:.0e} margin")
     zpath = (HERE.parent / base["base_zip"]).resolve()
     if sha(zpath.read_bytes()) != base["base_zip_sha256"]:
         raise SystemExit(f"base bundle {zpath} does not match its pinned hash")

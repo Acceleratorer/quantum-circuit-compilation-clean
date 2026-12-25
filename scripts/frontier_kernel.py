@@ -8,7 +8,7 @@ from pathlib import Path
 
 CANDIDATE = {}
 OUT, WORK = Path("/kaggle/working"), Path("/tmp/candidate")
-SALTS = ["", "frontier-a", "frontier-b", "frontier-c"]
+SALTS = CANDIDATE.get("salts") or ["", "frontier-a", "frontier-b", "frontier-c"]
 NAME = {"invsqrt": "invsqrt.kmb", "dqi": "dqi.kmb", "chemistry": "dfthcsos"}
 
 
@@ -27,19 +27,20 @@ def first(pattern):
 
 
 def locate(task, want, inner):
-    """Copy the candidate into WORK. inner is its path in the notebook output, e.g. submission.zip:dqi.kmb."""
+    """Copy the candidate into WORK. want is its SHA-256 or a prefix of it; inner is its path in the
+    notebook output, e.g. submission.zip:dqi.kmb."""
     name = NAME[task]
     archive, _, member = inner.rpartition(":") if ":" in inner else ("", "", inner)
     zips = sorted(glob.glob(f"/kaggle/input/**/{Path(archive).name or '*.zip'}", recursive=True))
     if task != "chemistry":
         for path in sorted(glob.glob(f"/kaggle/input/**/{name}", recursive=True)):
-            if digest(open(path, "rb")) == want:
+            if digest(open(path, "rb")).startswith(want):
                 shutil.copy(path, WORK / name)
                 return path
         for path in zips:
             with zipfile.ZipFile(path) as z:
                 for n in z.namelist():
-                    if Path(n).name == name and digest(z.open(n)) == want:
+                    if Path(n).name == name and digest(z.open(n)).startswith(want):
                         (WORK / name).write_bytes(z.read(n))
                         return f"{path}:{n}"
         raise SystemExit(f"no {name} with sha256 {want} in the attached inputs")

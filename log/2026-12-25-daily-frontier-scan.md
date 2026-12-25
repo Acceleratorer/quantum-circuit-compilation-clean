@@ -14,6 +14,6 @@ A scheduled Claude task runs `scripts/frontier.py` every morning at 07:30 Vietna
 
 - Scan: no candidate. Cheapest public DQI `e00da566` is 0.0575% below ours (under the margin), inverse and chemistry equal ours.
 - Chemistry kernel on `ea0a2ed2273b`: found in the notebook's `submission.zip`, official verifier PASS at 243,995,920.0475. `build` refused it: not cheaper than ours (243,995,920.0542).
-- DQI kernel on `e00da566`, first version: three of four verifiers running at once were killed (exit -9, out of memory) and the fourth took 25 minutes instead of 6. `build` refused it. The kernel now runs them one after another.
+- DQI kernel on `e00da566`, first version: three of four verifiers running at once were killed (exit -9, out of memory) and the fourth took 25 minutes instead of 6. `build` refused it. The kernel now runs them one after another: version 3 passed all four (0, 2, 0, 0 failed shots, about 7 minutes each), and `build` refused it, 0.058% cheaper than ours, under the 0.1% margin.
 - `build` and `promote` on a sandbox copy of the baseline: merged bundle of 18 members with all hashes checked; `promote` keeps the old base and refuses a score that is not a new best.
 - A notebook from 2026-12-25 claims 33.95330 with DQI `a2171054`, 304,329,311,438.92 at the default salt, 0.059% below ours. That is the same size as `e00da566`'s gain and within shot-failure noise, so it is not a candidate.
