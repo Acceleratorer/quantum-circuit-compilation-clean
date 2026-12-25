@@ -158,16 +158,20 @@ def build(args):
     bad = [k for k, r in v["results"].items() if r.get("exit_code") != 0 or r.get("status") != "PASS"]
     if not runs or bad:
         raise SystemExit(f"verifier did not pass: {bad or 'no runs'}")
+    mean = sum(r["score"] for r in runs) / len(runs)
+    gate = (runs[0]["score"], ours["cost"], "measured cost")
     if task == "dqi":
         fails = sum(r.get("value_errors", 0) + r.get("phase_errors", 0) for r in runs) / len(runs)
         clean = [r["score"] for r in runs if r.get("value_errors", 0) + r.get("phase_errors", 0) == 0]
         new = min(clean) if clean else v["candidate"]["cost"]
         if fails > ours["fails_per_run"] + 0.5:
             raise SystemExit(f"{fails:.2f} failed shots per run against ours {ours['fails_per_run']}")
+        # Eight or more salts price the failure rate, so compare expected costs; fewer, the clean cost.
+        gate = (mean, ours["mean_cost"], "mean cost") if len(runs) >= 8 and "mean_cost" in ours else (new, ours["cost"], "clean cost")
     else:
         new, fails = runs[0]["score"], None
-    if new >= ours["cost"] * (1 - MARGIN[task]):
-        raise SystemExit(f"measured cost {new:.6g} is not below ours {ours['cost']:.6g} by the {MARGIN[task]:.0e} margin")
+    if gate[0] >= gate[1] * (1 - MARGIN[task]):
+        raise SystemExit(f"{gate[2]} {gate[0]:.6g} is not below ours {gate[1]:.6g} by the {MARGIN[task]:.0e} margin")
     zpath = (HERE.parent / base["base_zip"]).resolve()
     if sha(zpath.read_bytes()) != base["base_zip_sha256"]:
         raise SystemExit(f"base bundle {zpath} does not match its pinned hash")
@@ -194,7 +198,7 @@ def build(args):
     score = base["team_best"]["score"] * (ours["cost"] / new) ** (1 / 3)
     key = "dfthcsos/submission.npz" if task == "chemistry" else MEMBER[task]
     side = dict(zip_sha256=sha(Path(args.zip).read_bytes()), task=task, new_cost=new, fails_per_run=fails,
-                task_sha256=final[key], projected_score=round(score, 5), members=final)
+                mean_cost=mean, runs=len(runs), task_sha256=final[key], projected_score=round(score, 5), members=final)
     Path(args.zip + ".json").write_text(json.dumps(side, indent=1), encoding="utf-8")
     print(json.dumps(dict(side, members={n: h[:8] for n, h in final.items() if n.startswith(MEMBER[task])}), indent=1))
 
@@ -213,6 +217,8 @@ def promote(args):
     task = dict(cost=side["new_cost"], sha256=side["task_sha256"])
     if side["task"] == "dqi":
         task["fails_per_run"] = side["fails_per_run"]
+        if side.get("runs", 0) >= 8:
+            task["mean_cost"] = side["mean_cost"]
     base.update(team_best=dict(score=args.score, submission=args.submission, date=dt.date.today().isoformat()),
                 base_zip_sha256=side["zip_sha256"], members=side["members"])
     base["tasks"][side["task"]] = task

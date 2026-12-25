@@ -6,7 +6,7 @@
   "base_zip_sha256": "8cfca6a64086f3c5d9b9fca4da4a5001310514f27438b054de1c9ca333e88f22",
   "tasks": {
     "invsqrt": {"cost": 58597.438634510036, "sha256": "064a11bfb481ac0cfb3edc58b718b83d3b5194c1b5b1aaff5d2207570f2d6beb"},
-    "dqi": {"cost": 304509667136.7114, "sha256": "f49a11922191ac96babec2aff5e42f61efa242c877b688cd8ce1cdfeb6e23170", "fails_per_run": 0.93},
+    "dqi": {"cost": 304509667136.7114, "sha256": "f49a11922191ac96babec2aff5e42f61efa242c877b688cd8ce1cdfeb6e23170", "fails_per_run": 0.929, "mean_cost": 305709941487.42505},
     "chemistry": {"cost": 243995920.0541506, "sha256": "c51abff3caf0990fb15321a042ac9dd2abde6b84297b7da042033d7dbe216272"}
   },
   "members": {
