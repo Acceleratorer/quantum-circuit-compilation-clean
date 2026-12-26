@@ -31,7 +31,7 @@ The public best moved to 33.96825 on 2026-12-26. It uses a new inverse and a new
 | zip | DQI | SHA-256 | submission | public |
 |---|---|---|---|---|
 | c008-copy | 84a27bda (clean public draw) | `311018d9…` | 60505016 | **33.96819**, new team best (rank 461 of 5,723) |
-| c008-orig | a2171054 (own private draw) | `8926b0fe…` | 60505317 | pending |
+| c008-orig | a2171054 (own private draw) | `8926b0fe…` | 60505317 | 33.79697: the same four failed public shots as 60474855, as expected. Its private draw is independent |
 
 Projection: 33.95324 × (58,597.44/58,583.97)^(1/3) × (243,995,920/243,730,212)^(1/3) ≈ **33.96817** on a clean DQI draw.
 
