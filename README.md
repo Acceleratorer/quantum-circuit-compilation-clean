@@ -2,23 +2,23 @@
 
 Research log and reproducible tooling for the Kaggle competition [Google Quantum AI: Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation). The repository keeps generators, verifier receipts, provenance and experiment notes. Compiled circuits and submission ZIPs stay outside Git; SHA-256 receipts identify them.
 
-## Status on 2026-12-23
+## Status on 2026-12-26
 
 | | Score |
 |---|---:|
-| Team best, submissions 60321813, 60322681, 60324981 | **33.88501** |
-| Kaggle leader (Z-ConverGence) | 37.02816 |
-| Gap | 3.14315 |
+| Team best, submission 60476635 (rank 468 of 5,677) | **33.95324** |
+| Kaggle leader (Entangled Team) | 37.99796 |
+| Gap | 4.04472 |
 
-The score is the geometric mean of `reference cost / cost` over three tasks. Closing the gap needs the product of the three costs to fall **23.4%**.
+The score is the geometric mean of `reference cost / cost` over three tasks. Closing the gap needs the product of the three costs to fall **28.7%**.
 
 | Task | Our cost | Reference | Ratio | Cost to tie alone |
 |---|---:|---:|---:|---:|
-| InvSqrt | 58,867.65 | 2,076,774.23 | 35.28 | 45,112 |
-| DQI | 304.63 B | 24,439 B | 80.23 | 233.4 B |
-| Chemistry (FeMoCo) | 244.11 M | 3,355.60 M | **13.75** | 187.1 M |
+| InvSqrt | 58,597.44 | 2,076,774.23 | 35.44 | 41,806 |
+| DQI | 304.33 B | 24,439 B | 80.30 | 217.1 B |
+| Chemistry (FeMoCo) | 244.00 M | 3,355.60 M | **13.75** | 174.1 M |
 
-The best submission pairs a public lower-cost InvSqrt ([exp-f219](experiments/exp-f219/README.md), [exp-f225](experiments/exp-f225/README.md)) with the retained M15 DQI ([exp-f183](experiments/exp-f183/README.md)) and public chemistry loaders. Every component is a public compiled circuit that we verified ourselves. None comes from a generator we own, so this is not a prize-eligible result.
+The best submission pairs a public InvSqrt and public chemistry loaders ([exp-c003](experiments/exp-c003/README.md)) with a copy of a public DQI decoder that has its own verifier draw ([exp-c005](experiments/exp-c005/README.md), [exp-c006](experiments/exp-c006/README.md)). Every component is a public compiled circuit that we verified ourselves. None comes from a generator we own, so this is not a prize-eligible result.
 
 > **Chemistry warning.** [Exp-f193](experiments/exp-f193/README.md) and [exp-f226](experiments/exp-f226/README.md) show that 14 public chemistry loaders pass the sequential verifier but do not compute the documented XOR for arbitrary target words. The full-XOR rebuild ([exp-f229](experiments/exp-f229/README.md), submission 60327337) is the honest benchmark for that specification.
 

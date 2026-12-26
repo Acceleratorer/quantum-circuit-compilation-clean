@@ -1,17 +1,32 @@
 {
   "note": "Team best that scripts/frontier.py compares public circuits against. Update it when a submission beats team_best on the board.",
   "kaggle_user": "accelra",
-  "team_best": {"score": 33.94667, "submission": 60396723, "date": "2026-12-24"},
+  "team_best": {
+    "score": 33.95324,
+    "submission": 60476635,
+    "date": "2026-12-26"
+  },
   "base_zip": "../daily-scan/base/submission.zip",
-  "base_zip_sha256": "8cfca6a64086f3c5d9b9fca4da4a5001310514f27438b054de1c9ca333e88f22",
+  "base_zip_sha256": "fa0d24bd1f1f5c90a66422fbe73d0000b61740cc58bad38b4aa1d728478e91f4",
   "tasks": {
-    "invsqrt": {"cost": 58597.438634510036, "sha256": "064a11bfb481ac0cfb3edc58b718b83d3b5194c1b5b1aaff5d2207570f2d6beb"},
-    "dqi": {"cost": 304509667136.7114, "sha256": "f49a11922191ac96babec2aff5e42f61efa242c877b688cd8ce1cdfeb6e23170", "fails_per_run": 0.929, "mean_cost": 305709941487.42505},
-    "chemistry": {"cost": 243995920.0541506, "sha256": "c51abff3caf0990fb15321a042ac9dd2abde6b84297b7da042033d7dbe216272"}
+    "invsqrt": {
+      "cost": 58597.438634510036,
+      "sha256": "064a11bfb481ac0cfb3edc58b718b83d3b5194c1b5b1aaff5d2207570f2d6beb"
+    },
+    "dqi": {
+      "cost": 304326052182.7479,
+      "sha256": "84a27bda8bafd87ccb6d27b0d36b0558f8276c0ac89423b8e15ecd6fe8d105ee",
+      "fails_per_run": 0.656,
+      "mean_cost": 305210398065.33514
+    },
+    "chemistry": {
+      "cost": 243995920.0541506,
+      "sha256": "c51abff3caf0990fb15321a042ac9dd2abde6b84297b7da042033d7dbe216272"
+    }
   },
   "members": {
     "invsqrt.kmb": "064a11bfb481ac0cfb3edc58b718b83d3b5194c1b5b1aaff5d2207570f2d6beb",
-    "dqi.kmb": "f49a11922191ac96babec2aff5e42f61efa242c877b688cd8ce1cdfeb6e23170",
+    "dqi.kmb": "84a27bda8bafd87ccb6d27b0d36b0558f8276c0ac89423b8e15ecd6fe8d105ee",
     "dfthcsos/angle_k_0.kmb": "8270fee2e5fa5a59851a0a5dc0248e5bc67c4c50c97ae4a19ea063cb226d9691",
     "dfthcsos/angle_k_1.kmb": "7a58751fb1a9ff727a771377716a4062b98d84add174676e6b8e6cbd5c39e48c",
     "dfthcsos/angle_k_2.kmb": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",

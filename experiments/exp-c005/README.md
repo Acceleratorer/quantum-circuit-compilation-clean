@@ -2,7 +2,7 @@
 id: exp-c005
 title: Does the newer Aldemir DQI decoder a2171054 fail less often?
 task: dqi
-status: submit_scheduled
+status: done
 date: 2026-12-25
 ---
 
@@ -36,6 +36,17 @@ The GM columns are board scores with our invsqrt (`064a11bf`) and chemistry (`c5
 
 On its own 16 runs, `a2171054` failed about half as often as the other two (rate ratio 0.47, one-sided p = 0.040). With the copy's runs pooled in, it is 21 failed shots in 32 runs against 31 in 33: rate ratio 0.70, one-sided p = 0.13 (binomial test given all 52 failed shots). So the first 16 runs were partly luck, and the lower failure rate is no longer clear. `a2171054` is still the cheapest decoder both when clean (0.06% below `f49a1192`) and on average (0.16% below, about +0.02 points).
 
+## Board scores
+
+| Submission (2026-12-26) | DQI | Board score | Failed shots on the board draw |
+|---|---|---:|---:|
+| 60474855 | `a2171054` | 33.78209 | 4 |
+| 60476635 | `84a27bda`, its copy | **33.95324** | 0 |
+
+With our other two files, the verifier's repetition factor gives 33.95324, 33.90142, 33.85756, 33.81823 and 33.78204 for zero to four failed shots, so a board score shows its count. The author's own page has the same 33.78209 for this file: the board draw is fixed by the file. The private board uses another salt, so the low score says nothing about the private draw.
+
+Counting the two board draws, this decoder has 25 failed shots in 34 runs (0.74 per run), and 17 of the 34 are clean. Public rewrites of the same decoder agree: the five layouts in [mingkangyan's notebook](https://www.kaggle.com/code/mingkangyan/vqcc-33-95330-fewer-gates-same-failed-shot) scored 33.95324 to 33.95330 four times and 33.85769 once (two failed shots), and all five fail on the same replayed input.
+
 ## Final pair
 
 Kaggle scores the better of the two final picks on the private draw. The verifier seeds its shots from the SHA-256 of the circuit's canonical `.kmb` serialization plus a salt (`_circuit_sha256` in `verify_submission_dqi.py`). The board shows the same: 60398584 and Codex's 60401238 share `e00da566` but differ in the other files, and both scored 33.85737. So two picks with the same DQI circuit share one private draw, and each pick should have its own circuit. Modelling a private draw as one more run of the decoder, drawn from its own runs:
@@ -51,5 +62,5 @@ At one shared Poisson rate (0.80 failed shots per run), any pair of independent 
 ## Conclusion
 
 - `a2171054` passes the official verifier on 16 salts, and its copy on 16 more. It is the cheapest decoder when clean and on average, so it replaces `f49a1192` in our bundle. Its failure rate (0.66 per run on 32 runs) is not clearly lower than that of `f49a1192` (0.93 on 14).
-- `scripts/frontier.py build` now compares expected (mean) costs when a DQI candidate has eight or more salts. It built `tmp/daily-scan/submission-a2171054.zip` (SHA-256 `88df3dab…f842`, 18 members, only `dqi.kmb` changed; projected 33.95341 on a clean draw, about 33.90 with one failed shot). The day's five submissions were used up, so it goes in after the 2026-12-26 00:00 UTC reset.
-- Final pair: the `a2171054` bundle and its copy ([exp-c006](../exp-c006/README.md)).
+- `scripts/frontier.py build` now compares expected (mean) costs when a DQI candidate has eight or more salts. It built `tmp/daily-scan/submission-a2171054.zip` (SHA-256 `88df3dab…f842`, 18 members, only `dqi.kmb` changed; projected 33.95341 on a clean draw, about 33.90 with one failed shot). Submission 60474855 scored 33.78209, an unlucky board draw.
+- Final pair: the `a2171054` bundle (60474855) and its copy (60476635, [exp-c006](../exp-c006/README.md)). If nobody selects them, Kaggle takes the two best public scores: the copy and an `f49a1192` bundle, 0.003 points worse in expectation.

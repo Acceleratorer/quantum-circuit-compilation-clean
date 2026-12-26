@@ -2,7 +2,7 @@
 id: exp-c006
 title: An equivalent copy of a2171054 with its own private draw
 task: dqi
-status: submit_scheduled
+status: done
 date: 2026-12-26
 ---
 
@@ -35,9 +35,9 @@ Two X gates on the same qubit cancel, and X gates do not enter the cost.
 - SHA-256 `fa0d24bd…91f4`, 18 members in the base order. Only `dqi.kmb` differs from the `a2171054` bundle.
 - Projected 33.95350 on a clean draw.
 
-It is submitted once the `a2171054` bundle has a board score, on the first UTC day that still has three or more submissions left.
+Submission 60476635 (2026-12-26 03:27 UTC) scored **33.95324** with no failed shot, a new team best (rank 468 of 5,677). `scripts/frontier.py promote` made it the base bundle for later merges.
 
 ## Conclusion
 
 - Appending one X–X pair makes an equivalent circuit at the same cost with its own verifier draw. It passes the verifier on 16 salts.
-- Final pair: the `a2171054` bundle and this copy. The final picks are selected by hand on the competition's Submissions page, before 2027-01-20 23:59 UTC.
+- Final pair: the `a2171054` bundle (60474855) and this copy (60476635). The final picks are selected by hand on the competition's Submissions page, before 2027-01-20 23:59 UTC.
