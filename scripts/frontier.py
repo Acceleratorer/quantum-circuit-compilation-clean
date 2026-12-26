@@ -2,7 +2,8 @@
 
   python scripts/frontier.py scan [--json REPORT]       compare public circuits with ours; read-only
   python scripts/frontier.py stage REPORT TASK DIR      write a private Kaggle kernel that verifies the public TASK circuit
-  python scripts/frontier.py build KERNEL_OUT ZIP       put the verified circuit from KERNEL_OUT into the base bundle
+  python scripts/frontier.py build KERNEL_OUT ZIP       put the verified circuit from KERNEL_OUT into the base bundle,
+                                                       and link it as submission.zip, the only name Kaggle accepts
         [--pick]                                       for a second final pick (an equivalent copy): skip the cost gate
   python scripts/frontier.py promote ZIP SCORE SUB_ID   after ZIP scored a new team best, make it the base bundle
 
@@ -202,6 +203,17 @@ def build(args):
                 mean_cost=mean, runs=len(runs), task_sha256=final[key], projected_score=round(score, 5), members=final)
     Path(args.zip + ".json").write_text(json.dumps(side, indent=1), encoding="utf-8")
     print(json.dumps(dict(side, members={n: h[:8] for n, h in final.items() if n.startswith(MEMBER[task])}), indent=1))
+    # Kaggle refuses any upload whose file name is not submission.zip, so keep one under that name.
+    submit = Path(args.zip)
+    if submit.name != "submission.zip":
+        submit = submit.with_suffix("") / "submission.zip"
+        submit.parent.mkdir(exist_ok=True)
+        submit.unlink(missing_ok=True)
+        try:
+            submit.hardlink_to(args.zip)
+        except OSError:
+            shutil.copyfile(args.zip, submit)
+    print(f"to submit it, use -f {submit} (Kaggle refuses any other file name)")
 
 
 def promote(args):
