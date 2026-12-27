@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE_REJECTED",
+  "submission_ref": 60398584,
+  "public_score": 33.85737,
+  "expected_projection": 33.95311,
+  "reason": "Kaggle public score underperformed projection; do not adopt e00da566 as incumbent",
+  "best_accepted_score": 33.94667
+}
