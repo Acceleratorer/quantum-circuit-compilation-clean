@@ -1,6 +1,7 @@
 {
-  "status": "PENDING",
+  "status": "COMPLETE",
   "submission_ref": 60601647,
+  "public_score": 33.99155,
   "archive_sha256": "14a931ed9be765c0d3ed8752003afe65a0aa79b17e9d54fc1a0d5892024fe1b8",
   "public_local_score": 33.99155,
   "chemistry_cost": 243160838.04
