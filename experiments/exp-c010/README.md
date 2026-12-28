@@ -1,37 +1,41 @@
 ---
 id: exp-c010
-title: Public chemistry loaders 4dd560f0 on the exp-c009 bundle
-task: chemistry
+title: The public inverse 9471ca02 has no local saving either
+task: invsqrt
 status: done
 date: 2026-12-28
 ---
 
 ## Question
 
-The daily scan of 2026-12-28 found one public file set cheaper than ours by a useful margin: chemistry `4dd560f0`. Does it pass the official verifier, and does it raise the team best?
+Our inverse is now the public `9471ca02` (58,537.84, Toffoli 1,387.00, Q 36, 33 rotations). One expected Toffoli-equivalent less is worth about +0.007 points. Does it still have a gate, repair or wire that the exp-c007 tools can remove?
 
-## Source
+## Method
 
-youichwada/vqcc-33-98422-v33-quotient-3-group-dfthc (youich wada, released 2026-12-27 21:21 UTC). `4dd560f0` is the hash of the 16-file set. Its table `submission.npz` is `31f132eb`, the same as ours; 14 of the 15 loaders differ (`angle_k_8` is unchanged).
+The circuit was converted to `.kmx` locally. Every tool runs on this computer in about a minute.
 
-## Verification
-
-Private Kaggle CPU kernel `accelra/qcc-frontier-chemistry-4dd560f0e071`, unmodified official verifier:
-
-| | ours (exp-c009) | `4dd560f0` |
-|---|---:|---:|
-| status | PASS | PASS |
-| cost | 243,616,337.10 | 243,578,378.80 |
-| Toffoli | 12,836 | 12,834 |
-| qubits | 405 | 405 |
-| λ_eff | 46.86209 | 46.86209 |
-
-## Submission
-
-Base bundle 60571362 (inverse `9471ca02`, DQI `84a27bda`) with these 16 files. Zip SHA-256 `7bd1403f…`, projected 33.98417 on a clean DQI draw.
-
-| submission | public |
+| Tool | What it asks |
 |---|---|
-| 60586271 | **33.98416**, new team best (was 33.98240, 60571362) |
+| [`blocks.py`](blocks.py) | Expected paid gates per top-level conditional block over random outcomes |
+| [`quad.py`](quad.py) | At every sixth value gate, how many wires are zero, and how many affine and quadratic relations the 36 wires satisfy (4,096 legal x, all outcomes 0) |
+| `../exp-c007/reuse.py`, `phase.py`, `ledger.cpp` | As in exp-c007: rebuildable products, quadratic CCZ signs, free repairs |
 
-The bundle is now the base in `scripts/frontier_baseline.json`. The final pair on the Submissions page was not changed; only the user can select it. 60586271 has the same DQI file as 60571362 and cheaper chemistry, so it is the natural replacement for that pick.
+## Results
+
+- **Blocks:** mean Toffoli 1,387.105 over 4,000 random traces (verifier 1,387.000), 1,531 static paid gates. 83 conditional blocks hold 86.3 expected Toffolis.
+  - The largest group is 14 repeated adders at lines 12998–15374. Each has three carry repairs of 0.5 each, 21 Toffolis in all.
+  - The other large ones are the b399 pair (8.2 + 7.9) and the b666 adders (7.2 + 7.7).
+- **Reuse:** 0 hits among 1,329, 1,427 and 1,382 executed value gates (traces 0–2).
+- **CCZ signs:** every executed CCZ site needs its gate.
+- **Repairs:** 87 needed, 992 free (131,072 x, span 22,064). The ledger leaves some paid branches unlisted (b642, b643, b636, b637, b632, b666, b284). They are computation branches or a classical flag (b284 is only toggled by `BIT_INVERT`), not sign repairs, so nothing is removable.
+- **Width:** from line 8,513 to 10,792 (paid gates 438–606), and at 15 other checkpoints, all 36 wires are affinely independent and none is zero. One wire less would need a redesign of that stretch, as found in exp-c007.
+- **Rotations:** Toffoli-equivalent minus Toffoli is 239.05, which is 7.2 per rotation. One rotation less would be worth about +0.05 points, but exp-c007 showed that no rotation can be dropped at the current precision.
+
+## Conclusion
+
+No submission. As with `064a11bf`, the gains left are redesigns:
+
+1. A cheaper repair scheme for the 14 repeated adders (21 Toffolis).
+2. A shorter b399 or b666 branch pair.
+3. Fewer rotations through more precise arithmetic.
+4. 35 wires through the lines 8,513–10,792 stretch.
