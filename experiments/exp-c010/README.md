@@ -39,3 +39,13 @@ No submission. As with `064a11bf`, the gains left are redesigns:
 2. A shorter b399 or b666 branch pair.
 3. Fewer rotations through more precise arithmetic.
 4. 35 wires through the lines 8,513–10,792 stretch.
+
+## Follow-up: the 14 repeated adders (lines 12998–15374)
+
+Each adder computes carries k1…k7 (and a top gate on k7) in the four ancillas q32–q35. A carry is erased with a free CZ if the carry before it is still alive. Otherwise, with probability 1/2, the earlier carry has to be rebuilt: 1 Toffoli per missing carry. Here the even carries k2, k4 and k6 are left without their predecessor, which costs 3 × 0.5 = 1.5 per adder, 20.5 for the 41 repairs.
+
+- [`pebble.py`](pebble.py) searches every compute and erase order (Dijkstra) for the cheapest expected repair cost with A wires. For 7 carries the cost is 2.5, **1.5**, 1.0, 0.5 and 0 for A = 3 to 7. The circuit's schedule is optimal for 4 wires. Each extra wire would save 0.5 per adder, about 7 Toffolis (+0.05 points) over the 14 adders.
+- [`spare.py`](spare.py) counts affine relations among the 36 wires at every op of the first adders (2,048 x; outcomes all 0 and random). At the peak of each adder (for example lines 13359–13364 and 13373–13385) there are **none**: all 36 wires are independent, so a fifth carry wire does not exist.
+- The three repairs of one adder are cubic phases on disjoint sets of variables: k1·(a2⊕b2), k3·(a4⊕b4), k5·(a6⊕b6). Their sum has cubic rank 3, so no shared CCZ can pay for two of them.
+
+The adders are optimal under this model. A saving needs one data wire freed during the adders, which means changing the arithmetic before them.
