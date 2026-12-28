@@ -2,7 +2,7 @@
 id: exp-c012
 title: Cheapest public chemistry loader mix (3,193 CCX) and a priced-out plan to cut loaders further
 task: portfolio
-status: running
+status: done
 date: 2026-12-28
 ---
 
@@ -43,8 +43,10 @@ Built with [`combine.py`](combine.py). Projection on a clean DQI draw: **34.0076
 
 | zip | DQI | SHA-256 | submission | public |
 |---|---|---|---|---|
-| c012-copy | 84a27bda | `c92f97bd…` | 60602339 | pending |
-| c012-orig | a2171054 | `715ef40f…` | 60602349 | pending |
+| c012-copy | 84a27bda | `c92f97bd…` | 60602339 | **34.00758**, new team best |
+| c012-orig | a2171054 | `715ef40f…` | 60602349 | 33.83616: below projection, as before with this DQI file; its private draw is independent |
+
+c012-copy is now the base bundle in `scripts/frontier_baseline.json`. Final pair: select **60602339 + 60602349** in place of 60571362 + 60571377.
 
 ## 2. More coded bits: not affordable
 
