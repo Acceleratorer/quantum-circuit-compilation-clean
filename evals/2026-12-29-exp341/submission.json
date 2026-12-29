@@ -1,0 +1,10 @@
+{
+  "status": "PENDING",
+  "submission_ref": 60671218,
+  "archive_sha256": "bc1498dac787d007dc32df9e43b06d14d7bfce323614918185b15504488c8cc9",
+  "projected_default_score": 34.022676898,
+  "projected_alternate_score": 34.022598885,
+  "source": "kozykappa/vqcc-three-carries-one-correction",
+  "component_gate": "embedded inverse/decoder PASS reports; 195-pattern shared-carry audit PASS; 18-member archive hash gate PASS",
+  "verifier_note": "FULL_CHECK was false in source notebook; Kaggle score is authoritative"
+}
