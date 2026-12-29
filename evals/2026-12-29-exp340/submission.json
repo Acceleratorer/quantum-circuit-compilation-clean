@@ -1,7 +1,10 @@
 {
-  "status": "PENDING",
+  "status": "COMPLETE",
   "submission_ref": 60666556,
   "archive_sha256": "fb0a3a306708ad31358d85352fb33897a65d3f81946b0d74513628bfc677b518",
   "public_local_score": 34.01919079,
-  "verifier_note": "source notebook says verifier skipped"
+  "verifier_note": "source notebook says verifier skipped",
+  "public_score": 34.01916,
+  "private_score": null,
+  "server_note": "Kaggle API competition_submissions authoritative COMPLETE; public score 34.01916"
 }
