@@ -2,16 +2,16 @@
   "note": "Team best that scripts/frontier.py compares public circuits against. Update it when a submission beats team_best on the board.",
   "kaggle_user": "accelra",
   "team_best": {
-    "score": 34.00758,
-    "submission": 60602339,
-    "date": "2026-12-28"
+    "score": 34.00997,
+    "submission": 60638806,
+    "date": "2026-12-29"
   },
   "base_zip": "../daily-scan/base/submission.zip",
-  "base_zip_sha256": "c92f97bd518d0bbc11d1517ea75fca984c3595a9c515339310b34a0ff6550e8f",
+  "base_zip_sha256": "b5d43f9702ed9a285813d662dda62df49045dcbcae6e2974035879a56087ba54",
   "tasks": {
     "invsqrt": {
-      "cost": 58535.56863327018,
-      "sha256": "530d96b0a8bfa087845f45ce9cd39a42fd1e5fbd215db3cdb3e08ecf0362e662"
+      "cost": 58523.21729834967,
+      "sha256": "2f3501ecf914d515b5139d9d0c55754ffa69bb3739bfe6f9d60229119a89dcf2"
     },
     "dqi": {
       "cost": 304326052182.7479,
@@ -25,7 +25,7 @@
     }
   },
   "members": {
-    "invsqrt.kmb": "530d96b0a8bfa087845f45ce9cd39a42fd1e5fbd215db3cdb3e08ecf0362e662",
+    "invsqrt.kmb": "2f3501ecf914d515b5139d9d0c55754ffa69bb3739bfe6f9d60229119a89dcf2",
     "dqi.kmb": "84a27bda8bafd87ccb6d27b0d36b0558f8276c0ac89423b8e15ecd6fe8d105ee",
     "dfthcsos/angle_k_0.kmb": "d15f5d0be52f128f940ec1477cebc3e9f70774e0adff0392b29d6abcaa96c6f1",
     "dfthcsos/angle_k_1.kmb": "cc96d6dc60e965dab11b482dab8a6d95250731c7ed05e055a9cf5af121cc36ab",
