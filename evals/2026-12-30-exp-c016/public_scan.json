@@ -1,0 +1,16 @@
+{
+  "experiment": "exp-c016",
+  "decision": "NO_SUBMIT",
+  "public_frontier_claim": 34.03312,
+  "incumbent_submission": {"ref": 60711585, "score": 34.02963},
+  "pending_candidate": {"ref": 60723824, "invsqrt": "9b6fc658", "projected_score": 34.03312},
+  "scanned_kernels": [
+    {"ref": "damoonshahhosseini/jinusun-34-02963-fork-20261230", "result": "exact incumbent"},
+    {"ref": "damoonshahhosseini/goodpjw-34-0296-fork-20261230", "result": "exact incumbent"},
+    {"ref": "damoonshahhosseini/goodpjw-080e-8c41-hybrid-20261230", "result": "below incumbent"},
+    {"ref": "kozykappa/34-02963-173-921-fewer-instructions", "result": "exact incumbent"},
+    {"ref": "atakanaldemir/qcc-measure-early-fix-the-phase-later", "result": "exp343 candidate already staged/submitted"}
+  ],
+  "reason": "No additional public artifact above the exp343 candidate; no duplicate submission while ref 60723824 is pending.",
+  "scanned_at": "2026-12-30"
+}
