@@ -1,0 +1,45 @@
+{
+  "experiment": "exp344",
+  "decision": "NO_SUBMIT",
+  "scan_date": "2026-12-30",
+  "incumbent": {
+    "submission_ref": 60723824,
+    "public_score": 34.03311,
+    "archive_sha256": "e3a4450e0ec1b731a34ca75f2d4a0646d01fdb35fae028cee349699a1f6cfc6c",
+    "invsqrt_sha256": "9b6fc658b5d051784c07a81ae613939778c35a05647e8e09f80ca6fbe9670bb0",
+    "dqi_sha256": "8c4128187f6f67f99f3fa631c19597c179ace9817f24e65afced15d5511d8df3",
+    "chemistry_sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
+  },
+  "audited": [
+    {
+      "source": "omralinovtllama/vqcc-43-inputs-that-rule-out-33-shortcuts",
+      "component": "invsqrt",
+      "sha256": "a57c3cacf04c47b6b8c7923cb2b9724a7a46c9130d5379731a246d271bdad9ca",
+      "screen": "PASS, 262144 shots",
+      "screen_cost": 58503.56750226871,
+      "incumbent_cost": 58450.380173510996,
+      "result": "worse on limited official screen; full verifier was retained for final audit"
+    },
+    {
+      "source": "kozykappa/34-03315-early-measurement-hybrid-dqi",
+      "component": "all",
+      "result": "exact exp343 member bytes; no new component"
+    },
+    {
+      "source": "manwithacat/the-real-150k-was-the-friends-we-made",
+      "component": "all",
+      "result": "exact exp343 member bytes; no new component"
+    },
+    {
+      "source": "mzishran/vqcc-multi-pass-ccx-compiler-inv-chem",
+      "component": "all",
+      "result": "exact exp342 member bytes; compiler pass rejected/timeout and archive unchanged"
+    },
+    {
+      "source": "ghazarosbarseghyan91/vqcc-combo-candidates",
+      "component": "all",
+      "result": "latest downloadable submission is the known exp342 portfolio; no new candidate bytes"
+    }
+  ],
+  "reason": "No artifact above exp343 was found, so no duplicate or inferior submission was made."
+}
