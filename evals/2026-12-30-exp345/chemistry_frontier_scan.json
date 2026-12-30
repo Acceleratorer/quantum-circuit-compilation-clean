@@ -1,0 +1,138 @@
+{
+  "experiment": "exp345",
+  "decision": "NO_SUBMIT",
+  "scan_date": "2026-12-30",
+  "dataset": "prvsiyan/vqcc-frontier-components",
+  "dataset_update": "2026-12-30 15:38:48.783000",
+  "incumbent": {
+    "submission_ref": 60723824,
+    "public_score": 34.03311,
+    "archive_sha256": "e3a4450e0ec1b731a34ca75f2d4a0646d01fdb35fae028cee349699a1f6cfc6c",
+    "invsqrt_sha256": "9b6fc658b5d051784c07a81ae613939778c35a05647e8e09f80ca6fbe9670bb0",
+    "dqi_sha256": "8c4128187f6f67f99f3fa631c19597c179ace9817f24e65afced15d5511d8df3",
+    "chemistry_sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320",
+    "chemistry_cost": 242895129.49325058
+  },
+  "shared_loader_family": "anazemcev_768ecd49",
+  "shared_loader_sha256": {
+    "angle_k_0.kmb": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+    "angle_k_1.kmb": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+    "angle_k_10.kmb": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+    "angle_k_11.kmb": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af",
+    "angle_k_12.kmb": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+    "angle_k_13.kmb": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+    "angle_k_14.kmb": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+    "angle_k_2.kmb": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+    "angle_k_3.kmb": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+    "angle_k_4.kmb": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+    "angle_k_5.kmb": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329",
+    "angle_k_6.kmb": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+    "angle_k_7.kmb": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+    "angle_k_8.kmb": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+    "angle_k_9.kmb": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176"
+  },
+  "candidates": [
+    {
+      "family": "anazemcev_768ecd49",
+      "submission_sha256": "2b75c0d252b663c5230e5966c07f51e842f88ead119eb51071d7ae7144e05556",
+      "status": "PASS",
+      "score": 244110468.4815013,
+      "lambda_eff": 46.8622218539254,
+      "toffoli_count": 12862.0,
+      "num_qubits": 405,
+      "brot": 7,
+      "batch_size": 5,
+      "verified_shots": 78016,
+      "result": "inferior to incumbent; not staged"
+    },
+    {
+      "family": "atakan_c32d39e4",
+      "submission_sha256": "3097f3970f07e8397c04bab05a3a49ca51cfaa5b98d54dd2a381385ca2ea72f2",
+      "status": "PASS",
+      "score": 244110470.21344382,
+      "lambda_eff": 46.86222218640878,
+      "toffoli_count": 12862.0,
+      "num_qubits": 405,
+      "brot": 7,
+      "batch_size": 5,
+      "verified_shots": 78016,
+      "result": "inferior to incumbent; not staged"
+    },
+    {
+      "family": "avazaku_bb9068ef",
+      "submission_sha256": "21765733c9325c954b6ab9571a1c3ee59277f4c5d105209e652d44243246f487",
+      "status": "PASS",
+      "score": 244110315.2353682,
+      "lambda_eff": 46.86219243505477,
+      "toffoli_count": 12862.0,
+      "num_qubits": 405,
+      "brot": 7,
+      "batch_size": 5,
+      "verified_shots": 78016,
+      "result": "inferior to incumbent; not staged"
+    },
+    {
+      "family": "helloromiro_6b4fea0d",
+      "submission_sha256": "0d58cb083ec2e127086342f6b1c52ba21736542b6c7341684944ada9e307afaa",
+      "status": "PASS",
+      "score": 244110117.94505972,
+      "lambda_eff": 46.86215456096334,
+      "toffoli_count": 12862.0,
+      "num_qubits": 405,
+      "brot": 7,
+      "batch_size": 5,
+      "verified_shots": 78016,
+      "result": "inferior to incumbent; not staged"
+    },
+    {
+      "family": "kozykappa_a2031a09",
+      "submission_sha256": "0dcd8740fc245032e37ae88d4412994bc8d9c2b4135a646e22fb4536bbc965e6",
+      "status": "PASS",
+      "score": 244110076.88692507,
+      "lambda_eff": 46.86214667897685,
+      "toffoli_count": 12862.0,
+      "num_qubits": 405,
+      "brot": 7,
+      "batch_size": 5,
+      "verified_shots": 78016,
+      "result": "inferior to incumbent; not staged"
+    },
+    {
+      "family": "leader_e2caa721",
+      "submission_sha256": "18cf91881913870d6585c17dcbae7ab0c7aae5c8142781d671c8e502072cbafe",
+      "status": "PASS",
+      "score": 244110466.32744104,
+      "lambda_eff": 46.86222144040748,
+      "toffoli_count": 12862.0,
+      "num_qubits": 405,
+      "brot": 7,
+      "batch_size": 5,
+      "verified_shots": 78016,
+      "result": "inferior to incumbent; not staged"
+    },
+    {
+      "family": "youichwada_8fb63278",
+      "submission_sha256": "139c43aae6195e2207febc7b08ed81c50fa1da92bee9b33672717123d262a945",
+      "status": "PASS",
+      "score": 244110082.8176027,
+      "lambda_eff": 46.862147817497174,
+      "toffoli_count": 12862.0,
+      "num_qubits": 405,
+      "brot": 7,
+      "batch_size": 5,
+      "verified_shots": 78016,
+      "result": "inferior to incumbent; not staged"
+    }
+  ],
+  "dataset_sources_claim": {
+    "chem_fa5f2626_cost": 242895129.502018,
+    "chem_fa5f2626_sha256": "fa5f2626ce0d4d5e7dcfe3c9b75574916eda80d8a24e6345434af6bbf163beb5",
+    "result": "dataset metadata cost is above incumbent; not downloaded/staged"
+  },
+  "omral_full_audit": {
+    "candidate_sha256": "a57c3cacf04c47b6b8c7923cb2b9724a7a46c9130d5379731a246d271bdad9ca",
+    "limited_screen": "PASS, 262144 shots, cost 58503.56750226871",
+    "status": "stopped after limited screen because it was inferior and the full verifier had run for over an hour without a result"
+  },
+  "reason": "All seven factorization candidates passed the official chemistry verifier but were more expensive than the incumbent. No submission was made."
+}
