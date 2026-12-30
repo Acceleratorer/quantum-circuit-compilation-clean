@@ -2,16 +2,16 @@
   "note": "Team best that scripts/frontier.py compares public circuits against. Update it when a submission beats team_best on the board.",
   "kaggle_user": "accelra",
   "team_best": {
-    "score": 34.00997,
-    "submission": 60638806,
-    "date": "2026-12-29"
+    "score": 34.02947,
+    "submission": 60691812,
+    "date": "2026-12-30"
   },
   "base_zip": "../daily-scan/base/submission.zip",
-  "base_zip_sha256": "b5d43f9702ed9a285813d662dda62df49045dcbcae6e2974035879a56087ba54",
+  "base_zip_sha256": "5babc97f9b9077d6dbe91c43e559191cb1e883051018372d5d534ab5a66f2754",
   "tasks": {
     "invsqrt": {
-      "cost": 58523.21729834967,
-      "sha256": "2f3501ecf914d515b5139d9d0c55754ffa69bb3739bfe6f9d60229119a89dcf2"
+      "cost": 58468.36198627093,
+      "sha256": "2815380b54e80166ebe70a2674de46e172624c58b1da6eab5eea4da8339be846"
     },
     "dqi": {
       "cost": 304326052182.7479,
@@ -20,28 +20,28 @@
       "mean_cost": 305210398065.33514
     },
     "chemistry": {
-      "cost": 243084920.9680851,
+      "cost": 242895129.49325058,
       "sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
     }
   },
   "members": {
-    "invsqrt.kmb": "2f3501ecf914d515b5139d9d0c55754ffa69bb3739bfe6f9d60229119a89dcf2",
+    "invsqrt.kmb": "2815380b54e80166ebe70a2674de46e172624c58b1da6eab5eea4da8339be846",
     "dqi.kmb": "84a27bda8bafd87ccb6d27b0d36b0558f8276c0ac89423b8e15ecd6fe8d105ee",
-    "dfthcsos/angle_k_0.kmb": "d15f5d0be52f128f940ec1477cebc3e9f70774e0adff0392b29d6abcaa96c6f1",
-    "dfthcsos/angle_k_1.kmb": "cc96d6dc60e965dab11b482dab8a6d95250731c7ed05e055a9cf5af121cc36ab",
-    "dfthcsos/angle_k_2.kmb": "689bbcf36e425577816ca52db7d93b9d816782f361613b6e0bc597475b36c452",
-    "dfthcsos/angle_k_3.kmb": "65abed4bc14399f84659c2f26a6b3501ccfcbe975a73a0a872ac48fbc52e1320",
-    "dfthcsos/angle_k_4.kmb": "a87f838ee2376fc9671c6ebf72b71f4efe45e55001f1afee56d14f10cfa5a46c",
-    "dfthcsos/angle_k_5.kmb": "a96c09be8f1becb178b0695661e9a544e99423580ec22a56d1992648cc1453a4",
-    "dfthcsos/angle_k_6.kmb": "21f6e6fa67ba98dc061feabd078148b6ad3d43a122d51f07edc6a8d0f3fabdfe",
-    "dfthcsos/angle_k_7.kmb": "737ee23dbeac0581319f2470ee6a20d61ba92df02da46f9a70706f189e1dd903",
-    "dfthcsos/angle_k_8.kmb": "2c847004d7a4b86771d9ccf4e2e73d6b0d968c5345149b7b10731b2de3791346",
-    "dfthcsos/angle_k_9.kmb": "4e5a7d8cd1648eae779125d7a28fbf351f5aec8e0fe26482109d4467a1b4244b",
-    "dfthcsos/angle_k_10.kmb": "7fd7ea1f9611cbcad060d519039c67587e9b72f232ef518268904f8c9dc3d5c8",
-    "dfthcsos/angle_k_11.kmb": "cf6b072fdcaa4f2060ca18082461cc6bbe2f6c3d93c6ab098c7a784a88d83682",
-    "dfthcsos/angle_k_12.kmb": "034b58c539f69700bb6396faca5478aadb77dc6ef8fdf312a5a37c0cdb0be51b",
-    "dfthcsos/angle_k_13.kmb": "ff1d1871ae3f2b200e8a6c2d08100ce31899e86adb071454ce5d457bd42274f1",
-    "dfthcsos/angle_k_14.kmb": "8cb3696d08b6fef4a48e70d6fad1af6f15706bed398e7490b60cf5c8c38fb4c3",
+    "dfthcsos/angle_k_0.kmb": "e6eab89709785a2980b26ec95f5bc4639420eb3a23a0f3cbbdc6139d6c35aa40",
+    "dfthcsos/angle_k_1.kmb": "2371fb2a2d16b65c2ccf2f664d7eb208866d5a880cfe9fff2141c57a9e1db573",
+    "dfthcsos/angle_k_2.kmb": "32e247181dab247d47468e2786074e35f51e82b41eeec2d3ff9fb66a418c04e4",
+    "dfthcsos/angle_k_3.kmb": "9fa6035fb0b89a7eefb932f9869c86d6d4d2f2f1b8d299708f9e313409afa732",
+    "dfthcsos/angle_k_4.kmb": "4a9e5bb0ba8f644d9c4e55934ad2f9ab77b6c23f196d43a6b133ef4f192a2bc8",
+    "dfthcsos/angle_k_5.kmb": "89a03a5f9d2f53b32d530389674e7770e7003734d981d644129541ff4cf8fea1",
+    "dfthcsos/angle_k_6.kmb": "fb4c28b415a2cefeb3d5ebfa775c9906ec2ac578858d71e52952360ca94ec2cc",
+    "dfthcsos/angle_k_7.kmb": "608b3cc81ed3a7617eafc2f1033a829716f576260647f3466d868b4fcc0887a5",
+    "dfthcsos/angle_k_8.kmb": "662a1aae94a8e632587fe9072fe44a379d88193f011e277d7a7045be1e7d84a2",
+    "dfthcsos/angle_k_9.kmb": "c280d105f4c51dc1973a93fa0011479fc3977cd995b7c7f4aeea3c09506e8975",
+    "dfthcsos/angle_k_10.kmb": "3a91d9cbd6363977c54c4303acd24beafcfc6ed218868f085c5f07d9cb506b9c",
+    "dfthcsos/angle_k_11.kmb": "76f7804fe357857811128fea70893c52d536c1740b8c5dc9c171afb8919a9278",
+    "dfthcsos/angle_k_12.kmb": "6d89b0f0514b004dd0c8e408598fd7a141054bff46fc1bc6192a07f2967686fb",
+    "dfthcsos/angle_k_13.kmb": "e8cfe66507fce9b1326ffab09488f878f019eb4678229d2be94027472caa4b37",
+    "dfthcsos/angle_k_14.kmb": "2de1d1f00baca5babe84f37351843b8379a70bc53c7b632b26f013e06325a09f",
     "dfthcsos/submission.npz": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
   }
 }
