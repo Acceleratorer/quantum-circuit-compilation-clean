@@ -1,0 +1,10 @@
+{
+  "experiment": "exp-c014",
+  "decision": "NO_SUBMIT",
+  "scope": "15 chemistry angle loaders, forward and reverse domains",
+  "rank_dependent_products": 0,
+  "live_span_products": 0,
+  "safe_shared_factor_merges": 0,
+  "evidence": "tmp/exp-c014/rank.py and slack.py",
+  "submission_consumed": false
+}
