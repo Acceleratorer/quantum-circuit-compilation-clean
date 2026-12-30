@@ -1,0 +1,16 @@
+{
+  "status": "PENDING",
+  "submission_ref": 60723824,
+  "archive_sha256": "e3a4450e0ec1b731a34ca75f2d4a0646d01fdb35fae028cee349699a1f6cfc6c",
+  "invsqrt_sha256": "9b6fc658b5d051784c07a81ae613939778c35a05647e8e09f80ca6fbe9670bb0",
+  "invsqrt_cost": 58450.380173510996,
+  "invsqrt_alternate_cost": 58450.383278438276,
+  "source_verifier": "PASS, 200540928 verified shots; alternate salt PASS",
+  "projected_score": 34.033119294073536,
+  "parent": "exp342 ref 60711585 at 34.02963; DQI 8c412818 and Chemistry 31f132eb unchanged",
+  "source_kernel": "atakanaldemir/qcc-measure-early-fix-the-phase-later",
+  "source_archive_sha256": "f10e50b326b82400e160d1ecb495c41972ccc3a1a0ee2d00da332526cfa4517c",
+  "expected_gain": 0.003489294073536,
+  "member_count": 18,
+  "notes": "Archive hash-audited; only invsqrt.kmb differs from exp342. Awaiting Kaggle authoritative score."
+}

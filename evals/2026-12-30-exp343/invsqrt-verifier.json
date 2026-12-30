@@ -1,0 +1,16 @@
+{
+  "default": {
+    "status": "PASS",
+    "score": 58450.380173510996,
+    "toffoli_count": 1384.5706540661865,
+    "verified_shots": 200540928,
+    "circuit_sha256": "9b6fc658b5d051784c07a81ae613939778c35a05647e8e09f80ca6fbe9670bb0"
+  },
+  "alternate": {
+    "status": "PASS",
+    "score": 58450.383278438276,
+    "toffoli_count": 1384.5707990989251,
+    "verified_shots": 200540928,
+    "circuit_sha256": "9b6fc658b5d051784c07a81ae613939778c35a05647e8e09f80ca6fbe9670bb0"
+  }
+}
