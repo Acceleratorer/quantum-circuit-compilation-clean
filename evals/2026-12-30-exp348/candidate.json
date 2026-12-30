@@ -1,0 +1,71 @@
+{
+  "experiment": "exp348",
+  "decision": "READY_TO_SUBMIT_AFTER_PENDING",
+  "source_kernel": "ibrahimbamieh/vqcc-veritas-multi-salt-verified-circuit-compiler",
+  "source_kernel_status": "COMPLETE",
+  "archive_sha256": "ece2573cfb16b389de5cec400298febbbf828143f923040be299f1d39335ac7a",
+  "archive_size_mb": 104.01,
+  "parent_submission_ref": 60723824,
+  "parent_public_score": 34.03311,
+  "pending_submission_ref": 60728995,
+  "pending_submission_status_at_stage": "PENDING",
+  "changed_members": [
+    "invsqrt.kmb"
+  ],
+  "members": {
+    "invsqrt.kmb": "dfa07e50aeaf729281a1d58b92eb31249d8dd0fc1f7ee37b0ba81c099ce28a2e",
+    "dqi.kmb": "8c4128187f6f67f99f3fa631c19597c179ace9817f24e65afced15d5511d8df3",
+    "dfthcsos/angle_k_0.kmb": "e6eab89709785a2980b26ec95f5bc4639420eb3a23a0f3cbbdc6139d6c35aa40",
+    "dfthcsos/angle_k_1.kmb": "f41a390734ce8f17b85c2b9eb5beac193e53ce2fb3fa1cc687725c1ad154cc9a",
+    "dfthcsos/angle_k_10.kmb": "d74fd68b80e036fdfa94684dd952405b0bac234f125b84a94b686bf5ec33eb99",
+    "dfthcsos/angle_k_11.kmb": "76f7804fe357857811128fea70893c52d536c1740b8c5dc9c171afb8919a9278",
+    "dfthcsos/angle_k_12.kmb": "f4a4e36040d8653e92e0d09d222a43e24a329255bec2f8078d8e2dfd1c41ad34",
+    "dfthcsos/angle_k_13.kmb": "6054ad887feb9ec7e77bef0b8b4da4ef1aff7440799ca8cf36b690268ebe41e2",
+    "dfthcsos/angle_k_14.kmb": "cdeb4478168f1a1926b37e2fa7a44f4001ed4f554fbcdde15f9367a939c72333",
+    "dfthcsos/angle_k_2.kmb": "d9b425d040fe6be37f8c8b22de63a474398ab13949569257e31f14866f428a19",
+    "dfthcsos/angle_k_3.kmb": "ac9cd53dd1c3706d2457bf99a1dd395bed9987bf436bbc890de0f79d2e2ec1b5",
+    "dfthcsos/angle_k_4.kmb": "ac7d256bc40e0740045fbd045cef8c31da5fba79dc09d6a9943f739f219c4b6c",
+    "dfthcsos/angle_k_5.kmb": "3275cc162a2a6dd28d81ee8db6ea17e001a7cacc9528098ecc0e538c084735f3",
+    "dfthcsos/angle_k_6.kmb": "e28c0deecd7e11dc48734dbe5a7e76c1de6722e089d7d31dc0fbabd53f19131f",
+    "dfthcsos/angle_k_7.kmb": "608b3cc81ed3a7617eafc2f1033a829716f576260647f3466d868b4fcc0887a5",
+    "dfthcsos/angle_k_8.kmb": "079cc6d64f4960ed5d841ab31db7da3a4be8953f983720d484545cf019cb65b3",
+    "dfthcsos/angle_k_9.kmb": "31a56f4df915256c9813044718af71ae93708a663e8d2a81d4289cb0f574a733",
+    "dfthcsos/submission.npz": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
+  },
+  "official_verification": {
+    "invsqrt": {
+      "status": "PASS",
+      "score": 58450.27785853201,
+      "verified_shots": 3133440,
+      "toffoli_equivalent": 1623.618829403667,
+      "toffoli_count": 1384.567546849469,
+      "num_qubits": 36,
+      "reaction_depth": 1431,
+      "circuit_sha256": "dfa07e50aeaf729281a1d58b92eb31249d8dd0fc1f7ee37b0ba81c099ce28a2e",
+      "scope": "full-domain preflight; default verifier invocation; 1 shot per x, max_x=3133440",
+      "salt": "not stated in output; source notebook labels this preflight"
+    },
+    "dfthcsos": {
+      "status": "PASS",
+      "score": 242895129.49325058,
+      "toffoli_count": 12798.0,
+      "num_qubits": 405,
+      "verified_shots": 78016,
+      "scope": "official dfthcsos verifier run in source notebook"
+    },
+    "dqi": {
+      "status": "PASS_BY_PINNED_PUBLIC_ARTIFACT",
+      "circuit_sha256": "8c4128187f6f67f99f3fa631c19597c179ace9817f24e65afced15d5511d8df3",
+      "scope": "digest pin only; no new DQI verifier run in this kernel output"
+    }
+  },
+  "projected_score": 34.033139151953776,
+  "projected_gain_vs_parent": 1.98578802397e-05,
+  "guardrails": {
+    "candidate_beats_parent": true,
+    "submit_while_pending": false,
+    "restricted_content_inspected": false
+  },
+  "notes": "Candidate archive is byte-identical to the exp343 portfolio except invsqrt.kmb. Submit only after ref 60728995 leaves PENDING and quota is rechecked.",
+  "source_kernel_version": "V4 (notebook title; Kaggle kernel metadata has no separate version field)"
+}
