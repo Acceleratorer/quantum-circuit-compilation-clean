@@ -134,5 +134,80 @@
     "limited_screen": "PASS, 262144 shots, cost 58503.56750226871",
     "status": "stopped after limited screen because it was inferior and the full verifier had run for over an hour without a result"
   },
-  "reason": "All seven factorization candidates passed the official chemistry verifier but were more expensive than the incumbent. No submission was made."
+  "reason": "All seven factorization candidates passed the official chemistry verifier but were more expensive than the incumbent. No submission was made.",
+  "apache_public_picks_manifest": {
+    "dataset": "manwithacat/vqcc-apache-public-picks",
+    "manifest_sha256": "e962ee85c3c35b35cdf0952566e70e7392785f3b5dbe3671b12e01c395ebe561",
+    "chemistry_rows": 753,
+    "best_local_task_score": 242895129.49325058,
+    "best_sha256": "0e2870685a65ebd6bfe2b04a44ae7e5ee388987b16df339bed99aa6afd0a8051",
+    "best_factorization_sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320",
+    "result": "manifest floor equals the incumbent; no cheaper chemistry artifact was present",
+    "top_rows": [
+      {
+        "sha256": "0e2870685a65ebd6bfe2b04a44ae7e5ee388987b16df339bed99aa6afd0a8051",
+        "local_task_score": "242895129.49325058",
+        "qubits": "405",
+        "notebook_title": "15 Loaders, 1,600 Layers",
+        "source_notebook_url": "https://www.kaggle.com/code/avazaku/15-loaders-1-600-layers",
+        "factorization_sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
+      },
+      {
+        "sha256": "4ff2b705ee884c5ba6fdcfbf8233e7e83d83e25e104e6ffdf4420dce747db2b4",
+        "local_task_score": "242895129.49325058",
+        "qubits": "405",
+        "notebook_title": "34.02963 | 173,921 Fewer Instructions",
+        "source_notebook_url": "https://www.kaggle.com/code/kozykappa/34-02963-173-921-fewer-instructions",
+        "factorization_sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
+      },
+      {
+        "sha256": "62ab18d04ac4fb87f62a76c5825aaff0ef51eee22819c285ef65c971754fb76b",
+        "local_task_score": "242895129.49325058",
+        "qubits": "405",
+        "notebook_title": "VQCC | 34.01916 | Fast Circuits & Smarter Carry",
+        "source_notebook_url": "https://www.kaggle.com/code/omralinovtllama/vqcc-34-01916-fast-circuits-smarter-carry",
+        "factorization_sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
+      },
+      {
+        "sha256": "67b0bde07e7bf112b4455b433c3b73d533eb01197fdad405025c6a73872ac804",
+        "local_task_score": "242895129.49325058",
+        "qubits": "405",
+        "notebook_title": "VQCC : Multi-Task Tie-Breaker (34.023+)",
+        "source_notebook_url": "https://www.kaggle.com/code/mzishran/vqcc-multi-task-tie-breaker-34-023",
+        "factorization_sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
+      },
+      {
+        "sha256": "6ddfe1f416c8254519160acc32d5f6d78965899518312a6e2fb7b64f813188bd",
+        "local_task_score": "242895129.49325058",
+        "qubits": "405",
+        "notebook_title": "VQCC | 34.01919 | Five Gates Out, Ten Saved",
+        "source_notebook_url": "https://www.kaggle.com/code/kozykappa/vqcc-34-01919-five-gates-out-ten-saved",
+        "factorization_sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
+      },
+      {
+        "sha256": "cd945ce82fc26890ca88e93cadb348ca6616b996939641c1d28b7bd9c5e2418f",
+        "local_task_score": "242895129.49325058",
+        "qubits": "405",
+        "notebook_title": "VQCC Veritas: Multi-Salt Verified Circuit Compiler",
+        "source_notebook_url": "https://www.kaggle.com/code/ibrahimbamieh/vqcc-veritas-multi-salt-verified-circuit-compiler",
+        "factorization_sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
+      },
+      {
+        "sha256": "e1438ffa5d8f75ff1c98037f3e3be0bb2249486e88543d31e0f26129539c728c",
+        "local_task_score": "242895129.5020181",
+        "qubits": "405",
+        "notebook_title": "Quantum Circuits 21.37712 | Fused DQI Reproduction",
+        "source_notebook_url": "https://www.kaggle.com/code/dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction",
+        "factorization_sha256": "fa5f2626ce0d4d5e7dcfe3c9b75574916eda80d8a24e6345434af6bbf163beb5"
+      },
+      {
+        "sha256": "cdb7a21654a8ffeb4fa86530df0e288a6cd6b115c1efc1123499c43575415aad",
+        "local_task_score": "242895129.74086997",
+        "qubits": "405",
+        "notebook_title": "QCC | J5 Portfolio GM 33.824940",
+        "source_notebook_url": "https://www.kaggle.com/code/ozertuu/qcc-j5-portfolio-gm-33-824940",
+        "factorization_sha256": "0fd9ad9c1d4ad2d4a29a2347d23c9231e0cbb806f90de6d29512e3166f3d3881"
+      }
+    ]
+  }
 }
