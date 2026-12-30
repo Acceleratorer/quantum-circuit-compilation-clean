@@ -10,7 +10,17 @@
   "pending_submission_ref": 60728995,
   "pending_submission_status_at_stage": "PENDING",
   "changed_members": [
-    "invsqrt.kmb"
+    "invsqrt.kmb",
+    "dfthcsos/angle_k_2.kmb",
+    "dfthcsos/angle_k_3.kmb",
+    "dfthcsos/angle_k_4.kmb",
+    "dfthcsos/angle_k_6.kmb",
+    "dfthcsos/angle_k_8.kmb",
+    "dfthcsos/angle_k_9.kmb",
+    "dfthcsos/angle_k_10.kmb",
+    "dfthcsos/angle_k_12.kmb",
+    "dfthcsos/angle_k_13.kmb",
+    "dfthcsos/angle_k_14.kmb"
   ],
   "members": {
     "invsqrt.kmb": "dfa07e50aeaf729281a1d58b92eb31249d8dd0fc1f7ee37b0ba81c099ce28a2e",
@@ -66,6 +76,10 @@
     "submit_while_pending": false,
     "restricted_content_inspected": false
   },
-  "notes": "Candidate archive is byte-identical to the exp343 portfolio except invsqrt.kmb. Submit only after ref 60728995 leaves PENDING and quota is rechecked.",
-  "source_kernel_version": "V4 (notebook title; Kaggle kernel metadata has no separate version field)"
+  "notes": "Candidate keeps the pinned DQI member and chemistry factorization. Relative to the exp343 archive, it replaces invsqrt.kmb and ten chemistry angle loaders; the official chemistry cost remains 242895129.49325058. Submit only after ref 60728995 leaves PENDING and quota is rechecked.",
+  "source_kernel_version": "V4 (notebook title; Kaggle kernel metadata has no separate version field)",
+  "comparison_basis": {
+    "parent_archive_sha256": "e3a4450e0ec1b731a34ca75f2d4a0646d01fdb35fae028cee349699a1f6cfc6c",
+    "parent_member_comparison": "byte-level comparison against the locally retained exp343 portfolio; unchanged members include dqi.kmb, submission.npz, angle_k_0, angle_k_1, angle_k_5, angle_k_7, angle_k_11"
+  }
 }
