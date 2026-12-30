@@ -1,0 +1,74 @@
+{
+  "experiment": "exp347",
+  "decision": "NO_SUBMIT",
+  "scan_date": "2026-12-30",
+  "scan_utc": "2026-12-30T16:53:08Z",
+  "source": "Kaggle CLI read-only public kernel and dataset scan",
+  "incumbent": {
+    "submission_ref": 60723824,
+    "public_score": 34.03311,
+    "archive_sha256": "e3a4450e0ec1b731a34ca75f2d4a0646d01fdb35fae028cee349699a1f6cfc6c",
+    "invsqrt_sha256": "9b6fc658b5d051784c07a81ae613939778c35a05647e8e09f80ca6fbe9670bb0",
+    "invsqrt_cost": 58450.380173510996
+  },
+  "kernel_snapshot": {
+    "file": "kernels_latest.csv",
+    "sha256": "13d356844e56c4f6cea1aa717a28009dbb0a55073335badcb58ae932834a0d79",
+    "rows": 6,
+    "latest_run_utc": "2026-12-30T16:49:34.607000Z"
+  },
+  "kernels": [
+    {
+      "ref": "ibrahimbamieh/vqcc-veritas-multi-salt-verified-circuit-compiler",
+      "status_at_scan": "RUNNING",
+      "result": "pending; no output was used and no submission was made"
+    },
+    {
+      "ref": "ciripa/notebooke4d99b0276",
+      "status_at_scan": "COMPLETE",
+      "result": "chemistry LaneBS screen KILL; warmstart cost 208468557.88675028, no optimization step, target false"
+    },
+    {
+      "ref": "areebbb/qai-hidden-costs-of-quantum-circuits-34-02264",
+      "status_at_scan": "COMPLETE",
+      "result": "reproduces 34.03311 archive and pins incumbent invsqrt 9b6fc658"
+    },
+    {
+      "ref": "venkykaveti/notebookb58bf8e4ca",
+      "status_at_scan": "ERROR",
+      "result": "no usable artifact"
+    },
+    {
+      "ref": "mzishran/vqcc-multi-pass-ccx-compiler-inv-chem",
+      "status_at_scan": "COMPLETE",
+      "result": "source-only V42 compiler notebook; no completed output receipt was available for a candidate"
+    },
+    {
+      "ref": "proamari/qcc-field-guide-inside-the-15-angle-loaders",
+      "status_at_scan": "COMPLETE",
+      "result": "field guide; confirms incumbent chemistry/invsqrt costs and contains no stronger artifact"
+    }
+  ],
+  "dataset_checks": [
+    {
+      "dataset": "prvsiyan/vqcc-frontier-components",
+      "updated_utc": "2026-12-30T15:38:48.783000Z",
+      "result": "incumbent invsqrt 9b6fc658 is listed at 58450.380174; leader_e2caa721 is old 8dddc177 at 60094.0018"
+    },
+    {
+      "dataset": "manwithacat/vqcc-apache-public-picks",
+      "updated_utc": "2026-12-30T14:59:02.540000Z",
+      "result": "manifest floor equals incumbent chemistry; no cheaper invsqrt candidate"
+    },
+    {
+      "dataset": "ghazarosbarseghyan91/vqcc-combo-candidates",
+      "updated_utc": "2026-12-30T12:15:00.110000Z",
+      "result": "latest ledger still identifies 2815380b as the best public invsqrt before incumbent replacement"
+    }
+  ],
+  "guardrails": {
+    "submit": false,
+    "candidate_beats_incumbent": false,
+    "restricted_content_inspected": false
+  }
+}
