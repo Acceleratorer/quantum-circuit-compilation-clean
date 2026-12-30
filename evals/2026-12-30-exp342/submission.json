@@ -1,0 +1,10 @@
+{
+  "status": "PENDING",
+  "submission_ref": 60711585,
+  "archive_sha256": "01c1212615b5175878cb6d41467913392f02d6935d1fe0083ff366d2da5a3786",
+  "invsqrt_sha256": "2815380b54e80166ebe70a2674de46e172624c58b1da6eab5eea4da8339be846",
+  "invsqrt_cost": 58468.36198627093,
+  "source_verifier": "PASS, 200540928 verified shots",
+  "projected_score": 34.0296,
+  "parent": "exp341 34.02263, DQI/Chemistry unchanged"
+}
