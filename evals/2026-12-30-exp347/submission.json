@@ -1,0 +1,41 @@
+{
+  "experiment": "exp347",
+  "decision": "SUBMITTED_PENDING",
+  "submission_ref": 60728995,
+  "status": "PENDING",
+  "archive_sha256": "21d10971f378b99893dc47316c2515215f0215d79debbb17c8f56f746732a3dc",
+  "parent_submission_ref": 60723824,
+  "parent_public_score": 34.03311,
+  "parent_archive_sha256": "e3a4450e0ec1b731a34ca75f2d4a0646d01fdb35fae028cee349699a1f6cfc6c",
+  "changed_members": [
+    "invsqrt.kmb"
+  ],
+  "invsqrt_sha256": "7f2811c453742a5abdad708c084da40229d98d3673ce3da2763e1f159c09ff63",
+  "dqi_sha256": "8c4128187f6f67f99f3fa631c19597c179ace9817f24e65afced15d5511d8df3",
+  "chemistry_sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320",
+  "official_full_verification": {
+    "source": "mzishran/vqcc-multi-pass-ccx-compiler-inv-chem kernel log",
+    "status": "PASS",
+    "verified_shots": 200540928,
+    "salt": "notebook-verification",
+    "candidate_cost_rounded": 58450.3704,
+    "parent_cost_rounded": 58450.3833,
+    "note": "The source log prints cost to four decimals; the candidate is strictly lower on the full official run."
+  },
+  "independent_prefix_verification": {
+    "status": "PASS",
+    "verified_shots": 262144,
+    "max_x": 16384,
+    "shots_per_x": 16,
+    "seed": 20261230,
+    "score": 58451.11688352481,
+    "circuit_sha256": "7f2811c453742a5abdad708c084da40229d98d3673ce3da2763e1f159c09ff63"
+  },
+  "projected_score_from_rounded_cost": 34.03312119,
+  "quota_after_submit": {
+    "submissions_today": 4,
+    "remaining_today": 1
+  },
+  "notes": "Candidate archive is byte-identical to exp343 for all 17 non-invsqrt members. Do not submit a duplicate while ref 60728995 is pending."
+}
+

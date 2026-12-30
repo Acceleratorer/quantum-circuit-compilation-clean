@@ -1,7 +1,7 @@
-# Exp-347: post-16:26 public kernel scan
+# Exp-347: V42 fixed-point inverse compiler
 
-A read-only Kaggle CLI scan through **2026-12-30 16:53 UTC** covered six newest competition kernels and refreshed public component datasets. The incumbent remains submission `60723824` at **34.03311**, with InvSqrt `9b6fc658` and authoritative cost `58,450.380173510996`.
+`mzishran/vqcc-multi-pass-ccx-compiler-inv-chem` produced an 18-member archive whose only change from exp343 is `invsqrt.kmb` (`7f2811c4`). The source kernel log reports an official inverse verifier **PASS** over 200,540,928 shots at cost `58,450.3704` (rounded), below exp343's `58,450.38017` default run.
 
-Ciripa's completed chemistry LaneBS run stopped at its first-fail gate and produced no candidate. Areeb's newest notebook reproduces the incumbent archive. Venky errored; Proamari is a field guide; Mzishran's V42 source notebook had no completed candidate output at scan time. Ibrahim's Veritas V4 kernel was still running, so no output was used while pending.
+An independent local prefix verification also passed 262,144 shots (`max_x=16384`, 16 shots per input, seed `20261230`). The candidate was submitted as Kaggle ref **60728995** and is currently pending. The receipt records the archive and component hashes.
 
-The refreshed public component datasets contain no InvSqrt or chemistry artifact that beats the incumbent. Decision: **NO_SUBMIT**. Evidence: [`public_scan.json`](../../evals/2026-12-30-exp347/public_scan.json) and [`kernels_latest.csv`](../../evals/2026-12-30-exp347/kernels_latest.csv).
+No duplicate submission will be made while this ref is pending. The public score and rank will be recorded after Kaggle reports `COMPLETE`.
