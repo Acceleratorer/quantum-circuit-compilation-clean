@@ -1,0 +1,9 @@
+{
+  "experiment": "exp-c015",
+  "decision": "NO_SUBMIT",
+  "source": "ghazarosbarseghyan91/vqcc-leaf-port-chemistry-swap",
+  "public_frontier_claim": 34.02963,
+  "dominant_parts": {"invsqrt": "2815380b", "dqi": "8c412818", "chemistry": "31f132eb"},
+  "incumbent": 34.02963,
+  "reason": "no public part set above incumbent"
+}
