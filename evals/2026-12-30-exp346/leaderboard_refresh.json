@@ -1,0 +1,20 @@
+{
+  "experiment": "exp346",
+  "decision": "NO_SUBMIT",
+  "source": "Kaggle CLI competition leaderboard download",
+  "snapshot_file": "google-verifiable-quantum-circuit-compilation-publicleaderboard-2026-12-30T16_16_17.csv",
+  "snapshot_sha256": "3fa3b974b95c1a1d5cb93c5261bd8f7d450e2c90888ec7938f48fadc268d924f",
+  "snapshot_rows": 6102,
+  "team_id": "17349145",
+  "team_name": "AnhBaChaCu",
+  "rank": 404,
+  "score": 34.03311,
+  "last_submission_date": "2026-12-30 14:22:12",
+  "submission_count": 114,
+  "top_1": {
+    "team_id": "17180610",
+    "team_name": "Entangled Team",
+    "score": 38.45076
+  },
+  "gap_to_top_1": 4.417650000000002
+}
