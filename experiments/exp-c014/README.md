@@ -1,6 +1,6 @@
 ---
 id: exp-c014
-title: Chemistry loaders after exp-c012 - what is still realistically open
+title: Chemistry loaders after exp-c012 - no local AND reduction left
 task: chemistry
 status: done
 date: 2026-12-29
@@ -39,3 +39,17 @@ The public negative-results ledger (manwithacat) has already closed most routes:
 - More coded bits on this table: priced out in [exp-c012](../exp-c012/README.md).
 
 A 5 to 10% cut would need new ideas beyond what several teams tried for weeks. Expect about 10 to 60 CCX per pass (+0.02 to +0.1 points) from a multiplicative-complexity rewrite pass over the existing loaders, not the earlier +0.3 to 0.6 estimate.
+
+## AND-reduction pass (2026-12-30): nothing to remove
+
+The domain is 1,219 addresses times two start states (old words forward, new words reverse), so 2,438 points. Each script runs all 15 loaders in a few seconds.
+
+| test | script | result |
+|---|---|---|
+| A product already computed earlier and erased (keeping it would save a recomputation) | [`slack.py`](slack.py) | 0 of 3,193 |
+| A product already an XOR of live wires and the constant | [`slack.py`](slack.py) | 0 |
+| Two products sharing an exact factor (or its complement) | [`pairs.py`](pairs.py) | 0 to 32 pairs per loader |
+| ... that every later use (operands, erasures, phase fix-ups, outputs) sees together, so x·y1 ⊕ x·y2 = x·(y1 ⊕ y2) merges them | [`merge.py`](merge.py) | 0 |
+| A product linearly dependent on the inputs (rank 47) and the other products | [`rank.py`](rank.py) | 0 in every loader |
+
+All 3,193 products are linearly independent, so no rewrite that keeps today's products can drop a Toffoli. A cut needs a new product set (joint re-synthesis of several products, the bilinear step NR-0644 and NR-0648 leave open). That is a research problem with no known method, for +0.0018 points per CCX. The loader direction is closed for us. Reopen only if someone publishes such a solver or a cheaper loader for table `31f132eb`; the daily scan already picks those up.
