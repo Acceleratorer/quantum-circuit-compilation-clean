@@ -129,7 +129,16 @@ def screen(field, prefixes: list[tuple[int, int, int, int]]) -> dict[str, object
 
 
 def main() -> None:
+    gf2 = bm.GF2Field(1, 0b11)
     gf4 = bm.GF2Field(2, 0b111)
+    gf8 = bm.GF2Field(3, 0b1011)
+    gf16 = bm.GF2Field(4, 0b10011)
+    small_fields = {
+        "GF(2)": screen(gf2, list(itertools.product(range(gf2.order), repeat=4))),
+        "GF(4)": screen(gf4, list(itertools.product(range(gf4.order), repeat=4))),
+        "GF(8)": screen(gf8, list(itertools.product(range(gf8.order), repeat=4))),
+        "GF(16)": screen(gf16, list(itertools.product(range(gf16.order), repeat=4))),
+    }
     gf4_prefixes = list(itertools.product(range(gf4.order), repeat=4))
     gf4_result = screen(gf4, gf4_prefixes)
 
@@ -194,6 +203,8 @@ def main() -> None:
         "status": "ALGEBRAIC_INVERSE_FOUND",
         "scope": "full BM continuation state after four symbols; no native circuit or full DQI build",
         "field": "GF(2^m), characteristic 2; GF(2^12) check uses polynomial modulus 0x1053",
+        "small_fields_exhaustive": small_fields,
+        "small_field_total_prefixes": sum(result["prefixes"] for result in small_fields.values()),
         "gf4_exhaustive": gf4_result,
         "gf2_12_deterministic_screen": {
             **gf2_12_result,

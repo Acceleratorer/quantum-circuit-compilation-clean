@@ -3,6 +3,37 @@
   "status": "ALGEBRAIC_INVERSE_FOUND",
   "scope": "full BM continuation state after four symbols; no native circuit or full DQI build",
   "field": "GF(2^m), characteristic 2; GF(2^12) check uses polynomial modulus 0x1053",
+  "small_fields_exhaustive": {
+    "GF(2)": {
+      "prefixes": 16,
+      "unique_full_states": 16,
+      "collision_count": 0,
+      "sample_collision": null,
+      "algebraic_inverse_matches_every_prefix": true
+    },
+    "GF(4)": {
+      "prefixes": 256,
+      "unique_full_states": 256,
+      "collision_count": 0,
+      "sample_collision": null,
+      "algebraic_inverse_matches_every_prefix": true
+    },
+    "GF(8)": {
+      "prefixes": 4096,
+      "unique_full_states": 4096,
+      "collision_count": 0,
+      "sample_collision": null,
+      "algebraic_inverse_matches_every_prefix": true
+    },
+    "GF(16)": {
+      "prefixes": 65536,
+      "unique_full_states": 65536,
+      "collision_count": 0,
+      "sample_collision": null,
+      "algebraic_inverse_matches_every_prefix": true
+    }
+  },
+  "small_field_total_prefixes": 69904,
   "gf4_exhaustive": {
     "prefixes": 256,
     "unique_full_states": 256,

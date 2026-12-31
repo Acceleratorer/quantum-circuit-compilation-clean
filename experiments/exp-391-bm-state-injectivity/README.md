@@ -2,7 +2,7 @@
 
 ## Result
 
-The complete standard BM state after four symbols is injective over any characteristic-two field under the update convention in [`bm_state_model.py`](../exp-045/bm_state_model.py). The inverse is explicit and casewise on `(L, shift)`; it recovers `S0..S3` from the active `C`, `B`, and last-discrepancy fields. The runnable screen checks that inverse exhaustively for all 256 GF(4) prefixes and for 65,545 deterministic GF(2^12) prefixes, with zero collisions.
+The complete standard BM state after four symbols is injective over any characteristic-two field under the update convention in [`bm_state_model.py`](../exp-045/bm_state_model.py). The inverse is explicit and casewise on `(L, shift)`; it recovers `S0..S3` from the active `C`, `B`, and last-discrepancy fields. The runnable screen checks it exhaustively across **69,904 prefixes** over GF(2), GF(4), GF(8), and GF(16), and on **65,545 deterministic GF(2^12)** prefixes, with zero collisions.
 
 Let `c_j` denote the coefficient of `x^j`, `b` the last discrepancy, and `r=B1` (zero when the packed backup has no nonconstant coefficient). Addition below is field addition (XOR).
 

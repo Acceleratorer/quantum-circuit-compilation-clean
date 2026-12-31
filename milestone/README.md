@@ -2,7 +2,7 @@
 
 Milestones are outcome gates, not activity logs. Each file states the score target, the evidence required, and the artifact that must be public.
 
-Latest confirmed team score: **34.03365**, ref `60773620`, with the exact archive and source recorded in [exp-364](../experiments/exp-364-avazaku-v4-cx-clean/README.md). The latest 20:20:46 UTC snapshot is rank **526 / 6,180** with leader **38.57265**. This is a public compiled-circuit reproduction, not a source-owned circuit improvement. See the [score receipt](../evals/2026-12-31-exp364-final-score.json), [latest leaderboard refresh](../experiments/exp-388-top-team-public-refresh/eval_receipt.json), [public-source audit](../experiments/exp-388-top-team-public-refresh/audit.md), and [score milestone](2026-12-31-exp364-score.md).
+Latest confirmed team score: **34.03365**, ref `60773620`, with the exact archive and source recorded in [exp-364](../experiments/exp-364-avazaku-v4-cx-clean/README.md). The latest 21:11:43 UTC snapshot is rank **541 / 6,180** with leader **38.57265**. This is a public compiled-circuit reproduction, not a source-owned circuit improvement. See the [score receipt](../evals/2026-12-31-exp364-final-score.json), [latest leaderboard snapshot](../evals/2026-12-31-live-leaderboard-211143Z.json), [public-source audit](../experiments/exp-388-top-team-public-refresh/audit.md), and [score milestone](2026-12-31-exp364-score.md).
 
 Latest source-owned rank-1 gate: [2026-12-31 Top-1 rebase](2026-12-31-top1-rebase.md). With the current leaderboard and exp-348 reference components fixed, the updated score-equivalent DQI target is 209.520B, about 217,136 mean Toffolis at Q=900 and fixed R.
 

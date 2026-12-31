@@ -2,9 +2,9 @@
 
 This directory separates local verifier estimates from Kaggle results.
 
-## 2026-12-31 20:20:46 UTC leaderboard refresh
+## 2026-12-31 21:11:43 UTC leaderboard refresh
 
-Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The full Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **526 / 6,180 ranked teams**; Entangled Team remains first at **38.57265**, a **4.53900** gap. The preceding 20:05:52 UTC snapshot showed rank 525 at the same score. See the [Exp-388 receipt](../experiments/exp-388-top-team-public-refresh/eval_receipt.json), [audit](../experiments/exp-388-top-team-public-refresh/audit.md), and [run log](../experiments/exp-388-top-team-public-refresh/run.log).
+Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The full Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **541 / 6,180 ranked teams**; Entangled Team remains first at **38.57265**, a **4.53900** gap. No new submission beat the team best. See the [snapshot receipt](2026-12-31-live-leaderboard-211143Z.json), [raw CSV](leaderboard-2026-12-31T211143Z.csv), and [run log](../log/2026-12-31-leaderboard-211143Z.md).
 
 ## 2026-12-31 Exp-389 ranks 2–10 public-source refresh
 
@@ -16,7 +16,7 @@ The exact DQI prefix check rejects dropping backup polynomial B: two prefixes wi
 
 ## 2026-12-31 Exp-391 complete BM-state injectivity
 
-An explicit seven-branch inverse reconstructs the four input symbols from the complete BM state after four steps. It proves the state map is injective over characteristic-two fields and establishes an in-place storage floor of **Q=870**, leaving 30 qubits below the cap. The implementation screen exhaustively checks all 256 GF(4) prefixes and 65,545 deterministic GF(2^12) prefixes. No reversible circuit or gate-cost reduction has been built. See the [experiment](../experiments/exp-391-bm-state-injectivity/README.md) and [result](../experiments/exp-391-bm-state-injectivity/result.json).
+An explicit seven-branch inverse reconstructs the four input symbols from the complete BM state after four steps. It proves the state map is injective over characteristic-two fields and establishes an in-place storage floor of **Q=870**, leaving 30 qubits below the cap. The implementation screen exhaustively checks all **69,904** prefixes over GF(2), GF(4), GF(8), and GF(16), plus **65,545** deterministic GF(2^12) prefixes. No reversible circuit or gate-cost reduction has been built. See the [experiment](../experiments/exp-391-bm-state-injectivity/README.md) and [result](../experiments/exp-391-bm-state-injectivity/result.json).
 
 ## 2026-12-31 Exp-387 InvSqrt guard lifetime
 
