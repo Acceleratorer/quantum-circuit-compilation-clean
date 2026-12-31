@@ -1,0 +1,51 @@
+{
+  "experiment": "exp-366",
+  "checked_utc": "2026-12-31T16:33:02Z",
+  "status": "NO_GO_LITERAL_PORT_OPEN_FUSED_MAP",
+  "source": "https://arxiv.org/html/2510.10967v2",
+  "paper_version": "v2, revised 2026-11-18",
+  "source_changes": false,
+  "circuit_built": false,
+  "native_gate_count_measured": false,
+  "official_verifier_run": false,
+  "submission_made": false,
+  "team_best": {
+    "submission_ref": 60773620,
+    "public_score": 34.03365
+  },
+  "problem": {
+    "degree_B": 17,
+    "degree_bound_n": 18,
+    "field_bits": 12,
+    "D_field_words": 35,
+    "N_field_words": 35,
+    "required_modular_divisions": 2,
+    "output": "H=(lc(P0), A^-1*P1 mod B, A^-1*P0 mod B)"
+  },
+  "paper_claims": {
+    "dialog_field_elements": "2*n",
+    "dialog_qubits": 432,
+    "single_direct_division_qq_field_multiplications": "4*n^2",
+    "single_direct_division_qubits": "4*n*b + O(log n)"
+  },
+  "derived_space_screen": {
+    "dialog_plus_full_payload_qubits": 852,
+    "remaining_under_900_qubit_cap": 48,
+    "literal_one_payload_active_vector_plus_saved_other_plus_dialog_field_words": "89 to 90",
+    "literal_one_payload_active_vector_plus_saved_other_plus_dialog_qubits": "1068 to 1080 depending on which numerator remains live",
+    "over_900_qubit_cap": "168 to 180",
+    "parallel_two_rhs_qubits": 1296,
+    "invalid_D_flag_qubits": 1,
+    "invalid_D_identity_extension_proved": false,
+    "interpretation": "A fused 35-word in-place dual-payload map might fit; the paper does not give it. The literal sequential and parallel layouts do not fit."
+  },
+  "derived_cost_screen": {
+    "single_pass_qq_field_multiplications": 1296,
+    "two_independent_passes_qq_field_multiplications": 2592,
+    "local_gf12_bilinear_terms_per_multiply": 42,
+    "rough_toffoli_terms_single_pass": 54432,
+    "rough_toffoli_terms_two_independent_passes": 108864,
+    "caveat": "First-order arithmetic estimate only; not a native KMB count and does not account for Dialog reuse, fused scheduling, uncomputation, or controls."
+  },
+  "decision": "Stop literal two-pass Dialog port; proceed only if a reversible fused two-payload map is derived and cost-screened."
+}
