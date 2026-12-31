@@ -1,0 +1,49 @@
+{
+  "receipt_id": "exp376-cong-lu-public-artifact-search-20261231T182439Z",
+  "created_at_utc": "2026-12-31T18:24:39Z",
+  "kind": "public_artifact_search_no_go",
+  "leaderboard": {
+    "competition": "google-verifiable-quantum-circuit-compilation",
+    "query": "kaggle competitions leaderboard google-verifiable-quantum-circuit-compilation --show --page-size 10 --format json",
+    "response_path": "leaderboard-top10.out",
+    "response_sha256": "3bc8e15fb65367e54fdc6903ede3bfad5c1b3b4454ab5c49f0cfd0f7a6d0f3db",
+    "rank": 2,
+    "team_id": "17600665",
+    "team_name": "Cong Lu",
+    "score": 37.68415,
+    "leaderboard_member_username": "congluml"
+  },
+  "owner_inventory": {
+    "username": "congluml",
+    "queries": [
+      {
+        "surface": "kernels",
+        "command": "kaggle kernels list --user congluml --page-size 100 --format json",
+        "result": "Not found",
+        "path": "owner-inventory/kernels-congluml.out",
+        "sha256": "83712c3e2835e82c29c07e7c814ce3fcbf89242b3e3e17ba1feba2f205a55c03"
+      },
+      {
+        "surface": "datasets",
+        "command": "kaggle datasets list --user congluml --page-size 100 --format json",
+        "result": "No datasets found",
+        "path": "owner-inventory/datasets-congluml.out",
+        "sha256": "6ae9aebb1cbfd0fb6f75ec246ddb9513269ee02f9a5cb4a5d3f94ce7a381d8a5"
+      },
+      {
+        "surface": "models",
+        "command": "kaggle models list --owner congluml --page-size 100 --format json",
+        "result": "No models found",
+        "path": "owner-inventory/models-congluml.out",
+        "sha256": "a0bc47e0cc568b4c6ef6ef7a1fe3a9b29d4dd32f3bcf6d84563875d5e8929692"
+      }
+    ]
+  },
+  "assessment": {
+    "reproducible_public_vqcc_candidate_found": false,
+    "license_metadata_checked": false,
+    "reason": "No public kernel, dataset, or model was returned for the leaderboard-listed owner, so there was no relevant artifact to inspect or license-check.",
+    "official_verifier_run": false,
+    "submission_made": false
+  }
+}

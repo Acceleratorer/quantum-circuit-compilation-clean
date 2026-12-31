@@ -1,0 +1,17 @@
+receipt_id=exp376-cong-lu-public-artifact-search-20261231T182439Z
+collected_at_utc=2026-12-31T18:24:39Z
+
+Commands and saved responses:
+kaggle competitions leaderboard google-verifiable-quantum-circuit-compilation --show --page-size 10 --format json > leaderboard-top10.out
+kaggle kernels list --user congluml --page-size 100 --format json > owner-inventory/kernels-congluml.out
+kaggle datasets list --user congluml --page-size 100 --format json > owner-inventory/datasets-congluml.out
+kaggle models list --owner congluml --page-size 100 --format json > owner-inventory/models-congluml.out
+
+Observed:
+- Leaderboard response: rank 2, Cong Lu, score 37.68415, team id 17600665.
+- The leaderboard gives member username `congluml`.
+- Kernel owner query returned `Not found`.
+- Dataset owner query returned `No datasets found`.
+- Model owner query returned `No models found`.
+- No public VQCC source was available to inspect, hash, or license-check.
+- No candidate was downloaded or replayed; no official verifier or submission was run.
