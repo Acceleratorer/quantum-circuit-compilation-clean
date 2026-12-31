@@ -66,6 +66,10 @@ The reversible four-symbol code round-trips at **Q=86** and **237 paid Toffolis*
 
 The existing 143 high-only and 239 total CCX product functions have full replay-domain rank modulo affine inputs, so CNOT-only combinations cannot reduce the current set. Only 12 of the high-only functions lie in the one-layer affine-product span. Redesigned cascades remain open. See the [receipt](2026-12-31-exp385-chem-slot7-affine-basis.json), [experiment](../experiments/exp-385-chem-slot7-affine-basis/README.md), and [run log](../log/2026-12-31-exp385-chem-slot7-affine-basis.md).
 
+## 2026-12-31 exp-386 InvSqrt two-bit Step-A guard
+
+The local source-generated `gA=2` build saves 10 static Toffolis but adds one qubit, worsening cost by **690.55**. Exact rewrite and sampled boundary-aware phase checks pass, but this is not a full official verifier run. See the [receipt](2026-12-31-exp386-invsqrt-ga2-screen.json), [experiment](../experiments/exp-386-invsqrt-structural-screen/README.md), and [run log](../log/2026-12-31-exp386-invsqrt-ga2-screen.md).
+
 ## 2026-12-31 exp-378 public code sweep
 
 Recent and score-sorted public-code searches found no saved candidate leaderboard result above the team reference. The closest is Moranzavdi's local default-sample 34.03356888, below 34.03365; other logs are incomplete or lower. Raw notebook snapshots have unconfirmed individual licenses and remain excluded from the public Git package. See the [audit](../experiments/exp-378-kaggle-public-code-sweep/audit.md), [receipt](../experiments/exp-378-kaggle-public-code-sweep/eval_receipt.json), and [run log](../log/2026-12-31-exp378-kaggle-public-code-sweep.md).

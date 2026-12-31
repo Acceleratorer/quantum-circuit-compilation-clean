@@ -1,0 +1,5 @@
+out/
+*.kmb
+*.npz
+*.npy
+*.pkl

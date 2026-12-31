@@ -1,0 +1,12 @@
+gA=1: tables 37.4s
+gA=1: calibration worst 0.9999059628540141 margin 73111258.0 nrot 44 (134.6s)
+gA=1: windows A {'A': 10, 'B': 19}, wcb [2, 2, 2, 2, 2, 2]
+gA=1: raw build {'Q': 92, 'toffoli_sampled_mean': 1312.8623046875, 't': 1.0, 'rot': 44.0, 'max_toffoli': 1324, 'C': 1628.1878714213735, 'cost': 149793.28417076636, 'ratio': 13.864267982453281, 'peak': (92, 'B add n=21'), 'sha256': 'c97569f50d762f1166c827d2568099af097d5b1e961566caf245687ba7caea66'} (187.9s)
+gA=1: exact pass {'ccx_del': 8, 'ccx_cx': 1, 'ccz_del': 0, 'ccz_cz': 0, 'cswap_del': 0, 'cswap_swap': 0} (212.0s)
+gA=1: final {'Q': 92, 'toffoli_sampled_mean': 1303.8623046875, 't': 1.0, 'rot': 44.0, 'max_toffoli': 1315, 'C': 1619.1878714213735, 'cost': 148965.28417076636, 'ratio': 13.941330325893729, 'sha256': 'ff629b0925ebfce1e7da166f895b1105332e7edebe26f359deb32f7c942b5917'} (212.2s)
+gA=2: tables 0.2s
+gA=2: calibration worst 0.9999059628540141 margin 73111258.0 nrot 44 (3.2s)
+gA=2: windows A {'A': 10, 'B': 19}, wcb [2, 2, 2, 2, 2, 2]
+gA=2: raw build {'Q': 93, 'toffoli_sampled_mean': 1302.876953125, 't': 1.0, 'rot': 44.0, 'max_toffoli': 1314, 'C': 1618.2025198588735, 'cost': 150492.83434687523, 'ratio': 13.799821385039941, 'peak': (93, 'B add n=21'), 'sha256': '4477b1dd64b8c27ba25d9cd0679821d5f09d4878e248b6dee15d3cdc213843c9'} (54.4s)
+gA=2: exact pass {'ccx_del': 8, 'ccx_cx': 1, 'ccz_del': 0, 'ccz_cz': 0, 'cswap_del': 0, 'cswap_swap': 0} (76.6s)
+gA=2: final {'Q': 93, 'toffoli_sampled_mean': 1293.876953125, 't': 1.0, 'rot': 44.0, 'max_toffoli': 1305, 'C': 1609.2025198588735, 'cost': 149655.83434687523, 'ratio': 13.877001473271626, 'sha256': '085288a30c517beabd93bfc91c6d692babc28335608e646e0df439586cb7dae6'} (76.8s)
