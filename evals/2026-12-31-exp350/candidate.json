@@ -7,6 +7,12 @@
   "source_kernel": "atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler",
   "source_kernel_url": "https://www.kaggle.com/code/atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler",
   "source_license": "Apache-2.0",
+  "provenance": {
+    "classification": "public_compiled_circuit_leaderboard_probe",
+    "repo_source_owned": false,
+    "generator_integrated_into_tracked_repo": false,
+    "prize_eligibility_claimed": false
+  },
   "source_archive_sha256": "ece2573cfb16b389de5cec400298febbbf828143f923040be299f1d39335ac7a",
   "dqi_source_archive_sha256": "15efc0fb6e60de2e6229b08bcd3930494e2a6cbdab7578a2964566470cd609a1",
   "archive_sha256": "147ed1b9b0c3851dfbddf62810946361a2aa5027828e4e0569fd386d85541690",
@@ -103,5 +109,5 @@
     "additional_submission_while_pending": false,
     "restricted_content_inspected": false
   },
-  "notes": "Kaggle also lists ref 60762741 as PENDING with a separate kozykappa description. It is not attributed to exp350. No duplicate exp350 submission was made."
+  "notes": "The DQI was taken from public notebook output and is not yet reproducible from a generator integrated into the tracked repo. Kaggle also lists ref 60762741 as PENDING with a separate kozykappa description. It is not attributed to exp350. No duplicate exp350 submission was made."
 }
