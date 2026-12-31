@@ -1,0 +1,75 @@
+{
+  "experiment": "exp-394",
+  "status": "PASS_DEGREE1_TWO_PAYLOAD_MAP_ONLY",
+  "scope": "Native reversible GF(2^12) circuit for the degree-one polynomial analogue D,N <-> D,H; not the degree-17 #246 bridge and not a full DQI prefix.",
+  "field": {
+    "degree": 12,
+    "modulus": "0x1053"
+  },
+  "toy_layout": {
+    "D_words": 3,
+    "N_words": 3,
+    "H_words": 3,
+    "data_qubits": 72,
+    "polynomial_degrees": {
+      "A": 1,
+      "B": 1,
+      "P0": 1,
+      "P1": 0
+    },
+    "identity_extension": "If rho=A(b0)=0, leave all three N words unchanged.",
+    "legal_map": "H=(q0,T,U)=(p1,p2/rho,(p0+b0*p1)/rho), where N=(p0^2,p2^2,p1^2).",
+    "inverse_map": "p1=q0, p2=rho*T, p0=rho*U+b0*q0; N=(p0^2,p2^2,p1^2)."
+  },
+  "checks": {
+    "input_cases": 96,
+    "valid_locator_cases": 90,
+    "invalid_locator_cases": 6,
+    "forward_matches_model": true,
+    "inverse_matches_model": true,
+    "model_roundtrip_restores_all_inputs": true,
+    "roundtrip_restores_all_inputs": true,
+    "encode_scratch_clean": true,
+    "inverse_scratch_clean": true,
+    "roundtrip_scratch_clean": true,
+    "encode_phase_flips": 0,
+    "inverse_phase_flips": 0,
+    "roundtrip_phase_flips": 0
+  },
+  "native_circuits": {
+    "encode": {
+      "kmb": "degree1_dnh_encode.kmb",
+      "sha256": "d6d2d68179fc0803d01e12d7e46c96193d56b705de1e2cf66a703947615666f6",
+      "Q": 115,
+      "extra_qubits_over_72_data": 43,
+      "static_paid_toffolis": 711,
+      "mean_dynamic_toffolis_on_sample": 711.0,
+      "operations": 13344
+    },
+    "inverse": {
+      "kmb": "degree1_dnh_inverse.kmb",
+      "sha256": "0c6b917e541343dc2f47768910497729a6003ab5f6d2bb31fa6793f569a8797d",
+      "Q": 115,
+      "extra_qubits_over_72_data": 43,
+      "static_paid_toffolis": 639,
+      "mean_dynamic_toffolis_on_sample": 639.0,
+      "operations": 13314
+    },
+    "encode_then_decode": {
+      "kmb": "degree1_dnh_encode_roundtrip.kmb",
+      "sha256": "1b37efa4afdf472a9b2b70c51a25c92ed1b282e25936738c0e236607f7e1cc54",
+      "Q": 115,
+      "extra_qubits_over_72_data": 43,
+      "static_paid_toffolis": 1350,
+      "mean_dynamic_toffolis_on_sample": 1350.0,
+      "operations": 26658
+    }
+  },
+  "resource_gate": {
+    "full_degree17_target_Q": 900,
+    "full_degree17_prefix_budget_mean_toffolis_per_direction": 70660,
+    "full_degree17_workspace_budget_qubits": 60,
+    "toy_Q_is_not_a_full_target_estimate": true,
+    "decision": "This demonstrates the two-payload map and clean controls only at polynomial degree one. It does not establish the degree-17 fused Dialog schedule, its Q, or its score cost."
+  }
+}
