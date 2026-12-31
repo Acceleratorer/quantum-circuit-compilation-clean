@@ -1,0 +1,183 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "yeoyunsianggeremie/sentence-t5-base-hf",
+    "title": "sentence-t5-base-hf",
+    "size": 855034957,
+    "lastUpdated": "2024-02-29T14:13:42.140000",
+    "downloadCount": 213,
+    "voteCount": 20,
+    "usabilityRating": 0.1875
+  },
+  {
+    "ref": "yeoyunsianggeremie/codeforces-code-dataset",
+    "title": "Codeforces source code submissions dataset",
+    "size": 112254108,
+    "lastUpdated": "2023-05-29T13:16:06.963000",
+    "downloadCount": 1140,
+    "voteCount": 33,
+    "usabilityRating": 0.8125
+  },
+  {
+    "ref": "yeoyunsianggeremie/deepseek-coder-7b-instruct-v1-5",
+    "title": "deepseek-coder-7b-instruct-v1.5",
+    "size": 10967194102,
+    "lastUpdated": "2024-05-21T10:36:09.230000",
+    "downloadCount": 151,
+    "voteCount": 4,
+    "usabilityRating": 0.3125
+  },
+  {
+    "ref": "yeoyunsianggeremie/modernbert",
+    "title": "ModernBERT",
+    "size": 9918281759,
+    "lastUpdated": "2024-12-20T10:32:22.210000",
+    "downloadCount": 192,
+    "voteCount": 1,
+    "usabilityRating": 0.625
+  },
+  {
+    "ref": "yeoyunsianggeremie/ps5e1-impute-missing-target",
+    "title": "PS5E1 Impute Missing Target",
+    "size": 953709,
+    "lastUpdated": "2025-01-30T11:03:04.910000",
+    "downloadCount": 24,
+    "voteCount": 0,
+    "usabilityRating": 0.1764706
+  },
+  {
+    "ref": "yeoyunsianggeremie/casperhansen-deepseek-r1-distill-qwen-7b-awq",
+    "title": "casperhansen-deepseek-r1-distill-qwen-7b-awq",
+    "size": 4812677847,
+    "lastUpdated": "2025-02-20T11:31:14.017000",
+    "downloadCount": 9,
+    "voteCount": 0,
+    "usabilityRating": 0.1875
+  },
+  {
+    "ref": "yeoyunsianggeremie/qwen2-5-14b-instruct-awq",
+    "title": "Qwen2.5-14B-Instruct-AWQ",
+    "size": 8592358704,
+    "lastUpdated": "2024-11-09T14:04:28.493000",
+    "downloadCount": 11,
+    "voteCount": 0,
+    "usabilityRating": 0.3125
+  },
+  {
+    "ref": "yeoyunsianggeremie/most-popular-python-projects-on-github-2018-2023",
+    "title": "Most Popular Python Projects on GitHub (2018-)",
+    "size": 14095145,
+    "lastUpdated": "2024-02-03T05:12:19.763000",
+    "downloadCount": 994,
+    "voteCount": 59,
+    "usabilityRating": 1
+  },
+  {
+    "ref": "yeoyunsianggeremie/mistral-7b-instruct-v0-2",
+    "title": "Mistral-7B-Instruct-v0.2",
+    "size": 11466039780,
+    "lastUpdated": "2024-03-06T07:35:19.543000",
+    "downloadCount": 154,
+    "voteCount": 3,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "yeoyunsianggeremie/pii-detection-models",
+    "title": "PII Detection | Models",
+    "size": 30693146383,
+    "lastUpdated": "2024-04-17T14:43:19.410000",
+    "downloadCount": 185,
+    "voteCount": 0,
+    "usabilityRating": 0.5
+  },
+  {
+    "ref": "yeoyunsianggeremie/gte-base-en-v1-5",
+    "title": "gte-base-en-v1.5",
+    "size": 1552555730,
+    "lastUpdated": "2024-11-07T05:07:47.603000",
+    "downloadCount": 9,
+    "voteCount": 1,
+    "usabilityRating": 0.4375
+  },
+  {
+    "ref": "yeoyunsianggeremie/casperhansen-deepseek-r1-distill-qwen-32b-awq",
+    "title": "casperhansen-deepseek-r1-distill-qwen-32b-awq",
+    "size": 17107145701,
+    "lastUpdated": "2025-02-23T12:23:16.653000",
+    "downloadCount": 106,
+    "voteCount": 0,
+    "usabilityRating": 0.4375
+  },
+  {
+    "ref": "yeoyunsianggeremie/piidd-postprocessing-helpers",
+    "title": "PIIDD | Postprocessing Helpers",
+    "size": 3154,
+    "lastUpdated": "2024-04-22T15:25:58.657000",
+    "downloadCount": 16,
+    "voteCount": 0,
+    "usabilityRating": 0.0
+  },
+  {
+    "ref": "yeoyunsianggeremie/language-tool-python-2-7-1",
+    "title": "language_tool_python-2.7.1 offline install",
+    "size": 225223334,
+    "lastUpdated": "2023-11-07T12:54:31.733000",
+    "downloadCount": 63,
+    "voteCount": 6,
+    "usabilityRating": 0.3125
+  },
+  {
+    "ref": "yeoyunsianggeremie/s3e19-top-public-notebook-submissions",
+    "title": "S3E19 Top Public Notebook Submissions",
+    "size": 2698476,
+    "lastUpdated": "2023-08-02T09:10:10.430000",
+    "downloadCount": 590,
+    "voteCount": 19,
+    "usabilityRating": 0.9411765
+  },
+  {
+    "ref": "yeoyunsianggeremie/snowflake-arctic-embedding-models",
+    "title": "snowflake-arctic-embedding-models",
+    "size": 8712948819,
+    "lastUpdated": "2024-11-07T04:13:29.063000",
+    "downloadCount": 81,
+    "voteCount": 15,
+    "usabilityRating": 0.6875
+  },
+  {
+    "ref": "yeoyunsianggeremie/sentence-transformers-2-4-0",
+    "title": "sentence-transformers-2.4.0",
+    "size": 139695,
+    "lastUpdated": "2024-02-29T13:57:50.917000",
+    "downloadCount": 121,
+    "voteCount": 12,
+    "usabilityRating": 0.4375
+  },
+  {
+    "ref": "yeoyunsianggeremie/qwen2-5-32b-instruct-awq-finetuned",
+    "title": "Qwen2.5-32B-Instruct-AWQ-finetuned",
+    "size": 17045890010,
+    "lastUpdated": "2024-12-10T02:31:20.530000",
+    "downloadCount": 45,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "yeoyunsianggeremie/csiro-snow-augmentations",
+    "title": "csiro-snow-augmentations",
+    "size": 374507287,
+    "lastUpdated": "2026-01-29T04:27:55.270000",
+    "downloadCount": 4,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "yeoyunsianggeremie/optiver-stream-data-cv",
+    "title": "Optiver | Stream Data CV",
+    "size": 31558181,
+    "lastUpdated": "2023-11-20T12:45:41.857000",
+    "downloadCount": 170,
+    "voteCount": 4,
+    "usabilityRating": 0.3529412
+  }
+]

@@ -2,6 +2,14 @@
 
 This directory separates local verifier estimates from Kaggle results.
 
+## 2026-12-31 18:00:03 UTC leaderboard
+
+Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **500 / 6,173 ranked teams**; Entangled Team leads at **38.57265**, a **4.53900** gap. See the [leaderboard receipt](2026-12-31-live-leaderboard-180003Z.json), [raw CSV](leaderboard-2026-12-31T180003Z.csv), and [run log](../log/2026-12-31-leaderboard-180003Z.md).
+
+## 2026-12-31 exp-371 public search of the leading team
+
+The current leaderboard has one team above 38. Owner-filtered Kaggle CLI searches found no current-score public kernel or model for the five members; the only relevant public artifact is a Tony Li bundle labeled **32.85306**, below our 34.03365 reference, and its saved log has no official verifier result. See the [audit](../experiments/exp-371-current-top-team-public-artifact-search/audit.md), [receipt](../experiments/exp-371-current-top-team-public-artifact-search/eval_receipt.json), and [run log](../log/2026-12-31-exp371-current-top-team-public-artifact-search.md).
+
 ## 2026-12-31 17:51:57 UTC leaderboard
 
 Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **499 / 6,172 ranked teams**; Entangled Team leads at **38.57265**, a **4.53900** gap. See the [leaderboard receipt](2026-12-31-live-leaderboard-175157Z.json), [raw CSV](leaderboard-2026-12-31T175157Z.csv), and [run log](../log/2026-12-31-leaderboard-175157Z.md).

@@ -1,0 +1,38 @@
+receipt_id=exp371-top-team-public-artifact-search-20261231T181050Z
+collected_at_utc=2026-12-31T18:10:50Z
+
+Read-only discovery commands:
+- kaggle competitions leaderboard google-verifiable-quantum-circuit-compilation --download --path <exp-371> --quiet
+- kaggle kernels list --competition google-verifiable-quantum-circuit-compilation --page-size 100 --format json
+- For each leaderboard-listed member: `kaggle kernels list --user <member> --page-size 100 --format json`
+- For each leaderboard-listed member: `kaggle datasets list --user <member> --page-size 100 --format json`
+- For each leaderboard-listed member: `kaggle models list --owner <member> --page-size 100 --format json`
+
+Targeted public-source retrieval:
+- kaggle kernels pull tonylica/quantum-ai-32-85306-ready --path <source-dir> --metadata
+- kaggle kernels output tonylica/quantum-ai-32-85306-ready --path <output-dir> --quiet
+- kaggle datasets files tonylica/quantum-ai-32-85306-task-generators --format json
+- kaggle datasets files tonylica/quantum-ai-32-85306-ready-input --format json
+- kaggle datasets metadata tonylica/quantum-ai-32-85306-task-generators --path <metadata-dir>
+- kaggle datasets metadata tonylica/quantum-ai-32-85306-ready-input --path <metadata-dir>
+
+Leaderboard evidence:
+- Downloaded full CSV from ZIP entry `google-verifiable-quantum-circuit-compilation-publicleaderboard-2026-12-31T18:00:03.csv`.
+- Parsed 6,173 rows; only one score exceeds 38.
+- Rank 1: `Entangled Team` (team 17180610), 38.57265; members `jackvd,jsday96,maciejsypetkowski,tonylica,yeoyunsianggeremie`.
+- Rank 2: `Cong Lu`, 37.68415.
+
+Owner-search evidence:
+- `jackvd` and `maciejsypetkowski`: kernel/dataset query response `Not found`; model query response `No models found`.
+- `jsday96`: 4 kernels, 20 datasets, 2 models; none of the returned artifact names matched VQCC.
+- `tonylica`: 30 kernels, 13 datasets, no models; the only VQCC artifact is the older `Quantum AI 32.85306 Ready` notebook.
+- `yeoyunsianggeremie`: 49 kernels, 20 datasets, 28 models; none of the returned artifact names matched VQCC.
+
+Relevant saved output excerpt from Tony Li's public notebook:
+Verified 88 generator files.
+... dqi.kmb  69,782,188 instructions  SHA-256 4b5721411adc239f61fc11c773a2358b75dfe7cb15586efae4f0459c77d77e52
+Verified 18 scientific files in .../build
+submission.zip: all 18 release files matched; 77,892,097 bytes.
+ZIP SHA-256: 3843ec742064b17cd25235eaaf2630b5c7bbe2e7a3b2f6c7f791f285334ae6d5
+
+The downloaded ZIP matches that SHA. Its `dqi.kmb` member independently hashes to the old donor SHA above. The saved output log has no official verifier result or score. The notebook's title/release label is 32.85306; this audit did not rerun the generator or verifier and made no submission.

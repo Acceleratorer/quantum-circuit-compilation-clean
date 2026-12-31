@@ -1,0 +1,31 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "jsday96/multi-context-students",
+    "title": "Multi context students",
+    "author": "James Day",
+    "lastRunTime": "2024-01-22T06:03:55.007000",
+    "totalVotes": 53
+  },
+  {
+    "ref": "jsday96/polymers-tabular-bert-unimol",
+    "title": "Polymers | Tabular + BERT + UniMol",
+    "author": "James Day",
+    "lastRunTime": "2025-09-15T12:19:48.600000",
+    "totalVotes": 42
+  },
+  {
+    "ref": "jsday96/mcts-multi-isotonic-ensemble-2",
+    "title": "MCTS | Multi isotonic ensemble (2)",
+    "author": "James Day",
+    "lastRunTime": "2025-08-13T14:36:27.393000",
+    "totalVotes": 29
+  },
+  {
+    "ref": "jsday96/parkinsons-overlapping-se-unet-frequency-domain",
+    "title": "Parkinsons Overlapping SE-UNet - Frequency Domain",
+    "author": "James Day",
+    "lastRunTime": "2023-06-08T04:25:00.370000",
+    "totalVotes": 15
+  }
+]

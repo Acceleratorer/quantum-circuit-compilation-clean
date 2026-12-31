@@ -1,0 +1,28 @@
+{
+  "checked_utc": "2026-12-31T18:10:50Z",
+  "captured_utc": "2026-12-31T18:00:03Z",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "source": "Kaggle CLI full public leaderboard download",
+  "row_count": 6173,
+  "ranked_team_count": 6173,
+  "leader": {
+    "rank": 1,
+    "team_id": 17180610,
+    "team_name": "Entangled Team",
+    "score": 38.57265
+  },
+  "our_team": {
+    "rank": 500,
+    "team_id": 17349145,
+    "team_name": "AnhBaChaCu",
+    "team_member_usernames": [
+      "accelra",
+      "finnvnoi"
+    ],
+    "score": 34.03365,
+    "submission_count": 120
+  },
+  "gap_to_leader": 4.539,
+  "raw_csv": "leaderboard-2026-12-31T180003Z.csv",
+  "raw_csv_sha256": "2ab9db5e52b90786966487993e4e38e7bf731bf6edbc36400849fd38d7661917"
+}

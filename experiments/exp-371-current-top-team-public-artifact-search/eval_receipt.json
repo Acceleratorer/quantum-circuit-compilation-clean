@@ -1,0 +1,85 @@
+{
+  "receipt_id": "exp371-top-team-public-artifact-search-20261231T181050Z",
+  "created_at_utc": "2026-12-31T18:10:50Z",
+  "kind": "public_artifact_search",
+  "leaderboard": {
+    "competition": "google-verifiable-quantum-circuit-compilation",
+    "source": "Kaggle CLI full leaderboard download",
+    "snapshot_entry": "google-verifiable-quantum-circuit-compilation-publicleaderboard-2026-12-31T18:00:03.csv",
+    "archive_path": "snapshots/google-verifiable-quantum-circuit-compilation.zip",
+    "archive_sha256": "16a02c17a2f51fdc54d097c985b541c3e4c54d3f3ed12f9749e5b78d3f758e0f",
+    "csv_path": "snapshots/leaderboard.csv",
+    "csv_sha256": "2ab9db5e52b90786966487993e4e38e7bf731bf6edbc36400849fd38d7661917",
+    "rows": 6173,
+    "teams_over_score_38": 1,
+    "top_team": {
+      "rank": 1,
+      "team_id": "17180610",
+      "name": "Entangled Team",
+      "score": 38.57265,
+      "members": [
+        "jackvd",
+        "jsday96",
+        "maciejsypetkowski",
+        "tonylica",
+        "yeoyunsianggeremie"
+      ]
+    },
+    "second_team": {
+      "rank": 2,
+      "name": "Cong Lu",
+      "score": 37.68415
+    }
+  },
+  "owner_search": {
+    "surfaces": ["public Kaggle kernels", "public datasets", "public models"],
+    "member_results": {
+      "jackvd": "Kernel/dataset owner queries returned Not found; model query returned No models found.",
+      "jsday96": "4 public kernels, 20 public datasets, 2 public models; no VQCC artifact surfaced.",
+      "maciejsypetkowski": "Kernel/dataset owner queries returned Not found; model query returned No models found.",
+      "tonylica": "30 public kernels, 13 public datasets, no public models; one older VQCC kernel labeled 32.85306.",
+      "yeoyunsianggeremie": "49 public kernels, 20 public datasets, 28 public models; no VQCC artifact surfaced."
+    },
+    "raw_inventory_dir": "snapshots/owner-inventories"
+  },
+  "public_artifact": {
+    "kernel_url": "https://www.kaggle.com/code/tonylica/quantum-ai-32-85306-ready",
+    "kernel_id": "tonylica/quantum-ai-32-85306-ready",
+    "kernel_id_no": 146287217,
+    "kernel_last_run": "2026-11-21T00:32:25.477000",
+    "kernel_metadata_path": "sources/tonylica-quantum-ai-32-85306-ready/kernel-metadata.json",
+    "kernel_metadata_sha256": "0a509c91c6203422581366eea9c611e945433cc4c28d868799e768b3bbaafb87",
+    "notebook_path": "sources/tonylica-quantum-ai-32-85306-ready/quantum-ai-32-85306-ready.ipynb",
+    "notebook_sha256": "dc6a37a9721e74e54420cda70ab9f2b3381ec76c3ddaecf84f089f32cf677cd6",
+    "saved_output_log_path": "sources/tonylica-quantum-ai-32-85306-ready/output/quantum-ai-32-85306-ready.log",
+    "saved_output_log_sha256": "b002b746828ea0b3bf10a2399885bb27c1e7ed29d74daf5010a65c1f6aee922a",
+    "submission_bundle_path": "public notebook output (bundle verified, not retained in repository)",
+    "submission_bundle_bytes": 77892097,
+    "submission_bundle_sha256": "3843ec742064b17cd25235eaaf2630b5c7bbe2e7a3b2f6c7f791f285334ae6d5",
+    "submission_bundle_retained_in_repository": false,
+    "bundle_members": 18,
+    "dqi_member_bytes": 617641621,
+    "dqi_member_sha256": "4b5721411adc239f61fc11c773a2358b75dfe7cb15586efae4f0459c77d77e52",
+    "dqi_instruction_count_reported": 69782188,
+    "release_score_label": 32.85306,
+    "official_verifier_result_in_saved_log": false
+  },
+  "reproducibility_and_license": {
+    "generator_dataset_url": "https://www.kaggle.com/datasets/tonylica/quantum-ai-32-85306-task-generators/versions/2",
+    "generator_dataset_license": "Apache-2.0",
+    "generator_dataset_metadata_sha256": "e0d52ad5d3a69afbc92bf184805f184baa0285325f3515a38a7834ecb23c63e8",
+    "generator_dataset_size_bytes": 83860442,
+    "notebook_log_reports_generator_files_verified": 88,
+    "notebook_log_reports_release_files_verified": 18,
+    "ready_input_dataset_license": "other",
+    "candidate_bytes_reproduced_from_saved_output": true,
+    "generator_rerun_by_this_audit": false,
+    "official_verifier_run_by_this_audit": false
+  },
+  "assessment": {
+    "score_improving_public_candidate_found": false,
+    "current_working_portfolio_reference_score": 34.03365,
+    "reason": "The only relevant public kernel is labeled 32.85306, predates the current top score, and its DQI payload matches the historical donor hash. Its saved output log has no official verifier result.",
+    "submission_made": false
+  }
+}

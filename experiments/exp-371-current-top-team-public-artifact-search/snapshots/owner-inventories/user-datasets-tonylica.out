@@ -1,0 +1,120 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "tonylica/quantum-ai-32-85306-task-generators",
+    "title": "Quantum AI 32.85306 Task Generators",
+    "size": 83860442,
+    "lastUpdated": "2026-11-21T00:24:54.480000",
+    "downloadCount": 18527,
+    "voteCount": 1,
+    "usabilityRating": 0.47058824
+  },
+  {
+    "ref": "tonylica/birdclef-2026-model",
+    "title": "BirdCLEF-2026-model",
+    "size": 708936953,
+    "lastUpdated": "2026-05-26T20:16:51.037000",
+    "downloadCount": 651,
+    "voteCount": 6,
+    "usabilityRating": 0.29411766
+  },
+  {
+    "ref": "tonylica/birdclef2026-portable-pack",
+    "title": "tonylica/birdclef2026-portable-pack",
+    "size": 845680907,
+    "lastUpdated": "2026-05-29T17:25:45.447000",
+    "downloadCount": 68,
+    "voteCount": 0,
+    "usabilityRating": 0.4117647
+  },
+  {
+    "ref": "tonylica/vsdetection-packages-offline-installer-only",
+    "title": "VSDetection Packages - Offline Installer Only",
+    "size": 53118839,
+    "lastUpdated": "2026-01-09T21:29:50.893000",
+    "downloadCount": 63,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "tonylica/google-neurogolf-2026-public",
+    "title": "google-neurogolf-2026-public",
+    "size": 973908,
+    "lastUpdated": "2026-04-24T16:05:51.687000",
+    "downloadCount": 547,
+    "voteCount": 2,
+    "usabilityRating": 0.4375
+  },
+  {
+    "ref": "tonylica/awesome-chatgpt-prompts-112k-stars-in-github",
+    "title": "awesome-chatgpt-prompts 112k stars in github",
+    "size": 27819,
+    "lastUpdated": "2024-10-16T01:52:30.707000",
+    "downloadCount": 93,
+    "voteCount": 4,
+    "usabilityRating": 0.5882353
+  },
+  {
+    "ref": "tonylica/immigration-to-canada-by-countries-1980-2024",
+    "title": "Immigration to Canada by countries 1980-2024",
+    "size": 17470,
+    "lastUpdated": "2024-10-15T19:33:46.960000",
+    "downloadCount": 104,
+    "voteCount": 0,
+    "usabilityRating": 0.5294118
+  },
+  {
+    "ref": "tonylica/google-code-golf-2025-submit",
+    "title": "google-code-golf-2025-submit",
+    "size": 113932,
+    "lastUpdated": "2025-11-04T17:34:36.960000",
+    "downloadCount": 915,
+    "voteCount": 14,
+    "usabilityRating": 0.9411765
+  },
+  {
+    "ref": "tonylica/vesuvius-challenge-surface-detection-model",
+    "title": "vesuvius-challenge-surface-detection-model",
+    "size": 2249111118,
+    "lastUpdated": "2026-01-08T16:56:03.573000",
+    "downloadCount": 9,
+    "voteCount": 0,
+    "usabilityRating": 0.1875
+  },
+  {
+    "ref": "tonylica/selective-attention-through-connector-tracing",
+    "title": "Selective Attention Through Connector Tracing",
+    "size": 26434561,
+    "lastUpdated": "2026-04-15T15:02:10.827000",
+    "downloadCount": 7,
+    "voteCount": 0,
+    "usabilityRating": 0.29411766
+  },
+  {
+    "ref": "tonylica/vesuvius-inference-package",
+    "title": "vesuvius-inference-package",
+    "size": 3045497135,
+    "lastUpdated": "2026-03-05T18:09:16.273000",
+    "downloadCount": 49,
+    "voteCount": 0,
+    "usabilityRating": 0.3125
+  },
+  {
+    "ref": "tonylica/quantum-ai-32-85306-ready-input",
+    "title": "Quantum AI 32.85306 Ready Input",
+    "size": 65064578,
+    "lastUpdated": "2026-11-20T23:12:52.460000",
+    "downloadCount": 248,
+    "voteCount": 0,
+    "usabilityRating": 0.375
+  },
+  {
+    "ref": "tonylica/gpt-oss-20b-red-team-attack-evaluation-results",
+    "title": "GPT-OSS-20B Red Team Attack Evaluation Results",
+    "size": 241118,
+    "lastUpdated": "2025-08-24T02:45:19.520000",
+    "downloadCount": 15,
+    "voteCount": 0,
+    "usabilityRating": 0.11764706
+  }
+]

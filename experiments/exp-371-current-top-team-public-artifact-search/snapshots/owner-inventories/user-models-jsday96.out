@@ -1,0 +1,17 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "id": 443607,
+    "ref": "jsday96/codebert-base",
+    "title": "codebert-base",
+    "subtitle": "",
+    "author": "James Day"
+  },
+  {
+    "id": 335481,
+    "ref": "jsday96/ssd-1b",
+    "title": "SSD-1B",
+    "subtitle": "",
+    "author": "James Day"
+  }
+]

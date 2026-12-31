@@ -1,0 +1,3 @@
+# 2026-12-31 — exp-371 current top-team public artifact search
+
+Read-only Kaggle CLI inventories covered public kernels, datasets, and models for all five members of the leaderboard-leading team. No current-score public circuit or model surfaced. The only relevant artifact found is Tony Li's older 32.85306 notebook bundle; its DQI member matches a historical donor hash, and the saved output log has no official verifier result. The bundle's source files and hashes are recorded; no candidate or submission resulted. See the [audit](../experiments/exp-371-current-top-team-public-artifact-search/audit.md) and [receipt](../experiments/exp-371-current-top-team-public-artifact-search/eval_receipt.json).

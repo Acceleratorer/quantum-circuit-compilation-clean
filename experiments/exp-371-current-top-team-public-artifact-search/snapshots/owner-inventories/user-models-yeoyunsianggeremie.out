@@ -1,0 +1,199 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "id": 505643,
+    "ref": "yeoyunsianggeremie/csiro-models",
+    "title": "csiro-models",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 560323,
+    "ref": "yeoyunsianggeremie/internvit",
+    "title": "internvit",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 494969,
+    "ref": "yeoyunsianggeremie/timm-models",
+    "title": "timm-models",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 430822,
+    "ref": "yeoyunsianggeremie/bge-m3",
+    "title": "bge-m3",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 591816,
+    "ref": "yeoyunsianggeremie/qwen3-4b-instruct-2507",
+    "title": "qwen3-4b-instruct-2507",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 357530,
+    "ref": "yeoyunsianggeremie/google-siglipl-p16-384",
+    "title": "google-siglipl-p16-384",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 553906,
+    "ref": "yeoyunsianggeremie/timm-models-mega",
+    "title": "timm-models-mega",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 554129,
+    "ref": "yeoyunsianggeremie/dinov3-vit-7b-bf16",
+    "title": "dinov3-vit-7b-bf16",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 358060,
+    "ref": "yeoyunsianggeremie/siglip-2",
+    "title": "siglip-2",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 517648,
+    "ref": "yeoyunsianggeremie/nvidia-gpt-oss-120b-eagle3",
+    "title": "nvidia-gpt-oss-120b-Eagle3",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 518048,
+    "ref": "yeoyunsianggeremie/depth-anything-3",
+    "title": "depth-anything-3",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 420278,
+    "ref": "yeoyunsianggeremie/mdc-seqcls",
+    "title": "mdc-seqcls",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 433242,
+    "ref": "yeoyunsianggeremie/mdc-prisec",
+    "title": "MDC-PriSec",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 257652,
+    "ref": "yeoyunsianggeremie/casperhansen-deepseek-r1-distill",
+    "title": "casperhansen-deepseek-r1-distill",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 349992,
+    "ref": "yeoyunsianggeremie/tifa-sft",
+    "title": "TIFA-SFT",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 348522,
+    "ref": "yeoyunsianggeremie/sana-1.5",
+    "title": "Sana-1.5",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 358076,
+    "ref": "yeoyunsianggeremie/siglip-1",
+    "title": "siglip-1",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 358831,
+    "ref": "yeoyunsianggeremie/clip",
+    "title": "clip",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 353381,
+    "ref": "yeoyunsianggeremie/sdxl-flash-mini",
+    "title": "SDXL-Flash-Mini",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 278680,
+    "ref": "yeoyunsianggeremie/processrewardmodels",
+    "title": "ProcessRewardModels",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 269184,
+    "ref": "yeoyunsianggeremie/aimo-sft-7b",
+    "title": "aimo-sft-7b",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 429087,
+    "ref": "yeoyunsianggeremie/mistral-nemo-2407-instruct-awq",
+    "title": "Mistral-Nemo-2407-Instruct-AWQ",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 284153,
+    "ref": "yeoyunsianggeremie/aimo2-merged-models",
+    "title": "aimo2-merged-models",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 273714,
+    "ref": "yeoyunsianggeremie/7b-grpo-v2-12288",
+    "title": "7b-grpo-v2-12288",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 274063,
+    "ref": "yeoyunsianggeremie/14b-grpo-v2-12288",
+    "title": "14b-grpo-v2-12288",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 641616,
+    "ref": "yeoyunsianggeremie/hypernova-60b-2602",
+    "title": "hypernova-60b-2602",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 640553,
+    "ref": "yeoyunsianggeremie/gpt-oss-puzzle-88b-nvidia",
+    "title": "gpt-oss-puzzle-88b-nvidia",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  },
+  {
+    "id": 280505,
+    "ref": "yeoyunsianggeremie/aimo-verl-grpo",
+    "title": "AIMO-verl-GRPO",
+    "subtitle": "",
+    "author": "Geremie Yeo"
+  }
+]

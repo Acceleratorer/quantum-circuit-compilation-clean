@@ -1,0 +1,104 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+Next Page Token = CfDJ8PuP8sJaPsBCibH8WOYNHUKUADb8w5dhGBrDLWyldt-ml_oZPMs0JDvuDKyBQsJ7WnrRHkGZQ_lln3jkTBQ4I21RAPrt8JKM6uZdaRC6vjZ_CjHcpBADZ4WLk0CuZimafmZavUOBcXpCLT4juVIZ6FBhuiADHnc
+[
+  {
+    "name": "README.md",
+    "size": 1411,
+    "creationDate": "2026-11-21T00:24:56.382000"
+  },
+  {
+    "name": "chemistry/README.md",
+    "size": 3018,
+    "creationDate": "2026-11-21T00:24:56.396000"
+  },
+  {
+    "name": "chemistry/SHA256SUMS",
+    "size": 1286,
+    "creationDate": "2026-11-21T00:24:56.382000"
+  },
+  {
+    "name": "chemistry/build.py",
+    "size": 3066,
+    "creationDate": "2026-11-21T00:24:56.450000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_0.kmx",
+    "size": 418679,
+    "creationDate": "2026-11-21T00:24:56.459000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_1.kmx",
+    "size": 412165,
+    "creationDate": "2026-11-21T00:24:56.447000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_10.kmx",
+    "size": 302964,
+    "creationDate": "2026-11-21T00:24:56.461000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_11.kmx",
+    "size": 412305,
+    "creationDate": "2026-11-21T00:24:56.464000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_12.kmx",
+    "size": 297797,
+    "creationDate": "2026-11-21T00:24:56.471000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_13.kmx",
+    "size": 293018,
+    "creationDate": "2026-11-21T00:24:56.489000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_14.kmx",
+    "size": 293577,
+    "creationDate": "2026-11-21T00:24:56.480000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_2.kmx",
+    "size": 305025,
+    "creationDate": "2026-11-21T00:24:56.494000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_3.kmx",
+    "size": 303546,
+    "creationDate": "2026-11-21T00:24:56.592000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_4.kmx",
+    "size": 304692,
+    "creationDate": "2026-11-21T00:24:56.592000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_5.kmx",
+    "size": 411963,
+    "creationDate": "2026-11-21T00:24:56.583000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_6.kmx",
+    "size": 301233,
+    "creationDate": "2026-11-21T00:24:56.574000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_7.kmx",
+    "size": 412454,
+    "creationDate": "2026-11-21T00:24:56.580000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_8.kmx",
+    "size": 294915,
+    "creationDate": "2026-11-21T00:24:56.577000"
+  },
+  {
+    "name": "chemistry/loaders_kmx/angle_k_9.kmx",
+    "size": 302928,
+    "creationDate": "2026-11-21T00:24:56.572000"
+  },
+  {
+    "name": "chemistry/parameters/H1_I.tsv",
+    "size": 11,
+    "creationDate": "2026-11-21T00:24:56.583000"
+  }
+]

@@ -1,0 +1,183 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "jsday96/vllm-0-32-0",
+    "title": "vLLM 0.32.0",
+    "size": 4024041725,
+    "lastUpdated": "2026-10-23T01:18:30.187000",
+    "downloadCount": 525,
+    "voteCount": 0,
+    "usabilityRating": 0.3125
+  },
+  {
+    "ref": "jsday96/wellbore-topography-prediction-models",
+    "title": "Wellbore | topography prediction models",
+    "size": 99225522,
+    "lastUpdated": "2026-06-10T01:06:51.723000",
+    "downloadCount": 10,
+    "voteCount": 0,
+    "usabilityRating": 0.0
+  },
+  {
+    "ref": "jsday96/wellbore-topography-models-07-20",
+    "title": "Wellbore | Topography models (07_20)",
+    "size": 875656243,
+    "lastUpdated": "2026-07-23T03:14:51.280000",
+    "downloadCount": 11,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "jsday96/wellbore-vision-models-07-05",
+    "title": "Wellbore | Vision models (07_05)",
+    "size": 3341430487,
+    "lastUpdated": "2026-07-11T16:51:32.267000",
+    "downloadCount": 4,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "jsday96/wellbore-vision-models-07-02",
+    "title": "Wellbore | Vision models (07_02)",
+    "size": 1135511478,
+    "lastUpdated": "2026-07-03T01:46:10.860000",
+    "downloadCount": 29,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "jsday96/wellbore-vision-models-07-14",
+    "title": "Wellbore | Vision models (07_14)",
+    "size": 7057788860,
+    "lastUpdated": "2026-07-16T23:36:17.810000",
+    "downloadCount": 31,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "jsday96/qwen3-8-27b-awq",
+    "title": "Qwen3.8 27B AWQ",
+    "size": 18585431108,
+    "lastUpdated": "2026-09-22T00:31:19.737000",
+    "downloadCount": 134,
+    "voteCount": 0,
+    "usabilityRating": 0.3125
+  },
+  {
+    "ref": "jsday96/wellbore-convnext-v2-large-blend",
+    "title": "Wellbore | ConvNeXt V2 Large blend",
+    "size": 37339934702,
+    "lastUpdated": "2026-08-05T03:27:14.983000",
+    "downloadCount": 78,
+    "voteCount": 0,
+    "usabilityRating": 0.23529412
+  },
+  {
+    "ref": "jsday96/convnext-v2-large",
+    "title": "ConvNeXt v2 large",
+    "size": 7284017987,
+    "lastUpdated": "2026-07-27T00:12:43.403000",
+    "downloadCount": 1,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "jsday96/wellbore-mamba",
+    "title": "Wellbore | Mamba",
+    "size": 22050875927,
+    "lastUpdated": "2026-08-04T03:52:51.370000",
+    "downloadCount": 76,
+    "voteCount": 0,
+    "usabilityRating": 0.23529412
+  },
+  {
+    "ref": "jsday96/pi1m-pseudolabels",
+    "title": "PI1M pseudolabels",
+    "size": 8254994,
+    "lastUpdated": "2025-09-27T03:09:13.163000",
+    "downloadCount": 68,
+    "voteCount": 0,
+    "usabilityRating": 0.47058824
+  },
+  {
+    "ref": "jsday96/md-simulation-results",
+    "title": "MD simulation results",
+    "size": 828227,
+    "lastUpdated": "2025-09-16T02:13:07.927000",
+    "downloadCount": 64,
+    "voteCount": 0,
+    "usabilityRating": 0.47058824
+  },
+  {
+    "ref": "jsday96/deberta-large-ls03-ctx1024",
+    "title": "deberta-large-ls03-ctx1024",
+    "size": 30682807675,
+    "lastUpdated": "2024-01-20T05:52:38.893000",
+    "downloadCount": 19,
+    "voteCount": 3,
+    "usabilityRating": 0.3125
+  },
+  {
+    "ref": "jsday96/mamba-ai-content-detection",
+    "title": "Mamba AI content detection",
+    "size": 5888720995,
+    "lastUpdated": "2024-01-22T04:15:50.313000",
+    "downloadCount": 13,
+    "voteCount": 2,
+    "usabilityRating": 0.3125
+  },
+  {
+    "ref": "jsday96/mamba-dependencies",
+    "title": "Mamba dependencies",
+    "size": 319206115,
+    "lastUpdated": "2024-01-21T21:36:53.563000",
+    "downloadCount": 23,
+    "voteCount": 1,
+    "usabilityRating": 0.1875
+  },
+  {
+    "ref": "jsday96/mamba-790m",
+    "title": "mamba-790m",
+    "size": 2944884911,
+    "lastUpdated": "2024-01-21T21:01:36.963000",
+    "downloadCount": 15,
+    "voteCount": 1,
+    "usabilityRating": 0.1875
+  },
+  {
+    "ref": "jsday96/domain-adaptation",
+    "title": "Domain adaptation",
+    "size": 8083059171,
+    "lastUpdated": "2024-01-21T19:19:04.403000",
+    "downloadCount": 150,
+    "voteCount": 2,
+    "usabilityRating": 0.29411766
+  },
+  {
+    "ref": "jsday96/wellbore-pf-oofs",
+    "title": "Wellbore | PF OOFs",
+    "size": 202894554,
+    "lastUpdated": "2026-07-16T02:10:45.690000",
+    "downloadCount": 6,
+    "voteCount": 0,
+    "usabilityRating": 0.11764706
+  },
+  {
+    "ref": "jsday96/2-stage-polymer-bert",
+    "title": "2-stage polymer bert",
+    "size": 48570683245,
+    "lastUpdated": "2025-09-15T03:40:53.030000",
+    "downloadCount": 22,
+    "voteCount": 0,
+    "usabilityRating": 0.3125
+  },
+  {
+    "ref": "jsday96/polymer-feature-prediction-models",
+    "title": "polymer feature prediction models",
+    "size": 47758052,
+    "lastUpdated": "2025-09-08T02:50:42.960000",
+    "downloadCount": 6,
+    "voteCount": 0,
+    "usabilityRating": 0.1875
+  }
+]

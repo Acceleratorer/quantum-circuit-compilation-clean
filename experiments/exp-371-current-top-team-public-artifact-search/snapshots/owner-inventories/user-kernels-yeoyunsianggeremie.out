@@ -1,0 +1,346 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "yeoyunsianggeremie/aimo3-wheels-testing-turboquant",
+    "title": "[AIMO3 Wheels] Testing TurboQuant",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2026-03-30T05:44:39.430000",
+    "totalVotes": 13
+  },
+  {
+    "ref": "yeoyunsianggeremie/aimo3-testing-turboquant",
+    "title": "[AIMO3] Testing TurboQuant",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2026-03-30T06:44:09.317000",
+    "totalVotes": 36
+  },
+  {
+    "ref": "yeoyunsianggeremie/ps5e11-pytorch-nn-baseline-with-gqa",
+    "title": "PS5E11 | PyTorch NN Baseline with GQA",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-11-09T07:15:19.797000",
+    "totalVotes": 23
+  },
+  {
+    "ref": "yeoyunsianggeremie/csiro-agentic-ai-solution-mobilenet-v4",
+    "title": "CSIRO | Agentic AI Solution [MobileNet v4]",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-11-04T18:27:30.350000",
+    "totalVotes": 14
+  },
+  {
+    "ref": "yeoyunsianggeremie/ps5e11-agentic-ai-solution-single-xgb",
+    "title": "PS5E11 | Agentic AI Solution [Single XGB]",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-11-04T06:50:13.303000",
+    "totalVotes": 47
+  },
+  {
+    "ref": "yeoyunsianggeremie/ps5e10-agentic-ai-lgb",
+    "title": "PS5E10 | Agentic AI - LGB",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-10-31T16:06:22.853000",
+    "totalVotes": 5
+  },
+  {
+    "ref": "yeoyunsianggeremie/ps5e10-agentic-ai-xgb",
+    "title": "PS5E10 | Agentic AI - XGB",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-11-01T00:30:55.833000",
+    "totalVotes": 5
+  },
+  {
+    "ref": "yeoyunsianggeremie/hwic-agentic-ai-solution",
+    "title": "HWIC | Agentic AI Solution",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-11-01T02:56:50.797000",
+    "totalVotes": 2
+  },
+  {
+    "ref": "yeoyunsianggeremie/ps5e10-agentic-ai-solution",
+    "title": "PS5E10 | Agentic AI Solution",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-10-28T18:12:46.767000",
+    "totalVotes": 41
+  },
+  {
+    "ref": "yeoyunsianggeremie/mdc-fine-grained-eval",
+    "title": "MDC - Fine Grained Eval",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-06-14T07:59:32.297000",
+    "totalVotes": 8
+  },
+  {
+    "ref": "yeoyunsianggeremie/svg-image-fidelity-proxy",
+    "title": "SVG Image Fidelity - Proxy",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-05-26T14:17:40.347000",
+    "totalVotes": 10
+  },
+  {
+    "ref": "yeoyunsianggeremie/keyword-search-llm-baseline-cv-0-120-lb-0-105",
+    "title": "Keyword Search + LLM Baseline [CV 0.120 LB 0.105]",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-06-14T08:37:07.730000",
+    "totalVotes": 237
+  },
+  {
+    "ref": "yeoyunsianggeremie/lmsys-aggregation",
+    "title": "LMSYS aggregation",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-05-02T09:38:43.710000",
+    "totalVotes": 4
+  },
+  {
+    "ref": "yeoyunsianggeremie/baseline-modernbert-predict-4-8-labels",
+    "title": "Baseline ModernBERT: predict 4/8 labels",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-04-11T11:48:01.263000",
+    "totalVotes": 2
+  },
+  {
+    "ref": "yeoyunsianggeremie/ps5e1-check-missing-groups",
+    "title": "PS5E1 check missing groups",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-01-01T06:10:06.917000",
+    "totalVotes": 9
+  },
+  {
+    "ref": "yeoyunsianggeremie/pb-0-466-single-multiseed-catboost-with-6-feats",
+    "title": "PB 0.466 - Single multiseed CatBoost with 6 feats ",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2024-12-20T01:18:22.740000",
+    "totalVotes": 3
+  },
+  {
+    "ref": "yeoyunsianggeremie/download-gte-base-en-v1-5",
+    "title": "Download gte base en v1.5",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2024-11-07T05:05:47.897000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "yeoyunsianggeremie/87-6-probabilistic-approach",
+    "title": "[87.6%] Probabilistic Approach",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2024-07-23T10:51:35.263000",
+    "totalVotes": 16
+  },
+  {
+    "ref": "yeoyunsianggeremie/ps4e5-single-model-cv-0-86921-lb-0-86907",
+    "title": "PS4E5 Single Model [CV 0.86921 LB 0.86907]",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2024-05-07T04:40:03.977000",
+    "totalVotes": 8
+  },
+  {
+    "ref": "yeoyunsianggeremie/llm-prompt-recovery-metric-computation",
+    "title": "LLM Prompt Recovery | Metric Computation",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2024-02-29T14:20:45.207000",
+    "totalVotes": 212
+  },
+  {
+    "ref": "yeoyunsianggeremie/santa-2023-25th-place-moves-distribution",
+    "title": "Santa 2023 | 25th place moves distribution ",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2024-02-01T00:26:50.527000",
+    "totalVotes": 22
+  },
+  {
+    "ref": "yeoyunsianggeremie/pb-0-933-using-polluted-human-dataset-in-tf-idf",
+    "title": "[PB 0.933] Using polluted human dataset in TF-IDF",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2024-01-27T09:36:51.140000",
+    "totalVotes": 10
+  },
+  {
+    "ref": "yeoyunsianggeremie/how-to-use-language-tool-python-without-internet",
+    "title": "How to use language-tool-python without internet",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2023-11-14T10:07:40.647000",
+    "totalVotes": 44
+  },
+  {
+    "ref": "yeoyunsianggeremie/how-to-perform-cv-gradient-boosting",
+    "title": "How to perform CV - Gradient Boosting",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2023-12-09T15:01:42.087000",
+    "totalVotes": 93
+  },
+  {
+    "ref": "yeoyunsianggeremie/270k-backbone-ensemble-fallback-on-6m-wiki",
+    "title": "270K backbone ensemble + fallback on 6M wiki",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2023-10-05T04:47:15.513000",
+    "totalVotes": 8
+  },
+  {
+    "ref": "yeoyunsianggeremie/fe-ensemble-added-period-3600",
+    "title": "FE + Ensemble (added period=3600)",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2023-10-12T10:22:14.857000",
+    "totalVotes": 219
+  },
+  {
+    "ref": "yeoyunsianggeremie/s3e21-knowledge-distillation-starter-notebook",
+    "title": "S3E21 | Knowledge Distillation Starter Notebook",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2023-09-06T13:08:25.367000",
+    "totalVotes": 19
+  },
+  {
+    "ref": "yeoyunsianggeremie/eda-of-popular-python-libraries-used-in-kaggle",
+    "title": "EDA of Popular Python Libraries used in Kaggle",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2024-04-30T14:22:24.650000",
+    "totalVotes": 21
+  },
+  {
+    "ref": "yeoyunsianggeremie/s3e19-9th-place-submission",
+    "title": "S3E19 - 9th place submission",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2023-08-02T09:18:51.880000",
+    "totalVotes": 10
+  },
+  {
+    "ref": "yeoyunsianggeremie/private-lb-9-61-s3e20-kmeans-lightgbm",
+    "title": "[Private LB: 9.61] S3E20 | KMeans + LightGBM",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2023-08-22T02:44:18.320000",
+    "totalVotes": 99
+  },
+  {
+    "ref": "yeoyunsianggeremie/icr-competition-is-now-top-3-in-popularity",
+    "title": "ICR competition is now top 3 in popularity",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2023-08-14T10:05:34.570000",
+    "totalVotes": 11
+  },
+  {
+    "ref": "yeoyunsianggeremie/s3e19-catboost-smoothing-post-processing",
+    "title": "S3E19 | CatBoost + Smoothing + Post Processing",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2023-08-14T09:53:19.747000",
+    "totalVotes": 78
+  },
+  {
+    "ref": "yeoyunsianggeremie/s3e18-11th-place-solution",
+    "title": "S3E18 | 11th place solution",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2023-07-09T08:18:15.037000",
+    "totalVotes": 27
+  },
+  {
+    "ref": "yeoyunsianggeremie/s3e18-pca-eda-catboost-baseline",
+    "title": "S3E18 | PCA + EDA + CatBoost baseline",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2023-07-04T14:31:29.497000",
+    "totalVotes": 15
+  },
+  {
+    "ref": "yeoyunsianggeremie/deep-past-inference",
+    "title": "[deep-past] inference",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2026-03-23T15:42:05.033000",
+    "totalVotes": 6
+  },
+  {
+    "ref": "yeoyunsianggeremie/qgentic-20251122-eva02-large",
+    "title": "Qgentic 20251122 eva02-large",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2026-01-29T01:15:45.877000",
+    "totalVotes": 2
+  },
+  {
+    "ref": "yeoyunsianggeremie/eagle3-speculative-decoding",
+    "title": "EAGLE3 speculative decoding",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-11-28T09:20:42.317000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "yeoyunsianggeremie/9-mdc-final-solution-notebook",
+    "title": "[9] MDC Final Solution Notebook",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-09-11T06:22:06.557000",
+    "totalVotes": 3
+  },
+  {
+    "ref": "yeoyunsianggeremie/fork-of-16th-place-solution-sd-reranker-prox",
+    "title": "Fork of 16th place solution - SD + Reranker + Prox",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-05-28T14:32:33.223000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "yeoyunsianggeremie/16th-place-solution-sd-reranker-proxy-vqa",
+    "title": "16th place solution - SD + Reranker + Proxy VQA",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-05-27T23:36:24.447000",
+    "totalVotes": 5
+  },
+  {
+    "ref": "yeoyunsianggeremie/ps5e1-11th-place-solution",
+    "title": "PS5E1 11th place solution",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2025-02-01T12:24:02.993000",
+    "totalVotes": 8
+  },
+  {
+    "ref": "yeoyunsianggeremie/pii-single-model-infer",
+    "title": "PII Single Model Infer",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2024-12-27T07:57:33.237000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "yeoyunsianggeremie/pii-1st-place-solution",
+    "title": "[PII] 1st place solution",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2024-04-25T12:57:12.080000",
+    "totalVotes": 51
+  },
+  {
+    "ref": "yeoyunsianggeremie/llama-3-8b-gguf",
+    "title": "Llama 3 8b GGUF",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2024-04-21T14:53:06.010000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "yeoyunsianggeremie/daigt-prompt-prediction-with-deberta",
+    "title": "DAIGT | Prompt Prediction with Deberta",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2024-01-23T06:07:22.160000",
+    "totalVotes": 2
+  },
+  {
+    "ref": "yeoyunsianggeremie/14th-place-submission-with-zero-sum",
+    "title": "14th place - submission with zero sum",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2023-12-18T14:29:31.380000",
+    "totalVotes": 3
+  },
+  {
+    "ref": "yeoyunsianggeremie/writingquality-feature-set-ensemble",
+    "title": "WritingQuality | Feature Set Ensemble",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2024-01-10T08:19:45.390000",
+    "totalVotes": 14
+  },
+  {
+    "ref": "yeoyunsianggeremie/llm-detect-pip",
+    "title": "llm-detect-pip",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2024-03-03T05:35:41.763000",
+    "totalVotes": 2
+  },
+  {
+    "ref": "yeoyunsianggeremie/sublinear-tf-true-xwin-70b-fallback",
+    "title": "sublinear_tf True + XWin 70B fallback",
+    "author": "Geremie Yeo",
+    "lastRunTime": "2023-10-27T07:28:01.860000",
+    "totalVotes": 10
+  }
+]
