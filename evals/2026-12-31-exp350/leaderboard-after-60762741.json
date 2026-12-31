@@ -1,0 +1,27 @@
+{
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "source": "Kaggle public leaderboard download via Kaggle CLI",
+  "source_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard",
+  "observed_at_utc": "2026-12-31T09:31:56Z",
+  "downloaded_row_count": 6147,
+  "leader": {
+    "rank": 1,
+    "team_id": 17180610,
+    "team_name": "Entangled Team",
+    "submission_date": "2026-12-31T05:02:33Z",
+    "submission_ref": 60753956,
+    "score": 38.57265
+  },
+  "team": {
+    "rank": 597,
+    "team_id": 17349145,
+    "team_name": "AnhBaChaCu",
+    "last_scored_submission_date": "2026-12-31T08:51:55Z",
+    "best_submission_ref": 60762741,
+    "submission_count": 117,
+    "score": 34.03343,
+    "submission_archive_provenance": "Not recorded in this repo; the Kaggle submission description names a kozykappa public bundle."
+  },
+  "gap_to_leader": 4.53922,
+  "caveat": "Exp-350 ref 60762967 remained PENDING when this snapshot was observed."
+}

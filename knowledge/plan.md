@@ -8,15 +8,16 @@ latest_audit: live 38.57265 leader; no public leader source found; DQI gate reba
 
 ## Objective
 
-Continue toward a prize-eligible Top-1 result. The latest confirmed public score is 34.03312 (exp-348); the 2026-12-31 09:09 UTC snapshot places AnhBaChaCu at 742 / 6,147 with leader 38.57265. Exp-350 is a pending public compiled-circuit probe and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
+Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03343 (ref 60762741); the 2026-12-31 09:31 UTC snapshot places AnhBaChaCu at 597 / 6,147 with leader 38.57265. Its archive provenance is not recorded here. Exp-350 is a pending public compiled-circuit probe and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
 
 ## Current engineering gate
 
-The official score is the geometric mean of the three reference-cost ratios. Holding the current non-DQI costs fixed, moving from 34.03312 to the observed leader score 38.57265 requires a DQI cost near 209.510B. At Q=900 and fixed R=1.1912604648, that is about 217,126 mean Toffolis. This is a score-equivalent DQI-only tie target, not a measured leader component cost; the leader may also have lower costs in the other tasks. The public exp-350 C43 manifest estimate is 305.017B with 25/48 sampled failure draws, far from this gate and without raw per-salt receipts. Do not launch a large source-owned build until a resource screen is close to the current gate.
+The official score is the geometric mean of the three reference-cost ratios. Holding the exp-348 non-DQI costs fixed, moving from 34.03312 to the observed leader score 38.57265 requires a DQI cost near 209.510B. At Q=900 and fixed R=1.1912604648, that is about 217,126 mean Toffolis. This is a score-equivalent DQI-only tie target, not a measured leader component cost; the leader may also have lower costs in the other tasks. Ref 60762741 completed at 34.03343, but its component costs and exact archive are not available here, so the gate remains anchored to exp-348. The public exp-350 C43 manifest estimate is 305.017B with 25/48 sampled failure draws, far from this gate and without raw per-salt receipts.
 
 ## Latest evidence
 
 - Exp-350 uses public C43 DQI output and remains PENDING as ref 60762967. Its exact candidate archive and limitations are recorded in [the exp-350 receipt](../evals/2026-12-31-exp350/candidate.json); it is not source-owned.
+- Separate team ref 60762741 completed at 34.03343. Its description names a kozykappa public bundle, but its archive provenance is not recorded in this repo; see [the leaderboard snapshot](../evals/2026-12-31-exp350/leaderboard-after-60762741.json).
 - The latest [leaderboard source scan](../literature/2026-12-31-leaderboard-source-scan.md) found no public kernel or model credibly tied to Entangled Team's 38.57265 result. Public notebook changes remain around 34.0335.
 - The C43 notebook starts from a compiled `dqi.kmb` hash absent from the tracked generator tree, so its byte-window patch is not currently an end-to-end source-owned generator.
 - Exp-136 (59271837) completed at 33.62172; exp-137 (59272114) completed at 33.62285. Both are public compiled-circuit archives, not eligible source-owned submissions.
