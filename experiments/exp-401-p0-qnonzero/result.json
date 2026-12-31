@@ -1,0 +1,36 @@
+{
+  "experiment": "exp-401-p0-qnonzero",
+  "status": "PASS_P0_QNONZERO_BM_STATE_REWRITE_Q78",
+  "scope": "Branch-domain rewrite from Exp-393's pivot-ratio code when p=0 and q!=0. Other pivot/BM branches are outside this circuit's semantic promise.",
+  "branch": {
+    "input_code": "(a,r,t,u), with q=t+r^2!=0 and w=u+r^3",
+    "derived": "alpha=w/q",
+    "output_state": "C1=r+alpha; C2=q+alpha*r; B1=r; L=2; shift=2; last=a*q",
+    "reversible_field_word_layout_before_repack": "(last,B1,C2,C1)",
+    "final_layout": "words=(C1,C2,0,0); added[0:12]=B1; added[12:24]=last; metadata=(L=2,shift=2)",
+    "inverse": "alpha=C1+B1; q=C2+alpha*B1; a=last/q; w=alpha*q; recover t=q+r^2 and u=w+r^3"
+  },
+  "resources": {
+    "peak_qubits": 78,
+    "fits_78_qubit_target": true,
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_borrowed_workspace": 22,
+    "static_paid_toffolis": 1308,
+    "dynamic_paid_toffolis_over_samples": 83712,
+    "kmb": "p0_qnonzero_branch.kmb",
+    "sha256": "9b1d4671edce7ac5347746dd44eb91cb6b8116341a92bc3bda275f177896fc45"
+  },
+  "verification": {
+    "selected_p0_qnonzero_cases": 64,
+    "classical_bm_state_matches": 64,
+    "branch_decode_roundtrips": 64,
+    "all_added_wires_match_packed_output": true,
+    "phase_flips": 0
+  },
+  "limitations": [
+    "This circuit is only semantically verified on the p=0, q!=0 branch; no off-branch identity extension is claimed.",
+    "The 64 cases are deterministic samples, not an exhaustive GF(2^12) proof.",
+    "The output follows the Exp-393 canonical BM-state register slots; integration with the remaining six branches is not implemented."
+  ]
+}

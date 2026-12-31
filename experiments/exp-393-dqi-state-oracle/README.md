@@ -87,24 +87,26 @@ The receipt is [`pivot_ratio_code_q78.json`](pivot_ratio_code_q78.json): **Q=78*
 
 ## Single-branch pivot-to-BM rewrites
 
-The pivot code now has isolated branch rewrites for p=0,q=0,w=0 and p=1 through p=4. Each circuit starts from the same Q=78 pivot-ratio encoder and tests its target branch against the classical BM model. These branch circuits are separate experiments; they are not yet composed into one full-state circuit.
+Exp-393, Exp-400, and Exp-401 now cover all seven BM cases with separate branch-domain circuits. Each starts from the Q=78 pivot-ratio code, but the circuits are not yet composed into one full-state map.
 
 | Branch | Peak Q | Static T | Selected checks | Receipt |
 | --- | ---: | ---: | ---: | --- |
 | p=0, q=0, w=0 | 78 | 803 | 14 | [receipt](pivot_state_p0_q0w0.json) |
 | p=0, q=0, w!=0 (direct) | 97 | 1,630 | 36 | [receipt](pivot_state_p0_q0wnz.json) |
 | p=0, q=0, w!=0 (streamed inverse) | 78 | 1,681 | 36 | [Exp-400 receipt](pivot_state_p0_q0wnz_exp400.json) |
+| p=0, q!=0 (branch domain) | 78 | 1,308 | 64 | [Exp-401 receipt](../exp-401-p0-qnonzero/result.json) |
 | p=1 | 78 | 719 | 50 | [receipt](pivot_state_p1.json) |
 | p=2 | 78 | 684 | 13 | [receipt](pivot_state_p2.json) |
 | p=3 | 78 | 717 | 4 | [receipt](pivot_state_p3.json) |
 | p=4 | 78 | 693 | 2 | [receipt](pivot_state_p4.json) |
 
-Every branch receipt covers the 256 embedded GF(4) prefixes and 512 deterministic GF(2^12) prefixes, with clean temporary wires and zero phase flips. The direct p=0,q=0,w!=0 circuit peaks at Q=97. Exp-400 uses a streamed inverse to fit the same branch at Q=78, with 1,681 static Toffolis. The p=0,q!=0 branch is still unimplemented, and the passing branch rewrites have not yet been combined into a complete encoder.
+The hybrid branch receipts cover the 256 embedded GF(4) prefixes and 512 deterministic GF(2^12) prefixes, with clean temporary wires and zero phase flips; the direct Q=97 run is retained as the width comparison. Exp-401 separately checks 64 p=0,q!=0 cases and makes no identity-extension claim outside that branch. The direct p=0,q=0,w!=0 circuit peaks at Q=97, while Exp-400 fits the same branch at Q=78 with a streamed inverse. The seven branch circuits still need a reversible composition into one complete encoder.
 
 ## Reproduce
 
 ```powershell
 .\.venv\Scripts\python.exe experiments\exp-393-dqi-state-oracle\pivot_state_p0_q0wnz_exp400.py
+.\.venv\Scripts\python.exe experiments\exp-401-p0-qnonzero\p0_qnonzero_branch.py
 .\.venv\Scripts\python.exe experiments\exp-393-dqi-state-oracle\pivot_state_p4.py
 .\.venv\Scripts\python.exe experiments\exp-393-dqi-state-oracle\pivot_state_p3.py
 .\.venv\Scripts\python.exe experiments\exp-393-dqi-state-oracle\pivot_state_p2.py

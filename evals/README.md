@@ -8,7 +8,7 @@ V43 Frontier+ was submitted as ref `60788999` and is still PENDING. Its local de
 
 ## 2026-12-31 DQI encoder experiments
 
-Exp-393/400 branch probes now fit six separate BM cases at Q=78; the p=0,q!=0 case remains open. Exp-398/399 stream through two symbols at Q=77 and 292 static T, with S2:S3 still pending. These are intermediate circuits, not a complete DQI candidate. See the [progress log](../log/2026-12-31-dqi-encoder-progress.md), [Exp-393/400](../experiments/exp-393-dqi-state-oracle/README.md), [Exp-398](../experiments/exp-398-bm-streaming-schedule/README.md), and [Exp-399](../experiments/exp-399-bm-streaming-second-step/README.md).
+Exp-393/400/401 now have separate Q=78 branch-domain circuits for all seven BM cases; Exp-401 only claims behavior on its selected branch, and the circuits are not composed into one encoder. Exp-398/399 stream through two symbols at Q=77 and 292 static T. Exp-403 measures the complete S2 update only on the old-L=0 branch at Q=78 and 351 static T; old L=1/L=2 and S3 remain pending. These are intermediate circuits, not a complete DQI candidate. See the [progress log](../log/2026-12-31-dqi-encoder-progress.md), [Exp-393/400](../experiments/exp-393-dqi-state-oracle/README.md), [Exp-401](../experiments/exp-401-p0-qnonzero/README.md), [Exp-398](../experiments/exp-398-bm-streaming-schedule/README.md), [Exp-399](../experiments/exp-399-bm-streaming-second-step/README.md), and [Exp-403](../experiments/exp-403-bm-streaming-third-step/README.md).
 
 ## 2026-12-31 22:54:29 UTC leaderboard refresh
 

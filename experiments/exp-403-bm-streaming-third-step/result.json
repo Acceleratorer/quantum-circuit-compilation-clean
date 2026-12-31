@@ -1,0 +1,33 @@
+{
+  "experiment": "exp-403-bm-streaming-third-step-l0-branch",
+  "status": "PASS_S2_BM_UPDATE_ON_OLD_L0_BRANCH_ONLY",
+  "scope": "Composes Exp-399 with a complete S2 BM update when the two-symbol state has L=0; the circuit is identity on the L=1 and L=2 branches. S3 remains pending.",
+  "branch_map": {
+    "L0_and_S2_zero": "C3=0, L=0, shift=4, last=1",
+    "L0_and_S2_nonzero": "C3=S2, L=3, shift=1, last=S2",
+    "other_L_branches": "identity; the two-symbol state and pending S2:S3 are preserved"
+  },
+  "resources": {
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_qubits": 78,
+    "peak_workspace_for_exp399_division": 22,
+    "static_paid_toffolis": 351,
+    "kmb": "third_step_l0.kmb",
+    "sha256": "b8de391f6262d84db4711659f1e11439893fcae7920f3a9afcc15e98e3c94bd2"
+  },
+  "coverage": {
+    "exp399_structured_cases": 24834,
+    "L0_branch_S2_values_exhaustive": 4096,
+    "targeted_L0_branch_cases": 4115,
+    "other_L_state_identity_cases": 24815,
+    "simulated_prefixes": 28930
+  },
+  "verification": {
+    "matches_model_or_scoped_identity": true,
+    "S3_pending_word_preserved": true,
+    "B1_clean": true,
+    "phase_flips": 0
+  },
+  "limitation": "The L=1 and L=2 S2 update branches are not implemented. Those branches need a nonzero-denominator ratio and coefficient/last-discrepancy routing while preserving the pending S3 word. No all-branch S2 state map is claimed."
+}
