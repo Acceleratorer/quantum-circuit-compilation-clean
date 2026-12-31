@@ -50,6 +50,10 @@ Keeping `S2` as a 12-bit residual extends the reversible code to `(S0,S1/S0,S2)`
 
 Recent Kaggle discussions confirm the public **34.03365** frontier and expose a chemistry search workflow plus an unvalidated DQI zero-divisor hypothesis. The local circuit audit shows the zero divisors belong to dual-number product kernels, not true `GF(2^24)` field multipliers; the cited discussion does not identify the failing operation. No score-winning circuit or candidate submission was found. See the [audit](../experiments/exp-382-public-discussion-leads/audit.md), [receipt](../experiments/exp-382-public-discussion-leads/eval_receipt.json), and [run log](../log/2026-12-31-exp382-public-discussion-leads.md).
 
+## 2026-12-31 exp-383 Chemistry slot 7 shared ANF basis
+
+Exact 46-input ANFs for the 143 high-only products span **247 nonlinear monomials**. The optimistic direct basis costs **590 CCX** versus the 239-CCX parent and requires 247 dedicated live wires, so this construction is a no-go. Affine-product synthesis and liveness-aware circuits are not ruled out. See the [receipt](2026-12-31-exp383-chem-slot7-shared-anf.json), [experiment](../experiments/exp-383-chem-slot7-shared-anf/README.md), and [run log](../log/2026-12-31-exp383-chem-slot7-shared-anf.md).
+
 ## 2026-12-31 exp-378 public code sweep
 
 Recent and score-sorted public-code searches found no saved candidate leaderboard result above the team reference. The closest is Moranzavdi's local default-sample 34.03356888, below 34.03365; other logs are incomplete or lower. Raw notebook snapshots have unconfirmed individual licenses and remain excluded from the public Git package. See the [audit](../experiments/exp-378-kaggle-public-code-sweep/audit.md), [receipt](../experiments/exp-378-kaggle-public-code-sweep/eval_receipt.json), and [run log](../log/2026-12-31-exp378-kaggle-public-code-sweep.md).

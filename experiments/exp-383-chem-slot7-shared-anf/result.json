@@ -1,0 +1,46 @@
+{
+  "experiment": "exp-383-chem-slot7-shared-anf-basis",
+  "status": "PASS_EXACT_ANF_SCREEN",
+  "decision": "NO_GO_DIRECT_SHARED_MONOMIAL_BASIS",
+  "slot": 7,
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "parent_slot_sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+  "formal_input_count": 46,
+  "formal_input_layout": "q0..q10 selection bits plus q11..q45 incoming word bits",
+  "replay_domain": {
+    "legal_addresses": 1219,
+    "passes": 2,
+    "truth_rows": 2438,
+    "parent_exact_replay": true
+  },
+  "parent": {
+    "static_toffoli": 239,
+    "qubits": 128
+  },
+  "high_only_products": {
+    "events": 143,
+    "distinct_formal_products": 143,
+    "total_anf_terms": 16072,
+    "maximum_terms_per_product": 146,
+    "max_degree_histogram": {
+      "2": 12,
+      "4": 1,
+      "6": 1,
+      "7": 63,
+      "8": 66
+    },
+    "unique_nonlinear_monomials": 247,
+    "nonlinear_monomial_occurrences": 15798,
+    "nonlinear_occurrences_after_first_use": 15551
+  },
+  "direct_basis_estimate": {
+    "unique_monomials_to_compute_and_uncompute": 247,
+    "ccx_compute_uncompute": 494,
+    "other_parent_toffoli_left": 96,
+    "estimated_static_ccx": 590,
+    "delta_vs_parent": 351,
+    "dedicated_live_basis_wires": 247,
+    "qubits_with_dedicated_live_basis": 375,
+    "scope": "Naive fully materialized shared monomial cache; not a lower bound on affine-product synthesis or liveness-optimized circuits."
+  }
+}
