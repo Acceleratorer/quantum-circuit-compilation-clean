@@ -88,6 +88,15 @@
     "date": "2026-12-31 08:58:25.407000",
     "archive_sha256": "147ed1b9b0c3851dfbddf62810946361a2aa5027828e4e0569fd386d85541690"
   },
+  "leaderboard_snapshot": {
+    "file": "leaderboard-before-completion.json",
+    "observed_at_utc": "2026-12-31T09:09:54Z",
+    "team_rank": 742,
+    "row_count": 6147,
+    "team_score": 34.03312,
+    "leader_score": 38.57265,
+    "score_gap": 4.53953
+  },
   "guardrails": {
     "other_pending_ref_present": true,
     "duplicate_submission_while_same_candidate_pending": false,

@@ -7,3 +7,5 @@ The source is Atakan Aldemir's public [C43 native compiler notebook](https://www
 The public C43 manifest records a 48-draw expected cost of `305,017,342,366.90137`, about `9,047,876.35` below the exp-348 DQI comparator's `305,026,390,243.2541`. That same manifest reports a `0.520833` failure-draw rate. The available files do not include raw per-salt receipts for those 48 draws, so this is an aggregate estimate, not independent verification. It implies an estimated score gain of about `0.0003235` over exp-348; it is not a Kaggle score.
 
 Kaggle submission **60762967** is **PENDING**. No further exp-350 submission was made while it is pending. The complete hashes, source runs, and estimate limits are in [`candidate.json`](../../evals/2026-12-31-exp350/candidate.json).
+
+At the 2026-12-31 09:09:54 UTC public leaderboard snapshot, AnhBaChaCu was **742 / 6,147** at `34.03312`; the leader had `38.57265`. The snapshot record is in [`leaderboard-before-completion.json`](../../evals/2026-12-31-exp350/leaderboard-before-completion.json).
