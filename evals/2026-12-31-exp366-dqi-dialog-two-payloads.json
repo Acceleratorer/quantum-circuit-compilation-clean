@@ -1,6 +1,6 @@
 {
   "experiment": "exp-366",
-  "checked_utc": "2026-12-31T16:51:42Z",
+  "checked_utc": "2026-12-31T17:06:17Z",
   "status": "NO_GO_LITERAL_PORT_OPEN_FUSED_MAP",
   "source": "https://arxiv.org/html/2510.10967v2",
   "paper_version": "v2, revised 2026-11-18",
@@ -45,7 +45,30 @@
     "paper_replay_requires_X_unit_mod_B": true,
     "legal_X_divides_B_counterexample": "A=1, B=X^17, D=1+X^35; D has 35 distinct roots in GF(2^12), gcd(A,B)=1, but X is not invertible modulo B",
     "counterexample_verified": "experiments/exp-365-dqi-halfbezout-bridge/dnh_semantics.py plus exhaustive enumeration of 4095 nonzero GF(2^12) elements",
-    "shifted_variable_candidate": "t=X+alpha with B(alpha)!=0; guaranteed among 18 distinct alpha candidates, but reversible selection and reducible-ring replay are unimplemented",
+    "shifted_variable_candidate": "Y=X+alpha with B(alpha)!=0; the modular-division identity is exact over reducible quotient rings and passes 129 classical cases, while reversible selection and native replay remain unimplemented",
+    "shifted_variable_semantic_screen": {
+      "result": "pass",
+      "cases": 129,
+      "modular_division_matches": 129,
+      "selected_alpha_values_in_sample": [0, 1],
+      "all_18_candidates_distinct_in_GF_2_12": true,
+      "domain_argument": "A nonzero degree-17-or-less B cannot vanish at all 18 distinct candidate alpha values",
+      "reducible_modulus_supported_algebraically": true,
+      "reversible_selector_compiled": false,
+      "selector_temporary_qubits_estimate": "18 to 20",
+      "combined_selector_inverse_kernel_dialog_liveness_proved": false
+    },
+    "shared_quotient_ratio_screen": {
+      "ratio_field_words": 17,
+      "payload_field_words": 35,
+      "dialog_field_words": 36,
+      "total_field_words": 88,
+      "total_qubits": 1056,
+      "over_900_qubit_cap": 156,
+      "reducible_modulus_pivot_issue": true,
+      "streaming_ratio_update_within_48_qubits_proved": false,
+      "impossibility_proved": false
+    },
     "interpretation": "A fused 35-word in-place dual-payload map might fit; the paper does not give it. The literal sequential and parallel layouts do not fit."
   },
   "derived_cost_screen": {
@@ -56,5 +79,5 @@
     "rough_toffoli_terms_two_independent_passes": 108864,
     "caveat": "First-order arithmetic estimate only; not a native KMB count and does not account for Dialog reuse, fused scheduling, uncomputation, or controls."
   },
-  "decision": "Stop literal two-pass Dialog port; proceed only if a reversible fused two-payload map is derived and cost-screened."
+  "decision": "Stop literal two-pass Dialog port; shifted modular division passes a 129-case classical semantic screen, but no under-cap reversible selector plus fused two-payload replay is established. Proceed only if a reversible fused two-payload map is derived and cost-screened."
 }
