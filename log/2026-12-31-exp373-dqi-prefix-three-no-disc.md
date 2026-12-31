@@ -1,0 +1,3 @@
+# 2026-12-31 — exp-373 DQI partial three-symbol prefix
+
+Extended the BM prefix prototype through `S0,S1,S2`, retaining `C1`, `C2`, `L`, and a compact `shift-1` output while omitting `C3` and last discrepancy. The 64-case BM comparison, omitted-`C3` recovery, forward/inverse cleanup, syndrome and scratch restoration, and phase checks pass. The circuit uses 695 paid Toffolis at exactly 900 qubits, one more qubit and 444 more Toffolis than exp-370. It remains a partial interface, not the full recurrence or decoder. See the [experiment](../experiments/exp-373-dqi-prefix-three-no-disc/README.md) and [receipt](../evals/2026-12-31-exp373-dqi-prefix-three-no-disc.json).

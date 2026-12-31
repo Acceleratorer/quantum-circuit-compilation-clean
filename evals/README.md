@@ -10,6 +10,10 @@ Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest Kaggle CLI s
 
 Omitting the recoverable 12-bit last discrepancy reduces the two-symbol prefix interface to **899 qubits** and **251 paid Toffolis**. The other 28 output bits match the BM reference on 64 cases, and forward/inverse cleanup and phase checks pass. This is not a full 70-symbol recurrence or decoder. See the [receipt](2026-12-31-exp370-dqi-prefix-no-lastdisc.json), [experiment](../experiments/exp-370-dqi-prefix-no-lastdisc/README.md), and [run log](../log/2026-12-31-exp370-dqi-prefix-no-lastdisc.md).
 
+## 2026-12-31 exp-373 DQI three-symbol partial prefix
+
+The partial three-symbol BM interface reaches **Q=900** with **695 paid Toffolis**. Its 28 retained bits match 64 reference cases and pass forward/inverse cleanup and phase checks; `C3` and last discrepancy are omitted. It does not establish the full recurrence or decoder. See the [receipt](2026-12-31-exp373-dqi-prefix-three-no-disc.json), [experiment](../experiments/exp-373-dqi-prefix-three-no-disc/README.md), and [run log](../log/2026-12-31-exp373-dqi-prefix-three-no-disc.md).
+
 ## 2026-12-31 exp-367 DQI two-symbol prefix
 
 The 40-bit two-symbol prefix state matches the BM reference on 64 cases and passes forward/inverse cleanup and phase checks, but uses **911 qubits**, 11 above the cap. It does not build the full recurrence, locator, or frame. See the [receipt](2026-12-31-exp367-dqi-prefix-prototype.json), [experiment](../experiments/exp-367-dqi-prefix-prototype/README.md), and [run log](../log/2026-12-31-exp367-dqi-prefix-prototype.md).

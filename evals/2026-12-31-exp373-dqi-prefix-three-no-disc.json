@@ -1,0 +1,76 @@
+{
+  "experiment": "exp-373",
+  "status": "PASS_THREE_SYMBOL_PARTIAL_INTERFACE",
+  "scope": "native reversible extraction of C1,C2,L,shift-1 after S0,S1,S2; C3 and last discrepancy omitted; not a full BM recurrence or decoder",
+  "source_pins": {
+    "pr246": "f88814465d71ec05d9585efb78a7da1aca560e8d",
+    "pr247": "945c1a3ea8f34d0fb007dce04833a5a296842590",
+    "local_dqi_kit_hash": "b3354f60e459dcebe67910363e96498f8bb0aa7f699bc016ef962015c3732fd6"
+  },
+  "prefix_input": "70 GF(2^12) syndrome words; only S0,S1,S2 feed the three-symbol block",
+  "packed_state_outputs": [
+    "C1",
+    "C2",
+    "L[1:0]",
+    "shift_minus_1[1:0]"
+  ],
+  "omitted_fields": {
+    "C3": {
+      "recoverable_from_live_inputs": true,
+      "formula": "S2 if S0=0 and S1=0, else 0",
+      "output_qubits_saved": 12
+    },
+    "last_discrepancy": {
+      "recoverable_from_live_inputs": true,
+      "method": "rerun the three-symbol BM prefix classically",
+      "output_qubits_saved": 12
+    }
+  },
+  "classical_reference": "experiments/exp-045/bm_state_model.py",
+  "synthesis_gate_status": {
+    "native_kmb_build": "PASS",
+    "remaining_prefix_outputs": "PASS_64_CASES",
+    "forward_inverse_cleanup_and_phase": "PASS",
+    "q_cap_900": "PASS"
+  },
+  "native_checks": {
+    "cases": 64,
+    "verification_command": "..\\..\\.venv\\Scripts\\python.exe experiments/exp-373-dqi-prefix-three-no-disc/prototype.py",
+    "remaining_outputs_match_bm_reference": true,
+    "omitted_C3_recovery_matches_bm_reference": true,
+    "syndrome_words_restored_forward": true,
+    "roundtrip_outputs_clean": true,
+    "roundtrip_syndrome_words_restored": true,
+    "scratch_clean_forward": true,
+    "scratch_clean_roundtrip": true,
+    "phase_flips_forward": 0,
+    "phase_flips_roundtrip": 0,
+    "invalid_D_behavior": "not applicable: no D locator or H frame is constructed by this partial three-symbol interface"
+  },
+  "forward": {
+    "kmb": "prefix3_forward.kmb",
+    "sha256": "65dce10b456692d31ce79a49de59c350a0c82fed6344ca3b9c3b16d80c108d86",
+    "Q": 900,
+    "static_paid_toffolis": 695,
+    "q_cap": 900,
+    "fits_q_cap": true,
+    "q_over_cap": 0,
+    "mean_paid_toffolis_over_sample": 695.0,
+    "operations": 13181
+  },
+  "forward_then_inverse": {
+    "kmb": "prefix3_roundtrip.kmb",
+    "sha256": "8429653f78d44ac6ce64292a7f91c80214446272569f3c346e5fa9e4cc142698",
+    "Q": 900,
+    "static_paid_toffolis": 1390,
+    "mean_paid_toffolis_over_sample": 1390.0,
+    "operations": 26362
+  },
+  "comparison_to_exp370": {
+    "exp370_Q": 899,
+    "exp370_static_paid_toffolis": 251,
+    "delta_Q": 1,
+    "delta_static_paid_toffolis": 444
+  },
+  "decision": "The three-symbol partial interface includes C1,C2,L and a compact shift-1 encoding, with C3 and last discrepancy omitted. It fits the 900-qubit cap only as this partial interface; no full 70-symbol recurrence, D/H construction, invalid-D identity extension, or Top-1 solution is established."
+}
