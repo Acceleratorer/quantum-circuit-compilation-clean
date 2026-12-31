@@ -1,0 +1,40 @@
+{
+  "experiment": "exp-354",
+  "status": "CLOSED_NO_GO_SCHOOLBOOK_NEWTON",
+  "checked_utc": "2026-12-31T11:00:41Z",
+  "baseline": {
+    "source": "exp-348 public V4 Invsqrt",
+    "Q": 36,
+    "mean_toffoli": 1384.57,
+    "rotation_t_equivalent": 239.05,
+    "cost": 58450.38
+  },
+  "equal_split_gate": {
+    "cost": 48441.77,
+    "Q": 36,
+    "maximum_total_t_equivalent": 1345.6047,
+    "maximum_arithmetic_toffoli_after_33_rotations": 1106.55
+  },
+  "candidate": {
+    "seed": "64 uniform piecewise-linear intervals on normalized u in [1,2)",
+    "linear_interpolation_relative_error_bound": 3.24e-5,
+    "one_newton_relative_residual_bound": 1.58e-9,
+    "verifier_tightest_relative_tolerance": 2.9802322387695312e-8,
+    "fractional_precision_needed": "approximately 28-29 bits across intermediate products",
+    "variable_products": [
+      "y0 squared",
+      "u times y0 squared",
+      "y0 times Newton correction"
+    ],
+    "optimistic_schoolbook_partial_products": {
+      "seed_product_and_three_newton_products": 1034,
+      "y0_squared_array_carry_cells": 195,
+      "screened_subtotal": 1229,
+      "excess_over_arithmetic_budget": 122.45
+    },
+    "qrom_normalization_rounding_cleanup_phase_and_workspace_included": false
+  },
+  "official_verifier_run": false,
+  "kaggle_submission_made": false,
+  "decision": "No-go for submission under the screened schoolbook implementation: adding only the y0-squared array carry cells raises the subtotal to at least 1,229T, 122.45T over budget, before QROM/normalization/rounding cleanup or workspace. This is construction-specific, not an architecture-independent lower bound."
+}
