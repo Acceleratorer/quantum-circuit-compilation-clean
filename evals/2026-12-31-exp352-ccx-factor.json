@@ -1,0 +1,42 @@
+{
+  "experiment": "exp-352",
+  "status": "CLOSED_NO_GO_ZERO_FACTORABLE_PAIRS",
+  "checked_utc": "2026-12-31",
+  "rewrite": "CCX(s,b,t); CCX(s,c,t) -> CX(c,b); CCX(s,b,t); CX(c,b)",
+  "tracked_source_build": {
+    "entrypoint": "src/dqi/generate.py",
+    "kit": "src/dqi/pro_q2_897",
+    "sha256": "b3354f60e459dcebe67910363e96498f8bb0aa7f699bc016ef962015c3732fd6",
+    "matches_expected_hash": true,
+    "kickmix_version": "1.0.0",
+    "qubits": 897,
+    "static_toffoli_like": 454477,
+    "ccx_total": 430459,
+    "inline_conditioned_ccx": 0,
+    "native_operations": 55778145,
+    "build_seconds": 131.9
+  },
+  "source_census": {
+    "kmx_physical_lines": 55832290,
+    "semantic_operations": 55721363,
+    "adjacent_factorable_pairs": 0,
+    "factorable_pairs_within_16_operations": 0,
+    "factorable_pairs_after_disjoint_gates_any_distance": 0,
+    "maximum_intervening_operations": 0,
+    "scan_seconds": 97.1,
+    "safety_rule": "same target and exactly one shared control; both CCX unconditional in the same PUSH_CONDITION epoch; no intervening operation touches any involved qubit; condition, bit, measurement, unknown-op and scope boundaries stop the search"
+  },
+  "latest_public_v43_observation": {
+    "kernel": "mzishran/vqcc-2-ccx-1-ccx-factoring-compiler",
+    "url": "https://www.kaggle.com/code/mzishran/vqcc-2-ccx-1-ccx-factoring-compiler",
+    "last_run_utc": "2026-12-31T08:47:45Z",
+    "dqi_ccx_total": 310764,
+    "adjacent_factorable_pairs": 0,
+    "factorable_pairs_within_16_operations": 0,
+    "changed_archive_members": 0,
+    "estimated_public_score": 34.03311
+  },
+  "decision": "Do not build or submit this factor pass for the tested DQI circuits; it has zero candidate pairs and zero projected Toffoli saving.",
+  "official_verifier_run": false,
+  "kaggle_submission_made": false
+}
