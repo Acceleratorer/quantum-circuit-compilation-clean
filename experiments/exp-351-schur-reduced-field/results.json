@@ -1,0 +1,13 @@
+{
+  "status": "PASS_REDUCED_FIELD_SCHUR_IDENTITY",
+  "cases": {
+    "gf4_exhaustive": 11520,
+    "gf8_deterministic": 512
+  },
+  "equation": "Bez_n(A,B)=W diag(Bez_d(B,C),H_Q) W^T; A=QB+C; H_Q[i,j]=Q[i+j+1]",
+  "scope": "Algebraic identity only; no reversible circuit map or resource claim.",
+  "fields": {
+    "GF4_modulus": "0b111",
+    "GF8_modulus": "0b1011"
+  }
+}
