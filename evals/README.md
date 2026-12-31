@@ -2,9 +2,13 @@
 
 This directory separates local verifier estimates from Kaggle results.
 
+## 2026-12-31 18:39:00 UTC leaderboard
+
+Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **505 / 6,174 ranked teams**; Entangled Team leads at **38.57265**, a **4.53900** gap. See the [leaderboard receipt](2026-12-31-live-leaderboard-183900Z.json), [raw CSV](leaderboard-2026-12-31T183900Z.csv), and [run log](../log/2026-12-31-leaderboard-183900Z.md).
+
 ## 2026-12-31 18:00:03 UTC leaderboard
 
-Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **500 / 6,173 ranked teams**; Entangled Team leads at **38.57265**, a **4.53900** gap. See the [leaderboard receipt](2026-12-31-live-leaderboard-180003Z.json), [raw CSV](leaderboard-2026-12-31T180003Z.csv), and [run log](../log/2026-12-31-leaderboard-180003Z.md).
+Exp-364 ref `60773620` remains COMPLETE at **34.03365**. This earlier Kaggle CLI snapshot placed AnhBaChaCu (**17349145**) at **500 / 6,173 ranked teams**; Entangled Team led at **38.57265**, a **4.53900** gap. See the [leaderboard receipt](2026-12-31-live-leaderboard-180003Z.json), [raw CSV](leaderboard-2026-12-31T180003Z.csv), and [run log](../log/2026-12-31-leaderboard-180003Z.md).
 
 ## 2026-12-31 exp-371 public search of the leading team
 
