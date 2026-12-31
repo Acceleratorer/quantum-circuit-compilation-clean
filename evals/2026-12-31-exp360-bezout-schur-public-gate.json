@@ -1,0 +1,51 @@
+{
+  "experiment": "exp-360",
+  "checked_utc": "2026-12-31",
+  "status": "CLOSED_NO_DIRECT_PORT",
+  "public_notebook": {
+    "slug": "lightningv08/bezout-schur-5-word-qrom",
+    "url": "https://www.kaggle.com/code/lightningv08/bezout-schur-5-word-qrom",
+    "version": 16,
+    "title": "Bezout-Schur + 5-Word QROM",
+    "license_from_manifest": "Apache-2.0",
+    "notebook_available_in_workspace": false,
+    "kaggle_pull_result": "404",
+    "code_copied": false
+  },
+  "local_manifest_evidence": {
+    "path": "workspace tmp/apache_latest_20261230/manifest.csv",
+    "line": 111,
+    "sha256": "e962ee85c3c35b35cdf0952566e70e7392785f3b5dbe3671b12e01c395ebe561",
+    "local_report_sha256": "ff587cad5f03d65278fd858e7736c1b72770b1b4f12e3513b71aca59cc2b85be",
+    "local_report_available": false,
+    "dqi_hash": "7bfa5695b5829c31d1b16bd0d6a098b5c28139ced9e386c85ef0e2a5852581c0",
+    "qubits": 900,
+    "static_toffolis_before": 318962,
+    "static_toffolis_after": 318933,
+    "static_toffolis_saved": 29,
+    "default_salt_zero_failure_cost": 305012153052.13837,
+    "multi_draw_reliability_established": false
+  },
+  "pinned_source": {
+    "expected_output_sha256": "b3354f60e459dcebe67910363e96498f8bb0aa7f699bc016ef962015c3732fd6",
+    "qubits": 897,
+    "bezout_lookahead_present": true,
+    "source_path": "src/dqi/pro_q2_897/exp/safe_scalar/converter.py",
+    "active_clone_path": "src/dqi/pro_q2_897/final_decoder/conversion.py",
+    "structure": "17 two-head groups plus tail"
+  },
+  "gate": {
+    "fixed_other_components_dqi_tie_cost": 209509770243.62,
+    "q900_mean_t_gate": 217126,
+    "public_cost_above_tie_gate_percent": 45.58373707224597,
+    "additional_reduction_needed_percent": 31.31100903779179,
+    "note": "The public cost is a default-salt local manifest result and is not a measured result for the pinned source."
+  },
+  "decision": "Do not directly port the public compiled circuit. A source-owned narrower-Schur derivation must match the pinned layout, include cleanup and phase, reach the full resource gate, and pass salt validation.",
+  "actions": {
+    "source_changed": false,
+    "generator_build_run": false,
+    "official_verifier_run": false,
+    "submission_made": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "captured_utc": "2026-12-31T12:17:05Z",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "source": {
+    "command": "kaggle competitions leaderboard google-verifiable-quantum-circuit-compilation --download",
+    "cli_version": "2.2.5",
+    "download_zip_sha256": "32413b3f1f0fd84ad55abe58afb69a30b5c4a9f48b86bc5b6e8b006df9894f53",
+    "csv_member": "google-verifiable-quantum-circuit-compilation-publicleaderboard-2026-12-31T12:17:05.csv",
+    "snapshot_file": "leaderboard-2026-12-31T121705Z.csv",
+    "snapshot_csv_sha256": "4110c4fdf5457922b81f4c500b4382a7fe99b58df2c61ea200a1352c2db29897"
+  },
+  "ranked_team_count": 6153,
+  "leader": {
+    "rank": 1,
+    "team_id": 17180610,
+    "team": "Entangled Team",
+    "score": 38.57265
+  },
+  "runner_up": {
+    "rank": 2,
+    "team_id": 17600665,
+    "team": "Cong Lu",
+    "score": 37.68415
+  },
+  "account_best": {
+    "team_id": 17349145,
+    "team": "AnhBaChaCu",
+    "members": ["accelra", "finnvnoi"],
+    "score": 34.03343,
+    "rank": 643,
+    "ranked_team_count": 6153,
+    "last_submission_utc": "2026-12-31T08:58:25Z"
+  },
+  "gap_to_leader": 4.53922,
+  "notes": [
+    "This refresh adds one ranked team versus the 11:09:55Z snapshot; the team's best score remains 34.03343.",
+    "The downloaded CSV stores leaderboard rows but does not include submission IDs."
+  ]
+}

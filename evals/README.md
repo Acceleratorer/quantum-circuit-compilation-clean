@@ -13,6 +13,11 @@ and [run log](../log/2026-12-31-name-correction-branch-audit.md).
 
 - Exp-358 closes the direct LightningV08 KMB rewrite port because its reset-specific block layout does not match the pinned generator. See the [receipt](2026-12-31-exp358-lightningv08-kmb-rewrite-screen.json) and [experiment](../experiments/exp-358-lightningv08-kmb-rewrite-screen/README.md).
 - Exp-359 finds explicit zero-aware inversion flags in the active tail and cached-root paths. This is a static source audit, not a correctness proof. See the [receipt](2026-12-31-exp359-m15-zero-guard-audit.json) and [experiment](../experiments/exp-359-m15-zero-guard-audit/README.md).
+- Exp-360 closes the direct Bezout-Schur port: the public v16 manifest reports only 29 fewer static Toffolis and a default-salt cost above the tie gate. See the [receipt](2026-12-31-exp360-bezout-schur-public-gate.json) and [experiment](../experiments/exp-360-bezout-schur-public-gate/README.md).
+
+## 2026-12-31 12:17:05 UTC leaderboard refresh
+
+AnhBaChaCu remains at **34.03343**, now rank **643 / 6,153**; Entangled Team remains first at **38.57265**. See the [receipt](2026-12-31-live-leaderboard-121705Z.json), [raw CSV](leaderboard-2026-12-31T121705Z.csv), and [run log](../log/2026-12-31-live-leaderboard-121705Z.md).
 
 ## 2026-12-22 benign InvSqrt/Chemistry result
 
