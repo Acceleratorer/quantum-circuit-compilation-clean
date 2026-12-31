@@ -2,7 +2,7 @@
 
 Milestones are outcome gates, not activity logs. Each file states the score target, the evidence required, and the artifact that must be public.
 
-Latest confirmed team score: **34.03343**, ref `60762741`; its exact archive is not recorded in this repo. The latest tracked portfolio candidate is [exp-348 COMPLETE at 34.03312](../experiments/exp-348/README.md). The 10:30 UTC snapshot is rank 612 / 6,149 with leader 38.57265. Exp-350 was a losing public compiled-circuit probe; exp-352 found no factoring opportunities in the tracked DQI build; exp-349 closed existing public chemistry combinations. See the [2026-12-31 Top-1 rebase](2026-12-31-top1-rebase.md).
+Latest confirmed team score: **34.03343**, ref `60762741`; its exact archive is not recorded in this repo. The latest tracked portfolio candidate is [exp-348 COMPLETE at 34.03312](../experiments/exp-348/README.md). The 10:30 UTC snapshot is rank 612 / 6,149 with leader 38.57265. Exp-350 was a losing public compiled-circuit probe; exp-352 found no factoring opportunities in the tracked DQI build; exp-349 closed existing public chemistry combinations; exp-353 closed two DQI routes over the cost gate. See the [2026-12-31 Top-1 rebase](2026-12-31-top1-rebase.md).
 
 Latest source-owned rank-1 gate: [2026-12-31 Top-1 rebase](2026-12-31-top1-rebase.md). With the current leaderboard and other component costs fixed, the score-equivalent DQI target is 209.510B, about 217,126 mean Toffolis at Q=900 and fixed R.
 

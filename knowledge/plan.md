@@ -2,7 +2,7 @@
 id: plan
 updated: 2026-12-31
 direction: source_owned_dqi_large_reduction
-status: public_exp350_complete_loser; source_owned_build_waiting_for_quantified_lead
+status: public_exp350_complete_loser; no_current_source_owned_route_clears_dqi_gate
 latest_audit: live 38.57265 leader; no public leader source found; DQI gate rebased
 ---
 
@@ -23,6 +23,7 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 - A fresh 10:30 UTC scan of the latest 200 public competition notebooks found no owner match for the top-ten teams; the team roster source is about 18 hours stale, so this does not rule out private or unindexed leader code. See the [source scan](../literature/2026-12-31-leaderboard-source-scan.md).
 - Exp-352 rebuilt the pinned tracked DQI generator and found zero shared-control CCX factoring pairs, including an unbounded scan across disjoint gates. The current public V43 compiler output also reports zero DQI pairs and zero changed InvSqrt/Chemistry members; see the [exp-352 census](../experiments/exp-352-ccx-factor/README.md).
 - The 10:30:46 UTC full Kaggle CLI leaderboard snapshot has 6,149 rows: Entangled Team remains rank 1 at 38.57265, while AnhBaChaCu is rank 612 at 34.03343 (ref 60762741). See the [live leaderboard receipt](../evals/2026-12-31-live-leaderboard-103046Z.json).
+- Exp-353 screened the reversible BM phase-only route and direct PGZ Hankel solve. The optimistic BM estimate is 308,714T before reversal/workspace overhead; direct degree-35 PGZ elimination is 649,740T for the locator solve alone. Neither clears the 217,126T DQI gate; see the [resource receipt](../experiments/exp-353-dqi-algorithm-screen/README.md).
 - The C43 notebook starts from a compiled `dqi.kmb` hash absent from the tracked generator tree, so its byte-window patch is not currently an end-to-end source-owned generator.
 - Exp-136 (59271837) completed at 33.62172; exp-137 (59272114) completed at 33.62285. Both are public compiled-circuit archives, not eligible source-owned submissions.
 - Exp-148 refreshed the live leaderboard and rechecked the current public-kernel index. The newest archive/refit notebooks reuse known DQI hashes; no public kernel from rank 1's members exposed a new VQCC decoder.

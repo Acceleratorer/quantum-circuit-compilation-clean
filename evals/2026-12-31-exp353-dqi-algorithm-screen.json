@@ -1,0 +1,47 @@
+{
+  "experiment": "exp-353",
+  "status": "CLOSED_NO_GO_BM_PHASE_AND_DIRECT_PGZ",
+  "checked_utc": "2026-12-31T10:49:44Z",
+  "gate": {
+    "target_mean_toffoli_at_Q900": 217126,
+    "source": "knowledge/plan.md current DQI-only tie gate"
+  },
+  "berlekamp_massey_phase_only": {
+    "estimated_toffoli": {
+      "bm_forward": 141071,
+      "evaluator_transform_and_restore": 30492,
+      "phase_scan": 45045,
+      "monicize": 3166,
+      "subtotal_before_phase_eea": 219774,
+      "phase_eea_forward_and_reverse": 88940,
+      "total_before_bm_reverse_and_workspace_overhead": 308714
+    },
+    "estimated_Q": 890,
+    "estimated_QT": 274755460,
+    "target_QT_at_Q900": 195413400,
+    "ratio_to_target_QT": 1.406,
+    "source": "https://arxiv.org/html/2610.22367v1",
+    "decision": "No-go for this estimate; even the pre-EEA subtotal exceeds the target, and the required phase EEA raises it to about 1.41x the Q*T gate before BM reversal or workspace overhead."
+  },
+  "peterson_gorenstein_zierler_direct_hankel": {
+    "max_locator_degree": 35,
+    "variable_GF2_12_products": {
+      "elimination_updates": 14280,
+      "factor_products": 595,
+      "back_substitution_products": 595,
+      "total": 15470
+    },
+    "toffoli_per_GF2_12_product": 42,
+    "locator_solve_toffoli_estimate": 649740,
+    "excess_over_target": 432614,
+    "dense_augmented_matrix_qubits": 15120,
+    "sources": [
+      "https://www.terpconnect.umd.edu/~abarg/626/626-PartII.pdf#page=40",
+      "https://user.eng.umd.edu/~abarg/CQC/PGZ.pdf#page=3"
+    ],
+    "decision": "No-go for straightforward dense Gaussian elimination. This is an implementation estimate, not a lower bound; structured low-space variants may trade qubits for more arithmetic."
+  },
+  "official_verifier_run": false,
+  "kaggle_submission_made": false,
+  "overall_decision": "Neither screened route has a credible path to the current source-owned DQI tie gate. Reopen only with a concrete structured solver or phase identity and a full reversible resource estimate below the Q*T gate."
+}
