@@ -42,6 +42,10 @@ The complete BM continuation state after four symbols needs 78 output bits. Toge
 
 The reversible pair code `(S0,S1/S0)` for nonzero `S0`, otherwise `(0,S1)`, determines the full two-symbol BM state and restores the four-word prefix after inverse. The native prototype passes 64 deterministic and 16 exhaustive GF(4) pair cases with clean scratch and zero phase flips at **Q=86**, **237 paid Toffolis**. Full four-symbol state compression is not yet proved. See the [receipt](2026-12-31-exp379-dqi-inplace-prefix-code.json), [experiment](../experiments/exp-379-dqi-inplace-prefix-code/README.md), and [run log](../log/2026-12-31-exp379-dqi-inplace-prefix-code.md).
 
+## 2026-12-31 exp-381 DQI in-place three-symbol code
+
+Keeping `S2` as a 12-bit residual extends the reversible code to `(S0,S1/S0,S2)` (or `(0,S1,S2)` when `S0=0`). The code determines the complete BM state after three symbols and reverses exactly. All 64 GF(4) model cases and 64 deterministic GF(2^12) native cases pass; encode/decode cleanup is clean with zero phase flips. The encode uses **Q=74** and **237 paid Toffolis**. No four-symbol codec or future-state sufficiency is claimed. See the [receipt](2026-12-31-exp381-dqi-inplace-prefix3-code.json), [experiment](../experiments/exp-381-dqi-inplace-prefix3-code/README.md), and [run log](../log/2026-12-31-exp381-dqi-inplace-prefix3-code.md).
+
 ## 2026-12-31 exp-378 public code sweep
 
 Recent and score-sorted public-code searches found no saved candidate leaderboard result above the team reference. The closest is Moranzavdi's local default-sample 34.03356888, below 34.03365; other logs are incomplete or lower. Raw notebook snapshots have unconfirmed individual licenses and remain excluded from the public Git package. See the [audit](../experiments/exp-378-kaggle-public-code-sweep/audit.md), [receipt](../experiments/exp-378-kaggle-public-code-sweep/eval_receipt.json), and [run log](../log/2026-12-31-exp378-kaggle-public-code-sweep.md).

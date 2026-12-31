@@ -1,0 +1,3 @@
+# 2026-12-31 — exp-381 DQI in-place three-symbol code
+
+Extended exp-379's reversible two-symbol BM encoding with raw `S2`: `(S0,S1/S0,S2)` for nonzero `S0`, otherwise `(0,S1,S2)`. This 36-bit code reconstructs the complete three-symbol BM state and inverse-restores all three input words. The state decoder matches the reference on 64 exhaustive GF(4) triples and 64 deterministic GF(2^12) cases. Native encode/decode passes with clean scratch and zero phase flips: Q=74, 237 paid Toffolis forward and 474 roundtrip. Four-symbol compression and future-state sufficiency remain unverified. See the [experiment](../experiments/exp-381-dqi-inplace-prefix3-code/README.md) and [receipt](../evals/2026-12-31-exp381-dqi-inplace-prefix3-code.json).

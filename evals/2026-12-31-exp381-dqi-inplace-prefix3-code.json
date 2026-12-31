@@ -1,0 +1,44 @@
+{
+  "experiment": "exp-381",
+  "status": "PASS_PREFIX3_PAIR_CODE_PLUS_RAW_S2",
+  "scope": "exact 36-bit reversible code and complete three-symbol BM state reconstruction; no claim about longer prefixes or streaming transitions",
+  "information_bound": {
+    "input_prefix_bits": 36,
+    "minimum_reversible_code_bits": 36,
+    "residual_bits": 12,
+    "interpretation": "the pair BM code uses 24 bits and raw S2 supplies the remaining 12 bits; the transform is exactly reversible"
+  },
+  "gf2_2_prefix3_exhaustive_cases": 64,
+  "gf2_12_deterministic_cases": 64,
+  "gf2_2_model_checks_only": true,
+  "gf2_12_seed": 3812026,
+  "encoded_prefix_matches_classical_code": true,
+  "code_determines_complete_three_symbol_bm_state": true,
+  "decode_restores_all_three_words": true,
+  "native_prefix3_codec": {
+    "code": "(S0, S1/S0, S2) when S0!=0; (0,S1,S2) when S0=0",
+    "inverse": "(C0, C1*C0, C2) when C0!=0; (0,C1,C2) when C0=0",
+    "state_decoder": "branch on C0 and C1; for C0!=0 use discrepancy d=C2+C0*C1^2, with backup coefficients equal to trimmed (C1,) when d!=0",
+    "scratch_clean_forward": true,
+    "scratch_clean_roundtrip": true,
+    "phase_flips_forward": 0,
+    "phase_flips_roundtrip": 0,
+    "forward": {
+      "kmb": "prefix3_inplace_encode.kmb",
+      "sha256": "04bf040e72d2a65b4b21f8a57d28bf415d95709fcf3ac3a2a2e78423ea771a61",
+      "Q": 74,
+      "static_paid_toffolis": 237,
+      "mean_paid_toffolis_over_sample": 237.0,
+      "operations": 5113
+    },
+    "encode_then_decode": {
+      "kmb": "prefix3_inplace_roundtrip.kmb",
+      "sha256": "4c9403f25834faa91c61d0636d8c8a7ad08a13a09bab5df75999401c9b1d0761",
+      "Q": 74,
+      "static_paid_toffolis": 474,
+      "mean_paid_toffolis_over_sample": 474.0,
+      "operations": 10226
+    }
+  },
+  "decision": "The first three GF(2^12) symbols have an exact 36-bit reversible encoding; the encoded values reconstruct the complete BM state after S2. This does not establish a compact four-symbol code or future-state sufficiency."
+}
