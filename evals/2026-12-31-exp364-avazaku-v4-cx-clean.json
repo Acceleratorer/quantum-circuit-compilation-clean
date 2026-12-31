@@ -1,0 +1,56 @@
+{
+  "experiment": "exp-364",
+  "checked_utc": "2026-12-31T14:08:10Z",
+  "status": "SUBMITTED_PENDING",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "submission": {
+    "ref": 60773620,
+    "submitted_utc": "2026-12-31T14:08:10Z",
+    "status_last_polled": "SubmissionStatus.PENDING",
+    "public_score": null,
+    "private_score": null,
+    "message": "exp-364: CX-cleaned V4 chemistry; 18-member archive d3e4d4cf; Apache-2.0 components credited; official chemistry PASS",
+    "remaining_submissions_reported_today": 1
+  },
+  "archive": {
+    "source_notebook": "avazaku/cx-cancellation-across-12-839-gates",
+    "source_run_utc": "2026-12-31T13:50:41Z",
+    "upstream_v4_output_version": 390960633,
+    "upstream_v20_output_version": 390947984,
+    "license_claimed_by_source": "Apache-2.0",
+    "sha256": "d3e4d4cf749f30a4073b5940f928081d10466010dcaeace1731f0dc13e4cfd38",
+    "bytes": 94354661,
+    "members": 18,
+    "zip_crc_check": "PASS",
+    "member_manifest_match": "PASS",
+    "components": {
+      "invsqrt": "1cfa2a721d0c22676dfacfcb7e72eb68e003c2a398308d2e90f82ad2a2f49e3f",
+      "dqi": "0ace79afe56467951eb891743bb7fe2946393da5f4d7aefb32f8e48a600d83fe",
+      "chemistry_weights": "0fd9ad9c1d4ad2d4a29a2347d23c9231e0cbb806f90de6d29512e3166f3d3881"
+    },
+    "chemistry": {
+      "official_status": "PASS",
+      "verified_shots": 78016,
+      "toffoli_count": 12798,
+      "num_qubits": 405,
+      "v4_weight_score": 242895129.74086997,
+      "repeat_status": "PASS",
+      "instructions_before": 782123,
+      "instructions_after": 471763,
+      "paid_toffoli_reduction": 0
+    },
+    "upstream_public_v4_score": 34.03365,
+    "candidate_board_score_confirmed": false
+  },
+  "account_baseline": {
+    "submission_ref": 60772056,
+    "public_score": 34.03347
+  },
+  "actions": {
+    "archive_crc_and_member_hashes_checked_locally": true,
+    "official_chemistry_receipt_from_source_output": true,
+    "full_candidate_local_verifier_run": false,
+    "kaggle_submission_made": true,
+    "final_score_confirmed": false
+  }
+}
