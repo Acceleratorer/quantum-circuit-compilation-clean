@@ -47,6 +47,7 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 - Exp-359 traced the public M15 zero-divisor concern against the pinned source. The active tail and cached-root paths use explicit zero-aware inverse flags and phase-aware cleanup; no matching unflagged path was found. This is a static audit, not a correctness proof or verifier run. See the [exp-359 receipt](../evals/2026-12-31-exp359-m15-zero-guard-audit.json).
 - Exp-360 screened the public Bezout-Schur v16 manifest. It reports a 305.012B default-salt DQI cost and 29 fewer static Toffolis, while the pinned source already has a Bezout lookahead. The direct port misses the 209.510B gate and lacks multi-draw reliability evidence. See the [exp-360 receipt](../evals/2026-12-31-exp360-bezout-schur-public-gate.json).
 - The 12:17:05 UTC leaderboard refresh retains the best score 34.03343 at rank 643 / 6,153; the leader remains 38.57265. See the [receipt](../evals/2026-12-31-live-leaderboard-121705Z.json).
+- Kaggle Models API searches for VQCC and DQI terms returned one negative-result FeMoCo factorization model with no circuit or score; the DQI-specific query returned none. See the [model scan](../log/2026-12-31-kaggle-model-scan-123330Z.md).
 
 ## Reopen conditions
 
