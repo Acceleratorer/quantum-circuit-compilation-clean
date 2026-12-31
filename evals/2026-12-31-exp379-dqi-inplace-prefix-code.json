@@ -1,0 +1,81 @@
+{
+  "experiment": "exp-379",
+  "status": "PROMISING_INJECTIVE_SAMPLES_AND_PAIR_CODEC_PASS",
+  "scope": "four-symbol full-state injectivity screen plus an exact native two-symbol in-place code; no four-symbol state transform",
+  "state_injectivity": {
+    "GF4_exhaustive_length4": {
+      "prefixes": 256,
+      "unique_full_states": 256,
+      "collision_fibers": 0,
+      "max_fiber_size": 1,
+      "sample_collision": null
+    },
+    "GF2_12_deterministic_length4": {
+      "prefixes": 256,
+      "unique_full_states": 256,
+      "collision_fibers": 0,
+      "max_fiber_size": 1,
+      "sample_collision": null
+    },
+    "GF2_12_seed": 3792026,
+    "structural_note": "the full four-symbol state is injective in the exhaustively tested GF(4) image and sampled GF(2^12) prefixes; no full-field proof is claimed",
+    "projection_collision_without_B1": {
+      "prefix_a": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "prefix_b": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "same_C_L_shift_last": true,
+      "different_B": [
+        [],
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "information_bound": {
+    "input_prefix_bits": 48,
+    "minimum_reversible_code_bits": 48,
+    "residual_bits_for_injective_state_map": 0,
+    "interpretation": "a same-width dense code is information-theoretically possible if full-state injectivity holds; fewer than 48 bits cannot preserve every 4-word prefix"
+  },
+  "native_pair_codec": {
+    "code": "(S0, S1/S0) when S0!=0; (0,S1) when S0=0",
+    "residual": "S2,S3 remain unchanged, so the four-word prefix is fully restorable",
+    "pair_injective_reason": "the multiplier is 1 for S0=0 and inv(S0) otherwise, hence always nonzero; the inverse multiplier is 1 or S0 respectively",
+    "deterministic_pairs": 64,
+    "GF4_pairs_exhaustive": 16,
+    "encoded_pair_matches_classical_code": true,
+    "code_determines_full_two_symbol_BM_state": true,
+    "decode_restores_all_four_words": true,
+    "scratch_clean_forward": true,
+    "scratch_clean_roundtrip": true,
+    "phase_flips_forward": 0,
+    "phase_flips_roundtrip": 0,
+    "forward": {
+      "kmb": "prefix2_inplace_encode.kmb",
+      "sha256": "2d1661493421f0c54fe80ee5af616daf2e67ae8dca37937355dcf72713be6b1c",
+      "Q": 86,
+      "static_paid_toffolis": 237,
+      "mean_paid_toffolis_over_sample": 237.0,
+      "operations": 5113
+    },
+    "encode_then_decode": {
+      "kmb": "prefix2_inplace_roundtrip.kmb",
+      "sha256": "7ed86880be851b1b4fb1751846688f90597a846082c12a6e20c6da95a73a1dc2",
+      "Q": 86,
+      "static_paid_toffolis": 474,
+      "mean_paid_toffolis_over_sample": 474.0,
+      "operations": 10226
+    }
+  },
+  "decision": "A 24-bit in-place prefix2 BM code plus raw S2,S3 residual is natively reversible and restores the four input words. Full four-symbol BM-state compression into 48 bits remains unproven; injectivity samples alone are not a full-field proof."
+}

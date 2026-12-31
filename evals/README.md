@@ -38,6 +38,14 @@ The partial three-symbol BM interface reaches **Q=900** with **695 paid Toffolis
 
 The complete BM continuation state after four symbols needs 78 output bits. Together with the 840-bit live syndrome bank, the persistent interface floor is **Q=918**, 18 over the cap before scratch. The packed state passes 64 deterministic checks, and an exhaustive 256-prefix check confirms the coefficient bounds and that `B1` is needed for continuation; no native circuit was synthesized. See the [receipt](2026-12-31-exp375-dqi-prefix-four-complete-state.json), [experiment](../experiments/exp-375-dqi-prefix-four-complete-state/README.md), and [run log](../log/2026-12-31-exp375-dqi-prefix-four-complete-state.md).
 
+## 2026-12-31 exp-379 DQI in-place two-symbol code
+
+The reversible pair code `(S0,S1/S0)` for nonzero `S0`, otherwise `(0,S1)`, determines the full two-symbol BM state and restores the four-word prefix after inverse. The native prototype passes 64 deterministic and 16 exhaustive GF(4) pair cases with clean scratch and zero phase flips at **Q=86**, **237 paid Toffolis**. Full four-symbol state compression is not yet proved. See the [receipt](2026-12-31-exp379-dqi-inplace-prefix-code.json), [experiment](../experiments/exp-379-dqi-inplace-prefix-code/README.md), and [run log](../log/2026-12-31-exp379-dqi-inplace-prefix-code.md).
+
+## 2026-12-31 exp-378 public code sweep
+
+Recent and score-sorted public-code searches found no saved candidate leaderboard result above the team reference. The closest is Moranzavdi's local default-sample 34.03356888, below 34.03365; other logs are incomplete or lower. Raw notebook snapshots have unconfirmed individual licenses and remain excluded from the public Git package. See the [audit](../experiments/exp-378-kaggle-public-code-sweep/audit.md), [receipt](../experiments/exp-378-kaggle-public-code-sweep/eval_receipt.json), and [run log](../log/2026-12-31-exp378-kaggle-public-code-sweep.md).
+
 ## 2026-12-31 exp-367 DQI two-symbol prefix
 
 The 40-bit two-symbol prefix state matches the BM reference on 64 cases and passes forward/inverse cleanup and phase checks, but uses **911 qubits**, 11 above the cap. It does not build the full recurrence, locator, or frame. See the [receipt](2026-12-31-exp367-dqi-prefix-prototype.json), [experiment](../experiments/exp-367-dqi-prefix-prototype/README.md), and [run log](../log/2026-12-31-exp367-dqi-prefix-prototype.md).
@@ -57,6 +65,10 @@ The exact common-control identity `a*b XOR a*c = a*(b XOR c)` has zero eligible 
 ## 2026-12-31 exp-374 W82 exact-reuse family screen
 
 Across all 15 W82 loaders and the full 1,219-address forward/reverse domain, every high-only function is distinct and none matches a currently live product. Exact reuse saves **0 CCX**. The measured archive sums to 3,220 static Toffolis, while exp-349's public family metric reports 3,188; both are preserved in the receipt. Even against the measured archive, the Chemistry gate needs about 1,009 saved CCX. See the [receipt](2026-12-31-exp374-chem-all-slot-high-cache.json), [experiment](../experiments/exp-374-chem-all-slot-high-cache/README.md), and [run log](../log/2026-12-31-exp374-chem-all-slot-high-cache.md).
+
+## 2026-12-31 exp-380 cross-slot Chemistry cache screen
+
+Five exact functions recur across W82 slots (13 theoretical saved CCX if one cache could persist), but the official verifier runs each of the 15 KMB members after `sim.clear_for_shot()`. Safe cross-slot reuse is **0 CCX**. The verifier source and its hash are in the receipt; the theoretical ceiling is also far below the 1,009-gate family threshold. See the [receipt](2026-12-31-exp380-chem-cross-slot-cache.json), [experiment](../experiments/exp-380-chem-cross-slot-cache/README.md), and [run log](../log/2026-12-31-exp380-chem-cross-slot-cache.md).
 
 ## 2026-12-31 17:13:34 UTC leaderboard
 

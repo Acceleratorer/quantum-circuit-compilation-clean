@@ -1,0 +1,5 @@
+# Raw public notebook snapshots and logs have unconfirmed individual licenses.
+dataset-metadata/
+logs/
+snapshots/
+sources/

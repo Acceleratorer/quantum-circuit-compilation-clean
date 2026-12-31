@@ -1,0 +1,86 @@
+{
+  "experiment": "exp-378-kaggle-public-code-sweep",
+  "captured_at_utc": "2026-12-31T18:56:11Z",
+  "question": "Does a reproducible public Kaggle circuit source beat the 34.03365 reference?",
+  "reference_score": 34.03365,
+  "live_leaderboard": {
+    "leader_score": 38.57265,
+    "leader_team_id": 17180610,
+    "leader_team_name": "Entangled Team",
+    "source": "Kaggle CLI competitions leaderboard --show --format json",
+    "captured_at_utc": "2026-12-31T18:56:11Z",
+    "snapshot": "snapshots/live-leaderboard-top20-20261231.out"
+  },
+  "decision": "no-go",
+  "decision_reason": "No inspected candidate has saved, reproducible evidence of a leaderboard score above the reference. Local projections are not leaderboard results; the live leader is also far above this reference.",
+  "search": {
+    "recent_competition_kernels": 50,
+    "plausible_notebook_sources_captured": 8,
+    "candidate_logs_fetched": 6,
+    "dataset_metadata_records": 4,
+    "kaggle_model_search_vqcc_results": 1,
+    "submission_archives_fetched": 0,
+    "dataset_contents_fetched": 0,
+    "candidate_execution_repeated": false
+  },
+  "candidates": [
+    {
+      "slug": "moranzavdi/vqcc-carry-on-reuse",
+      "evidence": "Saved log: default-sample score 34.03356888; inverse, chemistry, DQI default checks pass; DQI also passes two validation salts.",
+      "score_kind": "local_default_sample_not_leaderboard",
+      "score": 34.03356888,
+      "beats_reference": false,
+      "disposition": "no-go"
+    },
+    {
+      "slug": "mzishran/vqcc-dfthcsos-joint-qroam-fp64-opt",
+      "evidence": "Saved log: zero changed archive members, zero deterministic chemistry cost drop, estimated LB 34.03343, explicit skip-submit verdict.",
+      "score_kind": "estimated_leaderboard",
+      "score": 34.03343,
+      "beats_reference": false,
+      "disposition": "no-go"
+    },
+    {
+      "slug": "ibrahimbamieh/vqcc-veritas-multi-salt-verified-circuit-compiler",
+      "evidence": "Chemistry verifier passes and inverse preflight passes; no full portfolio score or DQI run appears in saved log.",
+      "score_kind": "incomplete",
+      "beats_reference": null,
+      "disposition": "no-go"
+    },
+    {
+      "slug": "ghazarosbarseghyan91/vqcc-leaf-port-chemistry-swap",
+      "evidence": "Saved log reports existing best 34.03312; trial predicts 34.024266 and is marked not submit-worthy.",
+      "score_kind": "local_prediction",
+      "score": 34.024266,
+      "beats_reference": false,
+      "disposition": "no-go"
+    },
+    {
+      "slug": "adiltajdar/vqcc-parity-carry-reuse-credited",
+      "evidence": "131072 local assignments pass on each checked path; rounded projection is 33.96737.",
+      "score_kind": "projection",
+      "score": 33.96737,
+      "beats_reference": false,
+      "disposition": "no-go"
+    },
+    {
+      "slug": "youdai0429/34-03365-phase-sharing-fork-check",
+      "evidence": "Component verifier and phase checks pass; no new combined leaderboard result in the log.",
+      "score_kind": "incomplete",
+      "beats_reference": null,
+      "disposition": "no-go"
+    }
+  ],
+  "dataset_license_metadata": [
+    {"slug": "manwithacat/vqcc-apache-public-picks", "declared_license": "apache-2.0"},
+    {"slug": "manwithacat/vqcc-apache-public-circuits", "declared_license": "apache-2.0"},
+    {"slug": "prvsiyan/vqcc-frontier-components", "declared_license": "other"},
+    {"slug": "ghazarosbarseghyan91/vqcc-combo-candidates", "declared_license": "other"}
+  ],
+  "mutations": {
+    "kaggle_submissions": 0,
+    "kaggle_uploads": 0,
+    "git_commit": false,
+    "git_push": false
+  }
+}

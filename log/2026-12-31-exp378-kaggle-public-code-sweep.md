@@ -1,0 +1,3 @@
+# 2026-12-31 — exp-378 public Kaggle code sweep
+
+Recent and score-sorted Kaggle competition code searches plus six saved output logs produced no candidate with a leaderboard score above 34.03365. The nearest local/default-sample result was 34.03356888; it is not a Kaggle leaderboard score. Other inspected leads were incomplete or lower. Raw notebook snapshots have unconfirmed individual licenses, so only the audit, receipt, run log, and source-hash manifest are public-tracked; raw snapshots remain local. See the [audit](../experiments/exp-378-kaggle-public-code-sweep/audit.md) and [receipt](../experiments/exp-378-kaggle-public-code-sweep/eval_receipt.json).
