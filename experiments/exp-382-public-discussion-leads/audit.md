@@ -1,0 +1,43 @@
+# exp-382 — Public discussion leads
+
+**Captured:** 2026-12-31 18:56 UTC
+**Surface:** Kaggle competition discussion listing and message API via read-only Kaggle CLI
+**Scope:** Recent concrete DQI, inverse-square-root, and chemistry optimization leads not already covered by exp-378.
+
+## Summary
+
+The discussion surface is available. The strongest current public-frontier post is topic [775247](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/775247), posted by manwithacat on 2026-12-31 17:18 UTC. It identifies exact circuit hashes, component costs, source notebooks, and salt-sweep results. Its best-per-task local geometric mean is 34.03357, while it reports an observed public submission at 34.03365. This is a reproducible public baseline, not evidence of a new score above 34.03365 or an explanation of the 38.57265 leaderboard leader.
+
+I pulled source notebooks only where the discussion supplied code plus measured claims. No submission archive or kernel output bundle was downloaded. No notebook was executed.
+
+## Leads and claims
+
+| Topic | Author and time (UTC) | Actionable claim | Reproducibility and disposition |
+|---|---|---|---|
+| [775247](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/775247) | manwithacat, 2026-12-31 17:18 | Current public triple: inverse 1cfa2a721d0c (Atakan v4, 58,449.50 local cost), DQI 0ace79afe564 (Atakan v4, about 3.04319e11 default-salt cost), chemistry 6ddfe1f416c8 (Kozykappa v52, 242,895,129.49; 0.48 lower than prior at the same 12,798 Toffolis). The post says the triple re-verifies locally to 34.03357 and the observed public score is 34.03365. | Atakan v4 source pulled and inspected. It describes 3/128 fewer expected inverse Toffolis per shot; the DQI change saves instructions while paid operations stay fixed. Kozykappa v52 source pull returned Kaggle 404 and is absent from the user's kernel search, so that circuit claim was not independently followed. |
+| [775247](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/775247) | manwithacat, same post | Local 48-draw DQI sweeps report near-frontier files with about 60% clean draws, 0.52 failures per draw, and +0.23% expected cost. One failure costs about 0.153% of the geometric-mean score. Rank candidates by unseen-draw expected cost rather than the single public draw. | The post gives file-level measurements and points to the public circuits dataset. Useful selection guidance, not an algorithmic score gain. No dataset contents were fetched. |
+| [774896](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/774896) | computationalphysics, 2026-12-30 22:00 | A C27 reversible chemistry row-loader compiler plus bounded OpenEvolve search. The author reports checks over 14,628 address-direction cases and chemistry passes under two salts; the public score claim is 34.03312. | Source notebook pulled. Its markdown says a full three-task evaluation is still required to claim a new score, and RUN_EVOLUTION defaults to False. Treat as a reproducible workflow lead, not a validated improvement. |
+| [773857](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/773857) | manwithacat, 2026-12-28 23:06 | Chemistry weights-only certified lower bound is about 17.70 mHa for the frontier table; 45-column best weights are about 19.58 mHa versus an 18.00 mHa bound. It also describes leaf “twins” and a failed hand-built twin attempt. | Better Living Through Chemistry source pulled. This is a useful lower-bound and experiment-design tool, not a better circuit. The DF-THC Leaves in Motion post is exploratory analysis, not a submitted candidate. |
+| [772837](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/772837) | Seyi Akadri, 2026-12-26 13:06 | M15-family DQI value failures are traced to zero divisors inside GF(2^24) inversion primitives on transformed syndromes. The post reports about 0.6 errors per 102,400-shot run and estimates 550–900 Toffolis to guard every inversion. A reply proposes measuring syndrome-map rank to guard only hot divisors. | The cost analysis is concrete, but no reproducible code or circuit link is provided. The selective-guard idea is an unvalidated hypothesis; not followed. |
+| [771910](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/771910) | Hendrich S. Cullen, 2026-12-23 18:06 | A checker exports 910 deterministic InvSqrt corner vectors. The author reports random sampling missed 228 failures in 3,133,452 inputs and found out-of-domain boundary hits above the valid maximum. | Reproducible validation lead with a linked CPU notebook and dataset, but no lower-cost circuit. Valuable as a regression check; not an optimization candidate. |
+| [774999](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/774999) | Adil Tajdar, 2026-12-31 04:58 | A verified peephole pass only removed free gates on the checked public circuits; paid Toffoli counts did not change. | Negative result consistent with exp-378. It points toward changing arithmetic construction rather than further cleanup. |
+| [775185](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/775185) | dobrevs, 2026-12-31 14:14 | Asks whether ANGLE_0 may use a different, lower-cost erasure circuit in reverse traversal; quotes a measurement-based lookup-uncompute approach. | No code/cost result and no host answer reported by topic 775247. Not a valid current optimization route. |
+
+Additional negative-results thread [773477](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/773477) reports no gain from angle re-solving, dead-Toffoli removal, qubit renaming, or approximate trimming on its tested InvSqrt build. Its reply proposes Pareto search over segment count, polynomial degree, and coefficient width, but supplies no measured candidate.
+
+## Local algebra cross-check
+
+Topic 772837 calls the suspected zero divisors part of `GF(2^24)`. The existing local circuit audit distinguishes true `GF(2^24)` product kernels from 24×24 126-Toffoli kernels that implement dual-number algebra `GF(2^12)[ε]/(ε²)`; only the latter have zero divisors ([exp-005](../exp-005/README.md#L172)). The discussion gives no circuit link to identify which operation failed, so the guard hypothesis remains unvalidated until the exact map is traced.
+
+## Source-only follow-up
+
+- [Atakan v4 — Measure Early, Fix the Phase Later](https://www.kaggle.com/code/atakanaldemir/qcc-measure-early-fix-the-phase-later), requested version 4: source and metadata captured. Source describes the inverse phase-sharing edit and shows verifier calls for all three tasks. Its own markdown cautions that the earlier version's public score fell below its development estimate and that two clean validation panels do not rule out a worse public draw.
+- [Computationalphysics — OpenEvolve xKiro v2](https://www.kaggle.com/code/computationalphysics/openevolve-xkiro-v2-34-03312): source and metadata captured. The evolution path is opt-in and depends on an xKiro secret/API; it was not run.
+- [Manwithacat — Better Living Through Chemistry](https://www.kaggle.com/code/manwithacat/better-living-through-chemistry): source and metadata captured. The post's analytical and certification methods were inspected; no dataset or output was downloaded.
+- [Kozykappa — Five Gates Out, Ten Saved](https://www.kaggle.com/code/kozykappa/vqcc-34-01919-five-gates-out-ten-saved), alleged version 52: kaggle kernels pull returned 404 for both the version-pinned and unpinned references; exact source not captured.
+
+## Search and limits
+
+Captured Kaggle topic listings from the new sort pages 1–2 and active page 1, then fetched message trees for selected DQI/InvSqrt/chemistry topics from 2026-12-22 through 2026-12-31. Kaggle ignored the topics page-size 200 flag and returned 20 rows plus a next-page token, so pagination was done with that token.
+
+Kaggle topic messages distinguish observed leaderboard scores from local verifier scores. Local default-salt and fixed-seed costs do not predict the private board's draw. The source snapshots have no saved cell outputs; discussion results were not reproduced locally. Raw discussion payloads and notebook sources are retained locally for research and excluded from Git because the individual licenses are unclear. No Kaggle submission, upload, shared-doc edit, Git commit, or push was made during this experiment.

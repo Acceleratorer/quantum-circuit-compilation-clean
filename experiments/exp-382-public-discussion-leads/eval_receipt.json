@@ -1,0 +1,71 @@
+{
+  "experiment": "exp-382-public-discussion-leads",
+  "captured_at_utc": "2026-12-31T18:56:11Z",
+  "surface": "Kaggle competition topics and topic-messages read-only CLI API",
+  "scope": "Recent DQI, InvSqrt, and chemistry algorithm/circuit leads outside exp-378",
+  "search_window_utc": ["2026-12-22T00:00:00Z", "2026-12-31T18:56:11Z"],
+  "discussion_topic_ids_reviewed": [775247, 775185, 775014, 774999, 774896, 773857, 773477, 772837, 772240, 771910, 771480, 771626, 772540, 774817, 774244, 771420],
+  "lead_findings": [
+    {
+      "topic_id": 775247,
+      "author": "manwithacat",
+      "posted_utc": "2026-12-31T17:18:49.621Z",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/775247",
+      "claim": "Public frontier triple uses inverse 1cfa2a721d0c (58,449.50 local cost), DQI 0ace79afe564 (about 3.04319e11 default-salt cost), and chemistry 6ddfe1f416c8 (242,895,129.49; same 12,798 Toffolis). Local best-per-task GM 34.03357; observed public result 34.03365.",
+      "source_followed": ["atakanaldemir/qcc-measure-early-fix-the-phase-later/4"],
+      "source_unavailable": ["kozykappa/vqcc-34-01919-five-gates-out-ten-saved/52 (404)"],
+      "disposition": "Reproducible public baseline; no evidence above 34.03365. DQI file selection is sensitive to fixed-salt failures."
+    },
+    {
+      "topic_id": 774896,
+      "author": "computationalphysics",
+      "posted_utc": "2026-12-30T22:00:03.411Z",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/774896",
+      "claim": "C27 chemistry row-loader compiler with bounded OpenEvolve, checks all 14,628 address-direction cases, and reports two salt passes; public result cited as 34.03312. Notebook says full portfolio evaluation is required for a new score; evolution disabled by default.",
+      "source_followed": ["computationalphysics/openevolve-xkiro-v2-34-03312"],
+      "disposition": "Workflow lead, not a validated improvement."
+    },
+    {
+      "topic_id": 773857,
+      "author": "manwithacat",
+      "posted_utc": "2026-12-28T23:06:08.471Z",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/773857",
+      "claim": "Chemistry weights-only certified lower bound is about 17.70 mHa for the frontier table; 45-column best weights are about 19.58 mHa versus an 18.00 mHa bound.",
+      "source_followed": ["manwithacat/better-living-through-chemistry"],
+      "disposition": "Useful chemistry analysis and experiment design; no lower-cost circuit."
+    },
+    {
+      "topic_id": 772837,
+      "author": "Seyi Akadri",
+      "posted_utc": "2026-12-26T13:06:15.621Z",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/772837",
+      "claim": "M15-family DQI rare value errors attributed to GF(2^24) zero divisors; about 0.6 failures per 102400-shot run; 550–900 Toffoli estimate for guarding all inversion inputs. A reply proposes rank-selective guards without validated cost.",
+      "source_followed": [],
+      "disposition": "Actionable research hypothesis only; no linked reproducible code/circuit."
+    },
+    {
+      "topic_id": 771910,
+      "author": "Hendrich S. Cullen",
+      "posted_utc": "2026-12-23T18:06:38.343Z",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/771910",
+      "claim": "Linked checker exports 910 deterministic InvSqrt edge vectors; author reports 228 failures in a 3,133,452-input audit missed by 2048 random shots.",
+      "source_followed": [],
+      "disposition": "Validation resource; not a score-improving circuit."
+    }
+  ],
+  "captures": {
+    "topic_listing_pages": 3,
+    "topic_message_files": 16,
+    "notebook_sources_pulled": 3,
+    "output_bundles_downloaded": 0,
+    "datasets_downloaded": 0,
+    "notebooks_executed": 0
+  },
+  "mutations": {
+    "kaggle_submissions": 0,
+    "kaggle_uploads": 0,
+    "shared_documents": 0,
+    "git_commit": false,
+    "git_push": false
+  }
+}

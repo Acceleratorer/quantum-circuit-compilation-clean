@@ -46,6 +46,10 @@ The reversible pair code `(S0,S1/S0)` for nonzero `S0`, otherwise `(0,S1)`, dete
 
 Keeping `S2` as a 12-bit residual extends the reversible code to `(S0,S1/S0,S2)` (or `(0,S1,S2)` when `S0=0`). The code determines the complete BM state after three symbols and reverses exactly. All 64 GF(4) model cases and 64 deterministic GF(2^12) native cases pass; encode/decode cleanup is clean with zero phase flips. The encode uses **Q=74** and **237 paid Toffolis**. No four-symbol codec or future-state sufficiency is claimed. See the [receipt](2026-12-31-exp381-dqi-inplace-prefix3-code.json), [experiment](../experiments/exp-381-dqi-inplace-prefix3-code/README.md), and [run log](../log/2026-12-31-exp381-dqi-inplace-prefix3-code.md).
 
+## 2026-12-31 exp-382 public discussion leads
+
+Recent Kaggle discussions confirm the public **34.03365** frontier and expose a chemistry search workflow plus an unvalidated DQI zero-divisor hypothesis. The local circuit audit shows the zero divisors belong to dual-number product kernels, not true `GF(2^24)` field multipliers; the cited discussion does not identify the failing operation. No score-winning circuit or candidate submission was found. See the [audit](../experiments/exp-382-public-discussion-leads/audit.md), [receipt](../experiments/exp-382-public-discussion-leads/eval_receipt.json), and [run log](../log/2026-12-31-exp382-public-discussion-leads.md).
+
 ## 2026-12-31 exp-378 public code sweep
 
 Recent and score-sorted public-code searches found no saved candidate leaderboard result above the team reference. The closest is Moranzavdi's local default-sample 34.03356888, below 34.03365; other logs are incomplete or lower. Raw notebook snapshots have unconfirmed individual licenses and remain excluded from the public Git package. See the [audit](../experiments/exp-378-kaggle-public-code-sweep/audit.md), [receipt](../experiments/exp-378-kaggle-public-code-sweep/eval_receipt.json), and [run log](../log/2026-12-31-exp378-kaggle-public-code-sweep.md).

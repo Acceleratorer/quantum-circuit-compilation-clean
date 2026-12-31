@@ -1,0 +1,3 @@
+# 2026-12-31 — exp-382 public discussion leads
+
+Read 16 recent Kaggle discussions and inspected three source-only notebook pulls. The strongest post reports the existing public **34.03365** triple; no new score or circuit above it was found. The M15 zero-divisor claim is not mapped to a linked circuit. The local algebra audit distinguishes true `GF(2^24)` field multipliers from the dual-number kernels that do have zero divisors. Raw discussion and notebook captures remain local because their individual licenses are unclear. No submission or upload was made. See the [audit](../experiments/exp-382-public-discussion-leads/audit.md) and [receipt](../experiments/exp-382-public-discussion-leads/eval_receipt.json).
