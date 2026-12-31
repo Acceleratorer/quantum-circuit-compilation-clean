@@ -1,0 +1,66 @@
+{
+  "experiment": "exp-397",
+  "status": "PUBLIC_SOURCE_INCOMPLETE_DIRECT_LOCAL_LOWERING_BLOCKED",
+  "upstream": {
+    "repo": "https://github.com/corcondor/gvqcc",
+    "branch": "research/dqi269-packed-gauge-toeplitz-20261128",
+    "head_commit": "60827268ff1bf5c02800cbda14688342a70a62aa",
+    "result_source_path": "research/dqi266_gap_independent_schur/PACKED_GAUGE_RESULTS.md",
+    "relevant_code_paths": [
+      "research/dqi_cutoff18_strict/GapIndependentSchur.lean",
+      "research/dqi_cutoff18_strict/SchurGauge.lean"
+    ],
+    "operation_lowering_source_present": false,
+    "source_note": "The result file says complete Python source was delivered separately in a research-conversation ZIP; the public branch contains the word-level report and Lean proofs, not the ix/sx lowering."
+  },
+  "documented_schedule": {
+    "ix_per_direction": 153,
+    "sx_per_direction": 85,
+    "lowered_muladd_ccx_per_direction": 54390,
+    "two_direction_muladd_ccx": 108780,
+    "nominal_bits": "840 + 12 + 12 + 35 = 899",
+    "nominal_bits_exclude": [
+      "coherent dispatch",
+      "scale workspace"
+    ]
+  },
+  "t_sensitivity": {
+    "gate_mean_t_at_q900": 217126.0,
+    "phase_mean_t": 75816.714,
+    "remaining_for_both_prefix_directions_t": 141309.286,
+    "optimistic_mapping": {
+      "assumption": "Each ix is a 66T field inverse and each sx is a 42T product; ignores controls and any inverse cleanup.",
+      "roundtrip_ix_sx_t": 27336,
+      "phase_plus_lowered_muladd_plus_ix_sx_t": 211932.714,
+      "headroom_t": 5193.286,
+      "interpretation": "Arithmetic could fit, but only with 5,193.286T left for every omitted controlled operation and cleanup."
+    },
+    "local_clean_helper_mapping": {
+      "assumption": "Each ix uses the measured 66T inverse plus the measured 45T phase-aware erasure; each sx uses a 42T product.",
+      "roundtrip_ix_sx_t": 41106,
+      "phase_plus_lowered_muladd_plus_ix_sx_t": 225702.714,
+      "over_gate_t": 8576.714,
+      "interpretation": "This direct local clean-helper mapping misses before any extra quantum-control, dispatch, or cleanup cost."
+    },
+    "caveat": "The public branch does not define ix/sx at gate level. These models also compare reported CCX counts with mean-T estimates, so they are planning screens, not a #271 circuit cost or universal lower bound."
+  },
+  "q_screen": {
+    "nominal_q": 899,
+    "cap": 900,
+    "local_out_of_place_inverse": {
+      "measured_t": 66,
+      "extra_ancillas_after_input_and_preallocated_output": 7,
+      "q_if_output_slot_is_already_in_nominal_state": 906,
+      "q_if_output_and_ancillas_are_new": 918
+    },
+    "local_inverse_compute_and_erase": {
+      "measured_t": 111,
+      "extra_qubits_after_one_live_input": 31,
+      "q_if_output_slot_is_already_in_nominal_state": 918,
+      "q_if_all_reported_extra_qubits_are_new": 930
+    },
+    "direct_local_primitive_result": "Even with an existing 12-bit output slot, one measured out-of-place inverse adds 7 scratch qubits: Q=906. The straightforward local inverse block therefore exceeds Q=900.",
+    "caveat": "This blocks direct use of the measured local helper, not a purpose-built in-place inverse or a different schedule. The 899-bit #271 count itself excludes scale workspace and coherent dispatch."
+  },
+  "conclusion": "The ix/sx cost may fit only under an optimistic mapping with about 5.2kT left for omitted work. The directly reusable local inverse helper fails Q=900, and its clean compute/erase mapping pushes the T subtotal above the gate. Since the public #271 branch omits the actual lowering, neither feasibility nor a universal impossibility is established."
+}
