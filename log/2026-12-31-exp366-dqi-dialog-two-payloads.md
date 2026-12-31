@@ -6,4 +6,8 @@ The simple layout is over the 900-qubit cap: one 36-word Dialog, a 36-word activ
 
 Decision: stop the literal port. Keep a narrowly-scoped algebraic follow-up for a reversible 35-word dual-payload transform; otherwise return to the verified 316k lineage. No circuit source changed and no submission was made. See [exp-366](../experiments/exp-366-dqi-dialog-two-payloads/README.md) and its [receipt](../evals/2026-12-31-exp366-dqi-dialog-two-payloads.json).
 
+The follow-up review found a plausible raw-space schedule: encode `D35` into `Dialog36` using one clean field slot, fuse both RHS transforms into the 35-word payload in place, then reverse the Dialog construction to recover `D`. The 852-qubit total fits the cap and the legal map is bijective, but the crucial compressed two-RHS update sequence is not supplied by the paper. No in-place circuit or cost result exists yet.
+
+The paper's Appendix F.2 direct-division helper also requires `X` to be a unit modulo the chosen polynomial modulus. The legal case `A=1, B=X^17` gives squarefree, split `D=1+X^35` but has no `X^-1 mod B`; this was checked with the exp-365 semantic decoder and all 4,095 nonzero GF(2^12) elements. A reversible shift `t=X+alpha` chosen so `B(alpha) != 0` may address it; the 18-candidate root-bound argument guarantees an eligible shift, but the selection and exact reducible-ring replay are unbuilt.
+
 At 2026-12-31 16:33:02 UTC, Kaggle CLI put AnhBaChaCu at 478/6,165 with 34.03365; Entangled Team remained first at 38.57265. The [fresh leaderboard receipt](../evals/2026-12-31-live-leaderboard-163302Z.json) and [raw CSV](../evals/leaderboard-2026-12-31T163302Z.csv) pin that state.

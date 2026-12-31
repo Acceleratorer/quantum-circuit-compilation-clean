@@ -1,6 +1,6 @@
 {
   "experiment": "exp-366",
-  "checked_utc": "2026-12-31T16:33:02Z",
+  "checked_utc": "2026-12-31T16:51:42Z",
   "status": "NO_GO_LITERAL_PORT_OPEN_FUSED_MAP",
   "source": "https://arxiv.org/html/2510.10967v2",
   "paper_version": "v2, revised 2026-11-18",
@@ -26,7 +26,8 @@
     "dialog_field_elements": "2*n",
     "dialog_qubits": 432,
     "single_direct_division_qq_field_multiplications": "4*n^2",
-    "single_direct_division_qubits": "4*n*b + O(log n)"
+    "single_direct_division_qubits": "4*n*b + O(log n)",
+    "direct_division_modulus_assumption": "Irreducible P in the paper; Appendix F.2 explicitly computes X^-1 mod P"
   },
   "derived_space_screen": {
     "dialog_plus_full_payload_qubits": 852,
@@ -37,6 +38,14 @@
     "parallel_two_rhs_qubits": 1296,
     "invalid_D_flag_qubits": 1,
     "invalid_D_identity_extension_proved": false,
+    "candidate_schedule": "D35 plus one clean field slot -> Dialog36; fused controlled map over the N35 payload in place; reverse Dialog construction to restore D",
+    "candidate_schedule_qubits": 852,
+    "candidate_schedule_proved": false,
+    "information_theoretic_need_for_36_word_payload_scratch": false,
+    "paper_replay_requires_X_unit_mod_B": true,
+    "legal_X_divides_B_counterexample": "A=1, B=X^17, D=1+X^35; D has 35 distinct roots in GF(2^12), gcd(A,B)=1, but X is not invertible modulo B",
+    "counterexample_verified": "experiments/exp-365-dqi-halfbezout-bridge/dnh_semantics.py plus exhaustive enumeration of 4095 nonzero GF(2^12) elements",
+    "shifted_variable_candidate": "t=X+alpha with B(alpha)!=0; guaranteed among 18 distinct alpha candidates, but reversible selection and reducible-ring replay are unimplemented",
     "interpretation": "A fused 35-word in-place dual-payload map might fit; the paper does not give it. The literal sequential and parallel layouts do not fit."
   },
   "derived_cost_screen": {
