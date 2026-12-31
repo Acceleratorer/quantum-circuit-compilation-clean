@@ -1,0 +1,38 @@
+{
+  "experiment": "exp-357",
+  "status": "CLOSED_NO_GO_NO_SUB42_CANDIDATE",
+  "checked_utc": "2026-12-31",
+  "field": {
+    "degree": 12,
+    "candidate_basis": "Type-I optimal normal basis",
+    "existence_condition": "n+1 is prime and 2 is primitive modulo n+1",
+    "checks": {
+      "13_is_prime": true,
+      "order_of_2_mod_13": 12
+    }
+  },
+  "normal_basis_complexity": {
+    "value": 23,
+    "formula": "2n-1",
+    "meaning": "Per-output normal-basis multiplication-table complexity; not total multiplication tensor rank or Toffoli count.",
+    "source": "https://eprint.iacr.org/2014/687.pdf",
+    "standard_massey_omura_partial_products": 144,
+    "partial_product_scope": "The standard direct implementation computes n^2 coordinate partial products; this is not a lower bound on all bilinear algorithms or a reversible Toffoli count."
+  },
+  "tracked_tensor": {
+    "field": "GF(2^12)",
+    "terms": 42,
+    "source": "src/dqi/pro_q2_897/exp/arithmetic/field.py",
+    "source_sha256": "c1b8b2ff583ffd5997856605c35d37f7116aa5811e52a3ce04a1ae7215d381c3",
+    "literature_bound": "mu_sym_2(12) <= 42",
+    "literature_scope": "Best-known symmetric upper bound in Table 2 of Ballet et al.; it does not establish exact rank 42.",
+    "literature_source": "https://arxiv.org/pdf/1906.07456#page=39"
+  },
+  "decision": "No sub-42 bilinear decomposition or lower reversible multiplier cost was found. A basis-only rewrite does not lower tensor rank, so this lead does not beat the tracked 42-term construction.",
+  "verification": {
+    "generator_build_run": false,
+    "official_verifier_run": false,
+    "kaggle_submission_made": false
+  },
+  "limits": "The 23 normal-basis complexity is not treated as a global AND/Toffoli count. Rank 42 is a best-known upper bound, not a proven optimum; another explicit sub-42 tensor remains possible."
+}
