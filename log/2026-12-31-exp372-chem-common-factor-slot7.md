@@ -1,0 +1,3 @@
+# 2026-12-31 — exp-372 Chemistry slot-7 common-factor screen
+
+Checked the exact identity `a*b XOR a*c = a*(b XOR c)` on every pair of CCX gates within phase-free segments of slot 7, with the required shared control, common target, and safe intervening gates. No eligible pairs were found. Exact forward/reverse replay and phase/scratch checks still pass, but the candidate remains 239 static Toffolis at 128 qubits. This closes only the tested common-control factoring class. See the [experiment](../experiments/exp-372-chem-common-factor-slot7/README.md) and [receipt](../evals/2026-12-31-exp372-chem-common-factor-slot7.json).

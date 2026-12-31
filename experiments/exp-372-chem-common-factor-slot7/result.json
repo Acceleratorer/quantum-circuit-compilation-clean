@@ -1,0 +1,37 @@
+{
+  "experiment": "exp-372",
+  "status": "complete",
+  "decision": "NO_GO_COMMON_CONTROL_PAIR_FACTORING",
+  "slot": 7,
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "parent_slot_sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+  "factorization_identity": "a*b XOR a*c = a*(b XOR c), emitted as CX(p,q), CCX(a,q,target), CX(p,q)",
+  "searched_class": "Pairs in phase-free segments with a shared control, common target, and only intervening gates disjoint from all involved wires",
+  "admissible_pairs_found": 0,
+  "maximum_nonoverlapping_pairs": 0,
+  "parent": {
+    "static_toffoli": 239,
+    "qubits": 128,
+    "exact_forward_reverse_phase_scratch_replay": true
+  },
+  "candidate": {
+    "static_toffoli": 239,
+    "qubits": 128,
+    "saved_ccx": 0,
+    "exact_forward_reverse_phase_scratch_replay": true,
+    "replay_reason": "ok",
+    "candidate_kmb_emitted": false,
+    "gate_count_measurement_kind": "KickMix operation_statistics().num_toffoli_like; static CCX/CCZ count"
+  },
+  "scale_gate": {
+    "chemistry_only_cost_gate": 166834426,
+    "incumbent_chemistry_cost": 242895129.49325058,
+    "required_fractional_reduction": 0.3131421517258711,
+    "incumbent_total_static_toffoli_sum": 3188,
+    "ideal_saved_ccx_needed_across_15_slots": 998.2971797020772,
+    "ideal_average_saved_ccx_per_slot": 66.55314531347182,
+    "minimum_per_slot_average_threshold": 67,
+    "slot7_class_plausible_at_scale": false
+  },
+  "scope": "One slot and one exact common-control product-factor identity. A different basis or a wider synthesis model is not ruled out."
+}
