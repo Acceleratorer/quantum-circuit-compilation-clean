@@ -44,7 +44,9 @@
   },
   "semantic_prototype": {
     "source": "experiments/exp-365-dqi-halfbezout-bridge/dnh_semantics.py",
+    "source_sha256": "3d4a225e5fc9674a24915adee1d6f3a96a6fc509439f759c8c6e92ade404991e",
     "result": "experiments/exp-365-dqi-halfbezout-bridge/semantic-result.json",
+    "result_sha256": "8782a46bd19075ae5968f0f07504d2d9975ad02abdb061c8a8a354ea2cc3bf9b",
     "legal_roundtrips": 64,
     "invalid_identity_roundtrips": 1,
     "data_width_bits": 840,
@@ -60,6 +62,18 @@
     "available_workspace_qubits": 60,
     "interpretation": "The direct materialized-inverse construction exceeds the workspace cap; this does not rule out a streaming or alternate in-place synthesis."
   },
+  "literature_lead": {
+    "source": "Kaye and Zalka, Optimized quantum implementation of elliptic curve arithmetic over binary fields (2004)",
+    "url": "https://arxiv.org/abs/quant-ph/0407095",
+    "relevant_idea": "Register sharing in reversible polynomial EEA",
+    "limitation": "Fixed irreducible modulus and quotient truncation with nonzero failure probability; not an exact variable-B solution for this competition.",
+    "exact_quotient_qubits": 216,
+    "straightforward_adapted_workspace_qubits": "1095 + H before field-arithmetic scratch when carrying the full 420-qubit numerator payload",
+    "numerator_as_coefficient": "Algebraically yields P*A^-1 mod B but breaks the cited degree-packing invariant for high-degree P.",
+    "interpretation": "Blocks the cited schedule, not every streamed or in-place design.",
+    "local_note": "literature/2026-12-31-reversible-polynomial-eea.md",
+    "resource_screen": "experiments/exp-365-dqi-halfbezout-bridge/kaye_zalka_adaptation.md"
+  },
   "budget_screen": {
     "mean_gate_target": 316000,
     "max_total_mean_gates_for_two_prefix_passes": 240183.286,
@@ -70,5 +84,5 @@
     "symmetric_static_gates_per_prefix_pass": 110991.5,
     "interpretation": "Planning ceilings only; the prefix was not built or measured."
   },
-  "next_gate": "Synthesize the variable-polynomial inverse and invalid-domain guard within 60 workspace qubits, or find an alternate in-place strategy; then measure exact cost before attempting the full S <-> (D,H) decoder."
+  "next_gate": "Prove a new degree/space invariant for the numerator-carrying EEA state or an exact streamed-quotient division within 60 workspace qubits; then include the invalid-domain extension and synthesize the KMB before measuring cost."
 }
