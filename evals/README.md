@@ -2,9 +2,29 @@
 
 This directory separates local verifier estimates from Kaggle results.
 
+## 2026-12-31 17:51:57 UTC leaderboard
+
+Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **499 / 6,172 ranked teams**; Entangled Team leads at **38.57265**, a **4.53900** gap. See the [leaderboard receipt](2026-12-31-live-leaderboard-175157Z.json), [raw CSV](leaderboard-2026-12-31T175157Z.csv), and [run log](../log/2026-12-31-leaderboard-175157Z.md).
+
+## 2026-12-31 exp-370 DQI partial prefix interface
+
+Omitting the recoverable 12-bit last discrepancy reduces the two-symbol prefix interface to **899 qubits** and **251 paid Toffolis**. The other 28 output bits match the BM reference on 64 cases, and forward/inverse cleanup and phase checks pass. This is not a full 70-symbol recurrence or decoder. See the [receipt](2026-12-31-exp370-dqi-prefix-no-lastdisc.json), [experiment](../experiments/exp-370-dqi-prefix-no-lastdisc/README.md), and [run log](../log/2026-12-31-exp370-dqi-prefix-no-lastdisc.md).
+
+## 2026-12-31 exp-367 DQI two-symbol prefix
+
+The 40-bit two-symbol prefix state matches the BM reference on 64 cases and passes forward/inverse cleanup and phase checks, but uses **911 qubits**, 11 above the cap. It does not build the full recurrence, locator, or frame. See the [receipt](2026-12-31-exp367-dqi-prefix-prototype.json), [experiment](../experiments/exp-367-dqi-prefix-prototype/README.md), and [run log](../log/2026-12-31-exp367-dqi-prefix-prototype.md).
+
+## 2026-12-31 exp-368 Chemistry slot-7 screen
+
+The exact high-function reuse test finds 143 distinct high-only Boolean functions and zero repeated or already-live products. The baseline and emitted same-count candidate both remain 239 static Toffolis at 128 qubits, with exact two-pass phase/scratch replay. See the [receipt](2026-12-31-exp368-chem-slot7-staged-cache.json), [experiment](../experiments/exp-368-chem-slot7-staged-cache/README.md), and [run log](../log/2026-12-31-exp368-chem-slot7-staged-cache.md).
+
+## 2026-12-31 exp-369 DQI controlled-product audit
+
+Xudong Zhang's public 75-controlled / 63-free CCX measurement is real, but the “free multiply + 2 CCZ” improvement is only a scenario with no reversible construction. Our decoder already uses a 42-CCX GF(2^12) multiplier; the naïve unconditional substitution fails at `F=0`, where CCZ cannot correct the value bit. Other measurement-assisted identities remain open. See the [receipt](2026-12-31-exp369-dqi-controlled-product-audit.json), [experiment note](../experiments/exp-369-dqi-controlled-product-audit/audit.md), and [run log](../log/2026-12-31-exp369-dqi-controlled-product-audit.md).
+
 ## 2026-12-31 17:13:34 UTC leaderboard
 
-Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **488 / 6,170 ranked teams**; Entangled Team leads at **38.57265**, a **4.53900** gap. The competition deadline is 2027-01-20 23:59 UTC. See the [leaderboard receipt](2026-12-31-live-leaderboard-171334Z.json), [raw CSV](leaderboard-2026-12-31T171334Z.csv), and [run log](../log/2026-12-31-leaderboard-171334Z.md).
+Exp-364 ref `60773620` remains COMPLETE at **34.03365**. This Kaggle CLI snapshot placed AnhBaChaCu (**17349145**) at **488 / 6,170 ranked teams**; Entangled Team led at **38.57265**, a **4.53900** gap. See the [leaderboard receipt](2026-12-31-live-leaderboard-171334Z.json), [raw CSV](leaderboard-2026-12-31T171334Z.csv), and [run log](../log/2026-12-31-leaderboard-171334Z.md).
 
 ## 2026-12-31 15:56:09 UTC leaderboard
 

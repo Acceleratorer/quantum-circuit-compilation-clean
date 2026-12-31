@@ -1,0 +1,44 @@
+{
+  "experiment": "exp-368",
+  "status": "complete",
+  "decision": "NO_GO_EXACT_HIGH_FUNCTION_REUSE",
+  "slot": 7,
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "parent_slot_sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+  "parent": {
+    "static_toffoli": 239,
+    "qubits": 128,
+    "exact_replay": true
+  },
+  "screen": {
+    "high_only_events": 143,
+    "distinct_high_only_functions": 143,
+    "repeated_function_groups": 0,
+    "events_in_repeated_groups": 0,
+    "ideal_ccx_savings_upper_bound": 0,
+    "currently_live_reuse_events": 0
+  },
+  "live_reuse_candidate": {
+    "method": "Replace high-only CCX only when an identical full-domain function is already live as a wire",
+    "reused_events": 0,
+    "static_toffoli": 239,
+    "qubits": 128,
+    "gate_count_measurement_kind": "KickMix operation_statistics().num_toffoli_like; static CCX/CCZ count",
+    "exact_forward_reverse_phase_scratch_replay": true,
+    "replay_reason": "ok",
+    "saving": 0,
+    "candidate_kmb_emitted": false
+  },
+  "scale_gate": {
+    "chemistry_only_cost_gate": 166834426,
+    "incumbent_chemistry_cost": 242895129.49325058,
+    "required_fractional_reduction": 0.3131421517258711,
+    "incumbent_total_static_toffoli_sum": 3188,
+    "ideal_saved_ccx_needed_across_15_slots": 998.2971797020772,
+    "ideal_average_saved_ccx_per_slot": 66.55314531347182,
+    "slot7_scale_plausible": false,
+    "per_slot_threshold": 67,
+    "ideal_cache_ceiling_can_reach_threshold": false
+  },
+  "scope": "One W82 slot only. The zero-savings bound covers memoizing identical existing high-only Boolean products; it does not cover a different product basis or factorization."
+}

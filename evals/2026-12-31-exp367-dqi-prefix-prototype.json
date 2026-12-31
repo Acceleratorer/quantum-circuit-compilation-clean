@@ -1,0 +1,57 @@
+{
+  "experiment": "exp-367",
+  "status": "PASS_TWO_SYMBOL_PREFIX_ONLY",
+  "scope": "native reversible extraction of the standard BM packed state after S0,S1; no complete S->(D,H) decoder",
+  "source_pins": {
+    "pr246": "f88814465d71ec05d9585efb78a7da1aca560e8d",
+    "pr247": "945c1a3ea8f34d0fb007dce04833a5a296842590",
+    "local_dqi_kit_hash": "b3354f60e459dcebe67910363e96498f8bb0aa7f699bc016ef962015c3732fd6"
+  },
+  "prefix_input": "70 GF(2^12) syndrome words; only S0,S1 feed the two-symbol block",
+  "packed_state": [
+    "C1",
+    "C2",
+    "L[1:0]",
+    "shift[1:0]",
+    "last_discrepancy"
+  ],
+  "backup_polynomial": "constant 1; nonconstant backup coefficients are zero after two symbols",
+  "classical_reference": "experiments/exp-045/bm_state_model.py",
+  "synthesis_gate_status": {
+    "native_kmb_build": "PASS",
+    "bm_prefix_semantics": "PASS_64_CASES",
+    "forward_inverse_cleanup_and_phase": "PASS",
+    "q_cap_900": "FAIL_11_OVER"
+  },
+  "native_checks": {
+    "cases": 64,
+    "verification_command": "..\\..\\.venv\\Scripts\\python.exe experiments/exp-367-dqi-prefix-prototype/prototype.py",
+    "prefix_state_matches_bm_reference": true,
+    "syndrome_words_restored_forward": true,
+    "roundtrip_outputs_clean": true,
+    "roundtrip_syndrome_words_restored": true,
+    "phase_flips_forward": 0,
+    "phase_flips_roundtrip": 0,
+    "invalid_D_behavior": "not applicable: no D locator or H frame is constructed by a two-symbol prefix"
+  },
+  "forward": {
+    "kmb": "prefix2_forward.kmb",
+    "sha256": "c95aa750cd6e0c2c3dc7f520ed7fcc3d2a09853ccf2cc9bf9d67457d38225517",
+    "Q": 911,
+    "static_paid_toffolis": 264,
+    "q_cap": 900,
+    "fits_q_cap": false,
+    "q_over_cap": 11,
+    "mean_paid_toffolis_over_sample": 264.0,
+    "operations": 3929
+  },
+  "forward_then_inverse": {
+    "kmb": "prefix2_roundtrip.kmb",
+    "sha256": "57f72a9c242d89326b081b790385f186dc292da5c94b2b2ede4337cc74369c46",
+    "Q": 911,
+    "static_paid_toffolis": 528,
+    "mean_paid_toffolis_over_sample": 528.0,
+    "operations": 7858
+  },
+  "decision": "The first two-symbol BM prefix has an exact native, phase-clean reversible extraction on the 70-word register bank, but retaining the syndrome plus 40 output bits and inverse workspace is only a component interface. It does not establish a 70-symbol packed-state recurrence, D construction, H construction, invalid-D identity extension, or Top-1 gate fit."
+}

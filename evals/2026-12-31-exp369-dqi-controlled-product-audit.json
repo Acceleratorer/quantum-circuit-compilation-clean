@@ -1,0 +1,67 @@
+{
+  "receipt_id": "exp369-dqi-controlled-product-audit-20261231T173650Z",
+  "created_at_utc": "2026-12-31T17:36:50Z",
+  "kind": "source_cost_audit_and_literal_counterexample",
+  "source": {
+    "url": "https://www.kaggle.com/code/xudongzhang/vqcc-dqi-cost-anatomy-per-position-mult",
+    "kernel_id": "xudongzhang/vqcc-dqi-cost-anatomy-per-position-mult",
+    "kernel_id_no": 156520216,
+    "local_notebook": "tmp/xudong_dqi_cost_anatomy/vqcc-dqi-cost-anatomy-per-position-mult.ipynb",
+    "local_notebook_sha256": "AFC9F3D7D11C8A846857EC5A2C3C32A6DE92D9B950DFF4F5C37E3C7D7A7552BC",
+    "local_kernel_metadata": "tmp/xudong_dqi_cost_anatomy/kernel-metadata.json",
+    "local_kernel_metadata_sha256": "3551D6801C1255DCA4627460A8BA47DB0FA85A52B3B8F49786D312EFAFB99601"
+  },
+  "retrieval": {
+    "method": "Kaggle CLI kernels output",
+    "command": "kaggle kernels output xudongzhang/vqcc-dqi-cost-anatomy-per-position-mult -p .\\tmp\\exp369-dqi-xudong-output-20261231T1733Z",
+    "retrieved_at_utc": "2026-12-31T17:33Z",
+    "kernel_output_log": "tmp/exp369-dqi-xudong-output-20261231T1733Z/vqcc-dqi-cost-anatomy-per-position-mult.log",
+    "kernel_output_log_sha256": "3A4AB1EE1CC597F5B93B30FC38799B7AB85D7058472F37EB883EE6048AB502FF",
+    "downloaded_kickmix_binary": "tmp/exp369-dqi-xudong-output-20261231T1733Z/kmx/kickmix.so",
+    "downloaded_kickmix_binary_sha256": "C66B3216C4029E0CDFD09054306AA0FEADF53AB2F50C1164E37F752874E5005E"
+  },
+  "measurements": {
+    "field": "GF(2^12)",
+    "controlled_ixor_gf2_mul": {
+      "toffoli_like": 75,
+      "CCX": 75,
+      "CCZ": 0,
+      "CX": 481,
+      "CZ": 144
+    },
+    "uncontrolled_ixor_gf2_mul": {
+      "toffoli_like": 63,
+      "CCX": 63,
+      "CCZ": 0,
+      "CX": 481,
+      "CZ": 0
+    },
+    "local_mul_xor0_rank_ccx": 42,
+    "local_masked_update_control_and_ccx": 12,
+    "local_masked_update_arithmetic_subtotal_ccx": 54,
+    "local_masked_update_subtotal_excludes": [
+      "HMR",
+      "phase replay",
+      "cleanup"
+    ]
+  },
+  "counterexample": {
+    "controls_and_inputs": {
+      "F": 0,
+      "x": 1,
+      "f": 1,
+      "z_initial": 0
+    },
+    "intended_controlled_z": 0,
+    "literal_unconditional_free_product_z": 1,
+    "why_ccz_does_not_fix_it": "CCZ changes phase only and leaves computational value bits unchanged."
+  },
+  "scope": {
+    "candidate_created": false,
+    "official_verifier_run": false,
+    "score_claimed": false,
+    "submission_made": false,
+    "falsified_claim": "Only the literal no-construction substitution: unconditional free product plus CCZ phase corrections as an implementation of the controlled value update.",
+    "open": "Other measurement-assisted identities remain open; no general impossibility claim is made."
+  }
+}

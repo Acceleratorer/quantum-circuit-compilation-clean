@@ -1,0 +1,18 @@
+receipt_id=exp369-dqi-controlled-product-audit-20261231T173650Z
+retrieved_at_utc=2026-12-31T17:33Z
+source=https://www.kaggle.com/code/xudongzhang/vqcc-dqi-cost-anatomy-per-position-mult
+method=Kaggle CLI retrieval of the saved public kernel output; this audit did not submit or rerun the kernel.
+command=kaggle kernels output xudongzhang/vqcc-dqi-cost-anatomy-per-position-mult -p .\tmp\exp369-dqi-xudong-output-20261231T1733Z
+downloaded_log_sha256=3A4AB1EE1CC597F5B93B30FC38799B7AB85D7058472F37EB883EE6048AB502FF
+downloaded_kickmix_sha256=C66B3216C4029E0CDFD09054306AA0FEADF53AB2F50C1164E37F752874E5005E
+
+Relevant lines from the retrieved Kaggle output log:
+competition dir: /kaggle/input/competitions/google-verifiable-quantum-circuit-compilation
+kickmix from /kaggle/working/kmx/kickmix.so
+GF(2^12) degree = 12 | default_n_iters(70) = 222
+ixor_gf2_mul (controlled)          toffoli=  75  CCX=  75  CCZ=  0 CX=  481  CZ= 144
+ixor_gf2_mul (free)                toffoli=  63  CCX=  63  CCZ=  0 CX=  481  CZ=   0
+  one controlled gf2_mul = 75, uncontrolled = 63
+  free-control mult + 2 CCZ      64.6/pos  T=  264,537  dT= -16.6%  GM shift= +2.13
+
+Interpretation boundary: the `free-control mult + 2 CCZ` line is only a scenario estimate. The retrieved notebook source and log do not provide the reversible identity or circuit that realizes it. The F=0 counterexample in audit.md refutes only the bare unconditional-value-update substitution; other measurement-assisted identities remain open.

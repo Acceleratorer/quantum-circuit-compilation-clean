@@ -1,0 +1,3 @@
+# 2026-12-31 — exp-370 DQI partial two-symbol interface
+
+Re-ran the partial prefix prototype after omitting the 12-bit last-discrepancy output, which is recoverable from the still-live `S0,S1` inputs. The remaining 28 bits match the BM reference on 64 deterministic cases. Syndrome restoration, forward/inverse cleanup, and phase checks pass. Synthesis uses 251 paid Toffolis at 899 qubits, within the 900-qubit cap by one. This does not establish the full 70-symbol recurrence or decoder. See the [experiment](../experiments/exp-370-dqi-prefix-no-lastdisc/README.md) and [receipt](../evals/2026-12-31-exp370-dqi-prefix-no-lastdisc.json).

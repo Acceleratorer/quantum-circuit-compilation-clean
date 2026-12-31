@@ -1,0 +1,61 @@
+{
+  "experiment": "exp-370",
+  "status": "PASS_TWO_SYMBOL_PARTIAL_INTERFACE",
+  "scope": "native reversible extraction of C1,C2,L,shift after S0,S1; last discrepancy omitted; not a full BM recurrence or decoder",
+  "source_pins": {
+    "pr246": "f88814465d71ec05d9585efb78a7da1aca560e8d",
+    "pr247": "945c1a3ea8f34d0fb007dce04833a5a296842590",
+    "local_dqi_kit_hash": "b3354f60e459dcebe67910363e96498f8bb0aa7f699bc016ef962015c3732fd6"
+  },
+  "prefix_input": "70 GF(2^12) syndrome words; only S0,S1 feed the two-symbol block",
+  "packed_state_outputs": [
+    "C1",
+    "C2",
+    "L[1:0]",
+    "shift[1:0]"
+  ],
+  "omitted_last_discrepancy": {
+    "recoverable_from_live_inputs": true,
+    "formula": "S0 if S0!=0, else S1 if S1!=0, else 1",
+    "output_qubits_saved": 12
+  },
+  "backup_polynomial": "constant 1; nonconstant backup coefficients are zero after two symbols",
+  "classical_reference": "experiments/exp-045/bm_state_model.py",
+  "synthesis_gate_status": {
+    "native_kmb_build": "PASS",
+    "remaining_prefix_outputs": "PASS_64_CASES",
+    "forward_inverse_cleanup_and_phase": "PASS",
+    "q_cap_900": "PASS"
+  },
+  "native_checks": {
+    "cases": 64,
+    "verification_command": "..\\..\\.venv\\Scripts\\python.exe experiments/exp-370-dqi-prefix-no-lastdisc/prototype.py",
+    "remaining_outputs_match_bm_reference": true,
+    "syndrome_words_restored_forward": true,
+    "roundtrip_outputs_clean": true,
+    "roundtrip_syndrome_words_restored": true,
+    "phase_flips_forward": 0,
+    "phase_flips_roundtrip": 0,
+    "invalid_D_behavior": "not applicable: no D locator or H frame is constructed by this partial two-symbol interface"
+  },
+  "forward": {
+    "kmb": "prefix2_forward.kmb",
+    "sha256": "f63940bf0dfb13b4bf18bbd05f4e2feac31a70f33a62a0456766294928d7fe9f",
+    "Q": 899,
+    "static_paid_toffolis": 251,
+    "q_cap": 900,
+    "fits_q_cap": true,
+    "q_over_cap": 0,
+    "mean_paid_toffolis_over_sample": 251.0,
+    "operations": 3904
+  },
+  "forward_then_inverse": {
+    "kmb": "prefix2_roundtrip.kmb",
+    "sha256": "55dfbdb3f2e00f1ba54a29a6b67c55725b51c4bacbbd4aca2c6d279ad0779bc4",
+    "Q": 899,
+    "static_paid_toffolis": 502,
+    "mean_paid_toffolis_over_sample": 502.0,
+    "operations": 7808
+  },
+  "decision": "Omitting last discrepancy yields a 28-bit partial prefix interface that passes native semantic and cleanup checks within the 900-qubit cap. It does not establish the omitted field as a reversible output, a 70-symbol BM recurrence, D construction, H construction, invalid-D identity extension, or Top-1 gate fit."
+}
