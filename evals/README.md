@@ -1,3 +1,15 @@
+## 2026-12-31 23:30:38 UTC leaderboard refresh
+
+The latest Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **589 / 6,184 ranked teams** with the completed incumbent at **34.03365**. Entangled Team remains first at **38.57265**, a **4.53900** gap. V43 Frontier+ ref `60788999` is pending. See the [receipt](2026-12-31-live-leaderboard-233038Z.json), [raw CSV](leaderboard-2026-12-31T233038Z.csv), and [run log](../log/2026-12-31-leaderboard-233038Z.md).
+
+## 2026-12-31 23:23 UTC Exp-402 submission
+
+V43 Frontier+ was submitted as ref `60788999` and is still PENDING. Its local default estimate is **34.03364060**; the source notebook estimates **34.03376179** on the public component score. No official score is claimed yet. See the [receipt](2026-12-31-exp402-v43-frontier-plus.json), [experiment note](../experiments/exp-402-v43-frontier-plus/README.md), and [submission log](../log/2026-12-31-exp402-v43-frontier-plus.md).
+
+## 2026-12-31 DQI encoder experiments
+
+Exp-393/400 branch probes now fit six separate BM cases at Q=78; the p=0,q!=0 case remains open. Exp-398/399 stream through two symbols at Q=77 and 292 static T, with S2:S3 still pending. These are intermediate circuits, not a complete DQI candidate. See the [progress log](../log/2026-12-31-dqi-encoder-progress.md), [Exp-393/400](../experiments/exp-393-dqi-state-oracle/README.md), [Exp-398](../experiments/exp-398-bm-streaming-schedule/README.md), and [Exp-399](../experiments/exp-399-bm-streaming-second-step/README.md).
+
 ## 2026-12-31 22:54:29 UTC leaderboard refresh
 
 Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **576 / 6,184 ranked teams**; Entangled Team remains first at **38.57265**, a **4.53900** gap. No new submission beat the team best. See the [snapshot receipt](2026-12-31-live-leaderboard-225429Z.json), [raw CSV](leaderboard-2026-12-31T225429Z.csv), and [run log](../log/2026-12-31-leaderboard-225429Z.md).

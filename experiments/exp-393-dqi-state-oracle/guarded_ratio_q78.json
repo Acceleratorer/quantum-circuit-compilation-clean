@@ -1,0 +1,33 @@
+{
+  "experiment": "exp-393-guarded-ratio-q78",
+  "status": "PASS_ALL_DOMAIN_GUARDED_RATIO_Q78",
+  "scope": "A reversible guarded first-ratio primitive for every GF(2^12) pair (S0,S1), with two remaining prefix words carried through. It is not the complete four-symbol BM-state map.",
+  "map": {
+    "S0_nonzero": "S0 <- S0; S1 <- S1/S0; branch_state <- 0",
+    "S0_zero": "swap S0,S1; then divide 0 by old S1 (0 when old S1=0); branch_state <- 1",
+    "inverse": "if branch_state=1, (old S0,old S1)=(0,new S0); otherwise (old S0,old S1)=(new S0,new S0*new S1)"
+  },
+  "resources": {
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_qubits": 78,
+    "division_peak_borrowed_workspace": 22,
+    "exceptional_payload_qubits": 0,
+    "branch_state_qubits": 1,
+    "static_paid_toffolis": 214,
+    "dynamic_paid_toffolis_over_samples": 13696,
+    "kmb": "guarded_ratio_q78.kmb",
+    "sha256": "115ffeacc1bf59137878bef65d00e53babaf2aba8ec6532f755d461580689b4f"
+  },
+  "verification": {
+    "field": "GF(2^12), modulus 0x1053",
+    "samples": 64,
+    "zero_denominator_cases": 3,
+    "nonzero_denominator_cases": 61,
+    "full_pair_map_matches_classical": true,
+    "sampled_inverse_roundtrip": true,
+    "all_nonstate_added_wires_clean": true,
+    "phase_flips": 0
+  },
+  "limitation": "This removes the 12-bit exceptional-payload obstruction for the first ratio by borrowing the denominator register on S0=0. It still does not form C1..C4, B1, last discrepancy, L, or shift for the complete four-symbol BM state."
+}

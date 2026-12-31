@@ -1,0 +1,33 @@
+{
+  "experiment": "exp-393-branch-controlled-division",
+  "status": "PASS_ZERO_BRANCH_UPDATE_AND_SCALAR_DIVISION",
+  "scope": "A reversible two-branch prefix primitive: test denominator zero, store the branch in one state bit, clean the flag, then divide the numerator. For denominator zero, numerator is restricted to zero; this is not a BM-state encoder.",
+  "map": {
+    "denominator_nonzero": "numerator <- numerator / denominator; branch_state <- 0",
+    "denominator_zero_and_numerator_zero": "numerator remains zero; branch_state <- 1",
+    "other_two_prefix_words": "unchanged"
+  },
+  "resources": {
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_qubits": 78,
+    "division_peak_borrowed_workspace": 22,
+    "branch_state_qubits": 1,
+    "static_paid_toffolis": 224,
+    "dynamic_paid_toffolis_over_samples": 14336,
+    "kmb": "branch_controlled_division.kmb",
+    "sha256": "2d47ab09aba8bc20f84e193116fc74017926f516da9d7003ff38804abf5880a2"
+  },
+  "verification": {
+    "field": "GF(2^12), modulus 0x1053",
+    "samples": 64,
+    "zero_denominator_cases": 30,
+    "nonzero_denominator_cases": 34,
+    "zero_denominator_implies_zero_numerator": true,
+    "input_words_match_expected": true,
+    "branch_state_matches_zero_test": true,
+    "all_nonstate_added_wires_clean": true,
+    "phase_flips": 0
+  },
+  "limitation": "The primitive only covers one branch bit and a domain restricted zero case. It does not include BM case classification, output coefficient formation, B1/last-discrepancy packing, or full-field proof."
+}

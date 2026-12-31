@@ -1,0 +1,32 @@
+{
+  "experiment": "exp-393-pivot-state-p0-q0-w-nonzero",
+  "status": "PASS_P0_Q0_W_NONZERO_BRANCH_REWRITE_Q97",
+  "scope": "Starts from the complete pivot-ratio code and rewrites only p=0,q=0,w!=0 into packed BM state.",
+  "branch": {
+    "predicate": "p=0, q=R2+R1^2=0, w=R3+R1^3!=0",
+    "packed_state": "C1=R1; C3=w; B1=R1; L=3; shift=1; last=a*w",
+    "preservation": "The branch predicate is copied into output L bits before its temporary is erased; inverse(w) clears a from the coefficient word after last=a*w is formed."
+  },
+  "resources": {
+    "peak_qubits": 97,
+    "fits_78_qubit_floor": false,
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_division_workspace": 22,
+    "static_paid_toffolis": 1630,
+    "dynamic_paid_toffolis_over_samples": 1251840,
+    "kmb": "pivot_state_p0_q0wnz.kmb",
+    "sha256": "e6aa95133e4b3bea748bf774bf001ee124d5e2316ccf55308a3018eccfd0b22c"
+  },
+  "verification": {
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "selected_p0_q0_w_nonzero_cases": 36,
+    "selected_cases_match_classical_BM_model": true,
+    "hybrid_output_matches_formula": true,
+    "B1_last_L_shift_and_pivot_bits_match": true,
+    "temporary_flags_clean": true,
+    "phase_flips": 0
+  },
+  "limitation": "Only the p=0,q=0,w!=0 BM branch is rewritten by this artifact. Other BM branches remain unconverted."
+}

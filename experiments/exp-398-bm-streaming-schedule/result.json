@@ -1,0 +1,26 @@
+{
+  "experiment": "exp-398-bm-streaming-schedule",
+  "status": "PASS_GF2_12_STREAMING_FIRST_STATE_AND_NEXT_RATIO",
+  "scope": "Exact streaming BM state through S0 plus the normalized discrepancy ratio for S1, on a 48-bit four-symbol prefix and 30 added wires. S0 remains C1; S1 is replaced by (S1 + S0^2)/last, while S2:S3 remain pending. The zero-denominator branch uses last=1, so the in-place divider's denominator is nonzero over the full input domain.",
+  "packing": "S0 register is C1; S1 register is the normalized S1 discrepancy; added[0:12]=clean B1; added[12:24]=last discrepancy; added[24:27]=L little-endian; added[27:30]=shift little-endian.",
+  "resources": {
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_qubits": 77,
+    "peak_borrowed_workspace": 22,
+    "static_paid_toffolis": 201,
+    "kmb": "streaming_ratio.kmb",
+    "sha256": "b89a41684678134c5bb35db2bb91c901d4a60d0c49a4a0298d302348be93372c"
+  },
+  "verification": {
+    "gf2_12_first_symbol_values_exhaustive": 4096,
+    "prefix_matches_model_derived_ratio_and_preserves_suffix": true,
+    "BM_model_first_round_and_next_ratio_match": true,
+    "all_zero_prefix_checked": true,
+    "zero_discrepancy_with_nonzero_pending_suffix_checked": true,
+    "zero_next_discrepancy_checked": true,
+    "B1_clean_at_exit_and_division_workspace_output_matches": true,
+    "phase_flips": 0
+  },
+  "limitation": "The S1 discrepancy ratio is computed, but its zero/nonzero-controlled polynomial update and L/B/shift/last update are not implemented. This is not the complete four-symbol BM map or a candidate submission."
+}

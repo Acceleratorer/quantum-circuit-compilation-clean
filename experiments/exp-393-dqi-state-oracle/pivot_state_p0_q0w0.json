@@ -1,0 +1,31 @@
+{
+  "experiment": "exp-393-pivot-state-p0-q0-w0",
+  "status": "PASS_P0_Q0_W0_BRANCH_REWRITE_Q78",
+  "scope": "Starts from the complete pivot-ratio code and rewrites only p=0,q=0,w=0 into the packed BM state. Other cases retain the reversible (a,R1,q,w) intermediate with pivot flags.",
+  "branch": {
+    "predicate": "p=0, q=R2+R1^2=0, w=R3+R1^3=0",
+    "packed_state": "C1=R1; C2=C3=C4=B1=0; last=a; L=1; shift=4",
+    "preservation": "before the field registers are cleared, a is moved into last and R1 is moved into C1; q,w are zero on the selected branch"
+  },
+  "resources": {
+    "peak_qubits": 78,
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_division_workspace": 22,
+    "static_paid_toffolis": 803,
+    "dynamic_paid_toffolis_over_samples": 616704,
+    "kmb": "pivot_state_p0_q0w0.kmb",
+    "sha256": "b66f7e4189903b6204207a13937f46885f653117cdba222839005ea890e582fd"
+  },
+  "verification": {
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "selected_p0_q0_w0_cases": 14,
+    "selected_cases_match_classical_BM_model": true,
+    "hybrid_output_matches_formula": true,
+    "B1_last_L_shift_and_pivot_bits_match": true,
+    "temporary_flags_clean": true,
+    "phase_flips": 0
+  },
+  "limitation": "Only one of the seven BM branches is rewritten. The q=0,w!=0 and q!=0 p0 branches remain pivot-ratio intermediates. The p1-p4 branches are also not packed BM outputs; this receipt is not a complete BM-state encoder."
+}

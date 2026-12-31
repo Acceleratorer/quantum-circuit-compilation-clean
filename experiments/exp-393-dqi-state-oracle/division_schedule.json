@@ -1,0 +1,31 @@
+{
+  "experiment": "exp-393-scalar-division-schedule",
+  "status": "PASS_GF2_12_NONZERO_DENOMINATOR_INPLACE_DIVISION",
+  "scope": "One scalar GF(2^12) division on four live 12-bit prefix words with exactly 30 added clean wires; denominator-zero inputs are outside the valid domain.",
+  "schedule": [
+    "use the low-width streamed in-place inverse on the denominator and retain its deferred input-phase transcript",
+    "multiply the numerator by the reciprocal and swap the product into the numerator",
+    "measure/free the old numerator, reverse the denominator inverse, then phase-erase the old numerator from the quotient and restored denominator"
+  ],
+  "resources": {
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_qubits": 70,
+    "budget_qubits_with_reserved_wires": 78,
+    "peak_borrowed_workspace": 22,
+    "added_qubits_reserved_during_division": 8,
+    "fits_78_qubit_floor": true,
+    "static_paid_toffolis": 180,
+    "dynamic_paid_toffolis_over_samples": 11520,
+    "kmb": "scalar_divide_schedule.kmb",
+    "sha256": "b997171581ce39bea8217f3308857731330819e0636a20e249a14b53bc17b749"
+  },
+  "verification": {
+    "field": "GF(2^12), modulus 0x1053",
+    "nonzero_denominator_samples": 64,
+    "matches_classical_division": true,
+    "all_30_added_wires_clean": true,
+    "phase_flips": 0
+  },
+  "limitation": "This is a scalar division primitive, not the full four-symbol BM-state encoder. It proves the division step can reuse the 30-wire budget only when the numerator and denominator stay in live prefix words and the denominator is nonzero."
+}

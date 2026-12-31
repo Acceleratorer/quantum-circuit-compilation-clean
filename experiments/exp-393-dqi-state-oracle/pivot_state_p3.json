@@ -1,0 +1,30 @@
+{
+  "experiment": "exp-393-pivot-state-p3",
+  "status": "PASS_P3_BRANCH_REWRITE_Q78",
+  "scope": "Starts from the complete pivot-ratio code and rewrites only p=3 into the packed BM state. Other pivot cases retain the reversible (a,R1,R2,R3) intermediate and pivot flags.",
+  "branch": {
+    "predicate": "pivot flags=(1,1,1) with a!=0",
+    "packed_state": "C4=a; B1=0; last=a; L=4; shift=1",
+    "preservation": "a is moved into last before the pivot word is cleared"
+  },
+  "resources": {
+    "peak_qubits": 78,
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_division_workspace": 22,
+    "static_paid_toffolis": 717,
+    "dynamic_paid_toffolis_over_samples": 550656,
+    "kmb": "pivot_state_p3.kmb",
+    "sha256": "e416a9f083d71b72749711555a609b66c8967a5adfb7cc41fc79927c4e9522b1"
+  },
+  "verification": {
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "selected_p3_cases": 4,
+    "hybrid_output_matches_formula": true,
+    "selected_cases_match_classical_BM_model": true,
+    "temporary_flags_clean": true,
+    "phase_flips": 0
+  },
+  "limitation": "Only the p=3 branch is rewritten; the remaining pivot cases are not yet packed BM outputs."
+}

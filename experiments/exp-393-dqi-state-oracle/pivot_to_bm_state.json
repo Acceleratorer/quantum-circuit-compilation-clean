@@ -1,0 +1,29 @@
+{
+  "experiment": "exp-393-pivot-to-bm-state",
+  "status": "PASS_PIVOT_FORMULAS_MATCH_CLASSICAL_BM_MODEL_ON_CHECKED_SET",
+  "scope": "Closed-form BM-state derivation from the first-nonzero pivot and trailing normalized ratios. This is a classical formula comparison; no circuit for the final BM-state conversion is claimed.",
+  "definitions": {
+    "pivot": "first nonzero prefix symbol S_p; p=4 for all-zero",
+    "a": "S_p, or 0 for all-zero",
+    "normalized_suffix": "R_j=S_j/a for j>p; unused entries are zero",
+    "flags": "(p>0,p>1,p>2), with p=3 vs p=4 distinguished by a=0",
+    "p0_auxiliary": "q=R2+R1^2; w=R3+R1^3"
+  },
+  "state_cases": {
+    "p0_q0_w0": "C=(R1), B=0, L=1, shift=4, last=a",
+    "p0_q0_wnonzero": "C=(R1,0,w), B1=R1, L=3, shift=1, last=a*w",
+    "p0_qnonzero": "alpha=w/q; C1=R1+alpha; C2=q+alpha*R1; B1=R1; L=2, shift=2, last=a*q",
+    "p1": "C1=R2; C2=R3+R2^2; B=0, L=2, shift=3, last=a",
+    "p2": "C1=R3, C3=a; B=0, L=3, shift=2, last=a",
+    "p3": "C4=a; B=0, L=4, shift=1, last=a",
+    "p4": "C=B=0, L=0, shift=5, last=1"
+  },
+  "verification": {
+    "GF4_exhaustive_prefixes": 256,
+    "GF4_model_mismatches": 0,
+    "GF2_12_prefixes": 512,
+    "GF2_12_model_mismatches": 0,
+    "zero_and_pivot_positions_included": true
+  },
+  "resource_note": "The formulas introduce one additional division alpha=w/q, valid only for p=0 and q!=0. The existing guarded divider can evaluate that case with a branch-swap sentinel, but the final reversible conversion still has to overwrite the 48-bit pivot code while materializing B1, last, L, and shift. No exact Q=78 circuit for that conversion is yet available."
+}

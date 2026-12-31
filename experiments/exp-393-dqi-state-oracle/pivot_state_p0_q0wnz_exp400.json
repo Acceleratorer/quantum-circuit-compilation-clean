@@ -1,0 +1,34 @@
+{
+  "experiment": "exp-400-pivot-state-p0-q0-w-nonzero-streamed-inverse",
+  "status": "PASS_P0_Q0_W_NONZERO_BRANCH_REWRITE_Q78_STREAMED_INVERSE",
+  "scope": "Q78 rewrite of p=0,q=0,w!=0 from the complete pivot-ratio code into packed BM state, using a streamed in-place inverse and caller-borrowed scratch.",
+  "branch": {
+    "predicate": "p=0, q=R2+R1^2=0, w=R3+R1^3!=0",
+    "packed_state": "C1=R1; C3=w; B1=R1; L=3; shift=1; last=a*w",
+    "preservation": "The branch predicate is retained through streamed inverse(w); q temporarily holds a*w, then a is cleared with (a*w)/w before inverse(w) is reversed and C3/last are packed."
+  },
+  "resources": {
+    "peak_qubits": 78,
+    "fits_78_qubit_floor": true,
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_division_workspace": 22,
+    "streamed_inverse_forward_borrowed_qubits": 13,
+    "streamed_inverse_reverse_borrowed_qubits": 22,
+    "static_paid_toffolis": 1681,
+    "dynamic_paid_toffolis_over_samples": 1291008,
+    "kmb": "pivot_state_p0_q0wnz_exp400.kmb",
+    "sha256": "2df668d58ba8c69f5cc3830889322f15bb9c23752c12bfa591047672ded8ad04"
+  },
+  "verification": {
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "selected_p0_q0_w_nonzero_cases": 36,
+    "selected_cases_match_classical_BM_model": true,
+    "hybrid_output_matches_formula": true,
+    "B1_last_L_shift_and_pivot_bits_match": true,
+    "temporary_flags_clean": true,
+    "phase_flips": 0
+  },
+  "limitation": "Only the p=0,q=0,w!=0 BM branch is rewritten by this artifact. Other BM branches remain unconverted."
+}

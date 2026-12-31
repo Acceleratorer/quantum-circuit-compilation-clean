@@ -1,0 +1,24 @@
+{
+  "experiment": "exp-402-v43-frontier-plus",
+  "source": "https://www.kaggle.com/code/sameershaikh27/quantum-circuits-what-would-close-the-gap",
+  "submission_ref": 60788999,
+  "submission_status": "PENDING",
+  "public_score": null,
+  "incumbent_ref": 60773620,
+  "incumbent_score": 34.03365,
+  "local_gm_default": 34.03364059815515,
+  "projected_public_lb": 34.033761788702876,
+  "archive": {
+    "bytes": 94346245,
+    "sha256": "980f8e657e870ad04fa93dbcee264dad74f80d651504d647a7fa33a505e69535",
+    "member_count": 18,
+    "zip_crc": "PASS"
+  },
+  "components": {
+    "invsqrt_sha256": "7a57c23aea027d5c67e0c14fa510bfa6aeee51074126287407189ac580e447a2",
+    "dqi_sha256": "0ace79afe56467951eb891743bb7fe2946393da5f4d7aefb32f8e48a600d83fe",
+    "chem_npz_sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
+  },
+  "verification_source": "Public notebook output log and v43_audit.json; component hashes independently matched against the downloaded archive.",
+  "decision": "SUBMITTED_FOR_OFFICIAL_PUBLIC_SCORE"
+}

@@ -1,0 +1,32 @@
+{
+  "experiment": "exp-399-bm-streaming-second-step",
+  "status": "PASS_GF2_12_TWO_SYMBOL_BM_STREAMING_UPDATE",
+  "scope": "Applies the zero/nonzero-ratio-controlled second BM update to Exp-398's streaming layout. Prefix words become C1, C2, and pending S2:S3; added words hold B1, last discrepancy, L, and shift.",
+  "packing": "prefix[0:12]=C1; prefix[12:24]=C2; prefix[24:36]=pending S2; prefix[36:48]=pending S3; added[0:12]=B1; added[12:24]=last; added[24:27]=L; added[27:30]=shift.",
+  "resources": {
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_qubits": 77,
+    "peak_borrowed_workspace": 22,
+    "static_paid_toffolis": 292,
+    "kmb": "second_step.kmb",
+    "sha256": "65479ce8bc7a44ac0fa57aad30a1af2fb58d3c653b3776f8cd121c5b4c92bd00"
+  },
+  "coverage": {
+    "zero_denominator_ratio_values_exhaustive": 4096,
+    "unit_denominator_ratio_values_exhaustive": 4096,
+    "all_nonzero_denominators_at_ratios_0_1_2_4095": 4095,
+    "embedded_gf4_four_symbol_prefixes_exhaustive": 256,
+    "explicit_all_zero_and_zero_discrepancy_cases": 4,
+    "simulated_prefixes": 24834
+  },
+  "verification": {
+    "matches_bm_state_model": true,
+    "pending_S2_S3_preserved": true,
+    "all_zero_prefix_and_zero_ratio_cases_checked": true,
+    "zero_ratio_nonzero_S0_and_nonzero_ratio_zero_S0_checked": true,
+    "B1_clean_at_exit": true,
+    "phase_flips": 0
+  },
+  "limitation": "This is a two-symbol streaming state with the remaining two syndrome symbols still carried in C3/C4 slots. It is not the complete four-symbol BM-state encoder or a DQI candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "experiment": "exp-393-guarded-ratio-obstruction",
+  "status": "Q78_OBSTRUCTION_Q82_REFERENCE_PASS",
+  "scope": "All-domain guarded first-ratio step: for S0=0, preserve S1 in a 12-bit payload and clear the numerator; then divide S1 by S0. This is a necessary BM-derived component, not the complete state encoder.",
+  "map": {
+    "S0_nonzero": "S1 <- S1/S0; payload <- 0",
+    "S0_zero": "S1 <- 0; payload <- original S1",
+    "S0_S2_S3": "unchanged"
+  },
+  "q78_attempt": {
+    "input_bits": 48,
+    "payload_bits_for_zero_denominator": 12,
+    "available_division_workspace": 18,
+    "measured_division_workspace_required": 22,
+    "resource_gap_qubits": 4,
+    "first_obstruction": "division schedule needs 1 clean wires; only 0 remain",
+    "estimated_minimum_Q_for_this_schedule": 82
+  },
+  "q82_reference": {
+    "peak_qubits": 82,
+    "prefix_bits": 48,
+    "added_qubits": 34,
+    "payload_bits": 12,
+    "peak_division_workspace": 22,
+    "static_paid_toffolis": 236,
+    "dynamic_paid_toffolis_over_samples": 15104,
+    "kmb": "guarded_ratio_q82_reference.kmb",
+    "sha256": "10db211c8bd1084a89de2660db8d49c20b1032c75a88d294ffbbb29aecd578e5"
+  },
+  "verification": {
+    "field": "GF(2^12), modulus 0x1053",
+    "samples": 64,
+    "zero_denominator_cases": 3,
+    "nonzero_denominator_cases": 61,
+    "input_words_match_expected": true,
+    "exceptional_payload_matches_original_S1": true,
+    "all_division_workspace_clean": true,
+    "phase_flips": 0
+  },
+  "limitation": "The Q=78 failure is specific to this measured schedule, which preserves S1 in a full 12-bit payload and reserves 22 workspace wires for streamed division. A branch-controlled divider that reuses payload wires in the S0!=0 branch might reduce the gap; no impossibility proof is claimed. The remaining BM coefficients, B1, last discrepancy, L, and shift are not computed here."
+}

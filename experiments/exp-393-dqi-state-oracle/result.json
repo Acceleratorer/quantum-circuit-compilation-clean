@@ -1,0 +1,91 @@
+{
+  "experiment": "exp-393",
+  "status": "PASS_EXACT_STATE_ORACLE_AND_ROUNDTRIP_OVER_Q78_TARGET_MISSED",
+  "scope": "Exact 48-bit prefix to fixed 78-bit BM-state XOR oracle, its inverse, and reversible encode/decode composition. The prefix and state are separate live registers.",
+  "packing": "C1,C2,C3,C4,B1,last_discrepancy,L[0:3],shift[0:3], little-endian within field words.",
+  "target_gate": {
+    "desired_peak_qubits": 78,
+    "actual_peak_qubits": 520,
+    "prefix_bits": 48,
+    "state_bits": 78,
+    "extra_workspace_qubits_above_state_floor": 442,
+    "fit": false
+  },
+  "checks": {
+    "gf2_2_exhaustive_prefixes": 256,
+    "gf2_2_state_model_cases": 256,
+    "gf2_2_embedding_root_in_gf2_12": 70,
+    "gf2_12_deterministic_prefixes": 64,
+    "state_oracle_matches_model": true,
+    "gf2_2_embedded_oracle_matches_model": true,
+    "encode_clears_prefix_and_matches_state": true,
+    "decode_restores_prefix_and_clears_state": true,
+    "roundtrip_restores_prefix_and_clears_state": true,
+    "gf2_2_embedded_roundtrip_restores_prefix": true,
+    "scratch_clean": true,
+    "phase_flips": 0
+  },
+  "circuits": {
+    "oracle": {
+      "qubits": 422,
+      "static_paid_toffolis": 2046,
+      "path": "state_oracle.kmb",
+      "matches_expected": true,
+      "input_zero": false,
+      "state_zero": false,
+      "scratch_clean": true,
+      "phase_flips": 0,
+      "dynamic_paid_toffolis": 130944
+    },
+    "gf2_2_embedded_oracle": {
+      "matches_expected": true,
+      "input_zero": false,
+      "state_zero": false,
+      "scratch_clean": true,
+      "phase_flips": 0,
+      "dynamic_paid_toffolis": 523776
+    },
+    "encode": {
+      "qubits": 513,
+      "static_paid_toffolis": 4122,
+      "path": "state_encode.kmb",
+      "matches_expected": true,
+      "input_zero": true,
+      "state_zero": false,
+      "scratch_clean": true,
+      "phase_flips": 0,
+      "dynamic_paid_toffolis": 263808
+    },
+    "decode": {
+      "qubits": 500,
+      "static_paid_toffolis": 4122,
+      "path": "state_decode.kmb",
+      "matches_expected": true,
+      "input_zero": false,
+      "state_zero": true,
+      "scratch_clean": true,
+      "phase_flips": 0,
+      "dynamic_paid_toffolis": 263808
+    },
+    "roundtrip": {
+      "qubits": 520,
+      "static_paid_toffolis": 8244,
+      "path": "state_roundtrip.kmb",
+      "matches_expected": true,
+      "input_zero": false,
+      "state_zero": true,
+      "scratch_clean": true,
+      "phase_flips": 0,
+      "dynamic_paid_toffolis": 527616
+    },
+    "gf2_2_embedded_roundtrip": {
+      "matches_expected": true,
+      "input_zero": false,
+      "state_zero": true,
+      "scratch_clean": true,
+      "phase_flips": 0,
+      "dynamic_paid_toffolis": 2110464
+    }
+  },
+  "conclusion": "The exact state function and inverse compile and simulate with clean scratch and zero phase flips. The implementation retains the 48-bit prefix beside the 78-bit state, so it misses the Q=78 in-place target. This is a correctness baseline, not a usable DQI width improvement."
+}
