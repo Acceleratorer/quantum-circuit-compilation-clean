@@ -46,6 +46,10 @@ Xudong Zhang's public 75-controlled / 63-free CCX measurement is real, but the â
 
 The exact common-control identity `a*b XOR a*c = a*(b XOR c)` has zero eligible pairs in slot 7's phase-free segments, so it saves no Toffolis. Broader affine bases and multi-gate resynthesis remain untested. See the [receipt](2026-12-31-exp372-chem-common-factor-slot7.json), [experiment](../experiments/exp-372-chem-common-factor-slot7/README.md), and [run log](../log/2026-12-31-exp372-chem-common-factor-slot7.md).
 
+## 2026-12-31 exp-374 W82 exact-reuse family screen
+
+Across all 15 W82 loaders and the full 1,219-address forward/reverse domain, every high-only function is distinct and none matches a currently live product. Exact reuse saves **0 CCX**. The measured archive sums to 3,220 static Toffolis, while exp-349's public family metric reports 3,188; both are preserved in the receipt. Even against the measured archive, the Chemistry gate needs about 1,009 saved CCX. See the [receipt](2026-12-31-exp374-chem-all-slot-high-cache.json), [experiment](../experiments/exp-374-chem-all-slot-high-cache/README.md), and [run log](../log/2026-12-31-exp374-chem-all-slot-high-cache.md).
+
 ## 2026-12-31 17:13:34 UTC leaderboard
 
 Exp-364 ref `60773620` remains COMPLETE at **34.03365**. This Kaggle CLI snapshot placed AnhBaChaCu (**17349145**) at **488 / 6,170 ranked teams**; Entangled Team led at **38.57265**, a **4.53900** gap. See the [leaderboard receipt](2026-12-31-live-leaderboard-171334Z.json), [raw CSV](leaderboard-2026-12-31T171334Z.csv), and [run log](../log/2026-12-31-leaderboard-171334Z.md).
