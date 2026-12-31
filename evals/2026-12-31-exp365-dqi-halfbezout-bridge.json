@@ -1,6 +1,6 @@
 {
   "experiment": "exp-365",
-  "checked_utc": "2026-12-31T15:16:17Z",
+  "checked_utc": "2026-12-31T15:52:27Z",
   "status": "OPEN_PREFIX_AND_COST_UNVERIFIED",
   "source_changes": false,
   "circuit_built": false,
@@ -42,6 +42,24 @@
     "qubits": 900,
     "correctness_errors_remain": true
   },
+  "semantic_prototype": {
+    "source": "experiments/exp-365-dqi-halfbezout-bridge/dnh_semantics.py",
+    "result": "experiments/exp-365-dqi-halfbezout-bridge/semantic-result.json",
+    "legal_roundtrips": 64,
+    "invalid_identity_roundtrips": 1,
+    "data_width_bits": 840,
+    "reuses_existing_420_bit_numerator_register": true,
+    "scope": "sampled classical semantics only; not a proof or KMB circuit",
+    "native_workspace_qubits_measured": null,
+    "native_gate_count_measured": null
+  },
+  "fixture_audit": {
+    "variable_degree17_polynomial_inverse_found": false,
+    "invalid_domain_guard_found": false,
+    "direct_inverse_materialization_qubits": 204,
+    "available_workspace_qubits": 60,
+    "interpretation": "The direct materialized-inverse construction exceeds the workspace cap; this does not rule out a streaming or alternate in-place synthesis."
+  },
   "budget_screen": {
     "mean_gate_target": 316000,
     "max_total_mean_gates_for_two_prefix_passes": 240183.286,
@@ -52,5 +70,5 @@
     "symmetric_static_gates_per_prefix_pass": 110991.5,
     "interpretation": "Planning ceilings only; the prefix was not built or measured."
   },
-  "next_gate": "Build and measure an in-place reversible (D,N) <-> (D,H) transform, including invalid-domain extension, before attempting the full S <-> (D,H) decoder."
+  "next_gate": "Synthesize the variable-polynomial inverse and invalid-domain guard within 60 workspace qubits, or find an alternate in-place strategy; then measure exact cost before attempting the full S <-> (D,H) decoder."
 }

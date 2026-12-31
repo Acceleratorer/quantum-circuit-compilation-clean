@@ -14,7 +14,7 @@ Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest public-board
 
 Exp-364 ref `60773620` is COMPLETE at **34.03365**. The matching public-board snapshot places team AnhBaChaCu (**17349145**) at **462 / 6,161 ranked teams**; Entangled Team leads at **38.57265**, a **4.53900** gap. See the [final score receipt](2026-12-31-exp364-final-score.json), [leaderboard receipt](2026-12-31-live-leaderboard-145949Z.json), [raw CSV](leaderboard-2026-12-31T145949Z.csv), and [run log](../log/2026-12-31-exp364-final-score.md).
 
-Exp-365 audited the missing reversible `S↔(D,H)` prefix between public PRs #246 and #247. The data widths match, but the full prefix, invalid-input extension, and cost evidence are absent; the gate remains open. See the [feasibility receipt](2026-12-31-exp365-dqi-halfbezout-bridge.json), [experiment](../experiments/exp-365-dqi-halfbezout-bridge/README.md), and [run log](../log/2026-12-31-exp365-dqi-halfbezout-bridge.md).
+Exp-365 audited the missing reversible `S↔(D,H)` prefix between public PRs #246 and #247. A sampled classical `(D,N)↔(D,H)` bijection round-trips 64 legal cases and one invalid case, but no KMB is synthesized. The variable-polynomial inverse and validity guard remain unsynthesized; direct inverse materialization exceeds the 60-qubit workspace cap. See the [feasibility receipt](2026-12-31-exp365-dqi-halfbezout-bridge.json), [experiment](../experiments/exp-365-dqi-halfbezout-bridge/README.md), and [run log](../log/2026-12-31-exp365-dqi-halfbezout-bridge.md).
 
 ## 2026-12-31 name-correction branch audit
 

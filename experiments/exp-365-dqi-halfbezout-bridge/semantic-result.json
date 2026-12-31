@@ -1,0 +1,15 @@
+{
+  "scope": "classical semantics only; not a KMB circuit",
+  "field": {
+    "degree": 12,
+    "modulus": "0x1053"
+  },
+  "legal_roundtrips": 64,
+  "invalid_identity_roundtrips": 1,
+  "data_width_bits": 840,
+  "output_reuses_same_420_bit_N_register": true,
+  "available_native_ancillas_qubits": 60,
+  "native_workspace_qubits_measured": null,
+  "native_gate_count_measured": null,
+  "note": "The reversible extension is a bijection by definition; its validity flag and conditional modular inverse have no \u226460-qubit native synthesis here."
+}

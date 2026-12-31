@@ -28,10 +28,12 @@ The #246 in-place phase stage reports 94,017 static paid gates and mean 75,816.7
 
 If the #246 stage replaced all current DQI work, two prefix passes together could spend at most about 240,183 mean gates to stay below 316,000; a symmetric split is about 120,092 per direction. To meet the fixed-component Top-1 gate of about 217,126 mean gates, only about 70,655 mean gates per direction remain after the #246 stage. Static-count screening gives 110,992 per direction under a 316,000 static cap. These are planning ceilings, not measured prefix costs; the input panels differ and the existing DQI pipeline may be reusable.
 
-## Next smallest prototype
+## Semantic screen and synthesis blocker
 
-Prove and synthesize the in-place `(D,N)↔(D,H)` transform first, including a reversible fallback for non-coprime and invalid `D`, with peak workspace no more than 60 qubits. Measure its exact paid-gate count before building the full syndrome decoder. Then inspect the pinned #247 `S→(D,N)` boundary to determine whether its state can be reused without an extra 840-bit copy.
+[`dnh_semantics.py`](dnh_semantics.py) implements the same-width classical bijection and identity extension for invalid `D`. It round-trips 64 random legal locators with arbitrary numerators and one singular locator. The [result receipt](semantic-result.json) records 840 data bits and reuse of the existing 420-bit numerator register. This is sampled semantic evidence, not a proof over all legal inputs or a KickMix/KMB circuit.
 
-Any successor must still fix #247's recorded errors and pass the saved counterexamples, weights 0–35, zero/one-hot/dense mask cases, 102,400-shot official panels, independent salts, Lean, and native CI on the same full KMB. No circuit source was changed and no candidate was built or submitted in this feasibility audit.
+The fixture audit found only fixed-field GF(2^12) inversion and an older GF(2^24) multiplier block; none implements variable-polynomial `A⁻¹ mod B` for degree-17 `B`. Materializing that inverse takes 17 field words, or 204 qubits, above the 60-qubit workspace budget. The validity predicate, conditional transform, and cleanup have no native synthesis or measured gate cost.
+
+Next: build a variable-polynomial inverse and invalid-domain guard within 60 workspace qubits, or find a different in-place strategy. Measure its exact cost before building the full syndrome decoder. Any successor must still fix #247's recorded errors and pass the saved counterexamples, weights 0–35, zero/one-hot/dense mask cases, 102,400-shot official panels, independent salts, Lean, and native CI on the same full KMB. No DQI circuit source changed, and no KMB candidate was built or submitted.
 
 See the [structured receipt](../../evals/2026-12-31-exp365-dqi-halfbezout-bridge.json) and [run log](../../log/2026-12-31-exp365-dqi-halfbezout-bridge.md).

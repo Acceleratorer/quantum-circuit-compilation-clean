@@ -8,7 +8,7 @@ Independent verification: V11 now passes **two own full 200,540,928-shot checks*
 
 The latest DQI screen, [exp-361](experiments/exp-361-schur-map-feasibility/README.md), maps the active Bézout solve to order 17 with two payloads. The Schur identity still has no reversible W/H_Q construction or measured cost reduction, so no candidate was built or submitted.
 
-The follow-up [exp-365](experiments/exp-365-dqi-halfbezout-bridge/README.md) finds that #246's `(D,H)` phase stage has the same 840-bit data width as #247, but the reversible syndrome prefix and invalid-input extension are missing. Its cost leaves at most about 70,655 mean gates per prefix direction at the fixed-component Top-1 gate. This is a planning ceiling, not a built circuit or measured estimate.
+The follow-up [exp-365](experiments/exp-365-dqi-halfbezout-bridge/README.md) now has a sampled classical `(D,N)↔(D,H)` semantic prototype, but no native inverse, invalid-domain guard, KMB, or gate-cost result. Directly materializing the polynomial inverse uses 204 qubits, beyond the 60-qubit workspace cap. Its remaining budget is at most about 70,655 mean gates per prefix direction at the fixed-component Top-1 gate; this remains a planning ceiling, not a measured estimate.
 
 The [15:44 UTC completed-kernel audit](literature/2026-12-31-completed-kernel-output-audit-154446Z.md) checked four new public outputs. Two were exact repeats of already-scored archives, one had a local estimate below the incumbent public score, and one produced no new archive. No new submission was made.
 
