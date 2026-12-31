@@ -41,6 +41,9 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 - Exp-145's newest public 33.62335 lead keeps the exact same DQI hash `3fb3bafb` and measured cost `306.423B`; its gain is chemistry weights only. See [exp-145](../experiments/exp-145/README.md).
 - Exp-147 screened eight DQI-related notebooks; the only published source-built point was about Q=892 and 0.40M mean Toffolis, above the gate. See [exp-147](../experiments/exp-147/README.md).
 - Recent bounded screens (exp-110 through exp-139) closed selector, rank, scan, and public-artifact leads without an admissible near-gate source construction.
+- The 12:02 UTC audit found that the Alejandro Pacheco correction is already present on main and all six research branches; no cherry-pick was needed. See the [branch audit](../evals/2026-12-31-name-correction-branch-audit.json).
+- The public-method scan found no disclosure of Entangled Team's circuit in discussions #771192, #772707, or #772899. Its Schur/Bézout and M15 zero-divisor leads remain public estimates, not verified leader evidence. See the [discussion scan](../log/2026-12-31-public-leader-method-scan-1146Z.md).
+- Exp-358 found that LightningV08's public 266-gate KMB rewrite targets a different 900-qubit circuit and is not directly applicable to the pinned Q=897 generator. The optimistic total-score effect is about 0.0409%; the direct port is closed. See the [exp-358 receipt](../evals/2026-12-31-exp358-lightningv08-kmb-rewrite-screen.json).
 
 ## Reopen conditions
 

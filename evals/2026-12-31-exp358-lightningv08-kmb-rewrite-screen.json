@@ -1,0 +1,71 @@
+{
+  "experiment": "exp-358",
+  "status": "CLOSED_NO_GO_INCOMPATIBLE_BLOCK_STRUCTURE",
+  "checked_utc": "2026-12-31",
+  "public_notebook": {
+    "slug": "lightningv08/33-94229-15-loaders-6-fewer-toffolis",
+    "url": "https://www.kaggle.com/code/lightningv08/33-94229-15-loaders-6-fewer-toffolis",
+    "snapshot_path": "workspace tmp/leader-public-schur/33-94229-15-loaders-6-fewer-toffolis.ipynb",
+    "snapshot_sha256": "6a2e9b39464daaec47f51a8d142c626778bc658c4ab34c9e69ef1c712b697e2a",
+    "kernel_metadata_path": "workspace tmp/leader-public-schur/kernel-metadata.json",
+    "kernel_metadata_sha256": "29a518cba11840e0d7f587e1bf34a0909b4daf8d7d57d47af2bf454026d30856",
+    "kernel_id": 140278322,
+    "license_metadata": "No explicit license field in kernel-metadata.json or notebook metadata; no notebook code copied.",
+    "reported_structure": {
+      "decoder_family": "Atakan Aldemir M15/M28/M15 hybrid",
+      "qubits": 900,
+      "regions": 2,
+      "blocks_per_region": 19,
+      "product_block_toffolis": 42,
+      "reset_history_and_idle_wires_used": true
+    },
+    "reported_peak_toffoli_like": {
+      "before": 317537,
+      "after": 317271,
+      "difference": 266,
+      "components": {
+        "six_removed_42_gate_blocks": 252,
+        "two_other_regions_spare_wire_rewrites": 14
+      }
+    },
+    "reported_verifier": {
+      "default_draw_shots": 102400,
+      "mean_toffoli_like": 315398.49,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "second_draw_portfolio_estimate": 33.90133,
+      "second_draw_value_errors": 1
+    }
+  },
+  "pinned_generator": {
+    "entrypoint": "src/dqi/generate.py",
+    "expected_output_sha256": "b3354f60e459dcebe67910363e96498f8bb0aa7f699bc016ef962015c3732fd6",
+    "source_directory": "src/dqi/pro_q2_897",
+    "source_structure": "17 two-head groups (34 heads) and a trailing group; 658-Toffoli jet",
+    "qubits": 897,
+    "source_notice": "src/dqi/NOTICE",
+    "source_license": "Apache-2.0 attribution is present for the tracked port; design lineage caveat is retained in NOTICE."
+  },
+  "compatibility": {
+    "same_decoder_family": false,
+    "same_qubit_width": false,
+    "same_19_block_regions": false,
+    "same_reset_history_and_idle_wire_identity": false,
+    "same_42_gate_product_blocks_alone_sufficient": false,
+    "direct_compiled_kmb_rewrite_source_owned": false
+  },
+  "gate_impact": {
+    "current_mean_t_gate_at_q900": 217126,
+    "reported_266_as_fraction_of_gate": 0.0012250951060674448,
+    "optimistic_geometric_mean_score_fraction_if_all_266_were_mean_t": 0.0004087,
+    "note": "The 266 figure is a reported static/peak count and is not a measured mean-T reduction for the pinned generator."
+  },
+  "decision": "Do not port the public KMB edits to the pinned generator. The source structures and reset-specific identities differ, and the theoretical score effect is small even under a one-for-one mean-T assumption.",
+  "actions": {
+    "notebook_code_copied": false,
+    "generator_build_run": false,
+    "official_verifier_run": false,
+    "kaggle_submission_made": false
+  },
+  "limits": "This screen rejects direct transfer of the public compiled-circuit rewrites. It does not rule out a new source-level proof of analogous identities in the pinned decoder."
+}
