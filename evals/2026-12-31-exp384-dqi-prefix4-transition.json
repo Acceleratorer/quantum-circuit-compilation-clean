@@ -1,0 +1,39 @@
+{
+  "experiment": "exp-384-dqi-prefix4-transition",
+  "status": "PASS_PREFIX4_CODE_AND_CLASSICAL_STATE_TRANSITION",
+  "scope": "Exact reversible 48-bit four-symbol prefix code and exact classical BM transition from state-after-S2 plus S3; no compiled BM-state decoder or DQI recurrence.",
+  "gf2_2_prefix4_exhaustive_cases": 256,
+  "gf2_2_distinct_full_states": 256,
+  "gf2_2_collision_fibers": 0,
+  "gf2_12_deterministic_cases": 64,
+  "gf2_12_seed": 3842026,
+  "state4_from_code_matches_bm_reference": true,
+  "code_inverse_restores_four_symbols": true,
+  "information_bound": {
+    "input_prefix_bits": 48,
+    "prefix_code_bits": 48,
+    "compression_bits": 0,
+    "full_dqi_bank_plus_encode_scratch_qubits": 878,
+    "full_dqi_bank_plus_roundtrip_scratch_qubits": 878
+  },
+  "native_prefix_codec": {
+    "code": "(S0,S1/S0,S2,S3) for S0!=0; (0,S1,S2,S3) for S0=0",
+    "forward": {
+      "Q": 86,
+      "static_paid_toffolis": 237,
+      "mean_paid_toffolis_over_sample": 237.0,
+      "scratch_clean": true,
+      "phase_flips": 0,
+      "kmb": "prefix4_inplace_encode.kmb"
+    },
+    "encode_then_decode": {
+      "Q": 86,
+      "static_paid_toffolis": 474,
+      "mean_paid_toffolis_over_sample": 474.0,
+      "scratch_clean": true,
+      "phase_flips": 0,
+      "kmb": "prefix4_inplace_roundtrip.kmb"
+    }
+  },
+  "decision": "The reversible code and state-after-S2 plus S3 classical transition are exact on all GF(4) four-symbol prefixes and 64 deterministic GF(2^12) prefixes. It retains all 48 prefix bits and does not compile the BM state transition; its Q=86 local codec would use 878 qubits beside the live 840-qubit syndrome bank, leaving 22 qubits before other workspace."
+}

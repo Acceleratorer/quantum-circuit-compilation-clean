@@ -58,6 +58,14 @@ Recent Kaggle discussions confirm the public **34.03365** frontier and expose a 
 
 Exact 46-input ANFs for the 143 high-only products span **247 nonlinear monomials**. The optimistic direct basis costs **590 CCX** versus the 239-CCX parent and requires 247 dedicated live wires, so this construction is a no-go. Affine-product synthesis and liveness-aware circuits are not ruled out. See the [receipt](2026-12-31-exp383-chem-slot7-shared-anf.json), [experiment](../experiments/exp-383-chem-slot7-shared-anf/README.md), and [run log](../log/2026-12-31-exp383-chem-slot7-shared-anf.md).
 
+## 2026-12-31 exp-384 DQI four-symbol prefix transition
+
+The reversible four-symbol code round-trips at **Q=86** and **237 paid Toffolis**, and a classical one-step BM transition matches 256 exhaustive GF(4) and 64 deterministic GF(2^12) cases. It preserves all 48 input bits and does not compile the BM-state transition; the codec alone leaves only 22 qubits beside the 840-qubit syndrome bank. See the [receipt](2026-12-31-exp384-dqi-prefix4-transition.json), [experiment](../experiments/exp-384-dqi-prefix4-transition/README.md), and [run log](../log/2026-12-31-exp384-dqi-prefix4-transition.md).
+
+## 2026-12-31 exp-385 Chemistry slot 7 affine basis screen
+
+The existing 143 high-only and 239 total CCX product functions have full replay-domain rank modulo affine inputs, so CNOT-only combinations cannot reduce the current set. Only 12 of the high-only functions lie in the one-layer affine-product span. Redesigned cascades remain open. See the [receipt](2026-12-31-exp385-chem-slot7-affine-basis.json), [experiment](../experiments/exp-385-chem-slot7-affine-basis/README.md), and [run log](../log/2026-12-31-exp385-chem-slot7-affine-basis.md).
+
 ## 2026-12-31 exp-378 public code sweep
 
 Recent and score-sorted public-code searches found no saved candidate leaderboard result above the team reference. The closest is Moranzavdi's local default-sample 34.03356888, below 34.03365; other logs are incomplete or lower. Raw notebook snapshots have unconfirmed individual licenses and remain excluded from the public Git package. See the [audit](../experiments/exp-378-kaggle-public-code-sweep/audit.md), [receipt](../experiments/exp-378-kaggle-public-code-sweep/eval_receipt.json), and [run log](../log/2026-12-31-exp378-kaggle-public-code-sweep.md).

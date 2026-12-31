@@ -1,0 +1,5 @@
+2026-12-31 | Exact Boolean ANF propagation | slot 7, 46 formal input bits | 143 high-only product outputs, rank 143 modulo affine functions
+2026-12-31 | Exact replay-domain span | 143 high-only products rank 143; all 239 CCX products rank 239 modulo affine input functions
+2026-12-31 | Affine-product span | 12 of 143 high-only outputs lie in the span of all pairwise affine-input products
+2026-12-31 | Exact replay | parent passes on all 2 × 1,219 legal address/pass rows | no candidate emitted
+2026-12-31 | Decision | NO-GO for CNOT-only linear sharing and one-layer affine-product basis; cascaded or redesigned circuits remain outside scope

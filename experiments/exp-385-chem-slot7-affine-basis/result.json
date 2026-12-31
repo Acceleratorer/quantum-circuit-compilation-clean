@@ -1,0 +1,51 @@
+{
+  "experiment": "exp-385-chem-slot7-affine-basis",
+  "status": "PASS_EXACT_FUNCTION_RANK_SCREEN",
+  "decision": "NO_GO_LOW_RANK_LINEAR_SHARING_OF_CURRENT_PRODUCTS",
+  "slot": 7,
+  "source_npz_sha256": "06e259ba9cfda30b26905149977e8ab8e0bf294247a00de488081d7c73e69e30",
+  "parent_slot_sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+  "replay_domain": {
+    "legal_addresses": 1219,
+    "passes": 2,
+    "truth_rows": 2438,
+    "parent_exact_replay": true
+  },
+  "parent": {
+    "static_toffoli": 239,
+    "qubits": 128
+  },
+  "high_only": {
+    "product_count": 143,
+    "nonlinear_monomial_columns": 247,
+    "exact_rank_modulo_affine_functions": 143,
+    "linearly_dependent_products": 0,
+    "rank_basis_ccx_floor_if_replaced_only_by_cx_combinations": 143,
+    "replay_domain_rank_modulo_affine_inputs": 143,
+    "one_layer_affine_product_representable_count": 12,
+    "max_degree_histogram": {
+      "2": 12,
+      "4": 1,
+      "6": 1,
+      "7": 63,
+      "8": 66
+    }
+  },
+  "all_ccx_products": {
+    "product_count": 239,
+    "nonlinear_monomial_columns": 3097,
+    "exact_rank_modulo_affine_functions": 239,
+    "linearly_dependent_products": 0,
+    "replay_domain_rank_modulo_affine_inputs": 239,
+    "scope": "Rank of the existing CCX product functions only; this does not lower-bound arbitrary redesigned circuits or phase-gate synthesis."
+  },
+  "scale_gate": {
+    "current_high_only_ccx": 143,
+    "minimum_saving_needed_for_chemistry_scale": 67,
+    "required_replacement_basis_size": 76,
+    "current_product_linear_basis_minimum_ccx": 239,
+    "max_saving_in_current_product_linear_basis_model": 0,
+    "current_product_linear_basis_can_clear_gate": false
+  },
+  "scope": "Exact function-space screen. It tests replacing current product functions by a smaller basis plus CNOT/linear recombination; it does not search cascaded products or a new affine-product circuit."
+}
