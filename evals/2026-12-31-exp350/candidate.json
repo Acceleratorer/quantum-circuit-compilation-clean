@@ -1,6 +1,6 @@
 {
   "experiment": "exp350",
-  "decision": "SUBMITTED_PENDING",
+  "decision": "SUBMITTED_COMPLETE_WORSE_THAN_PARENT",
   "parent_experiment": "exp348",
   "parent_submission_ref": 60730552,
   "parent_public_score": 34.03312,
@@ -86,13 +86,18 @@
     "estimated_relative_cost_change": -0.00002966,
     "estimated_score_gain": 0.0003235,
     "projected_score": 34.0334435,
+    "actual_public_score": 33.98149,
+    "actual_score_delta_vs_parent": -0.05163,
     "scope": "Aggregate manifest estimate; not an independently inspectable third salt receipt or a Kaggle score."
   },
   "submission": {
     "ref": 60762967,
-    "status": "PENDING",
+    "status": "COMPLETE",
     "date": "2026-12-31 08:58:25.407000",
-    "archive_sha256": "147ed1b9b0c3851dfbddf62810946361a2aa5027828e4e0569fd386d85541690"
+    "archive_sha256": "147ed1b9b0c3851dfbddf62810946361a2aa5027828e4e0569fd386d85541690",
+    "public_score": 33.98149,
+    "score_delta_vs_parent": -0.05163,
+    "score_delta_vs_team_best": -0.05194
   },
   "leaderboard_snapshot": {
     "file": "leaderboard-before-completion.json",
@@ -104,11 +109,11 @@
     "score_gap": 4.53953
   },
   "latest_team_snapshot": {
-    "file": "leaderboard-after-60762741.json",
-    "observed_at_utc": "2026-12-31T09:31:56Z",
+    "file": "leaderboard-after-exp350.json",
+    "observed_at_utc": "2026-12-31T09:38:18Z",
     "team_best_ref": 60762741,
     "team_best_score": 34.03343,
-    "team_rank": 597,
+    "team_rank": 598,
     "row_count": 6147,
     "leader_score": 38.57265,
     "score_gap": 4.53922,
@@ -120,5 +125,5 @@
     "additional_submission_while_pending": false,
     "restricted_content_inspected": false
   },
-  "notes": "The DQI was taken from public notebook output and is not yet reproducible from a generator integrated into the tracked repo. Separate team submission 60762741 later completed at 34.03343; its Kaggle description names a kozykappa public bundle, and its exact archive provenance is not available here. It is not attributed to exp350. No duplicate exp350 submission was made."
+  "notes": "The DQI was taken from public notebook output and is not reproducible from a generator integrated into the tracked repo. Kaggle completed exp350 at 33.98149, 0.05163 below the tracked exp348 parent; its 48-draw expected-cost estimate did not predict this scored draw. Separate team submission 60762741 completed at 34.03343; its Kaggle description names a kozykappa public bundle, and its exact archive provenance is not available here. It is not attributed to exp350."
 }

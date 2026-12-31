@@ -2,13 +2,13 @@
 id: plan
 updated: 2026-12-31
 direction: source_owned_dqi_large_reduction
-status: public_exp350_pending; source_owned_build_waiting_for_quantified_lead
+status: public_exp350_complete_loser; source_owned_build_waiting_for_quantified_lead
 latest_audit: live 38.57265 leader; no public leader source found; DQI gate rebased
 ---
 
 ## Objective
 
-Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03343 (ref 60762741); the 2026-12-31 09:31 UTC snapshot places AnhBaChaCu at 597 / 6,147 with leader 38.57265. Its archive provenance is not recorded here. Exp-350 is a pending public compiled-circuit probe and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
+Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03343 (ref 60762741); the 2026-12-31 09:38 UTC snapshot places AnhBaChaCu at 598 / 6,147 with leader 38.57265. Its archive provenance is not recorded here. Exp-350 completed at 33.98149 and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
 
 ## Current engineering gate
 
@@ -16,7 +16,7 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
-- Exp-350 uses public C43 DQI output and remains PENDING as ref 60762967. Its exact candidate archive and limitations are recorded in [the exp-350 receipt](../evals/2026-12-31-exp350/candidate.json); it is not source-owned.
+- Exp-350 used public C43 DQI output and completed at 33.98149, below its 34.03312 exp-348 parent. Its exact candidate archive and limitations are recorded in [the exp-350 receipt](../evals/2026-12-31-exp350/candidate.json); it is not source-owned.
 - Separate team ref 60762741 completed at 34.03343. Its description names a kozykappa public bundle, but its archive provenance is not recorded in this repo; see [the leaderboard snapshot](../evals/2026-12-31-exp350/leaderboard-after-60762741.json).
 - The latest [leaderboard source scan](../literature/2026-12-31-leaderboard-source-scan.md) found no public kernel or model credibly tied to Entangled Team's 38.57265 result. Public notebook changes remain around 34.0335.
 - The C43 notebook starts from a compiled `dqi.kmb` hash absent from the tracked generator tree, so its byte-window patch is not currently an end-to-end source-owned generator.
