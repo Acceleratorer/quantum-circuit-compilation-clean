@@ -14,6 +14,10 @@ The 20:21:18 UTC snapshot records ranks 2–10. Refreshing 87 kernels, dataset, 
 
 The exact DQI prefix check rejects dropping backup polynomial B: two prefixes with the same C, L, shift, and last discrepancy produce different next discrepancies for the same symbol. A 48-bit history code fits at Q=878, but it is not a BM-state transition and shows no gate savings. See the [Exp-390 receipt](2026-12-31-exp390-bm-prefix-extension.json) and [experiment](../experiments/exp-390-bm-prefix-extension/README.md).
 
+## 2026-12-31 Exp-391 complete BM-state injectivity
+
+An explicit seven-branch inverse reconstructs the four input symbols from the complete BM state after four steps. It proves the state map is injective over characteristic-two fields and establishes an in-place storage floor of **Q=870**, leaving 30 qubits below the cap. The implementation screen exhaustively checks all 256 GF(4) prefixes and 65,545 deterministic GF(2^12) prefixes. No reversible circuit or gate-cost reduction has been built. See the [experiment](../experiments/exp-391-bm-state-injectivity/README.md) and [result](../experiments/exp-391-bm-state-injectivity/result.json).
+
 ## 2026-12-31 Exp-387 InvSqrt guard lifetime
 
 The exact Step-A check covers 3,133,452 legal inputs. Both guard bits remain nonzero and neither is an affine function of the stable Step-B data, so a free CNOT/X cleanup cannot release the extra width. See the [experiment](../experiments/exp-387-invsqrt-gA2-width-coSchedule/README.md) and [result](../experiments/exp-387-invsqrt-gA2-width-coSchedule/result.json).

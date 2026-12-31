@@ -1,0 +1,165 @@
+{
+  "experiment": "exp-391",
+  "status": "ALGEBRAIC_INVERSE_FOUND",
+  "scope": "full BM continuation state after four symbols; no native circuit or full DQI build",
+  "field": "GF(2^m), characteristic 2; GF(2^12) check uses polynomial modulus 0x1053",
+  "gf4_exhaustive": {
+    "prefixes": 256,
+    "unique_full_states": 256,
+    "collision_count": 0,
+    "sample_collision": null,
+    "algebraic_inverse_matches_every_prefix": true
+  },
+  "gf2_12_deterministic_screen": {
+    "prefixes": 65545,
+    "unique_full_states": 65545,
+    "collision_count": 0,
+    "sample_collision": null,
+    "algebraic_inverse_matches_every_prefix": true,
+    "seed": 3912026,
+    "random_prefixes": 65536,
+    "total_prefixes_including_boundary_cases": 65545
+  },
+  "explicit_branch_checks": {
+    "L0_shift5": {
+      "prefix": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual_L_shift": [
+        0,
+        5
+      ],
+      "inverse_matches": true,
+      "backup_coefficients": []
+    },
+    "L4_shift1": {
+      "prefix": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "actual_L_shift": [
+        4,
+        1
+      ],
+      "inverse_matches": true,
+      "backup_coefficients": []
+    },
+    "L3_shift2": {
+      "prefix": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "actual_L_shift": [
+        3,
+        2
+      ],
+      "inverse_matches": true,
+      "backup_coefficients": []
+    },
+    "L2_shift3": {
+      "prefix": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "actual_L_shift": [
+        2,
+        3
+      ],
+      "inverse_matches": true,
+      "backup_coefficients": []
+    },
+    "L1_shift4": {
+      "prefix": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "actual_L_shift": [
+        1,
+        4
+      ],
+      "inverse_matches": true,
+      "backup_coefficients": []
+    },
+    "L3_shift1": {
+      "prefix": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "actual_L_shift": [
+        3,
+        1
+      ],
+      "inverse_matches": true,
+      "backup_coefficients": []
+    },
+    "L2_shift2": {
+      "prefix": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "actual_L_shift": [
+        2,
+        2
+      ],
+      "inverse_matches": true,
+      "backup_coefficients": [
+        1
+      ]
+    }
+  },
+  "additional_parent_check": {
+    "prefix": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "actual_L_shift": [
+      2,
+      2
+    ],
+    "backup_coefficients": [],
+    "recovered_prefix": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "inverse_matches": true
+  },
+  "inverse_case_partition": [
+    "L=0, shift=5: (0,0,0,0)",
+    "L=4, shift=1: first three symbols are zero; S3=C4",
+    "L=3, shift=2: first two symbols are zero; S2=C3 and S3=C1*C3",
+    "L=2, shift=3: S0=0,S1!=0; S1=b, S2=C1*S1, then recover S3 from C2",
+    "L=1, shift=4: S0=b, r=C1, and S1=r*S0,S2=r*S1,S3=r*S2",
+    "L=3, shift=1: last update at S3; r=B1, S0=b/C3,S1=r*S0,S2=r*S1,S3=b+r*S2",
+    "L=2, shift=2: last update at S2; r=B1, alpha=C1+r, e=C2+alpha*r, S0=b/e,S1=r*S0,S2=b+r*S1,S3=alpha*b+r*S2+e*S1"
+  ],
+  "resource_implication": {
+    "complete_state_bits": 78,
+    "prefix_bits": 48,
+    "state_map_injective": true,
+    "proof_basis": "The algebraic inverse partitions all reachable four-step BM states by (L,shift) and reconstructs the four input words in each branch.",
+    "inplace_information_floor": 870,
+    "arithmetic_workspace_headroom_under_900": 30,
+    "native_encoder_constructed": false,
+    "native_gate_cost": null
+  },
+  "decision": "The full four-symbol BM state is injective over any field in characteristic 2 under this standard update convention. A 78-bit state can in principle replace the 48 consumed input bits using 30 additional qubits, but no reversible circuit or cost reduction has been established."
+}
