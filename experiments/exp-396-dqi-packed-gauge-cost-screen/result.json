@@ -1,0 +1,52 @@
+{
+  "experiment": "exp-396",
+  "status": "RESOURCE_SCREEN_ONLY_NO_NATIVE_DQI_SCHEDULE",
+  "field": "GF(2^12), local clean product primitive = 42 paid Toffolis",
+  "gate_model": {
+    "score_equivalent_dqi_gate_mean_t_at_q900": 217126.0,
+    "half_bezout_phase_component_mean_t": 75816.714,
+    "remaining_for_both_prefix_directions_mean_t": 141309.286,
+    "equal_share_per_prefix_direction_mean_t": 70654.643,
+    "caveat": "Planning arithmetic only: the phase mean came from 406 balanced diagnostics, not the official panel, and the score gate is a DQI-only estimate with other components held fixed."
+  },
+  "pr248_literal_packed_schedule": {
+    "frobenius_products": 335225,
+    "ordinary_products": 73185,
+    "total_word_products_before_quantum_controls": 408410,
+    "42t_product_equivalent": 17153220,
+    "ratio_to_full_dqi_gate": 79.00122509510607,
+    "required_reduction_to_reach_gate": 0.9873419684467406,
+    "decision": "Reject the literal schedule as a competitive lead under the local 42T/product screen.",
+    "caveat": "This is a primitive-equivalent resource screen, not a formal lower bound or a native KMB measurement. Quantum controls and other circuit costs are not included."
+  },
+  "pr271_packed_gauge_toeplitz_followup": {
+    "unit_gap_degree17_nonlinear_words": {
+      "previous": 4178,
+      "reduced": 1516,
+      "mulxor": 1278,
+      "inverse_scales_unlowered_per_direction": 153,
+      "scales_unlowered_per_direction": 85
+    },
+    "synthetic_weighted_dn_mean_nonlinear_words": 1533.0,
+    "reported_lowered_muladd_ccx_per_direction": 54390,
+    "reported_two_direction_lowered_muladd_ccx": 108780,
+    "phase_plus_lowered_muladd_two_direction_t": 184596.714,
+    "remaining_gate_budget_for_all_unlowered_work": 32529.286,
+    "decision": "Keep as a research lead; the reported subset fits the arithmetic envelope, but no complete schedule or score is established.",
+    "unresolved": [
+      "lowering the inverse-scale and scale operations",
+      "quantum-controlled dispatch and coherent history selection",
+      "physical workspace and Q<=900 proof",
+      "invalid-input identity extension, D restoration, and complete prefix ABI",
+      "full native KMB measurement and official-panel mean T"
+    ],
+    "caveat": "The CCX subset is not a full circuit cost. Comparing it with a mean-T envelope is only an optimistic planning screen."
+  },
+  "local_evidence": {
+    "existing_degree_one_two_payload_toy": "exp-394; correctness only, no degree-17 scaling result",
+    "local_degree17_packed_gauge_source": false,
+    "native_build_or_official_verifier_run": false,
+    "submission_made": false
+  },
+  "conclusion": "The #248 packed tape is screened out. The #271 word-level reduction is not screened out by its reported mul-add subset, but the local repository has no implementation and the unresolved work has only 32,529.286 T of optimistic budget. No Top-1 or full-DQI claim follows."
+}
