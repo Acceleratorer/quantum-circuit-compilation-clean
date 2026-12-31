@@ -8,7 +8,7 @@ latest_audit: live 38.57265 leader; no public leader source found; DQI gate reba
 
 ## Objective
 
-Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03343 (ref 60762741); the 2026-12-31 09:38 UTC snapshot places AnhBaChaCu at 598 / 6,147 with leader 38.57265. Its archive provenance is not recorded here. Exp-350 completed at 33.98149 and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
+Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03343 (ref 60762741); the 2026-12-31 10:30:46 UTC snapshot places AnhBaChaCu at 612 / 6,149 with leader 38.57265. Its archive provenance is not recorded here. Exp-350 completed at 33.98149 and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
 
 ## Current engineering gate
 
@@ -19,8 +19,10 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 - Exp-350 used public C43 DQI output and completed at 33.98149, below its 34.03312 exp-348 parent. Its exact candidate archive and limitations are recorded in [the exp-350 receipt](../evals/2026-12-31-exp350/candidate.json); it is not source-owned.
 - Separate team ref 60762741 completed at 34.03343. Its description names a kozykappa public bundle, but its archive provenance is not recorded in this repo; see [the leaderboard snapshot](../evals/2026-12-31-exp350/leaderboard-after-60762741.json).
 - The latest [leaderboard source scan](../literature/2026-12-31-leaderboard-source-scan.md) found no public kernel or model credibly tied to Entangled Team's 38.57265 result. Public notebook changes remain around 34.0335.
+- Exp-349 screened 754 priced public PASS-tagged chemistry table/factorization records. None beat W82 or reached either Top-1 chemistry gate; W82 loader parts also tie per-slot static-Toffoli minima. See the [exp-349 receipt](../experiments/exp-349-chem-co-design/README.md).
+- A fresh 10:30 UTC scan of the latest 200 public competition notebooks found no owner match for the top-ten teams; the team roster source is about 18 hours stale, so this does not rule out private or unindexed leader code. See the [source scan](../literature/2026-12-31-leaderboard-source-scan.md).
 - Exp-352 rebuilt the pinned tracked DQI generator and found zero shared-control CCX factoring pairs, including an unbounded scan across disjoint gates. The current public V43 compiler output also reports zero DQI pairs and zero changed InvSqrt/Chemistry members; see the [exp-352 census](../experiments/exp-352-ccx-factor/README.md).
-- A 10:15 UTC Kaggle CLI refresh still shows Entangled Team at 38.57265. New 10:10–10:12 notebook runs reuse the 34.0335 Goodpjw public archive; the logged-in team's latest completed submission remains ref 60762741 at 34.03343.
+- The 10:30:46 UTC full Kaggle CLI leaderboard snapshot has 6,149 rows: Entangled Team remains rank 1 at 38.57265, while AnhBaChaCu is rank 612 at 34.03343 (ref 60762741). See the [live leaderboard receipt](../evals/2026-12-31-live-leaderboard-103046Z.json).
 - The C43 notebook starts from a compiled `dqi.kmb` hash absent from the tracked generator tree, so its byte-window patch is not currently an end-to-end source-owned generator.
 - Exp-136 (59271837) completed at 33.62172; exp-137 (59272114) completed at 33.62285. Both are public compiled-circuit archives, not eligible source-owned submissions.
 - Exp-148 refreshed the live leaderboard and rechecked the current public-kernel index. The newest archive/refit notebooks reuse known DQI hashes; no public kernel from rank 1's members exposed a new VQCC decoder.

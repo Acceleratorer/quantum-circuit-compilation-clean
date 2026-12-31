@@ -1,0 +1,45 @@
+{
+  "experiment": "exp-349",
+  "status": "CLOSED_NO_GO_PUBLIC_TABLE_FACTORIZATION_RECOMBINATION",
+  "checked_utc": "2026-12-31T10:34:38Z",
+  "source_snapshot": {
+    "kind": "public competition circuit parts snapshot",
+    "manifest_sha256": "043687a9b236cfe4ffb28ed26573c278330351b138447ea918087d14303072ae",
+    "word_tables_csv_sha256": "d8375e42d98fa6f44b0d3bdd9544349afe05856e2bd1eb507d6f76301937c46e",
+    "factorizations_csv_sha256": "8d72e138bae1f82f7de0171edee96ae66c17e7944c459c92515e30f96abf7b47",
+    "families_csv_sha256": "28b7d9c496f99a54f7e1d9a47e208b4e1333ad17437b569c7682a183ccf6360a"
+  },
+  "inventory": {
+    "word_tables": 88,
+    "factorizations": 609,
+    "family_records": 755,
+    "priced_pass_family_records": 754,
+    "tables_covered_by_priced_pass_records": 88,
+    "pass_rows_beat_incumbent": 0,
+    "pass_rows_reach_equal_split_gate": 0,
+    "pass_rows_reach_chemistry_only_gate": 0
+  },
+  "incumbent": {
+    "word_table": "W82",
+    "factorization": "NPZ 31f132eb15e6",
+    "family_id": "6ddfe1f416c8",
+    "Q": 405,
+    "T": 12798,
+    "lambda_eff": 46.86209255173948,
+    "cost": 242895129.49325058,
+    "duplicate_family_records_at_same_best": 7
+  },
+  "score_gates": {
+    "equal_split_chemistry_cost": 201303923,
+    "chemistry_only_cost": 166834426
+  },
+  "w82_loader_slot_audit": {
+    "selected_slots": 15,
+    "incumbent_static_toffoli_sum": 3188,
+    "sum_of_per_slot_minima": 3188,
+    "latest_family_id": "48e4531497b4",
+    "latest_family_matches_incumbent_Q_T_lambda_cost": true
+  },
+  "method_limit": "This screen reused public PASS-tagged family metrics; it did not rerun the official chemistry verifier.",
+  "decision": "Do not spend verifier or submission budget on existing table/factorization recombinations or W82 loader swaps. Reopen only for a new word table or factorization shape with a static screen showing at least a 17.1% chemistry cost cut alongside a comparable Invsqrt cut."
+}

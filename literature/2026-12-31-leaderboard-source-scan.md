@@ -17,6 +17,10 @@ Read-only scan through the Kaggle CLI of the current leaderboard, public competi
 
 The CLI now lists two newer educational reruns: [QCC Field Guide: Inside the 15 Angle Loaders](https://www.kaggle.com/code/proamari/qcc-field-guide-inside-the-15-angle-loaders) (10:12 UTC) and [QCC Visual Guide: Interactive 3D Circuit Sim](https://www.kaggle.com/code/leoprovorov/qcc-visual-guide-interactive-3d-circuit-sim) (10:10 UTC). Both reuse the Goodpjw 34.0335 archive and provide no new compiler output. The 34.03347 figure is described as another salted DQI draw; the authenticated team submissions API still lists ref `60762741` at `34.03343` as the team best. The public leader remains at `38.57265`.
 
+## Fresh leader-team search — 2026-12-31 10:30 UTC
+
+The full CLI leaderboard download contains 6,149 rows. Its top ten scores range from Entangled Team at `38.57265` to Quantum Leap at `36.73633`. A read-only scan of the latest 200 public competition notebooks found no owner matching the listed top-ten member handles; the one recent near-match, mzishran's V43 notebook, is not owned by a top-ten member. The member roster came from a CLIST snapshot about 18 hours older than the leaderboard, so this search does not rule out an unpublished notebook or a stale/changed roster. [Official leaderboard](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard) · [Competition code](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/code)
+
 ## Interpretation
 
 No public source found in these scans explains Entangled Team’s 38.57265 result. The strongest actionable public work was a small, exact DQI parity-cache saving; its measured public-score change is tiny and salted-draw-sensitive. The Toffoli-factoring pass was tested against both the latest public DQI census and the tracked source-generated DQI, with zero safe pairs in each. None of these public results supplies a credible path to matching the leader yet.
