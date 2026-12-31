@@ -2,6 +2,10 @@
 
 This directory separates local verifier estimates from Kaggle results.
 
+## 2026-12-31 15:56:09 UTC leaderboard
+
+Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest public-board snapshot places AnhBaChaCu (**17349145**) at **469 / 6,163 ranked teams**; Entangled Team leads at **38.57265**, a **4.53900** gap. See the [leaderboard receipt](2026-12-31-live-leaderboard-155609Z.json), [raw CSV](leaderboard-2026-12-31T155609Z.csv), and [run log](../log/2026-12-31-leaderboard-155609Z.md).
+
 ## 2026-12-31 15:44 UTC completed public kernel outputs
 
 Four completed kernel outputs did not produce a score improvement over exp-364 ref `60773620` at **34.03365**. Two archive hashes match existing scored submissions, one local estimate is lower, and one fork has no new archive. See the [output audit](2026-12-31-public-kernel-output-audit-154446Z.json) and [research note](../literature/2026-12-31-completed-kernel-output-audit-154446Z.md).
