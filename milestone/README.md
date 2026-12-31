@@ -8,4 +8,4 @@ Latest source-owned rank-1 gate: [2026-12-31 Top-1 rebase](2026-12-31-top1-rebas
 
 Latest audit: [2026-12-31 leaderboard source scan](../literature/2026-12-31-leaderboard-source-scan.md). No public kernel or model credibly tied to the current leader surfaced; source-owned work remains the active path.
 
-Exp-358 closed a direct public KMB rewrite port, exp-359 found explicit zero-aware inverse flags in inspected DQI paths, and exp-360 closed a public Bezout-Schur port at 305.012B. See the [Top-1 rebase](2026-12-31-top1-rebase.md) for these gates.
+Exp-358 closed a direct public KMB rewrite port, exp-359 found explicit zero-aware inverse flags in inspected DQI paths, exp-360 closed a public Bezout-Schur port at 305.012B, and exp-361 found no reversible resource case for the separate order-17 Schur identity. See the [Top-1 rebase](2026-12-31-top1-rebase.md) for these gates.

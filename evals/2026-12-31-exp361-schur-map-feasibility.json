@@ -1,0 +1,48 @@
+{
+  "experiment": "exp-361",
+  "checked_utc": "2026-12-31",
+  "status": "CLOSED_NO_REVERSIBLE_RESOURCE_CASE",
+  "exp351": {
+    "status": "PASS_REDUCED_FIELD_SCHUR_IDENTITY",
+    "cases": {
+      "gf4_exhaustive": 11520,
+      "gf8_deterministic": 512
+    },
+    "scope": "Finite-field identity only; no reversible map or resource estimate."
+  },
+  "active_source": {
+    "decoder": "src/dqi/pro_q2_897/final_decoder/decode.py",
+    "converter": "src/dqi/pro_q2_897/final_decoder/conversion.py",
+    "core_converter": "src/dqi/pro_q2_897/exp/convert_short_hankel/kernel.py",
+    "circuit_qubits": 897,
+    "converter_input_words_each": 35,
+    "schur_matrix_order": 17,
+    "right_hand_sides": 2,
+    "active_solver": "phase-aware cached-root recursive lookahead Euclid"
+  },
+  "classical_reference": {
+    "source": "src/dqi/qv2_m4/kit/repo/src/dqi_math/model.py",
+    "function": "conversion -> bez_solve",
+    "matrix_order": 17,
+    "right_hand_sides": 2
+  },
+  "gate": {
+    "fixed_other_components_dqi_tie_cost": 209509770243.62,
+    "q900_mean_t_gate": 217126,
+    "note": "Score-equivalent fixed-component gate; not a measured leader component cost."
+  },
+  "missing_evidence": [
+    "Reversible construction and cleanup for Q, C, W, and the Schur block",
+    "Operation-level cost for both payload transforms and recursive solve",
+    "Zero-pivot, degree-gap, and singular-domain behavior",
+    "Phase repayment, scratch cleanup, and exact reverse replay",
+    "Full-width mean-T measurement and salt reliability"
+  ],
+  "decision": "Do not port or submit from the identity alone. The active source already has a reversible lookahead at the same algebraic dimension, and no resource delta is established.",
+  "actions": {
+    "source_changed": false,
+    "circuit_built": false,
+    "official_verifier_run": false,
+    "submission_made": false
+  }
+}
