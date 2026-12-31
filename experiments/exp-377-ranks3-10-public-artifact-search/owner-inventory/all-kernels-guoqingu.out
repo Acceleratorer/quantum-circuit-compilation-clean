@@ -1,0 +1,31 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "guoqingu/cleaner",
+    "title": "cleaner",
+    "author": "guoqin gu",
+    "lastRunTime": "2026-03-26T01:55:38.217000",
+    "totalVotes": 3
+  },
+  {
+    "ref": "guoqingu/train-byt5",
+    "title": "train-byt5",
+    "author": "guoqin gu",
+    "lastRunTime": "2026-03-24T07:01:31.967000",
+    "totalVotes": 9
+  },
+  {
+    "ref": "guoqingu/t4-ct2-byte-t5-mbr-ensemble",
+    "title": "[T4 ct2] byte-t5 MBR ensemble",
+    "author": "guoqin gu",
+    "lastRunTime": "2026-03-23T14:28:44.473000",
+    "totalVotes": 35
+  },
+  {
+    "ref": "guoqingu/arc-agi-2-submission-qwen3-8-flash-next-harness",
+    "title": "arc-agi-2 submission Qwen3.8-Flash-Next harness",
+    "author": "guoqin gu",
+    "lastRunTime": "2026-11-02T11:51:59.740000",
+    "totalVotes": 0
+  }
+]

@@ -1,0 +1,183 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "wscmisx/ntl-kimi-k3-int3-ds-p3",
+    "title": "Kimi K3 INT3 DS P3",
+    "size": 179521033306,
+    "lastUpdated": "2026-12-23T13:11:08.917000",
+    "downloadCount": 100,
+    "voteCount": 1,
+    "usabilityRating": 0.375
+  },
+  {
+    "ref": "wscmisx/dpc-byt5-4",
+    "title": "DPC_byt5_4",
+    "size": 38476556716,
+    "lastUpdated": "2026-03-13T23:15:47.517000",
+    "downloadCount": 102,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "wscmisx/dpc-byt5-3",
+    "title": "DPC_byt5_3",
+    "size": 13256870174,
+    "lastUpdated": "2026-03-17T10:07:03.073000",
+    "downloadCount": 51,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "wscmisx/dpc-byt5-5",
+    "title": "DPC_byt5_5",
+    "size": 50330634431,
+    "lastUpdated": "2026-03-23T09:45:31.573000",
+    "downloadCount": 5,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "wscmisx/dpc-single-model-infer-codes",
+    "title": "DPC-single-model-infer-codes",
+    "size": 377939,
+    "lastUpdated": "2026-03-23T17:17:07.903000",
+    "downloadCount": 56,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "wscmisx/dpc-byt5",
+    "title": "DPC_byt5",
+    "size": 21600923750,
+    "lastUpdated": "2026-01-29T06:05:44.880000",
+    "downloadCount": 58,
+    "voteCount": 0,
+    "usabilityRating": 0.1875
+  },
+  {
+    "ref": "wscmisx/dpc-allmodels-datas-codes",
+    "title": "DPC_ALL(models, datas, codes)",
+    "size": 27981453569,
+    "lastUpdated": "2026-03-30T05:37:14.467000",
+    "downloadCount": 101,
+    "voteCount": 0,
+    "usabilityRating": 0.29411766
+  },
+  {
+    "ref": "wscmisx/dpc-qwen3-14b-awq",
+    "title": "DPC_Qwen3-14b-awq",
+    "size": 17297919703,
+    "lastUpdated": "2025-12-27T13:54:14.510000",
+    "downloadCount": 20,
+    "voteCount": 0,
+    "usabilityRating": 0.1875
+  },
+  {
+    "ref": "wscmisx/cmi2025-valid-data",
+    "title": "CMI2025_valid_data",
+    "size": 266126806,
+    "lastUpdated": "2025-09-02T06:14:10.810000",
+    "downloadCount": 6,
+    "voteCount": 0,
+    "usabilityRating": 0.1764706
+  },
+  {
+    "ref": "wscmisx/cmi2025-models-new-v2",
+    "title": "CMI2025-models-new-v2",
+    "size": 23471854314,
+    "lastUpdated": "2025-09-10T01:56:07.317000",
+    "downloadCount": 2,
+    "voteCount": 0,
+    "usabilityRating": 0.1875
+  },
+  {
+    "ref": "wscmisx/cmi2025-models-gbdt",
+    "title": "CMI2025-models-GBDT",
+    "size": 1513248008,
+    "lastUpdated": "2025-08-23T21:43:42.467000",
+    "downloadCount": 6,
+    "voteCount": 0,
+    "usabilityRating": 0.1764706
+  },
+  {
+    "ref": "wscmisx/dpc-byt5-6",
+    "title": "DPC_byt5_6",
+    "size": 3701511752,
+    "lastUpdated": "2026-03-23T16:24:13.240000",
+    "downloadCount": 9,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "wscmisx/ntl-kimi-k3-int3-ds-p2",
+    "title": "Kimi K3 INT3 DS P2",
+    "size": 162763695554,
+    "lastUpdated": "2026-12-23T11:38:00.440000",
+    "downloadCount": 102,
+    "voteCount": 1,
+    "usabilityRating": 0.375
+  },
+  {
+    "ref": "wscmisx/ntl-kimi-k3-int3-ds-p6",
+    "title": "Kimi K3 INT3 DS P6",
+    "size": 97014435302,
+    "lastUpdated": "2026-12-23T11:33:36.357000",
+    "downloadCount": 71,
+    "voteCount": 1,
+    "usabilityRating": 0.375
+  },
+  {
+    "ref": "wscmisx/ntl-kimi-k3-int3-ds-p4",
+    "title": "Kimi K3 INT3 DS P4",
+    "size": 179944442642,
+    "lastUpdated": "2026-12-23T12:13:25.633000",
+    "downloadCount": 100,
+    "voteCount": 1,
+    "usabilityRating": 0.375
+  },
+  {
+    "ref": "wscmisx/ntl-kimi-k3-int3-ds-p5",
+    "title": "Kimi K3 INT3 DS P5",
+    "size": 162397331262,
+    "lastUpdated": "2026-12-23T12:11:21.513000",
+    "downloadCount": 102,
+    "voteCount": 1,
+    "usabilityRating": 0.375
+  },
+  {
+    "ref": "wscmisx/ntl-kimi-k3-int3-ds-p0",
+    "title": "Kimi K3 INT3 DS P0",
+    "size": 182287104091,
+    "lastUpdated": "2026-12-23T12:34:58.133000",
+    "downloadCount": 382,
+    "voteCount": 1,
+    "usabilityRating": 0.375
+  },
+  {
+    "ref": "wscmisx/ntl-kimi-k3-int3-ds-p1",
+    "title": "Kimi K3 INT3 DS P1",
+    "size": 162449301683,
+    "lastUpdated": "2026-12-23T11:02:51.613000",
+    "downloadCount": 105,
+    "voteCount": 0,
+    "usabilityRating": 0.375
+  },
+  {
+    "ref": "wscmisx/qwen35-27b-bf16-ds",
+    "title": "Qwen35 27B BF16 DS",
+    "size": 43995558328,
+    "lastUpdated": "2026-12-24T06:49:11.147000",
+    "downloadCount": 107,
+    "voteCount": 0,
+    "usabilityRating": 0.375
+  },
+  {
+    "ref": "wscmisx/qwen3-14b-bf16-ds",
+    "title": "Qwen3 14B BF16 DS",
+    "size": 29540646997,
+    "lastUpdated": "2026-12-24T06:41:41.303000",
+    "downloadCount": 92,
+    "voteCount": 0,
+    "usabilityRating": 0.375
+  }
+]

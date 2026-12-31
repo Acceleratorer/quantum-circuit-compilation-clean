@@ -1,0 +1,21 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "marisyn/optiver-public-14th-config-v1",
+    "title": "Optiver public 14th config v1",
+    "size": 22812,
+    "lastUpdated": "2026-08-28T09:53:12.280000",
+    "downloadCount": 17,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "marisyn/pokemon-tcg-strategy-writeups-20260914",
+    "title": "Pokemon TCG Strategy Writeups Archive",
+    "size": 1762904135,
+    "lastUpdated": "2026-09-14T14:25:19.807000",
+    "downloadCount": 538,
+    "voteCount": 0,
+    "usabilityRating": 0.5294118
+  }
+]

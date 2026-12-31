@@ -1,0 +1,304 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "yash9439/rna-3d-folding-heuristics",
+    "title": "RNA_3D_Folding_Heuristics",
+    "author": "yash bhaskar",
+    "lastRunTime": "2026-01-16T11:41:58.517000",
+    "totalVotes": 5
+  },
+  {
+    "ref": "yash9439/neurogolf-emsembling",
+    "title": "NeuroGolf Emsembling",
+    "author": "yash bhaskar",
+    "lastRunTime": "2026-04-17T17:34:01.793000",
+    "totalVotes": 68
+  },
+  {
+    "ref": "yash9439/neurogolf-2026-improved-starter-notebook",
+    "title": "NeuroGolf 2026 : Improved Starter Notebook ",
+    "author": "yash bhaskar",
+    "lastRunTime": "2026-04-16T17:28:52.003000",
+    "totalVotes": 137
+  },
+  {
+    "ref": "yash9439/neurogolf-2026-cost-optimization",
+    "title": "NeuroGolf 2026 : Cost Optimization",
+    "author": "yash bhaskar",
+    "lastRunTime": "2026-04-17T01:34:16.477000",
+    "totalVotes": 31
+  },
+  {
+    "ref": "yash9439/mercor-cheating-detection-ensemble-1570000",
+    "title": "Mercor_Cheating_Detection_ Ensemble[-1570000]",
+    "author": "yash bhaskar",
+    "lastRunTime": "2025-12-22T12:45:15.290000",
+    "totalVotes": 21
+  },
+  {
+    "ref": "yash9439/pantanal-distill-birdclef2026-improvement",
+    "title": "pantanal-distill-birdclef2026-Improvement",
+    "author": "yash bhaskar",
+    "lastRunTime": "2026-03-24T22:55:21.517000",
+    "totalVotes": 272
+  },
+  {
+    "ref": "yash9439/final-santa-final-sub",
+    "title": "Final_Santa_Final_Sub",
+    "author": "yash bhaskar",
+    "lastRunTime": "2025-12-23T05:48:40.827000",
+    "totalVotes": 7
+  },
+  {
+    "ref": "yash9439/birdclef2026-timeoptimized",
+    "title": "birdclef2026-TimeOptimized",
+    "author": "yash bhaskar",
+    "lastRunTime": "2026-03-26T09:36:36.637000",
+    "totalVotes": 123
+  },
+  {
+    "ref": "yash9439/rna-3d-folding-sklearnensemble",
+    "title": "RNA_3D_Folding_SklearnEnsemble",
+    "author": "yash bhaskar",
+    "lastRunTime": "2026-01-16T12:18:20.640000",
+    "totalVotes": 10
+  },
+  {
+    "ref": "yash9439/birdclef2026-keepimproving",
+    "title": "birdclef2026-KeepImproving",
+    "author": "yash bhaskar",
+    "lastRunTime": "2026-04-16T13:34:14.630000",
+    "totalVotes": 82
+  },
+  {
+    "ref": "yash9439/rna-3d-folding-eda",
+    "title": "RNA_3D_Folding_EDA",
+    "author": "yash bhaskar",
+    "lastRunTime": "2026-01-16T14:47:54.443000",
+    "totalVotes": 7
+  },
+  {
+    "ref": "yash9439/dsbd-kaggle-setup",
+    "title": "DSBD_kaggle_setup",
+    "author": "yash bhaskar",
+    "lastRunTime": "2025-10-04T01:16:02.950000",
+    "totalVotes": 3
+  },
+  {
+    "ref": "yash9439/llm-infernce",
+    "title": "LLM Infernce",
+    "author": "yash bhaskar",
+    "lastRunTime": "2025-09-04T12:00:50.993000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "yash9439/testsft",
+    "title": "testSFT",
+    "author": "yash bhaskar",
+    "lastRunTime": "2025-06-04T17:20:51.207000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "yash9439/fine-tuning-qwen-2-5-1-5b-llm-sft-peft",
+    "title": "Fine-Tuning Qwen-2.5-1.5B LLM (SFT, PEFT)",
+    "author": "yash bhaskar",
+    "lastRunTime": "2025-03-08T21:28:17.197000",
+    "totalVotes": 14
+  },
+  {
+    "ref": "yash9439/unsloth-taske",
+    "title": "Unsloth-taskE",
+    "author": "yash bhaskar",
+    "lastRunTime": "2025-02-21T03:48:16.027000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "yash9439/dataanalysis-pydanticagents",
+    "title": "DataAnalysis_PydanticAgents",
+    "author": "yash bhaskar",
+    "lastRunTime": "2025-01-03T13:44:39.847000",
+    "totalVotes": 4
+  },
+  {
+    "ref": "yash9439/phoneticembedding",
+    "title": "PhoneticEmbedding",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-04-21T14:42:38.030000",
+    "totalVotes": 10
+  },
+  {
+    "ref": "yash9439/script-conversion",
+    "title": "Script Conversion",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-04-21T10:02:50.003000",
+    "totalVotes": 10
+  },
+  {
+    "ref": "yash9439/openhathi-7b-english-to-hinglish",
+    "title": "OpenHathi-7B-English-to-Hinglish",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-04-20T16:19:13.393000",
+    "totalVotes": 14
+  },
+  {
+    "ref": "yash9439/advanced-house-prediction-eda",
+    "title": "Advanced House Prediction EDA",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-02-13T12:20:31.253000",
+    "totalVotes": 50
+  },
+  {
+    "ref": "yash9439/iris-classification-and-analysis",
+    "title": "Iris Classification and Analysis",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-02-13T12:11:16.720000",
+    "totalVotes": 47
+  },
+  {
+    "ref": "yash9439/loan-prediction-and-visualisation",
+    "title": "Loan Prediction and Visualisation ",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-02-13T12:04:41.057000",
+    "totalVotes": 54
+  },
+  {
+    "ref": "yash9439/zeroshot-object-detection-with-owlvit",
+    "title": "Zeroshot_object_detection_with_owlvit",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-02-13T13:07:27.273000",
+    "totalVotes": 57
+  },
+  {
+    "ref": "yash9439/timeseries-missing-forecasting",
+    "title": "Timeseries_Missing_Forecasting",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-02-13T13:38:04.223000",
+    "totalVotes": 59
+  },
+  {
+    "ref": "yash9439/hit-time-forecasting",
+    "title": "Hit_Time_Forecasting",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-02-13T13:37:46.217000",
+    "totalVotes": 62
+  },
+  {
+    "ref": "yash9439/deberta-ner",
+    "title": "DeBERTa - NER",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-02-12T13:32:04.830000",
+    "totalVotes": 54
+  },
+  {
+    "ref": "yash9439/pca-multivariateforecasting",
+    "title": "PCA_MultivariateForecasting",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-02-13T13:39:09.197000",
+    "totalVotes": 71
+  },
+  {
+    "ref": "yash9439/deberta-cnn-grammar-error-detection",
+    "title": "DeBERTa+CNN - Grammar Error Detection",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-02-12T12:14:46.390000",
+    "totalVotes": 62
+  },
+  {
+    "ref": "yash9439/segment-anything",
+    "title": "Segment_anything",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-02-13T13:15:47.247000",
+    "totalVotes": 76
+  },
+  {
+    "ref": "yash9439/health-insurance-claims-eda",
+    "title": "Health Insurance Claims EDA",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-02-13T12:45:52.370000",
+    "totalVotes": 99
+  },
+  {
+    "ref": "yash9439/eda-for-ipl-dataset",
+    "title": "EDA for IPL Dataset",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-02-13T12:32:04.387000",
+    "totalVotes": 153
+  },
+  {
+    "ref": "yash9439/indicbard-finetuning",
+    "title": "IndicBard - FineTuning",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-02-01T18:34:10.500000",
+    "totalVotes": 83
+  },
+  {
+    "ref": "yash9439/phi2-inference",
+    "title": "Phi2-Inference",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-01-28T14:11:43.407000",
+    "totalVotes": 49
+  },
+  {
+    "ref": "yash9439/api-llm-inference",
+    "title": "API LLM Inference",
+    "author": "yash bhaskar",
+    "lastRunTime": "2025-09-04T11:58:59.577000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "yash9439/forcing-budget-compute-qwen2-5-pytorch",
+    "title": "Forcing_Budget_Compute_Qwen2.5_Pytorch",
+    "author": "yash bhaskar",
+    "lastRunTime": "2025-03-12T10:58:20.280000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "yash9439/robertaspan",
+    "title": "RobertaSpan",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-12-06T13:49:10.187000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "yash9439/eda-on-the-grammarerrordetectiondataset",
+    "title": "EDA on the GrammarErrorDetectionDataset",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-02-12T11:43:51.887000",
+    "totalVotes": 45
+  },
+  {
+    "ref": "yash9439/mistral-7b-infer",
+    "title": "Mistral-7B-infer",
+    "author": "yash bhaskar",
+    "lastRunTime": "2024-03-14T09:22:39.307000",
+    "totalVotes": 15
+  },
+  {
+    "ref": "yash9439/notebookcc21149886",
+    "title": "notebookcc21149886",
+    "author": "yash bhaskar",
+    "lastRunTime": "2023-05-04T16:08:20.527000",
+    "totalVotes": 48
+  },
+  {
+    "ref": "yash9439/notebookbb05140be8",
+    "title": "notebookbb05140be8",
+    "author": "yash bhaskar",
+    "lastRunTime": "2023-04-11T11:02:28.207000",
+    "totalVotes": 48
+  },
+  {
+    "ref": "yash9439/squad-dataset-analysis",
+    "title": "Squad Dataset Analysis",
+    "author": "yash bhaskar",
+    "lastRunTime": "2023-03-15T14:24:24.290000",
+    "totalVotes": 57
+  },
+  {
+    "ref": "yash9439/task1",
+    "title": "Task1",
+    "author": "yash bhaskar",
+    "lastRunTime": "2023-01-19T21:15:16.783000",
+    "totalVotes": 45
+  }
+]

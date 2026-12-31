@@ -1,0 +1,10 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "id": 801124,
+    "ref": "marisyn/kimi-k3-int3-t4",
+    "title": "Kimi-K3 INT3 for T4",
+    "subtitle": "Kimi-K3 with INT3 routed experts, for NVIDIA T4 GPUs (fp16)",
+    "author": "Marisyn"
+  }
+]

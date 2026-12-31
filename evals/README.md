@@ -18,6 +18,10 @@ The current leaderboard has one team above 38. Owner-filtered Kaggle CLI searche
 
 Kaggle CLI identifies Cong Lu (`congluml`) at rank 2 with **37.68415**, but owner-filtered kernel, dataset, and model queries returned no public artifacts. No source could be inspected or verified. See the [audit](../experiments/exp-376-cong-lu-public-artifact-search/audit.md), [receipt](../experiments/exp-376-cong-lu-public-artifact-search/eval_receipt.json), and [run log](../log/2026-12-31-exp376-cong-lu-public-artifact-search.md).
 
+## 2026-12-31 exp-377 public search of ranks 3–10
+
+Owner-filtered Kaggle CLI checks covered 28 usernames from ranks 3–10. Two older milestone artifacts surfaced at ranks 6 and 9; neither matches its team's current score, and no output archive was fetched. The other 26 owners had no VQCC-related public artifact. See the [audit](../experiments/exp-377-ranks3-10-public-artifact-search/audit.md), [receipt](../experiments/exp-377-ranks3-10-public-artifact-search/eval_receipt.json), and [run log](../log/2026-12-31-exp377-ranks3-10-public-artifact-search.md).
+
 ## 2026-12-31 17:51:57 UTC leaderboard
 
 Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **499 / 6,172 ranked teams**; Entangled Team leads at **38.57265**, a **4.53900** gap. See the [leaderboard receipt](2026-12-31-live-leaderboard-175157Z.json), [raw CSV](leaderboard-2026-12-31T175157Z.csv), and [run log](../log/2026-12-31-leaderboard-175157Z.md).

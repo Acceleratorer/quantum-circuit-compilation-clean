@@ -1,0 +1,21 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "yanzhou06/o2o-dataset",
+    "title": "o2o_dataset",
+    "size": 14100325,
+    "lastUpdated": "2025-03-09T04:21:08.800000",
+    "downloadCount": 19,
+    "voteCount": 1,
+    "usabilityRating": 0.23529412
+  },
+  {
+    "ref": "yanzhou06/acrc-synthetic-data-new",
+    "title": "acrc-synthetic-data-new",
+    "size": 1783846,
+    "lastUpdated": "2025-10-02T11:46:20.740000",
+    "downloadCount": 16,
+    "voteCount": 1,
+    "usabilityRating": 0.1764706
+  }
+]

@@ -1,0 +1,10 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "id": 677963,
+    "ref": "davidgolchinfar/colgemma4-on-edge",
+    "title": "ColGemma4 on Edge",
+    "subtitle": "ColPali-style multimodal retrieval + Gemma 4 generation in one on-device .litertlm bundle",
+    "author": "David Golchinfar"
+  }
+]

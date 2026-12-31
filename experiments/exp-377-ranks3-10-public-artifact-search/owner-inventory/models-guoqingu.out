@@ -1,0 +1,185 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "id": 615190,
+    "ref": "guoqingu/byt5-xl-0317-ocr_akka2en",
+    "title": "byt5-xl-0317-ocr_akka2en",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 616929,
+    "ref": "guoqingu/byt5-xl-0319-ocr_akka2en",
+    "title": "byt5-xl-0319-ocr_akka2en",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 742911,
+    "ref": "guoqingu/gemma-4-26b-a4b-it-gguf",
+    "title": "gemma-4-26B-A4B-it-GGUF",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 742921,
+    "ref": "guoqingu/gpt-oss-20b-gguf",
+    "title": "gpt-oss-20b-GGUF",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 620795,
+    "ref": "guoqingu/ct2-model-a-byt5-xl-0323-data1",
+    "title": "ct2-model-A-byt5-xl-0323-data1",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 620945,
+    "ref": "guoqingu/ct2-model-c-byt5-xl-0321-data2",
+    "title": "ct2-model-C-byt5-xl-0321-data2",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 620946,
+    "ref": "guoqingu/ct2-model-e-byt5-xl-0321-data3-llmlabel",
+    "title": "ct2-model-E-byt5-xl-0321-data3-llmlabel",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 620975,
+    "ref": "guoqingu/ct2-model-d-byt5-xl-0321-data2-llmlabel",
+    "title": "ct2-model-D-byt5-xl-0321-data2-llmlabel",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 620943,
+    "ref": "guoqingu/ct2-model-b-byt5-xl-0323-data1-llmlabel",
+    "title": "ct2-model-B-byt5-xl-0323-data1-llmlabel",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 619681,
+    "ref": "guoqingu/byt5-xl-0322-data3_llmlabel",
+    "title": "byt5-xl-0322-data3_llmlabel",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 800241,
+    "ref": "guoqingu/lumine2",
+    "title": "Lumine2",
+    "subtitle": "LumineResearch/Lumine2 multimodal agent model (BF16)",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 619242,
+    "ref": "guoqingu/byt5-xl-0321-data2",
+    "title": "byt5-xl-0321-data2",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 619008,
+    "ref": "guoqingu/byt5-xl-0321-data2_llmlabel_synth2",
+    "title": "byt5-xl-0321-data2_llmlabel_synth2",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 617684,
+    "ref": "guoqingu/byt5-xl-0320-ocr_akka2en-data3",
+    "title": "byt5-xl-0320-ocr_akka2en-data3",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 617530,
+    "ref": "guoqingu/byt5-xl-0320-ocr_akka2en-data1",
+    "title": "byt5-xl-0320-ocr_akka2en-data1",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 783195,
+    "ref": "guoqingu/qwen3-8-flash-next-ex-v3-384-w4a16-kd-qat-v4-no-engram",
+    "title": "Qwen3.8 Flash Next KD QAT v4e no engram",
+    "subtitle": "ARC2 KD 384-expert W4A16 QAT v4e export without engram",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 618439,
+    "ref": "guoqingu/byt5-xl-0321-data2_llmlabel",
+    "title": "byt5-xl-0321-data2_llmlabel",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 783500,
+    "ref": "guoqingu/qwen3-8-flash-next-ex-v4-w4a16-kd-qat-v4e-noengram",
+    "title": "Qwen3.8 Flash Next ex-v4 QAT v4e no engram",
+    "subtitle": "Layerwise nonuniform pruning, W4A16 QAT recovery",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 620977,
+    "ref": "guoqingu/ct2-model-f-byt5-xl-0321-data3",
+    "title": "ct2-model-F-byt5-xl-0321-data3",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 620970,
+    "ref": "guoqingu/ct2-model-j-byt5-xl-0322-data3",
+    "title": "ct2-model-J-byt5-xl-0322-data3",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 620979,
+    "ref": "guoqingu/ct2-model-k-byt5-xl-weighted",
+    "title": "ct2-model-K-byt5-xl-weighted",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 620966,
+    "ref": "guoqingu/ct2-model-i-byt5-xl-0322-data2",
+    "title": "ct2-model-I-byt5-xl-0322-data2",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 620958,
+    "ref": "guoqingu/ct2-model-g-byt5-xl-0323-data2-llmlabel-synth12",
+    "title": "ct2-model-G-byt5-xl-0323-data2-llmlabel-synth12",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 620974,
+    "ref": "guoqingu/ct2-model-h-byt5-xl-0323-data3-llmlabel-synth12",
+    "title": "ct2-model-H-byt5-xl-0323-data3-llmlabel-synth12",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 619229,
+    "ref": "guoqingu/byt5-xl-0321-data3",
+    "title": "byt5-xl-0321-data3",
+    "subtitle": "",
+    "author": "guoqin gu"
+  },
+  {
+    "id": 783572,
+    "ref": "guoqingu/qwen3-8-flash-next-ex-v4-w4a16-kd-qat-v5-noengram",
+    "title": "Qwen3.8 Flash Next ex-v4 QAT v5 no engram",
+    "subtitle": "Layerwise nonuniform pruning, W4A16 QAT recovery",
+    "author": "guoqin gu"
+  }
+]

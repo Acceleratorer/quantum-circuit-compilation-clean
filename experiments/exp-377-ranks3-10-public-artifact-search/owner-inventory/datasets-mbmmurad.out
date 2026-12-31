@@ -1,0 +1,183 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "mbmmurad/ood-example-audios-hand-annotations",
+    "title": "OOD example audios hand annotations",
+    "size": 6248,
+    "lastUpdated": "2023-07-21T02:37:54.907000",
+    "downloadCount": 129,
+    "voteCount": 4,
+    "usabilityRating": 0.29411766
+  },
+  {
+    "ref": "mbmmurad/nemo-toolkit",
+    "title": "nemo_toolkit",
+    "size": 3097,
+    "lastUpdated": "2023-07-20T17:28:50.920000",
+    "downloadCount": 14,
+    "voteCount": 0,
+    "usabilityRating": 0.0625
+  },
+  {
+    "ref": "mbmmurad/nemo-pckgs",
+    "title": "nemo_pckgs",
+    "size": 3093058840,
+    "lastUpdated": "2023-07-20T01:15:41.133000",
+    "downloadCount": 21,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "mbmmurad/numinamath-aime-validation-set",
+    "title": "NuminaMath AIME Validation set",
+    "size": 11619,
+    "lastUpdated": "2025-01-08T20:23:53.730000",
+    "downloadCount": 46,
+    "voteCount": 2,
+    "usabilityRating": 0.5882353
+  },
+  {
+    "ref": "mbmmurad/test-wav-files-dl-sprint",
+    "title": "TEST WAV FILES DL SPRINT",
+    "size": 2234855686,
+    "lastUpdated": "2022-06-30T23:51:28.577000",
+    "downloadCount": 100,
+    "voteCount": 8,
+    "usabilityRating": 0.375
+  },
+  {
+    "ref": "mbmmurad/validation-fileswav-format",
+    "title": "Validation files-.wav format",
+    "size": 2192506092,
+    "lastUpdated": "2022-07-01T17:23:27.510000",
+    "downloadCount": 103,
+    "voteCount": 7,
+    "usabilityRating": 0.375
+  },
+  {
+    "ref": "mbmmurad/baseline-bengaliai-banglaconformer",
+    "title": "Baseline_BengaliAi_BanglaConformer",
+    "size": 1021311576,
+    "lastUpdated": "2023-07-19T19:31:46.990000",
+    "downloadCount": 11,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "mbmmurad/bengaliai-conformer-packages",
+    "title": "bengaliai_conformer_packages",
+    "size": 308241735,
+    "lastUpdated": "2023-07-19T23:05:20.087000",
+    "downloadCount": 21,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "mbmmurad/bert-base-uncased-bengaliai",
+    "title": "bert-base-uncased-bengaliai",
+    "size": 3399470958,
+    "lastUpdated": "2023-07-20T17:36:11.827000",
+    "downloadCount": 11,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "mbmmurad/qwen38-flash-next-vllm-v030-runtime",
+    "title": "Qwen3.8 Flash Next vLLM v0.30.0 Runtime",
+    "size": 7927801413,
+    "lastUpdated": "2026-09-24T21:10:41.253000",
+    "downloadCount": 4,
+    "voteCount": 0,
+    "usabilityRating": 0.5
+  },
+  {
+    "ref": "mbmmurad/how2sign-train-pose",
+    "title": "how2sign train pose",
+    "size": 0,
+    "lastUpdated": "2023-01-17T18:30:41.743000",
+    "downloadCount": 10,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "mbmmurad/bangla-speech-processing-banglaasr",
+    "title": "bangla-speech-processing-BanglaASR",
+    "size": 5368297258,
+    "lastUpdated": "2023-07-18T04:01:26.063000",
+    "downloadCount": 42,
+    "voteCount": 2,
+    "usabilityRating": 0.4375
+  },
+  {
+    "ref": "mbmmurad/students-procrastinating-wav2vec2",
+    "title": "students procrastinating wav2vec2",
+    "size": 5969128962,
+    "lastUpdated": "2022-08-25T19:43:34.340000",
+    "downloadCount": 8,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "mbmmurad/aime25-problems",
+    "title": "AIME25 problems",
+    "size": 5819,
+    "lastUpdated": "2025-03-20T19:34:48.200000",
+    "downloadCount": 26,
+    "voteCount": 1,
+    "usabilityRating": 0.3529412
+  },
+  {
+    "ref": "mbmmurad/how2sign-train",
+    "title": "how2sign_train",
+    "size": 27334129262,
+    "lastUpdated": "2022-08-28T02:02:24.513000",
+    "downloadCount": 29,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "mbmmurad/how2sign-train-keypoints-thikthak",
+    "title": "how2sign train keypoints thikthak",
+    "size": 6100074833,
+    "lastUpdated": "2023-01-29T23:00:35.757000",
+    "downloadCount": 13,
+    "voteCount": 0,
+    "usabilityRating": 0.0625
+  },
+  {
+    "ref": "mbmmurad/beamsearch-original",
+    "title": "beamsearch original",
+    "size": 798,
+    "lastUpdated": "2024-11-25T16:56:26.090000",
+    "downloadCount": 16,
+    "voteCount": 0,
+    "usabilityRating": 0.1764706
+  },
+  {
+    "ref": "mbmmurad/simulated-annealing-output",
+    "title": "Simulated annealing output",
+    "size": 806,
+    "lastUpdated": "2024-11-27T10:40:24.073000",
+    "downloadCount": 18,
+    "voteCount": 0,
+    "usabilityRating": 0.29411766
+  },
+  {
+    "ref": "mbmmurad/beamsearch-results",
+    "title": "beamsearch results",
+    "size": 798,
+    "lastUpdated": "2024-11-25T20:48:57.283000",
+    "downloadCount": 13,
+    "voteCount": 1,
+    "usabilityRating": 0.4117647
+  },
+  {
+    "ref": "mbmmurad/normalized-df",
+    "title": "normalized df",
+    "size": 46318694,
+    "lastUpdated": "2023-10-05T11:18:11.030000",
+    "downloadCount": 15,
+    "voteCount": 0,
+    "usabilityRating": 0.4117647
+  }
+]

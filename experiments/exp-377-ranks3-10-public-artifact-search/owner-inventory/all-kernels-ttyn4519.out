@@ -1,0 +1,122 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "ttyn4519/perch-task224-public0946-replay-robust-inputs",
+    "title": "Perch Task224 Public0946 Replay Robust Inputs",
+    "author": "t fuku",
+    "lastRunTime": "2026-05-09T02:16:57.573000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "ttyn4519/perch-task229-haru-p125-replay",
+    "title": "Perch Task229 Haru P125 Replay",
+    "author": "t fuku",
+    "lastRunTime": "2026-05-09T14:15:06.673000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "ttyn4519/perch-task239-task233-snowflake-agree-w003",
+    "title": "Perch Task239 Task233 Snowflake Agree W003",
+    "author": "t fuku",
+    "lastRunTime": "2026-05-10T15:30:22.223000",
+    "totalVotes": 3
+  },
+  {
+    "ref": "ttyn4519/perch-task235-task233-hgnetv2-b0-w003",
+    "title": "Perch Task235 Task233 HGNetV2 B0 w003",
+    "author": "t fuku",
+    "lastRunTime": "2026-05-10T03:43:28.080000",
+    "totalVotes": 2
+  },
+  {
+    "ref": "ttyn4519/perch-task236-task233-snowflake-sed-w003",
+    "title": "Perch Task236 Task233 Snowflake SED w003",
+    "author": "t fuku",
+    "lastRunTime": "2026-05-10T03:51:31.713000",
+    "totalVotes": 4
+  },
+  {
+    "ref": "ttyn4519/perch-task231-task224-hgnetv2-sidecar",
+    "title": "Perch Task231 Task224 HGNetV2 Sidecar",
+    "author": "t fuku",
+    "lastRunTime": "2026-05-09T15:04:30.537000",
+    "totalVotes": 8
+  },
+  {
+    "ref": "ttyn4519/0-911-update-xgboost",
+    "title": "[0.911]Update XGBoost",
+    "author": "t fuku",
+    "lastRunTime": "2025-07-13T02:14:34.783000",
+    "totalVotes": 19
+  },
+  {
+    "ref": "ttyn4519/0-869-i-try-xgboost",
+    "title": "[0.869]I try XGboost",
+    "author": "t fuku",
+    "lastRunTime": "2025-07-11T09:26:47.383000",
+    "totalVotes": 63
+  },
+  {
+    "ref": "ttyn4519/red-wine-quality",
+    "title": "Red Wine Quality",
+    "author": "t fuku",
+    "lastRunTime": "2021-11-16T14:52:25.460000",
+    "totalVotes": 6
+  },
+  {
+    "ref": "ttyn4519/houseprice-score0-25342",
+    "title": "houseprice_score0.25342",
+    "author": "t fuku",
+    "lastRunTime": "2021-11-16T07:29:25.043000",
+    "totalVotes": 2
+  },
+  {
+    "ref": "ttyn4519/perch-task234-task233-wuwenmin-sed-ours-w003",
+    "title": "Perch Task234 Task233 Wuwenmin SED Ours w003",
+    "author": "t fuku",
+    "lastRunTime": "2026-05-10T03:32:42.470000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "ttyn4519/kaggle-debug-soundscapes-tree",
+    "title": "Kaggle debug soundscapes tree",
+    "author": "t fuku",
+    "lastRunTime": "2026-04-25T02:49:39.587000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "ttyn4519/kaggle-debug-soundscapes-contents",
+    "title": "Kaggle debug soundscapes contents",
+    "author": "t fuku",
+    "lastRunTime": "2026-04-25T02:48:54.437000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "ttyn4519/sed-effnetv2-b0-5s-cnn-submission-v4",
+    "title": "sed effnetv2 b0 5s cnn submission v4",
+    "author": "t fuku",
+    "lastRunTime": "2026-04-25T02:45:04.867000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "ttyn4519/kaggle-debug-file-scan",
+    "title": "Kaggle debug file scan",
+    "author": "t fuku",
+    "lastRunTime": "2026-04-25T02:42:43.057000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "ttyn4519/sed-effnetv2-b0-5s-cnn-submission-v3",
+    "title": "sed effnetv2 b0 5s cnn submission v3",
+    "author": "t fuku",
+    "lastRunTime": "2026-04-25T02:38:40.920000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "ttyn4519/sed-effnetv2-b0-5s-cnn-submission-v2",
+    "title": "sed effnetv2 b0 5s cnn submission v2",
+    "author": "t fuku",
+    "lastRunTime": "2026-04-25T02:36:54.087000",
+    "totalVotes": 0
+  }
+]

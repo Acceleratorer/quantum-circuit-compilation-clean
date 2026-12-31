@@ -1,0 +1,31 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "id": 793839,
+    "ref": "wscmisx/qwen38fn-gean320-int3-gptq",
+    "title": "Qwen3.8 FN gEAN320 INT3 GPTQ",
+    "subtitle": "",
+    "author": "wsc-MISX"
+  },
+  {
+    "id": 786381,
+    "ref": "wscmisx/qwen3-8-27b",
+    "title": "Qwen3.8-27B",
+    "subtitle": "Original Hugging Face BF16 weights and tokenizer files",
+    "author": "wsc-MISX"
+  },
+  {
+    "id": 781228,
+    "ref": "wscmisx/qwen3-8-flash-next",
+    "title": "Qwen3.8-Flash-Next",
+    "subtitle": "IQ4_XS GGUF weights in three shards",
+    "author": "wsc-MISX"
+  },
+  {
+    "id": 801035,
+    "ref": "wscmisx/kimi-k3-int3-t4",
+    "title": "Kimi-K3 INT3",
+    "subtitle": "Kimi-K3 with INT3 routed experts, for NVIDIA T4 GPUs (from andy)",
+    "author": "wsc-MISX"
+  }
+]

@@ -1,0 +1,38 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "mrmldjr/passphrase-solution-ai-village-ctf-defcon31",
+    "title": "Passphrase solution - AI Village CTF @ DEFCON31",
+    "author": "mrmldjr",
+    "lastRunTime": "2023-10-30T11:42:38.533000",
+    "totalVotes": 4
+  },
+  {
+    "ref": "mrmldjr/inversion-solution-ai-village-ctf-defcon31",
+    "title": "Inversion solution - AI Village CTF @ DEFCON31",
+    "author": "mrmldjr",
+    "lastRunTime": "2023-11-09T07:00:06.890000",
+    "totalVotes": 2
+  },
+  {
+    "ref": "mrmldjr/granny-1-and-2-solutions-ai-village-ctf",
+    "title": "Granny 1 and 2 Solutions - AI Village CTF ",
+    "author": "mrmldjr",
+    "lastRunTime": "2023-11-09T21:33:02.620000",
+    "totalVotes": 3
+  },
+  {
+    "ref": "mrmldjr/3rd-place-25-points-solutions-ctf-defcon31",
+    "title": "3rd place, 25 points solutions - CTF @ DEFCON31 ",
+    "author": "mrmldjr",
+    "lastRunTime": "2023-11-10T07:20:38.617000",
+    "totalVotes": 23
+  },
+  {
+    "ref": "mrmldjr/house-prices",
+    "title": "House prices",
+    "author": "mrmldjr",
+    "lastRunTime": "2017-03-01T18:50:24.200000",
+    "totalVotes": 1
+  }
+]

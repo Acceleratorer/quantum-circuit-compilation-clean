@@ -1,0 +1,39 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "paritoshtripathi5/vqcc-milestone-circuits",
+    "title": "VQCC Milestone Circuits (Slow and Steady)",
+    "size": 29022847,
+    "lastUpdated": "2026-11-20T14:34:22.163000",
+    "downloadCount": 93,
+    "voteCount": 1,
+    "usabilityRating": 0.5
+  },
+  {
+    "ref": "paritoshtripathi5/raw-akt-akkadian-dataset",
+    "title": "Raw AKT Akkadian Dataset",
+    "size": 538297,
+    "lastUpdated": "2026-03-15T07:06:27.090000",
+    "downloadCount": 10,
+    "voteCount": 3,
+    "usabilityRating": 0.1764706
+  },
+  {
+    "ref": "paritoshtripathi5/sub-csv-arrhenius-kinetics-tta-0-09831",
+    "title": "sub csv | \ud83e\uddea Arrhenius Kinetics + TTA [0.09831]",
+    "size": 53668,
+    "lastUpdated": "2026-01-16T09:04:41.150000",
+    "downloadCount": 7,
+    "voteCount": 0,
+    "usabilityRating": 0.3529412
+  },
+  {
+    "ref": "paritoshtripathi5/ms-sched-test-data",
+    "title": "ms sched test data",
+    "size": 1038,
+    "lastUpdated": "2026-11-20T14:34:12.427000",
+    "downloadCount": 8,
+    "voteCount": 0,
+    "usabilityRating": 0.29411766
+  }
+]

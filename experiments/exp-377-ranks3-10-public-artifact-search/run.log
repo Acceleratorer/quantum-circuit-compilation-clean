@@ -1,0 +1,17 @@
+receipt_id=exp377-ranks3-10-public-artifact-search-20261231T182439Z
+leaderboard_source=exp-371-current-top-team-public-artifact-search/snapshots/leaderboard.csv
+scope=ranks 3-10 from the captured full public leaderboard; 28 unique member usernames
+
+Read-only Kaggle CLI checks:
+- For each username, `kaggle kernels list --competition google-verifiable-quantum-circuit-compilation --user <username> --page-size 100 --format json`
+- For each username, `kaggle kernels list --user <username> --page-size 100 --format json`
+- For each username, `kaggle datasets list --user <username> --page-size 100 --format json`
+- For each username, `kaggle models list --owner <username> --page-size 100 --format json`
+- The owner-inventory folder preserves all 112 CLI responses. No response showed a next-page token.
+
+Only relevant public VQCC items:
+- danishlynxthembones/gift-from-thembones-vqcc-31-67924 — “Gift from ThemBones VQCC 31.67924”, last run 2026-11-20T16:03:03.113000. Notebook source contains stored official-verifier tables for local salts and an author-reported portfolio score of 31.67924. It is not the team's current 36.91755 result.
+- paritoshtripathi5/vqcc-milestone-submission-slow-and-steady — “VQCC Milestone Submission (Slow and Steady)”, last run 2026-11-20T23:58:16.097000. Source copies one pinned submission archive and checks its SHA; it has no overall score label and no official verifier run.
+- No VQCC-named models surfaced. Dataset licenses for the three relevant public datasets are Apache-2.0.
+
+Scope boundary: source notebooks and metadata were pulled; dataset metadata and file listings were read. No dataset payload, kernel output, or submission archive was downloaded or replayed.

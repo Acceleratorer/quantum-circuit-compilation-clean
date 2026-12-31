@@ -1,0 +1,183 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "guoqingu/rsna-final-ensemble-round2-90-swa-20261022",
+    "title": "RSNA Round2 90 SWA Weights 20261022",
+    "size": 0,
+    "lastUpdated": "2026-10-22T01:42:42.343000",
+    "downloadCount": 59,
+    "voteCount": 0,
+    "usabilityRating": 0.4375
+  },
+  {
+    "ref": "guoqingu/byt5-xl-0321-data2-all1452",
+    "title": "byt5-xl-0321-data2-all/1452",
+    "size": 13874193261,
+    "lastUpdated": "2026-03-23T04:57:43.103000",
+    "downloadCount": 75,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "guoqingu/byt5-xl-0321-data3-all1602",
+    "title": "byt5-xl-0321-data3-all/1602",
+    "size": 13874183731,
+    "lastUpdated": "2026-03-23T05:44:13.680000",
+    "downloadCount": 80,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "guoqingu/byt5-xl-0321-data2-llmlabel-all2472",
+    "title": "byt5-xl-0321-data2_llmlabel-all/2472",
+    "size": 13874285951,
+    "lastUpdated": "2026-03-23T06:41:04.740000",
+    "downloadCount": 75,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "guoqingu/byt5-xl-0323-data2-llmlabel-synth12-all3159",
+    "title": "byt5-xl-0323-data2_llmlabel_synth12-all/3159",
+    "size": 13874366624,
+    "lastUpdated": "2026-03-23T05:41:51.387000",
+    "downloadCount": 75,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "guoqingu/rsna-bit28-ema-20261019",
+    "title": "RSNA BiT 28 Model EMA Ensemble 20261019",
+    "size": 2680781061,
+    "lastUpdated": "2026-10-18T17:47:26.477000",
+    "downloadCount": 15,
+    "voteCount": 0,
+    "usabilityRating": 0.5625
+  },
+  {
+    "ref": "guoqingu/rsna-final-ensemble-100-weights-20261019",
+    "title": "RSNA Final Ensemble 100 Weights 20261019",
+    "size": 17052775915,
+    "lastUpdated": "2026-10-19T14:51:02.910000",
+    "downloadCount": 120,
+    "voteCount": 0,
+    "usabilityRating": 0.4375
+  },
+  {
+    "ref": "guoqingu/byt5-xl-0322-data2-llmlabel-split2238",
+    "title": "byt5-xl-0322-data2_llmlabel-split/2238",
+    "size": 13874241231,
+    "lastUpdated": "2026-03-23T05:32:45.243000",
+    "downloadCount": 26,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "guoqingu/rsna-bit-b01-eight-ema-20261018",
+    "title": "RSNA BiT B01 Eight Model EMA Ensemble",
+    "size": 769581656,
+    "lastUpdated": "2026-10-17T18:44:11.407000",
+    "downloadCount": 15,
+    "voteCount": 0,
+    "usabilityRating": 0.5625
+  },
+  {
+    "ref": "guoqingu/rsna-resnet-ema-20261017-original-s2026",
+    "title": "RSNA ResNet EMA 20261017 Original S2026",
+    "size": 100843070,
+    "lastUpdated": "2026-10-17T04:03:28.047000",
+    "downloadCount": 30,
+    "voteCount": 0,
+    "usabilityRating": 0.5625
+  },
+  {
+    "ref": "guoqingu/rsna-final-ensemble-round2-90-ema-20261021",
+    "title": "RSNA Round2 90 EMA Weights 20261021",
+    "size": 22,
+    "lastUpdated": "2026-10-22T01:42:23.137000",
+    "downloadCount": 171,
+    "voteCount": 0,
+    "usabilityRating": 0.4375
+  },
+  {
+    "ref": "guoqingu/arc2-engram-bf16",
+    "title": "arc2-engram-bf16",
+    "size": 81340576657,
+    "lastUpdated": "2026-11-01T12:36:54.140000",
+    "downloadCount": 2,
+    "voteCount": 0,
+    "usabilityRating": 0.5625
+  },
+  {
+    "ref": "guoqingu/byt5-xl-0322-data2-split-checkpoint-1308",
+    "title": "byt5-xl-0322-data2-split/1308",
+    "size": 13874179316,
+    "lastUpdated": "2026-03-22T19:49:38.497000",
+    "downloadCount": 37,
+    "voteCount": 1,
+    "usabilityRating": 0.1875
+  },
+  {
+    "ref": "guoqingu/byt5-xl-0322-data3-llmlabel-split2364",
+    "title": "byt5-xl-0322-data3_llmlabel-split/2364",
+    "size": 13874253845,
+    "lastUpdated": "2026-03-23T04:55:54.050000",
+    "downloadCount": 28,
+    "voteCount": 1,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "guoqingu/byt5-xl-0321-data3-llmlabel-all2622",
+    "title": "byt5-xl-0321-data3_llmlabel-all/2622",
+    "size": 13874255687,
+    "lastUpdated": "2026-03-23T06:41:34.070000",
+    "downloadCount": 28,
+    "voteCount": 1,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "guoqingu/byt5-xl-0323-data3-llmlabel-synth12-all3309",
+    "title": "byt5-xl-0323-data3_llmlabel_synth12-all/3309",
+    "size": 13874336142,
+    "lastUpdated": "2026-03-23T06:42:30.763000",
+    "downloadCount": 29,
+    "voteCount": 1,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "guoqingu/byt5-xl-0323-data1-all1404",
+    "title": "byt5-xl-0323-data1-all/1404",
+    "size": 13874199121,
+    "lastUpdated": "2026-03-23T06:43:58.983000",
+    "downloadCount": 33,
+    "voteCount": 1,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "guoqingu/byt5-xl-0323-data1-llmlabel-all2424",
+    "title": "byt5-xl-0323-data1_llmlabel-all/2424",
+    "size": 13874265382,
+    "lastUpdated": "2026-03-23T06:47:07.673000",
+    "downloadCount": 29,
+    "voteCount": 1,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "guoqingu/byt5-xl-0322-data3-split-checkpoint-1443",
+    "title": "byt5-xl-0322-data3-split/1443",
+    "size": 13874170627,
+    "lastUpdated": "2026-03-23T00:05:01.370000",
+    "downloadCount": 29,
+    "voteCount": 1,
+    "usabilityRating": 0.1875
+  },
+  {
+    "ref": "guoqingu/arc2-qwen3-8-flash-next-startup-cache",
+    "title": "arc2-qwen3.8-flash-next-startup-cache",
+    "size": 162119253,
+    "lastUpdated": "2026-10-21T16:29:41.830000",
+    "downloadCount": 34,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  }
+]

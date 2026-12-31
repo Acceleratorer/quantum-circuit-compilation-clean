@@ -1,0 +1,104 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+Next Page Token = CfDJ8PuP8sJaPsBCibH8WOYNHUIggcAAFxflN_27lVY3eiR8Wc_dCCIdks2ycCzN-TEYweZeKn5Oe5yEHXwISs1AXtf2qcyKxXFF9TJ8cef-jN-lZKE-uU77fApDimv0LGs1Y1YAnK94S38lnQAT6KuiYDG-J_o
+[
+  {
+    "name": "LICENSE",
+    "size": 11358,
+    "creationDate": "2026-11-20T14:05:11.339000"
+  },
+  {
+    "name": "MANIFEST.sha256",
+    "size": 1624,
+    "creationDate": "2026-11-20T14:05:11.513000"
+  },
+  {
+    "name": "NOTICE",
+    "size": 2001,
+    "creationDate": "2026-11-20T14:05:11.344000"
+  },
+  {
+    "name": "README.md",
+    "size": 870,
+    "creationDate": "2026-11-20T14:05:11.332000"
+  },
+  {
+    "name": "costs__ticket_r46zd20Aa__alt-salt-1.json",
+    "size": 2695,
+    "creationDate": "2026-11-20T14:05:11.396000"
+  },
+  {
+    "name": "costs__ticket_r46zd20Aa__salt0.json",
+    "size": 2694,
+    "creationDate": "2026-11-20T14:05:11.382000"
+  },
+  {
+    "name": "costs__ticket_r46zd20Af__alt-salt-1.json",
+    "size": 2697,
+    "creationDate": "2026-11-20T14:05:11.533000"
+  },
+  {
+    "name": "costs__ticket_r46zd20Af__salt0.json",
+    "size": 2694,
+    "creationDate": "2026-11-20T14:05:11.334000"
+  },
+  {
+    "name": "costs__ticket_r46zd20Ag__alt-salt-1.json",
+    "size": 2693,
+    "creationDate": "2026-11-20T14:05:11.389000"
+  },
+  {
+    "name": "costs__ticket_r46zd20Ag__salt0.json",
+    "size": 2695,
+    "creationDate": "2026-11-20T14:05:11.417000"
+  },
+  {
+    "name": "set/dfthcsos/angle_k_0.kmb",
+    "size": 363329,
+    "creationDate": "2026-11-20T14:05:16.038000"
+  },
+  {
+    "name": "set/dfthcsos/angle_k_1.kmb",
+    "size": 357837,
+    "creationDate": "2026-11-20T14:05:16.032000"
+  },
+  {
+    "name": "set/dfthcsos/angle_k_10.kmb",
+    "size": 265855,
+    "creationDate": "2026-11-20T14:05:16.046000"
+  },
+  {
+    "name": "set/dfthcsos/angle_k_11.kmb",
+    "size": 357377,
+    "creationDate": "2026-11-20T14:05:16.054000"
+  },
+  {
+    "name": "set/dfthcsos/angle_k_12.kmb",
+    "size": 261042,
+    "creationDate": "2026-11-20T14:05:16.087000"
+  },
+  {
+    "name": "set/dfthcsos/angle_k_13.kmb",
+    "size": 257856,
+    "creationDate": "2026-11-20T14:05:16.054000"
+  },
+  {
+    "name": "set/dfthcsos/angle_k_14.kmb",
+    "size": 261309,
+    "creationDate": "2026-11-20T14:05:16.068000"
+  },
+  {
+    "name": "set/dfthcsos/angle_k_2.kmb",
+    "size": 267342,
+    "creationDate": "2026-11-20T14:05:16.022000"
+  },
+  {
+    "name": "set/dfthcsos/angle_k_3.kmb",
+    "size": 266308,
+    "creationDate": "2026-11-20T14:05:16.024000"
+  },
+  {
+    "name": "set/dfthcsos/angle_k_4.kmb",
+    "size": 269441,
+    "creationDate": "2026-11-20T14:05:16.042000"
+  }
+]

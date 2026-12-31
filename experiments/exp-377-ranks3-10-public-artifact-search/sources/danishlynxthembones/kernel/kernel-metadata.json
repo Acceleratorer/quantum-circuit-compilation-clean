@@ -1,0 +1,24 @@
+{
+  "id": "danishlynxthembones/gift-from-thembones-vqcc-31-67924",
+  "id_no": 146212073,
+  "title": "Gift from ThemBones VQCC 31.67924",
+  "code_file": "gift-from-thembones-vqcc-31-67924.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "danishlynxthembones/vqcc-thembones-milestone-generators",
+    "danishlynxthembones/vqcc-thembones-milestone-set"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

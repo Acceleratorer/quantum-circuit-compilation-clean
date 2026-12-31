@@ -1,0 +1,10 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "id": 762967,
+    "ref": "mbmmurad/qwen3-8-flash-next-nvfp4-nvidia",
+    "title": "Qwen3.8 Flash Next NVFP4 NVIDIA",
+    "subtitle": "Private: NVIDIA ModelOpt NVFP4 weights for offline inference",
+    "author": "Md Boktiar Mahbub Murad"
+  }
+]

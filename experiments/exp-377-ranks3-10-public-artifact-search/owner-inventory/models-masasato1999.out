@@ -1,0 +1,10 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "id": 414371,
+    "ref": "masasato1999/qwen3-0-6b-math-misconception-lora",
+    "title": "Qwen3-0.6B-finetune",
+    "subtitle": "LoRA adapter for classifying student mathematical misconceptions with 94% MAP@3 accuracy",
+    "author": "M Sato"
+  }
+]

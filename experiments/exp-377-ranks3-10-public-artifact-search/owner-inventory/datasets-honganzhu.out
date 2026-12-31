@@ -1,0 +1,30 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "honganzhu/dpc-sentences",
+    "title": "DPC sentences",
+    "size": 1605807,
+    "lastUpdated": "2026-03-01T03:41:30.940000",
+    "downloadCount": 16,
+    "voteCount": 1,
+    "usabilityRating": 0.1764706
+  },
+  {
+    "ref": "honganzhu/measuring-progress-toward-agi-beer-game",
+    "title": "Measuring Progress Toward AGI - beer game",
+    "size": 12764,
+    "lastUpdated": "2026-04-11T16:20:25.613000",
+    "downloadCount": 84,
+    "voteCount": 0,
+    "usabilityRating": 0.1764706
+  },
+  {
+    "ref": "honganzhu/qwen38-dflash2-vllm-f94666b60",
+    "title": "Qwen3.8 DFlash2 vLLM f94666b60",
+    "size": 545267494,
+    "lastUpdated": "2026-08-25T04:38:05.720000",
+    "downloadCount": 31,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  }
+]

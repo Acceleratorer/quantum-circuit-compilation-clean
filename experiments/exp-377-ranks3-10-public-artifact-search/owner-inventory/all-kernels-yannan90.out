@@ -1,0 +1,73 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "yannan90/pii-df-fold",
+    "title": "PII - df fold",
+    "author": "Yannan Chen",
+    "lastRunTime": "2024-04-24T01:41:45.513000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "yannan90/ubc-tiling",
+    "title": "UBC- Tiling",
+    "author": "Yannan Chen",
+    "lastRunTime": "2023-11-18T10:35:59.083000",
+    "totalVotes": 24
+  },
+  {
+    "ref": "yannan90/house-price-automl-autogluon",
+    "title": "house price - automl - autogluon",
+    "author": "Yannan Chen",
+    "lastRunTime": "2023-11-08T04:45:54.370000",
+    "totalVotes": 12
+  },
+  {
+    "ref": "yannan90/house-prices-mlp-k-fold",
+    "title": "house prices - MLP & K-Fold",
+    "author": "Yannan Chen",
+    "lastRunTime": "2023-10-12T13:42:28.830000",
+    "totalVotes": 3
+  },
+  {
+    "ref": "yannan90/titanic-randomforestclassifier",
+    "title": "Titanic - RandomForestClassifier",
+    "author": "Yannan Chen",
+    "lastRunTime": "2023-11-07T13:54:58.587000",
+    "totalVotes": 7
+  },
+  {
+    "ref": "yannan90/map-mh-recaller-clean",
+    "title": "MAP - MH recaller - clean",
+    "author": "Yannan Chen",
+    "lastRunTime": "2025-10-21T01:29:42.637000",
+    "totalVotes": 7
+  },
+  {
+    "ref": "yannan90/eedi-recall-rerank-lb-0-601-pb-0-584",
+    "title": "Eedi | recall & rerank (LB: 0.601, PB: 0.584)",
+    "author": "Yannan Chen",
+    "lastRunTime": "2024-12-22T00:25:07.113000",
+    "totalVotes": 9
+  },
+  {
+    "ref": "yannan90/pii-infer-ensemble-ignorebi",
+    "title": "PII Infer - ensemble ignoreBI ",
+    "author": "Yannan Chen",
+    "lastRunTime": "2024-04-25T02:46:17.220000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "yannan90/ubc-submit-attention",
+    "title": "UBC - Submit - Attention",
+    "author": "Yannan Chen",
+    "lastRunTime": "2024-01-07T11:29:27.513000",
+    "totalVotes": 4
+  },
+  {
+    "ref": "yannan90/digit-recognizer-cnn-ensemble",
+    "title": "digit recognizer - CNN ensemble",
+    "author": "Yannan Chen",
+    "lastRunTime": "2023-09-26T07:34:36.227000",
+    "totalVotes": 3
+  }
+]

@@ -1,0 +1,183 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "shanzhong8/cv832-headv1",
+    "title": "CV832_HEADv1",
+    "size": 5681911868,
+    "lastUpdated": "2025-12-31T09:17:33.743000",
+    "downloadCount": 3,
+    "voteCount": 1,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/828single-base",
+    "title": "828single_base",
+    "size": 5672380821,
+    "lastUpdated": "2025-12-17T23:48:17.823000",
+    "downloadCount": 2,
+    "voteCount": 1,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/dinov2",
+    "title": "dinov2",
+    "size": 1135550733,
+    "lastUpdated": "2025-12-31T06:22:47.040000",
+    "downloadCount": 3,
+    "voteCount": 1,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/swa-cutmix-v2",
+    "title": "SWA_cutmix_v2",
+    "size": 1665122004,
+    "lastUpdated": "2025-12-03T16:58:42.950000",
+    "downloadCount": 4,
+    "voteCount": 0,
+    "usabilityRating": 0.11764706
+  },
+  {
+    "ref": "shanzhong8/dinov3-325",
+    "title": "DinoV3-325",
+    "size": 752000690,
+    "lastUpdated": "2026-01-10T15:39:26.960000",
+    "downloadCount": 3,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/dinov2-square",
+    "title": "dinov2_square",
+    "size": 1135550308,
+    "lastUpdated": "2025-12-31T05:09:38.503000",
+    "downloadCount": 3,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/dino-seg-v2-resize",
+    "title": "dino-seg-V2-resize",
+    "size": 329418345,
+    "lastUpdated": "2026-01-02T04:37:32.600000",
+    "downloadCount": 3,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/dinov2-dpthead",
+    "title": "Dinov2-DPTHEAD",
+    "size": 332749539,
+    "lastUpdated": "2026-01-03T04:29:34.797000",
+    "downloadCount": 2,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/dinov2-model-5fold",
+    "title": "Dinov2_model_5fold",
+    "size": 1741642499,
+    "lastUpdated": "2026-01-04T10:41:30.003000",
+    "downloadCount": 3,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/instance-quantile-dinov3",
+    "title": "Instance_quantile_dinov3",
+    "size": 1135551023,
+    "lastUpdated": "2026-01-01T01:22:45.653000",
+    "downloadCount": 2,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/single-flow-swa",
+    "title": "SINGLE_FLOW_SWA",
+    "size": 5672383268,
+    "lastUpdated": "2025-12-07T23:51:58.080000",
+    "downloadCount": 2,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/swa-logcosh-v1",
+    "title": "SWA_logcosh_v1",
+    "size": 1666973719,
+    "lastUpdated": "2025-12-02T04:38:48.450000",
+    "downloadCount": 3,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/model-cls-v0",
+    "title": "model_cls_v0",
+    "size": 1135554582,
+    "lastUpdated": "2025-12-09T05:40:18.533000",
+    "downloadCount": 3,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/csiro-unlabel-data",
+    "title": "csiro_unlabel_DATA",
+    "size": 371032149,
+    "lastUpdated": "2025-12-22T11:30:26.153000",
+    "downloadCount": 4,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/extra-data-nips",
+    "title": "Extra_data_nips",
+    "size": 904313,
+    "lastUpdated": "2025-09-11T13:43:59.373000",
+    "downloadCount": 5,
+    "voteCount": 0,
+    "usabilityRating": 0.23529412
+  },
+  {
+    "ref": "shanzhong8/save-stacking",
+    "title": "save_stacking",
+    "size": 6577917722,
+    "lastUpdated": "2025-09-11T16:03:19.307000",
+    "downloadCount": 6,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/hdbscan-311",
+    "title": "hdbscan_311_",
+    "size": 4553398,
+    "lastUpdated": "2025-05-06T17:32:35.037000",
+    "downloadCount": 5,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/hdbscan-cp39",
+    "title": "hdbscan_cp39_",
+    "size": 4229255,
+    "lastUpdated": "2025-05-06T17:31:26.343000",
+    "downloadCount": 5,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  },
+  {
+    "ref": "shanzhong8/convnext-model-yale2025-try1",
+    "title": "convnext_model_YALE2025_try1",
+    "size": 3105008040,
+    "lastUpdated": "2025-06-14T16:38:58.333000",
+    "downloadCount": 5,
+    "voteCount": 0,
+    "usabilityRating": 0.25
+  },
+  {
+    "ref": "shanzhong8/js-valid-dataset",
+    "title": "JS_valid_dataset",
+    "size": 284313741,
+    "lastUpdated": "2024-11-27T12:41:09.130000",
+    "downloadCount": 3,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  }
+]

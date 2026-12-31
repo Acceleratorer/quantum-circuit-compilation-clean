@@ -1,0 +1,156 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "yash9439/neurogolf-submission",
+    "title": "NeuroGolf_submission",
+    "size": 1283087,
+    "lastUpdated": "2026-04-17T17:33:14.507000",
+    "downloadCount": 255,
+    "voteCount": 0,
+    "usabilityRating": 0.3125
+  },
+  {
+    "ref": "yash9439/ipl-dataset",
+    "title": "IPL Dataset",
+    "size": 1063645,
+    "lastUpdated": "2024-02-13T12:27:38.240000",
+    "downloadCount": 3180,
+    "voteCount": 81,
+    "usabilityRating": 0.4117647
+  },
+  {
+    "ref": "yash9439/kaggle-general-discussion-dataset",
+    "title": "Kaggle General Discussion Dataset",
+    "size": 13468,
+    "lastUpdated": "2024-02-25T13:54:20.417000",
+    "downloadCount": 702,
+    "voteCount": 61,
+    "usabilityRating": 0.88235295
+  },
+  {
+    "ref": "yash9439/emotify-emotion-classificaiton-in-songs",
+    "title": "EMOTIFY - Emotion classificaiton in Songs",
+    "size": 381149843,
+    "lastUpdated": "2024-01-31T16:08:15.197000",
+    "downloadCount": 1329,
+    "voteCount": 93,
+    "usabilityRating": 0.88235295
+  },
+  {
+    "ref": "yash9439/health-insurance-claims",
+    "title": "Health Insurance Claims",
+    "size": 16425,
+    "lastUpdated": "2024-02-13T12:44:31.887000",
+    "downloadCount": 1677,
+    "voteCount": 80,
+    "usabilityRating": 0.29411766
+  },
+  {
+    "ref": "yash9439/loan-prediction",
+    "title": "Loan Prediction",
+    "size": 12844,
+    "lastUpdated": "2024-02-13T11:56:15.860000",
+    "downloadCount": 224,
+    "voteCount": 73,
+    "usabilityRating": 0.3125
+  },
+  {
+    "ref": "yash9439/iris-dataset",
+    "title": "Iris Dataset",
+    "size": 1012,
+    "lastUpdated": "2024-02-13T12:05:24.733000",
+    "downloadCount": 113,
+    "voteCount": 93,
+    "usabilityRating": 0.3125
+  },
+  {
+    "ref": "yash9439/hin-hinglish-machine-translation",
+    "title": "Hin-Hinglish Machine Translation",
+    "size": 604546,
+    "lastUpdated": "2024-01-31T23:34:54.653000",
+    "downloadCount": 132,
+    "voteCount": 78,
+    "usabilityRating": 0.6875
+  },
+  {
+    "ref": "yash9439/phonetic-embedding",
+    "title": "Phonetic_Embedding",
+    "size": 32772725,
+    "lastUpdated": "2024-04-21T14:36:15.557000",
+    "downloadCount": 14,
+    "voteCount": 36,
+    "usabilityRating": 0.1875
+  },
+  {
+    "ref": "yash9439/drug-review",
+    "title": "Drug Review",
+    "size": 42850235,
+    "lastUpdated": "2024-02-13T14:49:44.283000",
+    "downloadCount": 89,
+    "voteCount": 86,
+    "usabilityRating": 0.23529412
+  },
+  {
+    "ref": "yash9439/advanced-house-prediction",
+    "title": "Advanced House Prediction",
+    "size": 413779,
+    "lastUpdated": "2024-02-13T12:16:31.267000",
+    "downloadCount": 125,
+    "voteCount": 74,
+    "usabilityRating": 0.4117647
+  },
+  {
+    "ref": "yash9439/stock-opening-closing-price",
+    "title": "Stock Opening-Closing Price",
+    "size": 463639,
+    "lastUpdated": "2024-02-13T14:52:40.673000",
+    "downloadCount": 163,
+    "voteCount": 84,
+    "usabilityRating": 0.3529412
+  },
+  {
+    "ref": "yash9439/kaggle-qna-discussion-dataset",
+    "title": "Kaggle QnA Discussion Dataset",
+    "size": 15134,
+    "lastUpdated": "2024-02-25T13:53:20.950000",
+    "downloadCount": 720,
+    "voteCount": 61,
+    "usabilityRating": 0.88235295
+  },
+  {
+    "ref": "yash9439/santa-sub",
+    "title": "Santa-Sub",
+    "size": 747766,
+    "lastUpdated": "2025-12-23T05:45:06.917000",
+    "downloadCount": 61,
+    "voteCount": 1,
+    "usabilityRating": 0.29411766
+  },
+  {
+    "ref": "yash9439/eng-hinglish-machine-translation",
+    "title": "Eng-Hinglish Machine Translation",
+    "size": 487069,
+    "lastUpdated": "2024-01-31T23:34:24.383000",
+    "downloadCount": 473,
+    "voteCount": 81,
+    "usabilityRating": 0.75
+  },
+  {
+    "ref": "yash9439/neurogolf-submission-v1",
+    "title": "NeuroGolf_submission_v1",
+    "size": 1271964,
+    "lastUpdated": "2026-04-17T15:57:19.693000",
+    "downloadCount": 320,
+    "voteCount": 1,
+    "usabilityRating": 0.4375
+  },
+  {
+    "ref": "yash9439/image-test",
+    "title": "Image_Test",
+    "size": 10322953588,
+    "lastUpdated": "2024-09-13T23:27:13.680000",
+    "downloadCount": 14,
+    "voteCount": 0,
+    "usabilityRating": 0.125
+  }
+]

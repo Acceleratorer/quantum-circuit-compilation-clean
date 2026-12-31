@@ -1,0 +1,234 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "mbmmurad/vllm-0-23-0-tf5-wheelhouse",
+    "title": "vllm 0.23.0 tf5 wheelhouse",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2026-06-29T22:36:31.843000",
+    "totalVotes": 4
+  },
+  {
+    "ref": "mbmmurad/arc-agi-3-lb-0-86-3rd-place-candidate-milestone",
+    "title": "ARC-AGI-3 LB 0.86(3rd place candidate- Milestone)",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2026-06-30T21:50:50.700000",
+    "totalVotes": 106
+  },
+  {
+    "ref": "mbmmurad/santa-ensemble-of-public-notebooks",
+    "title": "Santa - Ensemble of Public Notebooks",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2024-12-17T20:18:29.557000",
+    "totalVotes": 145
+  },
+  {
+    "ref": "mbmmurad/gemma-2-9b-4-bit-qlora-lb-0-63",
+    "title": "Gemma-2 9b 4-bit QLoRA - LB 0.63",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2024-11-26T20:33:33.067000",
+    "totalVotes": 454
+  },
+  {
+    "ref": "mbmmurad/understanding-the-competition-eda-and-overview",
+    "title": "Understanding the competition : EDA and Overview ",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2024-09-15T20:55:01.200000",
+    "totalVotes": 217
+  },
+  {
+    "ref": "mbmmurad/lb-20-qwq-32b-preview-optimized-inference",
+    "title": "[LB 20] QWQ-32B-preview Optimized inference",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2024-12-09T15:38:12.287000",
+    "totalVotes": 1099
+  },
+  {
+    "ref": "mbmmurad/understanding-the-competition",
+    "title": "Understanding the competition",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2024-04-26T02:43:49.963000",
+    "totalVotes": 129
+  },
+  {
+    "ref": "mbmmurad/eda-resources-and-submission",
+    "title": "\u09ad\u09be\u09b7\u09be-\u09ac\u09bf\u099a\u09bf\u09a4\u09cd\u09b0\u09be:EDA, Resources and submission",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2024-04-05T22:22:56.107000",
+    "totalVotes": 79
+  },
+  {
+    "ref": "mbmmurad/fork-of-creating-n-gram-language-model-for-wav2vec",
+    "title": "Fork of Creating n-gram language model for wav2vec",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-09-03T20:38:03.620000",
+    "totalVotes": 3
+  },
+  {
+    "ref": "mbmmurad/dataset-for-lm",
+    "title": "Dataset for LM ",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-09-03T17:42:56.180000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "mbmmurad/31st-place-inference-notebook",
+    "title": "31st place - Inference Notebook",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-11-16T09:41:06.180000",
+    "totalVotes": 9
+  },
+  {
+    "ref": "mbmmurad/bengaliaisr-train-metadata-eda",
+    "title": "BengaliAiSR : Train Metadata EDA",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-08-31T09:34:31.183000",
+    "totalVotes": 15
+  },
+  {
+    "ref": "mbmmurad/prepare-dataset-for-wav2vec2",
+    "title": "Prepare dataset for wav2vec2",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-08-19T22:30:05.540000",
+    "totalVotes": 54
+  },
+  {
+    "ref": "mbmmurad/creating-n-gram-language-model-for-wav2vec2",
+    "title": "Creating n-gram language model for wav2vec2",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-08-13T16:25:57.413000",
+    "totalVotes": 32
+  },
+  {
+    "ref": "mbmmurad/lb-0-49-wav2vec2-baseline-train-and-infer",
+    "title": "[LB 0.49] Wav2Vec2 baseline : Train and Infer ",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-08-21T16:58:04.367000",
+    "totalVotes": 145
+  },
+  {
+    "ref": "mbmmurad/dataset-overlaps-with-commonvoice-11-bn",
+    "title": "Dataset overlaps with CommonVoice 11 bn",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-07-25T20:51:54.277000",
+    "totalVotes": 19
+  },
+  {
+    "ref": "mbmmurad/lb-0-52-fork-of-local-nemo-baseline-conformer",
+    "title": "[LB 0.52] Fork of [local]nemo-baseline-conformer",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-07-22T01:12:44.287000",
+    "totalVotes": 26
+  },
+  {
+    "ref": "mbmmurad/exploring-ood-domains-hand-annotation-of-examples",
+    "title": "Exploring OOD domains: Hand annotation of examples",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-07-21T03:26:08.647000",
+    "totalVotes": 52
+  },
+  {
+    "ref": "mbmmurad/lb-0-641-nemo-conformer-baseline-w-o-internet-in",
+    "title": "[LB 0.641] NeMo Conformer baseline w/o internet In",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-07-21T03:52:23.263000",
+    "totalVotes": 26
+  },
+  {
+    "ref": "mbmmurad/how-to-submit-code-w-o-internet-creating-wheels",
+    "title": "How to submit code w/o internet : Creating wheels",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-07-20T19:26:58.703000",
+    "totalVotes": 26
+  },
+  {
+    "ref": "mbmmurad/convert-mp3s-to-wavs",
+    "title": "Convert mp3s to wavs",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-07-18T10:52:39.557000",
+    "totalVotes": 5
+  },
+  {
+    "ref": "mbmmurad/lb-0-506-inference-w-previous-comp-winner-s-model",
+    "title": "[LB 0.506]Inference w previous comp winner's model",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-07-26T05:34:48.907000",
+    "totalVotes": 88
+  },
+  {
+    "ref": "mbmmurad/submission-using-public-finetuned-whisper-model",
+    "title": "Submission using public finetuned Whisper Model",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-07-18T18:05:44.420000",
+    "totalVotes": 84
+  },
+  {
+    "ref": "mbmmurad/detailed-eda-normalizer-and-wer",
+    "title": "Detailed EDA, Normalizer and WER",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-08-26T16:38:11.110000",
+    "totalVotes": 107
+  },
+  {
+    "ref": "mbmmurad/students-procrastinating-training-notebook-wav2vec",
+    "title": "Students Procrastinating Training Notebook wav2vec",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2022-08-25T12:12:51.710000",
+    "totalVotes": 5
+  },
+  {
+    "ref": "mbmmurad/gaslfr-eda-visualization-evaluation-metric",
+    "title": " \ud83e\udd1fGASLFR\ud83d\udd96 : EDA,Visualization,Evaluation Metric",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-08-05T19:18:24.240000",
+    "totalVotes": 99
+  },
+  {
+    "ref": "mbmmurad/how-does-chatgpt-perform-in-a-kaggle-competition",
+    "title": "How does ChatGPT perform in a kaggle competition?",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2023-04-22T20:58:13.963000",
+    "totalVotes": 19
+  },
+  {
+    "ref": "mbmmurad/end-to-end-pipeline-cnn-rnn-model-with-ctc-loss",
+    "title": "End to end Pipeline - CNN+RNN model with CTC loss",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2022-07-08T14:41:09.383000",
+    "totalVotes": 83
+  },
+  {
+    "ref": "mbmmurad/faster-way-to-convert-mp3-to-wav-using-joblib",
+    "title": "Faster way to convert mp3 to wav using joblib",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2022-07-02T16:54:42.600000",
+    "totalVotes": 25
+  },
+  {
+    "ref": "mbmmurad/mp3-to-wav-conversion",
+    "title": "MP3 to Wav Conversion",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2022-06-30T23:14:22.440000",
+    "totalVotes": 34
+  },
+  {
+    "ref": "mbmmurad/notebook3f314c2ece",
+    "title": "notebook3f314c2ece",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2026-11-02T08:40:15.493000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "mbmmurad/lb-score-4-qwen2-5-math-7b-sc-cot",
+    "title": " [LB score 4] Qwen2.5-math-7B SC-CoT",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2025-01-22T17:19:46.327000",
+    "totalVotes": 189
+  },
+  {
+    "ref": "mbmmurad/submission-with-the-best-nb-new-api",
+    "title": "Submission with the best NB+ new API",
+    "author": "Md Boktiar Mahbub Murad",
+    "lastRunTime": "2024-05-20T18:01:26.640000",
+    "totalVotes": 490
+  }
+]

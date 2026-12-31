@@ -1,0 +1,30 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "williamwu88/arc0813-dataset",
+    "title": "arc0813_dataset",
+    "size": 334645,
+    "lastUpdated": "2024-11-03T15:01:00.090000",
+    "downloadCount": 50,
+    "voteCount": 0,
+    "usabilityRating": 0.0625
+  },
+  {
+    "ref": "williamwu88/small-samples",
+    "title": "small_samples",
+    "size": 1683,
+    "lastUpdated": "2024-09-28T02:09:55.380000",
+    "downloadCount": 30,
+    "voteCount": 0,
+    "usabilityRating": 0.1875
+  },
+  {
+    "ref": "williamwu88/hodel-python-files",
+    "title": "hodel-python-files",
+    "size": 42200,
+    "lastUpdated": "2024-09-24T16:16:03.393000",
+    "downloadCount": 34,
+    "voteCount": 0,
+    "usabilityRating": 0.1875
+  }
+]

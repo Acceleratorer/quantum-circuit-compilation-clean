@@ -1,0 +1,171 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "paritoshtripathi5/vqcc-milestone-submission-slow-and-steady",
+    "title": "VQCC Milestone Submission (Slow and Steady)",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2026-11-20T23:58:16.097000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "paritoshtripathi5/nvidia-nemotron-svd",
+    "title": "Nvidia Nemotron | SVD",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2026-05-29T04:28:42.230000",
+    "totalVotes": 67
+  },
+  {
+    "ref": "paritoshtripathi5/alchemy-baseline",
+    "title": "Alchemy | Baseline",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2025-11-11T12:24:25.393000",
+    "totalVotes": 15
+  },
+  {
+    "ref": "paritoshtripathi5/akkadian-akt-dataset-preprocessing",
+    "title": "Akkadian | AKT Dataset | Preprocessing",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2026-03-16T05:33:45.413000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "paritoshtripathi5/nvidia-nemotron-noisy-adapter",
+    "title": "nvidia nemotron | Noisy Adapter",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2026-06-16T03:58:47.127000",
+    "totalVotes": 5
+  },
+  {
+    "ref": "paritoshtripathi5/akkadian-akt-dataset-more-symbols-fix",
+    "title": "Akkadian | AKT Dataset | More Symbols Fix",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2026-03-17T15:56:29.483000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "paritoshtripathi5/akkadian-akt-dataset-symbols-fix",
+    "title": "Akkadian | AKT Dataset | Symbols FIX",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2026-03-16T16:32:28.223000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "paritoshtripathi5/akkadian-akt-dataset-nan-fixes",
+    "title": "Akkadian | AKT Dataset | NaN Fixes",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2026-03-16T12:33:01.783000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "paritoshtripathi5/public-img2bio-xgb-pca-on-image-feats",
+    "title": "Public | \ud83c\udf3f Img2Bio | XGB+PCA on Image Feats",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2025-11-03T16:10:39.487000",
+    "totalVotes": 3
+  },
+  {
+    "ref": "paritoshtripathi5/pb-8th-lb-31st-red-final-submission-code",
+    "title": "PB 8th, LB 31st | RED | Final Submission Code",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2025-11-01T10:53:44.133000",
+    "totalVotes": 6
+  },
+  {
+    "ref": "paritoshtripathi5/public-task-398-down-to-84-bytes",
+    "title": "Public | Task \"398\" down to 84 bytes",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2025-10-22T12:01:55.453000",
+    "totalVotes": 26
+  },
+  {
+    "ref": "paritoshtripathi5/final-solution-notebook",
+    "title": "Final Solution Notebook",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2025-10-23T09:53:39.857000",
+    "totalVotes": 3
+  },
+  {
+    "ref": "paritoshtripathi5/public-task-33-down-to-89-bytes",
+    "title": "Public | Task 33 down to 89 bytes",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2025-10-20T04:15:36.173000",
+    "totalVotes": 62
+  },
+  {
+    "ref": "paritoshtripathi5/public-load-train-val-and-test-data",
+    "title": "Public | Load Train, Val and Test Data",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2025-07-22T07:45:31.683000",
+    "totalVotes": 15
+  },
+  {
+    "ref": "paritoshtripathi5/ms-sched-test",
+    "title": "ms sched test",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2026-11-20T15:05:13.663000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "paritoshtripathi5/akkadian-last-sub-signing-off",
+    "title": "Akkadian | last sub | signing off",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2026-03-23T17:12:49.177000",
+    "totalVotes": 2
+  },
+  {
+    "ref": "paritoshtripathi5/akkadian-pdf-layout-analysis-extract-tables",
+    "title": "Akkadian | PDF Layout Analysis | Extract Tables",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2026-03-14T18:52:54.397000",
+    "totalVotes": 0
+  },
+  {
+    "ref": "paritoshtripathi5/lb-0-08601-ensemble-preds",
+    "title": "[LB: 0.08601] Ensemble Preds",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2026-01-16T09:26:36.153000",
+    "totalVotes": 4
+  },
+  {
+    "ref": "paritoshtripathi5/img2biomass-swin-v1-train-lb-0-64",
+    "title": "Img2Biomass | Swin v1 Train | LB: 0.64",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2025-11-21T17:57:52.320000",
+    "totalVotes": 9
+  },
+  {
+    "ref": "paritoshtripathi5/fork-of-preprocess-autogluon",
+    "title": "Fork of Preprocess + AutoGluon",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2025-10-22T09:14:23.677000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "paritoshtripathi5/tabnet-offline",
+    "title": "TabNet Offline",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2025-08-10T05:52:48.327000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "paritoshtripathi5/tabnet",
+    "title": "TabNet",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2025-08-10T09:23:30.290000",
+    "totalVotes": 6
+  },
+  {
+    "ref": "paritoshtripathi5/mt-ray-package-for-autogluon",
+    "title": "mt - ray package for autogluon",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2025-08-02T17:42:28.300000",
+    "totalVotes": 1
+  },
+  {
+    "ref": "paritoshtripathi5/map-idea",
+    "title": "MAP Idea",
+    "author": "Paritosh Kumar Tripathi",
+    "lastRunTime": "2025-08-22T08:01:10.960000",
+    "totalVotes": 2
+  }
+]

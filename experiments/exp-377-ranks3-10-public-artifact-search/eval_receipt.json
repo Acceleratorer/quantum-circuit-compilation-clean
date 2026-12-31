@@ -1,0 +1,73 @@
+{
+  "receipt_id": "exp377-ranks3-10-public-artifact-search-20261231T182439Z",
+  "created_at_utc": "2026-12-31T18:24:39Z",
+  "kind": "public_artifact_search_no_current_score_source",
+  "leaderboard_source": {
+    "path": "../exp-371-current-top-team-public-artifact-search/snapshots/leaderboard.csv",
+    "sha256": "2ab9db5e52b90786966487993e4e38e7bf731bf6edbc36400849fd38d7661917",
+    "derived_rows_path": "rank3-10.csv",
+    "derived_rows_sha256": "e912b1e8f9e0f96602f6707b71944baa4c7c53c599afc29949959b52d375069b",
+    "snapshot_entry_time": "2026-12-31T18:00:03",
+    "team_rows": [
+      {"rank": 3, "team_id": "17182480", "name": "Z³C¹onverG¹ence", "score": 37.25066, "members": ["cudacoding", "guoqingu", "honganzhu", "shanzhong8", "yannan90"]},
+      {"rank": 4, "team_id": "17212718", "name": "Md Boktiar Mahbub Murad", "score": 37.16557, "members": ["mbmmurad"]},
+      {"rank": 5, "team_id": "17188282", "name": "VAGO Superposition", "score": 37.02372, "members": ["dariushennekeuser", "davidgolchinfar", "deepmount"]},
+      {"rank": 6, "team_id": "17234112", "name": "Yicheng/Taisei/Angus/Thembones", "score": 36.91755, "members": ["andrew60909", "danishlynxthembones", "taiseiu", "yichengguang"]},
+      {"rank": 7, "team_id": "17588315", "name": "insane in the m-brane", "score": 36.90830, "members": ["humesze"]},
+      {"rank": 8, "team_id": "17181535", "name": "Quantum agent", "score": 36.87934, "members": ["marisyn", "muran169633", "pengyan", "wscmisx", "yanzhou06"]},
+      {"rank": 9, "team_id": "17180426", "name": "Slow and Steady", "score": 36.82152, "members": ["masasato1999", "paritoshtripathi5", "ttyn4519", "yash9439"]},
+      {"rank": 10, "team_id": "17511510", "name": "Quantum Leap", "score": 36.73633, "members": ["mrmldjr", "orionch", "rasheeed", "williamwu88", "xiaomaguo"]}
+    ]
+  },
+  "inventory_coverage": {
+    "members_checked": 28,
+    "queries": 112,
+    "surfaces": ["competition-filtered kernels", "owner kernels", "owner datasets", "owner models"],
+    "raw_results_path": "owner-inventory/",
+    "relevant_public_kernel_count": 2,
+    "relevant_public_dataset_count": 3,
+    "relevant_public_model_count": 0
+  },
+  "relevant_artifacts": [
+    {
+      "current_team_rank": 6,
+      "current_team_score": 36.91755,
+      "owner": "danishlynxthembones",
+      "kernel_url": "https://www.kaggle.com/code/danishlynxthembones/gift-from-thembones-vqcc-31-67924",
+      "kernel_title": "Gift from ThemBones VQCC 31.67924",
+      "kernel_last_run": "2026-11-20T16:03:03.113000",
+      "kernel_metadata_sha256": "0279b3e9a0e930c7b79dee1a79a65db58374e400dab484c5b2f6953bfcba63ee",
+      "notebook_sha256": "ffc8c1ceb209033a2b3cbfabdfc522254aad5dcdf8de80f4c2dff8172378a8eb",
+      "author_reported_score_label": 31.67924,
+      "embedded_verifier_results": "Stored official-verifier outputs for local salts in notebook source; not the current rank 6 result.",
+      "datasets": [
+        {"url": "https://www.kaggle.com/datasets/danishlynxthembones/vqcc-thembones-milestone-generators", "license": "Apache-2.0", "metadata_sha256": "5117dbe2cc17241b7aaae08c565024e1761a9e9f31838cbcdd3557cd6c937382"},
+        {"url": "https://www.kaggle.com/datasets/danishlynxthembones/vqcc-thembones-milestone-set", "license": "Apache-2.0", "metadata_sha256": "eb07f9c9fc87ab0f79ccf5a9898eebe8e2d76eb3192d5b64b3796173a24efd2b"}
+      ]
+    },
+    {
+      "current_team_rank": 9,
+      "current_team_score": 36.82152,
+      "owner": "paritoshtripathi5",
+      "kernel_url": "https://www.kaggle.com/code/paritoshtripathi5/vqcc-milestone-submission-slow-and-steady",
+      "kernel_title": "VQCC Milestone Submission (Slow and Steady)",
+      "kernel_last_run": "2026-11-20T23:58:16.097000",
+      "kernel_metadata_sha256": "70dad977c4304b9fa76cf3067bb9ea88f6b00933dac0c77e3f6fccb6e0180e35",
+      "notebook_sha256": "921ecf6b276ba1deb54cf0c0866566c4ab1b673a70b4b7ae068bbe1ba068e3cf",
+      "overall_score_label": null,
+      "notebook_behavior": "Copies a pinned submission archive and asserts its SHA-256; does not run official verifiers.",
+      "archive_sha256_in_source": "bdcf023891d6b2116f5d3658c3f08b93c5f30810a0cfeb4be5734ee7c30c4a76",
+      "dataset_url": "https://www.kaggle.com/datasets/paritoshtripathi5/vqcc-milestone-circuits",
+      "dataset_license": "Apache-2.0",
+      "dataset_metadata_sha256": "bcacdd1f1b066e3f582c0d2ddc1d066c770cdeb5611f39359cb751fc40f8d284"
+    }
+  ],
+  "assessment": {
+    "current_score_source_found": false,
+    "candidate_component_found": false,
+    "output_archive_downloaded": false,
+    "official_verifier_run": false,
+    "submission_made": false,
+    "reason": "Only older milestone artifacts surfaced. The highest explicit score label is 31.67924; the Slow and Steady notebook has no overall score label and only copies an older pinned archive. Neither is a source for its team's current leaderboard score."
+  }
+}

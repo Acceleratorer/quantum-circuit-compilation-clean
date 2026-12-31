@@ -1,0 +1,31 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.5), please consider upgrading to the latest version (2.2.6)
+[
+  {
+    "ref": "xiaomaguo/training-qwen-2-5-7b-8-bit-qlora-fine-tuning",
+    "title": "training-qwen-2.5-7b-8-bit-qlora-fine-tuning",
+    "author": "colt",
+    "lastRunTime": "2025-05-20T03:23:27.793000",
+    "totalVotes": 3
+  },
+  {
+    "ref": "xiaomaguo/fast-genetic-algorithm-for-id-0",
+    "title": "Fast Genetic Algorithm for ID 0",
+    "author": "colt",
+    "lastRunTime": "2024-12-24T02:05:52.157000",
+    "totalVotes": 25
+  },
+  {
+    "ref": "xiaomaguo/baseline-with-dedode-lightglue",
+    "title": "\ud83d\uddbcBaseline with dedode\ud83c\udfb5 + lightglue\ud83e\ude79",
+    "author": "colt",
+    "lastRunTime": "2024-04-02T09:12:59.540000",
+    "totalVotes": 28
+  },
+  {
+    "ref": "xiaomaguo/afac-tianchi",
+    "title": "AFAC-tianchi",
+    "author": "colt",
+    "lastRunTime": "2025-06-16T13:40:17.293000",
+    "totalVotes": 4
+  }
+]
