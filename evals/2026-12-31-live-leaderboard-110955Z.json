@@ -1,0 +1,56 @@
+{
+  "captured_utc": "2026-12-31T11:09:55Z",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "source": {
+    "leaderboard_command": "kaggle competitions leaderboard google-verifiable-quantum-circuit-compilation --download",
+    "submissions_command": "kaggle competitions submissions google-verifiable-quantum-circuit-compilation --format json",
+    "team_submissions_command": "kaggle competitions team-submissions 17349145 --format json",
+    "notebooks_command": "kaggle kernels list --competition google-verifiable-quantum-circuit-compilation --page-size 200 --sort-by dateRun --format json",
+    "snapshot_file": "google-verifiable-quantum-circuit-compilation-publicleaderboard-2026-12-31T11:09:55.csv",
+    "download_zip_sha256": "FAF87FEF56C5F1A7B306F9CBB50464ED5D6AF2D6573E4D68CEC9B45054A75056"
+  },
+  "ranked_team_count": 6152,
+  "leader": {
+    "rank": 1,
+    "team_id": 17180610,
+    "team": "Entangled Team",
+    "score": 38.57265,
+    "last_submission_utc": "2026-12-31T05:02:33Z"
+  },
+  "account_best": {
+    "team_id": 17349145,
+    "team": "AnhBaChaCu",
+    "members": ["accelra", "finnvnoi"],
+    "submission_id": 60762741,
+    "score": 34.03343,
+    "rank": 624,
+    "ranked_team_count": 6152,
+    "last_submission_utc": "2026-12-31T08:51:55Z",
+    "team_last_submission_utc": "2026-12-31T08:58:25Z"
+  },
+  "gap_to_leader": 4.53922,
+  "latest_personal_submission": {
+    "submission_id": 60762967,
+    "score": 33.98149,
+    "status": "COMPLETE"
+  },
+  "top10": [
+    {"rank": 1, "team_id": 17180610, "team": "Entangled Team", "score": 38.57265, "members": ["jackvd", "jsday96", "maciejsypetkowski", "tonylica", "yeoyunsianggeremie"]},
+    {"rank": 2, "team_id": 17600665, "team": "Cong Lu", "score": 37.68415, "members": ["congluml"]},
+    {"rank": 3, "team_id": 17182480, "team": "Z³C¹onverG¹ence", "score": 37.25066, "members": ["cudacoding", "guoqingu", "honganzhu", "shanzhong8", "yannan90"]},
+    {"rank": 4, "team_id": 17212718, "team": "Md Boktiar Mahbub Murad", "score": 37.16557, "members": ["mbmmurad"]},
+    {"rank": 5, "team_id": 17188282, "team": "VAGO Superposition", "score": 37.02372, "members": ["dariushennekeuser", "davidgolchinfar", "deepmount"]},
+    {"rank": 6, "team_id": 17234112, "team": "Yicheng/Taisei/Angus/Thembones", "score": 36.91755, "members": ["andrew60909", "danishlynxthembones", "taiseiu", "yichengguang"]},
+    {"rank": 7, "team_id": 17588315, "team": "insane in the m-brane", "score": 36.90830, "members": ["humesze"]},
+    {"rank": 8, "team_id": 17181535, "team": "Quantum agent", "score": 36.87934, "members": ["marisyn", "muran169633", "pengyan", "wscmisx", "yanzhou06"]},
+    {"rank": 9, "team_id": 17180426, "team": "Slow and Steady", "score": 36.82152, "members": ["masasato1999", "paritoshtripathi5", "ttyn4519", "yash9439"]},
+    {"rank": 10, "team_id": 17511510, "team": "Quantum Leap", "score": 36.73633, "members": ["mrmldjr", "orionch", "rasheeed", "williamwu88", "xiaomaguo"]}
+  ],
+  "public_notebook_member_scan": {
+    "members_source": "TeamMemberUserNames in this official leaderboard CSV",
+    "requested_page_size": 200,
+    "returned_count": 100,
+    "matched_top10_member_notebooks": [],
+    "caveat": "Kaggle CLI returned 100 notebook listings despite page-size 200; no match was found within those 100 newest linked public competition notebooks."
+  }
+}
