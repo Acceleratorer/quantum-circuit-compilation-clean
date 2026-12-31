@@ -1,6 +1,6 @@
 {
   "experiment": "exp348",
-  "decision": "SUBMITTED_PENDING",
+  "decision": "SUBMITTED_COMPLETE",
   "source_kernel": "ibrahimbamieh/vqcc-veritas-multi-salt-verified-circuit-compiler",
   "source_kernel_status": "COMPLETE",
   "archive_sha256": "ece2573cfb16b389de5cec400298febbbf828143f923040be299f1d39335ac7a",
@@ -10,7 +10,8 @@
   "pending_submission_ref": 60728995,
   "pending_submission_status_at_stage": "PENDING",
   "submission_ref": 60730552,
-  "submission_status": "PENDING",
+  "submission_status": "COMPLETE",
+  "public_score": 34.03312,
   "submission_date": "2026-12-30 17:47:32.843000",
   "changed_members": [
     "invsqrt.kmb",
@@ -80,7 +81,7 @@
     "submitted_after_parent_completed": true,
     "restricted_content_inspected": false
   },
-  "notes": "Candidate keeps the pinned DQI member and chemistry factorization. Relative to the exp343 archive, it replaces invsqrt.kmb and ten chemistry angle loaders; the official chemistry cost remains 242895129.49325058. Submitted to Kaggle as ref 60730552 after ref 60728995 completed at 34.03311; status was PENDING at the last poll.",
+  "notes": "Candidate keeps the pinned DQI member and chemistry factorization. Relative to the exp343 archive, it replaces invsqrt.kmb and ten chemistry angle loaders; the official chemistry cost remains 242895129.49325058. Kaggle ref 60730552 completed at public score 34.03312 after ref 60728995 completed at 34.03311.",
   "source_kernel_version": "V4 (notebook title; Kaggle kernel metadata has no separate version field)",
   "comparison_basis": {
     "parent_archive_sha256": "e3a4450e0ec1b731a34ca75f2d4a0646d01fdb35fae028cee349699a1f6cfc6c",
