@@ -1,0 +1,121 @@
+{
+  "experiment": "exp-392",
+  "status": "RESOURCE_SCREEN_ONLY_NO_ENCODER",
+  "field": "GF(2^12), polynomial modulus 0x1053",
+  "target": {
+    "four_symbol_prefix_bits": 48,
+    "complete_bm_state_bits": 78,
+    "live_syndrome_bank_bits": 840,
+    "information_floor_with_inplace_state": 870,
+    "workspace_budget_under_900_qubits": 30
+  },
+  "exact_native_primitive_measurements": [
+    {
+      "name": "gf12_mul_disjoint",
+      "description": "Clean XOR product with disjoint inputs and target.",
+      "qubits_high_water": 37,
+      "live_data_bits": 36,
+      "extra_qubits_high_water": 1,
+      "paid_toffolis": 42,
+      "operations": 1280
+    },
+    {
+      "name": "gf12_mul_overlapping_inputs",
+      "description": "Clean XOR square-like product with both inputs aliased.",
+      "qubits_high_water": 27,
+      "live_data_bits": 24,
+      "extra_qubits_high_water": 3,
+      "paid_toffolis": 42,
+      "operations": 1448
+    },
+    {
+      "name": "gf12_inverse",
+      "description": "Clean out-of-place inverse; returned target remains live.",
+      "qubits_high_water": 31,
+      "live_data_bits": 24,
+      "extra_qubits_high_water": 7,
+      "paid_toffolis": 66,
+      "operations": 1312
+    },
+    {
+      "name": "gf12_inverse_and_erase",
+      "description": "Out-of-place inverse followed by the repository phase-aware erasure.",
+      "qubits_high_water": 43,
+      "live_data_bits": 12,
+      "extra_qubits_high_water": 31,
+      "paid_toffolis": 111,
+      "operations": 2423
+    },
+    {
+      "name": "gf12_zero_flag_compute",
+      "description": "XOR [word == 0] into one clean flag; ladder uncomputed.",
+      "qubits_high_water": 23,
+      "live_data_bits": 13,
+      "extra_qubits_high_water": 10,
+      "paid_toffolis": 21,
+      "operations": 45
+    },
+    {
+      "name": "gf12_zero_flag_compute_uncompute",
+      "description": "Compute and erase one zero predicate with the same clean ladder.",
+      "qubits_high_water": 23,
+      "live_data_bits": 13,
+      "extra_qubits_high_water": 10,
+      "paid_toffolis": 42,
+      "operations": 90
+    },
+    {
+      "name": "controlled_word_xor",
+      "description": "One controlled XOR of a 12-bit word into a disjoint target.",
+      "qubits_high_water": 25,
+      "live_data_bits": 25,
+      "extra_qubits_high_water": 0,
+      "paid_toffolis": 12,
+      "operations": 12
+    },
+    {
+      "name": "controlled_word_swap",
+      "description": "Fredkin decomposition per bit: CX, CCX, CX.",
+      "qubits_high_water": 25,
+      "live_data_bits": 25,
+      "extra_qubits_high_water": 0,
+      "paid_toffolis": 12,
+      "operations": 36
+    }
+  ],
+  "existing_inplace_prefix_codec": {
+    "name": "exp381_pair_codec",
+    "qubits_high_water": 74,
+    "live_prefix_bits": 36,
+    "extra_qubits_high_water": 38,
+    "paid_toffolis": 237,
+    "interpretation": "Exact existing in-place prefix codec. It keeps all 36 data bits and uses 38 extra qubits, so it does not fit the 30-qubit scratch allowance of the Q=78 four-symbol state target."
+  },
+  "hand_counted_schedule_estimate": {
+    "status": "HEURISTIC_SUBTOTAL_NOT_A_CIRCUIT_COST",
+    "assumption": "Four BM rounds through S3: at most four field products in discrepancies, three ratio products, one nonconstant backup-coefficient product, three inverse calls, and four 12-bit zero-predicate computations with clean ladder uncompute.",
+    "cost_terms": {
+      "field_products": 8,
+      "field_product_toffolis_each": 42,
+      "inverse_calls": 3,
+      "inverse_toffolis_each": 66,
+      "separate_inverse_erasure_calls": 3,
+      "inverse_erasure_toffolis_each": 45,
+      "zero_predicate_calls": 4,
+      "zero_predicate_toffolis_each": 21,
+      "separate_predicate_uncompute_calls": 4,
+      "separate_predicate_uncompute_toffolis_each": 21
+    },
+    "arithmetic_and_zero_test_subtotal_toffolis": 618,
+    "subtotal_including_separate_cleanup_toffolis": 837,
+    "omitted_costs": [
+      "controlled updates to B, last discrepancy, linear complexity, and shift",
+      "workspace for live factors and old-C snapshots",
+      "cleanup or uncomputation of intermediate field values",
+      "the reversible overwrite schedule that maps 48 prefix bits to 78 state bits",
+      "full DQI recurrence, verifier behavior, and score impact"
+    ],
+    "interpretation": "The 618T subtotal counts inverse and predicate computes only. The 837T figure adds three separate 45T inverse erasures and four 21T predicate erasures. Both are planning signals only, neither is a proven upper bound or evidence that the encoder fits in 30 added qubits."
+  },
+  "conclusion": "The existing primitive library provides useful exact costs, but the repository has no demonstrated <=30-added-qubit in-place four-symbol BM-state encoder. This screen proves no impossibility and produces no score improvement."
+}

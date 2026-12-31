@@ -18,6 +18,11 @@ The exact DQI prefix check rejects dropping backup polynomial B: two prefixes wi
 
 An explicit seven-branch inverse reconstructs the four input symbols from the complete BM state after four steps. It proves the state map is injective over characteristic-two fields and establishes an in-place storage floor of **Q=870**, leaving 30 qubits below the cap. The implementation screen exhaustively checks all **69,904** prefixes over GF(2), GF(4), GF(8), and GF(16), plus **65,545** deterministic GF(2^12) prefixes. No reversible circuit or gate-cost reduction has been built. See the [experiment](../experiments/exp-391-bm-state-injectivity/README.md) and [result](../experiments/exp-391-bm-state-injectivity/result.json).
 
+## 2026-12-31 Exp-392 BM state encoder resource screen
+
+Existing Kickmix primitives measure 42T per field product, 66T per inverse, 21T per zero-flag compute, and 45T per inverse erasure. A rough four-symbol arithmetic subtotal is 618T before separate cleanup, or 837T if three inverse outputs and four predicate flags are each erased separately. The existing exact prefix codec uses 38 extra qubits, above the 30-qubit allowance. No four-symbol state encoder or impossibility proof was produced; these counts are planning estimates, not an encoder cost or score result. See the [experiment](../experiments/exp-392-dqi-state-encoder-resource-screen/README.md) and [receipt](2026-12-31-exp392-dqi-state-encoder-resource-screen.json).
+
+
 ## 2026-12-31 Exp-387 InvSqrt guard lifetime
 
 The exact Step-A check covers 3,133,452 legal inputs. Both guard bits remain nonzero and neither is an affine function of the stable Step-B data, so a free CNOT/X cleanup cannot release the extra width. See the [experiment](../experiments/exp-387-invsqrt-gA2-width-coSchedule/README.md) and [result](../experiments/exp-387-invsqrt-gA2-width-coSchedule/result.json).
