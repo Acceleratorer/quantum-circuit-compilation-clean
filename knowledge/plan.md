@@ -8,7 +8,7 @@ latest_audit: live 38.57265 leader; no public leader source found; DQI gate reba
 
 ## Objective
 
-Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03343 (ref 60762741); the 2026-12-31 12:17:05 UTC snapshot places AnhBaChaCu at 643 / 6,153 with leader 38.57265. Its archive provenance is not recorded here. Exp-350 completed at 33.98149 and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
+Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03343 (ref 60762741); the 2026-12-31 12:17:05 UTC snapshot places AnhBaChaCu at 643 / 6,152 ranked teams with leader 38.57265. Its archive provenance is not recorded here. Exp-350 completed at 33.98149 and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
 
 ## Current engineering gate
 
@@ -46,7 +46,7 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 - Exp-358 found that LightningV08's public 266-gate KMB rewrite targets a different 900-qubit circuit and is not directly applicable to the pinned Q=897 generator. The optimistic total-score effect is about 0.0409%; the direct port is closed. See the [exp-358 receipt](../evals/2026-12-31-exp358-lightningv08-kmb-rewrite-screen.json).
 - Exp-359 traced the public M15 zero-divisor concern against the pinned source. The active tail and cached-root paths use explicit zero-aware inverse flags and phase-aware cleanup; no matching unflagged path was found. This is a static audit, not a correctness proof or verifier run. See the [exp-359 receipt](../evals/2026-12-31-exp359-m15-zero-guard-audit.json).
 - Exp-360 screened the public Bezout-Schur v16 manifest. It reports a 305.012B default-salt DQI cost and 29 fewer static Toffolis, while the pinned source already has a Bezout lookahead. The direct port misses the 209.510B gate and lacks multi-draw reliability evidence. See the [exp-360 receipt](../evals/2026-12-31-exp360-bezout-schur-public-gate.json).
-- The 12:17:05 UTC leaderboard refresh retains the best score 34.03343 at rank 643 / 6,153; the leader remains 38.57265. See the [receipt](../evals/2026-12-31-live-leaderboard-121705Z.json).
+- The 12:17:05 UTC leaderboard refresh retains the best score 34.03343 at rank 643 / 6,152 ranked teams; the leader remains 38.57265. The CSV contains one unranked sample row. See the [receipt](../evals/2026-12-31-live-leaderboard-121705Z.json).
 - Kaggle Models API searches for VQCC and DQI terms returned one negative-result FeMoCo factorization model with no circuit or score; the DQI-specific query returned none. See the [model scan](../log/2026-12-31-kaggle-model-scan-123330Z.md).
 
 ## Reopen conditions

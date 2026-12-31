@@ -17,7 +17,7 @@ and [run log](../log/2026-12-31-name-correction-branch-audit.md).
 
 ## 2026-12-31 12:17:05 UTC leaderboard refresh
 
-AnhBaChaCu remains at **34.03343**, now rank **643 / 6,153**; Entangled Team remains first at **38.57265**. See the [receipt](2026-12-31-live-leaderboard-121705Z.json), [raw CSV](leaderboard-2026-12-31T121705Z.csv), and [run log](../log/2026-12-31-live-leaderboard-121705Z.md).
+AnhBaChaCu remains at **34.03343**, now rank **643 / 6,152 ranked teams**; Entangled Team remains first at **38.57265**. The raw CSV has one extra unranked sample row. See the [receipt](2026-12-31-live-leaderboard-121705Z.json), [raw CSV](leaderboard-2026-12-31T121705Z.csv), and [run log](../log/2026-12-31-live-leaderboard-121705Z.md).
 
 ## 2026-12-22 benign InvSqrt/Chemistry result
 

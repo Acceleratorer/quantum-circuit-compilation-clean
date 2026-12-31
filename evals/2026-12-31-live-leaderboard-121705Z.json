@@ -9,7 +9,9 @@
     "snapshot_file": "leaderboard-2026-12-31T121705Z.csv",
     "snapshot_csv_sha256": "4110c4fdf5457922b81f4c500b4382a7fe99b58df2c61ea200a1352c2db29897"
   },
-  "ranked_team_count": 6153,
+  "csv_row_count": 6153,
+  "ranked_team_count": 6152,
+  "unranked_sample_rows": 1,
   "leader": {
     "rank": 1,
     "team_id": 17180610,
@@ -28,12 +30,13 @@
     "members": ["accelra", "finnvnoi"],
     "score": 34.03343,
     "rank": 643,
-    "ranked_team_count": 6153,
+    "ranked_team_count": 6152,
     "last_submission_utc": "2026-12-31T08:58:25Z"
   },
   "gap_to_leader": 4.53922,
   "notes": [
-    "This refresh adds one ranked team versus the 11:09:55Z snapshot; the team's best score remains 34.03343.",
+    "The CSV includes one unranked sample row; 6152 teams are ranked.",
+    "The account rank changed from 624 to 643 while the best score and ranked-team count remained the same.",
     "The downloaded CSV stores leaderboard rows but does not include submission IDs."
   ]
 }
