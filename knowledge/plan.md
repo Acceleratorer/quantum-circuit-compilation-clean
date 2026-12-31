@@ -1,21 +1,24 @@
 ---
 id: plan
-updated: 2026-12-07
-direction: source_owned_dqi_near_rank1_gate
-status: no_active_build_waiting_for_new_quantified_source_lead
-latest_audit: exp-158 Atlas screen; no candidate clears 33.62521 or the source-owned DQI gate
+updated: 2026-12-31
+direction: source_owned_dqi_large_reduction
+status: public_exp350_pending; source_owned_build_waiting_for_quantified_lead
+latest_audit: live 38.57265 leader; no public leader source found; DQI gate rebased
 ---
 
 ## Objective
 
-Continue toward a prize-eligible Top-1 result. A leaderboard score from public compiled circuits is useful as a reference, but does not satisfy the source-owned generator requirement. The latest public leaderboard snapshot places the 33.62521 frontier around rank 127 of 4,302, 1.73582 points behind rank 1 at 35.36103. The best eligible source-owned submission remains exp-065 at 28.71611.
+Continue toward a prize-eligible Top-1 result. The latest confirmed public score is 34.03312 (exp-348); the 2026-12-31 09:09 UTC snapshot places AnhBaChaCu at 742 / 6,147 with leader 38.57265. Exp-350 is a pending public compiled-circuit probe and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
 
 ## Current engineering gate
 
-The retained source-owned decoder baseline is approximately Q=890 and 359,300.734 mean Toffolis. Re-scaling the fixed-component gate to the 2026-12-06 leader score 35.36103 gives the current common-R DQI target of about 253.390B, or about 266,620 mean Toffolis at Q=890 and fixed repetition factor. This is a derived tie target, not a measured leader component cost. The best current public DQI is 305.0268B and is not a source generator. Do not launch a large build until a source-owned algorithm has an explicit resource screen close to that gate.
+The official score is the geometric mean of the three reference-cost ratios. Holding the current non-DQI costs fixed, moving from 34.03312 to the observed leader score 38.57265 requires a DQI cost near 209.510B. At Q=900 and fixed R=1.1912604648, that is about 217,126 mean Toffolis. This is a score-equivalent DQI-only tie target, not a measured leader component cost; the leader may also have lower costs in the other tasks. The public exp-350 C43 manifest estimate is 305.017B with 25/48 sampled failure draws, far from this gate and without raw per-salt receipts. Do not launch a large source-owned build until a resource screen is close to the current gate.
 
 ## Latest evidence
 
+- Exp-350 uses public C43 DQI output and remains PENDING as ref 60762967. Its exact candidate archive and limitations are recorded in [the exp-350 receipt](../evals/2026-12-31-exp350/candidate.json); it is not source-owned.
+- The latest [leaderboard source scan](../literature/2026-12-31-leaderboard-source-scan.md) found no public kernel or model credibly tied to Entangled Team's 38.57265 result. Public notebook changes remain around 34.0335.
+- The C43 notebook starts from a compiled `dqi.kmb` hash absent from the tracked generator tree, so its byte-window patch is not currently an end-to-end source-owned generator.
 - Exp-136 (59271837) completed at 33.62172; exp-137 (59272114) completed at 33.62285. Both are public compiled-circuit archives, not eligible source-owned submissions.
 - Exp-148 refreshed the live leaderboard and rechecked the current public-kernel index. The newest archive/refit notebooks reuse known DQI hashes; no public kernel from rank 1's members exposed a new VQCC decoder.
 - Exp-154 terminalized the Goodpjw public archive at 33.62344; the chemistry micro-uplift was only +0.00003 over exp-151.
@@ -24,14 +27,14 @@ The retained source-owned decoder baseline is approximately Q=890 and 359,300.73
 - Exp-157 screened six late 2026-12-04 public kernels. They were baseline reproductions, historical low-score artifacts, or micro changes with no material portfolio gain; no submission was made.
 - Exp-158 screened the December QCC Circuit Atlas. The best 900-qubit static row is `bb9223cf385f`, but its public verifier cost is about 305.033B; no Atlas candidate clears the current baseline or source-owned gate.
 - Submissions 59446241 and 59457888 are complete at 33.62516 and 33.62521 respectively; they are public compiled-circuit references, not source-owned eligibility evidence.
-- The best public DQI remains about 20.38% above the source-owned common-R gate.
+- The exp-350 public DQI manifest estimate is 305.017B, about 45.6% above the current 209.510B fixed-other-components tie gate; it remains a compiled public artifact, not a source-owned generator.
 - Exp-145's newest public 33.62335 lead keeps the exact same DQI hash `3fb3bafb` and measured cost `306.423B`; its gain is chemistry weights only. See [exp-145](../experiments/exp-145/README.md).
 - Exp-147 screened eight DQI-related notebooks; the only published source-built point was about Q=892 and 0.40M mean Toffolis, above the gate. See [exp-147](../experiments/exp-147/README.md).
 - Recent bounded screens (exp-110 through exp-139) closed selector, rank, scan, and public-artifact leads without an admissible near-gate source construction.
 
 ## Reopen conditions
 
-1. A source-owned DQI design has a defensible resource estimate near 253.390B, including width, Toffolis, cleanup, and phase correctness; or
+1. A source-owned DQI design has a defensible resource estimate near 209.510B under the current fixed-other-components tie gate, including width, Toffolis, cleanup, and phase correctness; or
 2. New primary evidence supplies a materially better source-level construction or a verified Top-1 candidate that can be independently attributed and rebuilt.
 
 Then rebuild from source, run the official verifiers, record exact hashes and salts, compare the complete portfolio score, and only submit a distinct candidate with evidence of improvement.
