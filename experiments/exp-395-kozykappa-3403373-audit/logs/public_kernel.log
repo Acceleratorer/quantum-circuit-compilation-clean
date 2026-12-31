@@ -1,0 +1,47 @@
+[{"stream_name":"stderr","time":7.210558994,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.210610384,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.21061544,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.210618238,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.8637297870000005,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.863771534,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.863777584,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.863781718,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.245319169,"data":"/kaggle/input/notebooks/atakanaldemir/qcc-measure-early-fix-the-phase-later/submission.zip\n"}
+,{"stream_name":"stdout","time":19.01899589,"data":"Exact expected saving over V4 0.01171875\n"}
+,{"stream_name":"stdout","time":40.684120329,"data":"{'positive_inputs': 3133452, 'blocks': 48, 'live_after': ['b1504', 'b1505', 'b1507', 'b1508', 'b352', 'b399', 'b584', 'b610'], 'peak_condition_nodes': 20665, 'altered_controls_detected': 1}\n"}
+,{"stream_name":"stdout","time":45.51490357,"data":"Worst relative error at x = 957\n"}
+,{"stream_name":"stdout","time":45.51495476,"data":"Smallest margin in turns 2.4204875842363804e-12\n"}
+,{"stream_name":"stdout","time":46.468510732,"data":"310,764 CCX instructions in 24,208 runs\n"}
+,{"stream_name":"stdout","time":46.666804321,"data":"default invsqrt 58449.105803418315\n"}
+,{"stream_name":"stdout","time":49.740692776,"data":"default dqi 304318943118.0305\n"}
+,{"stream_name":"stdout","time":49.740732736,"data":"notebook-verification invsqrt 58449.088449529336\n"}
+,{"stream_name":"stdout","time":52.626723029,"data":"notebook-verification dqi 304319931606.0711\n"}
+,{"stream_name":"stdout","time":69.944320417,"data":"{'error_1': 0.01999999900000087, 'error_2': 0.019999999000016137, 'Lambda': 282.43164299541996, 'E_SOS': -22144.188248001, 'E_gap': 3.9148980009995284, 'lambda_eff': 46.86209259951303, 'gap_in_domain': True}\n"}
+,{"stream_name":"stdout","time":70.903743201,"data":"Packed residual 0.019999999000016123\n"}
+,{"stream_name":"stdout","time":71.06793048,"data":"Protect assignment [ 7 23] 2.392148784613468e-09\n"}
+,{"stream_name":"stdout","time":71.067990669,"data":"Protect assignment [ 7 14 23] 1.8000131598444602e-07\n"}
+,{"stream_name":"stdout","time":71.067997103,"data":"Protect assignment [51 73] 1.7999423773673584e-07\n"}
+,{"stream_name":"stdout","time":71.068002119,"data":"(np.float64(282.43164299541996), array([-9.79999718e-10, -9.79983877e-10,  8.99983207e-10, -4.76078512e-08,\n"}
+,{"stream_name":"stdout","time":71.068007257,"data":"        1.30001316e-07,  1.29994238e-07]))\n"}
+,{"stream_name":"stdout","time":71.299969142,"data":"0 -4.788627734342299e-07 [-1.33493792e-16 -1.55325952e-17  3.81999461e-14  8.65988337e-14\n"}
+,{"stream_name":"stdout","time":71.300015138,"data":"  1.45281059e-13  1.35475257e-11] 0.02700192720020929\n"}
+,{"stream_name":"stdout","time":71.353670025,"data":"0 282.4316425165572 [-1.33493792e-16 -1.55325952e-17  3.81999461e-14  8.65988337e-14\n"}
+,{"stream_name":"stdout","time":71.353716692,"data":"  1.45281059e-13  1.35475257e-11] 0.023536884120311147 0\n"}
+,{"stream_name":"stdout","time":77.991409766,"data":"50 282.43164251543203 [ 2.44675926e-16 -1.65480742e-18 -7.54868916e-14  7.38451467e-14\n"}
+,{"stream_name":"stdout","time":77.991471968,"data":" -1.39845030e-13  2.17895646e-14] 0.0025116931621873115 0\n"}
+,{"stream_name":"stdout","time":86.864978574,"data":"{'error_1': 0.01999999998000018, 'error_2': 0.019999999979999957, 'Lambda': 282.4316425153812, 'E_SOS': -22144.1882480001, 'E_gap': 3.9148980001009477, 'lambda_eff': 46.86209255406964, 'gap_in_domain': True}\n"}
+,{"stream_name":"stdout","time":159.59017136,"data":"Loader operations saved 59247\n"}
+,{"stream_name":"stdout","time":159.590209839,"data":"Chemistry PASS 242895129.74086997 → 242895129.50532824\n"}
+,{"stream_name":"stdout","time":159.590216727,"data":"Estimated change at 34.03373 assuming identical other costs 1.1001134347641272e-08\n"}
+,{"stream_name":"stdout","time":159.676896669,"data":"Local panel estimate 34.03364579632862\n"}
+,{"stream_name":"stdout","time":159.676930706,"data":"Local panel estimate 34.03361231533496\n"}
+,{"stream_name":"stdout","time":159.676936898,"data":"Submission archive validated. Kaggle evaluates separately.\n"}
+,{"stream_name":"stderr","time":162.849715839,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":162.849752627,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":163.005609023,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":163.005650851,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":163.896538042,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":164.006178447,"data":"[NbConvertApp] Writing 203284 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":167.03050239,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":167.939160094,"data":"[NbConvertApp] Writing 707222 bytes to __results__.html\n"}
+]

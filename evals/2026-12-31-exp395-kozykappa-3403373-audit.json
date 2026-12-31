@@ -1,0 +1,138 @@
+{
+  "experiment": "exp-395-kozykappa-3403373-audit",
+  "source": "https://www.kaggle.com/code/kozykappa/34-03373-reducing-chemistry-instructions",
+  "output_run_utc": "2026-12-31T21:32:00Z",
+  "baseline": {
+    "submission_ref": 60773620,
+    "score": 34.03365,
+    "archive_sha256": "d3e4d4cf749f30a4073b5940f928081d10466010dcaeace1731f0dc13e4cfd38",
+    "archive_members": 18,
+    "zip_crc_pass": true
+  },
+  "candidate": {
+    "archive_sha256": "cc34fff42da2d3b5b55734141f3872f676cb24529815a247a138c27673b5a354",
+    "archive_members": 18,
+    "zip_crc_pass": true,
+    "local_panel_score_estimates": [
+      34.03364579632862,
+      34.03361231533496
+    ],
+    "kaggle_score": null,
+    "submitted": false
+  },
+  "member_comparison": {
+    "same_names": true,
+    "unchanged_members": [
+      "dqi.kmb"
+    ],
+    "changed_member_count": 17,
+    "changed_members": {
+      "dfthcsos/angle_k_0.kmb": {
+        "baseline_sha256": "499d107f832bd89cc1600217d8bd3accebe5e43799250d9bcd3d065b26b8ad18",
+        "candidate_sha256": "f87a401cefd7c3c3c1ebf4c4dd7050fae9c2bcd0af7ca72f2fe86b936a8fdd9a"
+      },
+      "dfthcsos/angle_k_1.kmb": {
+        "baseline_sha256": "aeff5ef76e1cefe137b1d1081cd9e3c030fa5e1dd9dbc72b19217f31d3467700",
+        "candidate_sha256": "fada5c4a32da54128e20434bc1017e5cfc980d46e342a7ba88371e8715f7c5e3"
+      },
+      "dfthcsos/angle_k_10.kmb": {
+        "baseline_sha256": "7101961ed30bb8242e2f45f5cc366c7758c34515397a97cc7ebb57e374ed16ca",
+        "candidate_sha256": "7e2ebd332d7c1002451260ae38bbae143aa2eb7981898d3edd15a85f67fd3a36"
+      },
+      "dfthcsos/angle_k_11.kmb": {
+        "baseline_sha256": "64e1e316a76a79494dcc4f23f4ad069576a37c00ed477b58b3e38789cf87566b",
+        "candidate_sha256": "6ade936280bf09d990c59d5c7f18d02bc43ad7b62f235e1c14675679f18bdb7f"
+      },
+      "dfthcsos/angle_k_12.kmb": {
+        "baseline_sha256": "4cd948aa7dda782b691994a139e5c673eb3836a7f25093529e8c5893a7998add",
+        "candidate_sha256": "7cb042a18b5f2012607bf8cd9f11892a21f54afdb658e2d10c299a306d8e9dec"
+      },
+      "dfthcsos/angle_k_13.kmb": {
+        "baseline_sha256": "4499c752f8763bc3763884e1f1b45e164b37e21f9c09e991115714a7dd29e646",
+        "candidate_sha256": "ec538bc5ccd1caaa8da9958f552fec414b4196abec6d0c8318743b6f18f7bd29"
+      },
+      "dfthcsos/angle_k_14.kmb": {
+        "baseline_sha256": "f8107e41c6971774f269ed8f5a212625013cb22d42a8531af4e291c2a0f55d7b",
+        "candidate_sha256": "5eff004fa81671d747df22e829ee26eba80314167650bcc64066b488ae783a52"
+      },
+      "dfthcsos/angle_k_2.kmb": {
+        "baseline_sha256": "80437d81dc39bbc3f489a44a5cbc3222b2b4d851c12336fc10b68b00d42d66ac",
+        "candidate_sha256": "fb62d0caa9aefa386d0903c8e970a87dd62dffc6b4dbe44dcc2c016f6a6796d4"
+      },
+      "dfthcsos/angle_k_3.kmb": {
+        "baseline_sha256": "5495b3026d5d45b6a3df4f3365481bd7cddbb7d6283ccf7fe310e0f3aebd5312",
+        "candidate_sha256": "457b1cc7c3a45abfcbd3dff8ea1600585f043508c0ffc923ddecd52ca145f712"
+      },
+      "dfthcsos/angle_k_4.kmb": {
+        "baseline_sha256": "d151aee42075a79200d7ca4b047d2002e4fe66ce2df5ae0e51253ec12a65e8e3",
+        "candidate_sha256": "61ae5994d87a6ac47526dbd2ff5fae33872d27edcf93180ed0d2bedb097996d0"
+      },
+      "dfthcsos/angle_k_5.kmb": {
+        "baseline_sha256": "c248d61ee6952395ac42bb54fcd3f00f33a240ae9f7d8bb52f8a7b1185696fe5",
+        "candidate_sha256": "28f21afa73977944d9a56e80fbc74daa9d8dde16e6043b8b5be3c3578842cbf2"
+      },
+      "dfthcsos/angle_k_6.kmb": {
+        "baseline_sha256": "98bf2fc4a51e8dd2c6d8072461a322320c2b33c4713a05796e38104ecd97a473",
+        "candidate_sha256": "b74f000353e0e4bb1c715210d7a4a481d836c832a187b9457c0836bf83700987"
+      },
+      "dfthcsos/angle_k_7.kmb": {
+        "baseline_sha256": "a649e120d943084d6fadcea8ab731dd9445adabbcfe7f3f18a3d1824a102ecd8",
+        "candidate_sha256": "346960611e3f8982ee3dc6be2c1ceee2e3e93ceb564527558e0c6420ec60c250"
+      },
+      "dfthcsos/angle_k_8.kmb": {
+        "baseline_sha256": "c2e8a990d5ee590526816a6137844697fa7edec937f41f377f0f407ec7b16694",
+        "candidate_sha256": "55e0b290951fa07099a54a0633ab0b01160ef9b7f24c52869696744cfe775208"
+      },
+      "dfthcsos/angle_k_9.kmb": {
+        "baseline_sha256": "39df1ea74475f38d855448672ecd0f42b2449a0dfe5791a2d668a07a2c446c13",
+        "candidate_sha256": "ccf3dc9663f034d008100a2a95a3b6d48d0c4fcdb2a90fc28142a03cf303deb5"
+      },
+      "dfthcsos/submission.npz": {
+        "baseline_sha256": "0fd9ad9c1d4ad2d4a29a2347d23c9231e0cbb806f90de6d29512e3166f3d3881",
+        "candidate_sha256": "5a0f9d21f3820aed8e7702e4fe5db254dfc648da1809e1f6346ec19e4a31f929"
+      },
+      "invsqrt.kmb": {
+        "baseline_sha256": "1cfa2a721d0c22676dfacfcb7e72eb68e003c2a398308d2e90f82ad2a2f49e3f",
+        "candidate_sha256": "c821176aab85ad06070ca202c02bc91e0e0747f5c20cdcd89730e6c2b361481e"
+      }
+    },
+    "candidate_dqi_sha256": "0ace79afe56467951eb891743bb7fe2946393da5f4d7aefb32f8e48a600d83fe",
+    "candidate_invsqrt_sha256": "c821176aab85ad06070ca202c02bc91e0e0747f5c20cdcd89730e6c2b361481e",
+    "candidate_chemistry_weights_sha256": "5a0f9d21f3820aed8e7702e4fe5db254dfc648da1809e1f6346ec19e4a31f929",
+    "candidate_chemistry_verifier_canonical_sha256": "c79804bc6fdda3a63bf3ff33b46ede5ac6141a77d19b8e0d6d2f9034c825c75e"
+  },
+  "component_receipts": {
+    "invsqrt_pass_shots": 200540928,
+    "invsqrt_all_receipts_pass": true,
+    "dqi_pass_shots_per_receipt": 102400,
+    "dqi_all_receipts_pass": true,
+    "chemistry_pass_shots": 78016,
+    "chemistry_score_before": 242895129.74086997,
+    "chemistry_score_after": 242895129.50532824,
+    "chemistry_cost_improvement": 0.23554173111915588,
+    "chemistry_canonical_digest": "c79804bc6fdda3a63bf3ff33b46ede5ac6141a77d19b8e0d6d2f9034c825c75e"
+  },
+  "official_verification": {
+    "local_dfthcsos": {
+      "verifier": "tmp/competition_data_refresh/verifiers/dfthcsos/verify.py",
+      "verifier_sha256": "0775be7a528922367caebe9e4d051d6199811f1aefeaa4b793eaaa4621b8ec9d",
+      "command": "python dfthcsos/verify.py <candidate-extracted>/dfthcsos",
+      "working_directory": "tmp/competition_data_refresh/verifiers",
+      "stdout_file": "experiments/exp-395-kozykappa-3403373-audit/logs/local_dfthcsos_candidate.json",
+      "status": "PASS",
+      "verified_shots": 78016,
+      "score": 242895129.50532824,
+      "submission_sha256": "c79804bc6fdda3a63bf3ff33b46ede5ac6141a77d19b8e0d6d2f9034c825c75e"
+    },
+    "carried_invsqrt_and_dqi": {
+      "evidence_file": "experiments/exp-395-kozykappa-3403373-audit/logs/carry_audit.json",
+      "evidence_sha256": "5c3f9012fb6e335a1e44bcde3cc88a7d99110468fb17ecaf5da1f4ea68f840bb",
+      "invsqrt_verifier_sha256": "ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a",
+      "dqi_verifier_sha256": "f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65",
+      "locally_rerun": false,
+      "reason": "The candidate archive carries two full-shot PASS receipts for each byte-identified circuit; the local Windows verifier path is serial because the official workers require fork."
+    }
+  },
+  "decision": "NO_SUBMISSION_SCORE_NOT_BEATEN",
+  "reason": "The output has no Kaggle score. Its local panel estimates round to the existing 34.03365 or lower, and the candidate changes multiple public components; no verified board improvement is established."
+}
