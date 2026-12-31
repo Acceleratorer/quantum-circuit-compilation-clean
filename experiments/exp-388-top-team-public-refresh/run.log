@@ -1,0 +1,37 @@
+receipt_id=exp388-top-team-public-refresh-20261231T202108Z
+collected_at_utc=2026-12-31T20:21:08Z
+kaggle_cli_version=2.2.5
+
+Read-only leaderboard refresh:
+- `kaggle competitions leaderboard google-verifiable-quantum-circuit-compilation --download --path <exp-388> --quiet`
+- `kaggle competitions leaderboard google-verifiable-quantum-circuit-compilation --show --page-size 10 --format json`
+- Full archive entry timestamp: 2026-12-31T20:05:52Z; 6,180 CSV rows.
+- A second full download has entry timestamp 2026-12-31T20:20:46Z; it also contains 6,180 rows and keeps Entangled Team at rank 1 with 38.57265.
+- Live top-10 response agrees: Entangled Team 38.57265, Cong Lu 37.68415, Z³C¹onverG¹ence 37.44022.
+- Entangled Team remains rank 1 with the same five members recorded in Exp-371.
+- AnhBaChaCu (team 17349145) is rank 525 at 34.03365 with 120 submissions in the 20:05:52Z CSV, then rank 526 at the same score and submission count in the 20:20:46Z CSV.
+
+Read-only public artifact queries:
+- `kaggle kernels list --competition google-verifiable-quantum-circuit-compilation --page-size 100 --sort-by dateRun --format json`
+- For each of `jackvd`, `jsday96`, `maciejsypetkowski`, `tonylica`, and `yeoyunsianggeremie`:
+  - `kaggle kernels list --user <member> --page-size 100 --format json`
+  - `kaggle datasets list --user <member> --page-size 100 --format json`
+  - `kaggle models list --owner <member> --page-size 100 --format json`
+- Owner inventories returned at most 49 items per surface. The only surfaced VQCC artifact is Tony Li's older `quantum-ai-32-85306-ready` notebook and its two datasets.
+
+Read-only discussion queries:
+- `kaggle competitions topics list google-verifiable-quantum-circuit-compilation --sort-by new --format json`
+- `kaggle competitions topics list google-verifiable-quantum-circuit-compilation --sort-by new --page-token 2 --format json`
+- `kaggle competitions topics list google-verifiable-quantum-circuit-compilation --sort-by active --format json`
+- `kaggle competitions topics list google-verifiable-quantum-circuit-compilation --sort-by active --page-token 2 --format json`
+- `kaggle competitions topics show google-verifiable-quantum-circuit-compilation 775247 --format json`
+- `kaggle competitions topics show google-verifiable-quantum-circuit-compilation 772899 --format json`
+- `kaggle competitions topics show google-verifiable-quantum-circuit-compilation 772707 --format json`
+- The Dec 31 and Dec 26 leaderboard-mentioning threads had no comments. No fetched discussion supplied a leader component or verifier receipt.
+
+Operational note:
+- The installed CLI printed an outdated-version warning (2.2.5; 2.2.6 available). No software was upgraded.
+- The first owner-query attempt included `-q`, which those `list` commands do not support. Those error outputs were replaced by the successful queries above; no result from the failed attempt was used.
+- Kaggle's raw responses are retained under ignored `snapshots/` and `topics/`. `source_manifest.sha256` hashes the captures.
+
+No external notebook was executed. No private submission was accessed. No verifier or submission command was run.

@@ -1,0 +1,168 @@
+{
+  "receipt_id": "exp388-top-team-public-refresh-20261231T202108Z",
+  "created_at_utc": "2026-12-31T20:21:08Z",
+  "kind": "public_artifact_search_refresh",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "scope": {
+    "leader_team_id": "17180610",
+    "surfaces": [
+      "full public leaderboard",
+      "live public leaderboard top 10",
+      "latest 100 competition kernels",
+      "public kernels, datasets, and models for each leader member",
+      "new and active discussion topics, first two pages"
+    ],
+    "read_only": true
+  },
+  "leaderboard": {
+    "full_snapshot_archive": "snapshots/google-verifiable-quantum-circuit-compilation.zip",
+    "snapshot_csv_entry": "google-verifiable-quantum-circuit-compilation-publicleaderboard-2026-12-31T20:05:52.csv",
+    "team_rows": 6180,
+    "later_full_snapshot": {
+      "archive": "snapshots/leaderboard-live-20261231T2020Z/google-verifiable-quantum-circuit-compilation.zip",
+      "csv_entry": "google-verifiable-quantum-circuit-compilation-publicleaderboard-2026-12-31T20:20:46.csv",
+      "team_rows": 6180,
+      "leader_rank": 1,
+      "leader_score": 38.57265
+    },
+    "top_team": {
+      "rank": 1,
+      "team_id": "17180610",
+      "name": "Entangled Team",
+      "score": 38.57265,
+      "last_submission_utc": "2026-12-31T05:02:33Z",
+      "members": [
+        "jackvd",
+        "jsday96",
+        "maciejsypetkowski",
+        "tonylica",
+        "yeoyunsianggeremie"
+      ]
+    },
+    "second": {
+      "rank": 2,
+      "name": "Cong Lu",
+      "score": 37.68415
+    },
+    "third": {
+      "rank": 3,
+      "name": "Z³C¹onverG¹ence",
+      "score": 37.44022
+    },
+    "teams_over_score_38": 1,
+    "live_top10_response": "snapshots/leaderboard-top10-live.json",
+    "live_top10_agrees_with_full_snapshot": true,
+    "own_team_observation_history": [
+      {
+        "snapshot_utc": "2026-12-31T20:05:52Z",
+        "rank": 525,
+        "score": 34.03365,
+        "submission_count": 120
+      },
+      {
+        "snapshot_utc": "2026-12-31T20:20:46Z",
+        "rank": 526,
+        "score": 34.03365,
+        "submission_count": 120
+      }
+    ],
+    "own_team_context_latest": {
+      "rank": 526,
+      "team_id": "17349145",
+      "name": "AnhBaChaCu",
+      "score": 34.03365,
+      "submission_count": 120,
+      "members": ["accelra", "finnvnoi"]
+    }
+  },
+  "competition_kernel_listing": {
+    "path": "snapshots/competition-kernels-dateRun.json",
+    "rows": 100,
+    "sort": "dateRun",
+    "newest": {
+      "ref": "mzishran/vqcc-bdd-qrom-elbow-ccx-compiler",
+      "title": "VQCC : BDD-QROM & Elbow CCX Compiler",
+      "author": "Mirza Ishran",
+      "last_run_utc": "2026-12-31T20:00:50.297Z"
+    },
+    "leader_member_refs_in_listing": 0
+  },
+  "owner_search": {
+    "raw_inventory_dir": "snapshots/owner-inventories",
+    "member_results": {
+      "jackvd": {
+        "kernels": "Not found",
+        "datasets": "No datasets found",
+        "models": "No models found",
+        "vqcc_artifact": null
+      },
+      "jsday96": {
+        "kernel_count": 4,
+        "dataset_count": 20,
+        "model_count": 2,
+        "vqcc_artifact": null
+      },
+      "maciejsypetkowski": {
+        "kernels": "Not found",
+        "datasets": "No datasets found",
+        "models": "No models found",
+        "vqcc_artifact": null
+      },
+      "tonylica": {
+        "kernel_count": 30,
+        "dataset_count": 13,
+        "model_count": "No models found",
+        "vqcc_artifact": {
+          "ref": "tonylica/quantum-ai-32-85306-ready",
+          "last_run_utc": "2026-11-21T00:32:25.477Z",
+          "release_score_label": 32.85306,
+          "official_verifier_receipt_in_saved_output": false,
+          "dqi_member_sha256": "4b5721411adc239f61fc11c773a2358b75dfe7cb15586efae4f0459c77d77e52"
+        }
+      },
+      "yeoyunsianggeremie": {
+        "kernel_count": 49,
+        "dataset_count": 20,
+        "model_count": 28,
+        "vqcc_artifact": null
+      }
+    }
+  },
+  "discussion_search": {
+    "raw_topic_lists": [
+      "topics/new-page1.json",
+      "topics/new-page2.json",
+      "topics/active-page1.json",
+      "topics/active-page2.json"
+    ],
+    "inspected_threads": [
+      {
+        "id": 775247,
+        "title": "RezOps Briefing: three DQI picks in a day take the public best to 34.03365, and Entangled Team reaches 38.57 — 2026-12-31",
+        "author": "manwithacat",
+        "comments": 0
+      },
+      {
+        "id": 772899,
+        "title": "RezOps Briefing: Entangled Team passes 38, an invsqrt edit lifts the public best to 33.96825, and a forum post explains the rare DQI failures — 2026-12-26",
+        "author": "manwithacat",
+        "comments": 0
+      },
+      {
+        "id": 772707,
+        "title": "VQCC notebook families and score contributions across 1,018 public notebooks",
+        "author": "Gatekeeper",
+        "comments": 1,
+        "leader_component_or_verifier_receipt": false
+      }
+    ]
+  },
+  "assessment": {
+    "new_score_improving_top_team_artifact_found": false,
+    "leader_score_changed_since_exp371": false,
+    "private_submission_accessed": false,
+    "external_notebook_executed": false,
+    "local_verifier_run": false,
+    "submission_made": false
+  }
+}

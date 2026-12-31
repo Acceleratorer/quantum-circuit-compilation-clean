@@ -1,0 +1,93 @@
+{
+  "experiment": "exp-390",
+  "status": "PARTIAL_STATE_REJECTED_FULL_STATE_OPEN",
+  "scope": "four-symbol prefix history-code transition and exact counterexample to dropping B from the BM state; no four-symbol BM-state compressor or circuit",
+  "history_code": {
+    "code": "(S0, S1/S0, S2, S3) when S0!=0; (0, S1, S2, S3) when S0=0",
+    "inverse": "(a, a*r, t, u) when a!=0; (0, r, t, u) when a=0",
+    "proof": "The pair multiplier is nonzero in both branches; decode_prefix4 is the exact inverse. Appending S4 therefore preserves the full five-symbol history and permits the BM model to recompute the next state.",
+    "gf4_exhaustive_five_symbol_transitions": 1024,
+    "gf2_12_deterministic_five_symbol_transitions": 261,
+    "roundtrip_and_recomputed_transition_checks_pass": true,
+    "resource_context": {
+      "full_70_symbol_bank_qubits": 840,
+      "exp379_four_word_codec_Q": 86,
+      "codec_workspace_qubits": 38,
+      "history_code_peak_Q_in_full_bank": 878,
+      "cap": 900,
+      "headroom": 22,
+      "interpretation": "This is an invertible history code, not a stored BM state; the Q count does not establish a Toffoli saving or a cheap BM transition."
+    }
+  },
+  "counterexample": {
+    "field": "GF(2^12), polynomial modulus 0x1053",
+    "prefix_a": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "prefix_b": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "shared_projection_without_backup": {
+      "C": [
+        1,
+        1
+      ],
+      "L": 2,
+      "shift": 2,
+      "last_discrepancy": 1
+    },
+    "backup_a": [],
+    "backup_b": [
+      1
+    ],
+    "common_next_symbol_S4": 0,
+    "next_discrepancies": [
+      0,
+      1
+    ],
+    "next_states": [
+      {
+        "C": [
+          1,
+          1
+        ],
+        "B": [],
+        "L": 2,
+        "shift": 3,
+        "last_discrepancy": 1
+      },
+      {
+        "C": [
+          1,
+          0,
+          1
+        ],
+        "B": [
+          1,
+          1
+        ],
+        "L": 3,
+        "shift": 1,
+        "last_discrepancy": 1
+      }
+    ],
+    "conclusion": "C,L,shift,last-discrepancy without B is not continuation-sufficient once raw history is discarded."
+  },
+  "full_state_resource_bounds": {
+    "complete_state_bits": 78,
+    "separate_output_floor_Q": 918,
+    "separate_output_over_cap": 18,
+    "conditional_inplace_floor_Q_if_prefix_state_map_is_injective": 870,
+    "conditional_inplace_headroom_before_arithmetic_workspace": 30,
+    "full_field_injectivity_proven": false,
+    "full_field_injectivity_context": "exp-379 has exhaustive GF(4) length-four injectivity and 256 deterministic GF(2^12) samples only",
+    "conclusion": "The 918-qubit separate-output floor is not a universal lower bound if the 48 consumed input bits can be overwritten injectively. The conditional 870-qubit floor leaves only 30 workspace qubits, and no such four-symbol state encoder has been constructed or proven injective over GF(2^12)."
+  },
+  "decision": "Reject the B-free partial projection as a continuation state. The known 48-bit history code fits the cap but does not demonstrate a compact BM-state transition or a score-changing gate reduction. The full 78-bit state remains open under a conditional in-place floor of 870 qubits."
+}

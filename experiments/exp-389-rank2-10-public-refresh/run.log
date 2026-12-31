@@ -1,0 +1,19 @@
+2026-12-31 UTC
+
+Leaderboard retrieval:
+  kaggle competitions leaderboard google-verifiable-quantum-circuit-compilation --download --path <snapshot-directory> --quiet
+  Kaggle CSV archive member timestamp: 2026-12-31T20:21:18Z
+  Archive rows: 6,180; selected ranks: 2–10
+
+Owner inventory refresh window: 2026-12-31T20:24:38Z through 2026-12-31T20:30:50Z
+For each of the 29 distinct usernames in current ranks 2–10, queried:
+  kaggle kernels list --user <username> --page-size 100 --format json
+  kaggle datasets list --user <username> --page-size 100 --format json
+  kaggle models list --owner <username> --page-size 100 --format json
+
+87 read-only responses were captured and compared by item ref and lastUpdated
+against exp-376's Cong Lu inventory and exp-377's full owner inventories.
+Result: 0 new or updated public items; 39 responses contained public item lists,
+48 explicitly returned no public items, and 0 responses were unparsed.
+
+No dataset/circuit payloads were downloaded. No verifier or Kaggle submission ran.

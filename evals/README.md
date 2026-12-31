@@ -2,6 +2,22 @@
 
 This directory separates local verifier estimates from Kaggle results.
 
+## 2026-12-31 20:20:46 UTC leaderboard refresh
+
+Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The full Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **526 / 6,180 ranked teams**; Entangled Team remains first at **38.57265**, a **4.53900** gap. The preceding 20:05:52 UTC snapshot showed rank 525 at the same score. See the [Exp-388 receipt](../experiments/exp-388-top-team-public-refresh/eval_receipt.json), [audit](../experiments/exp-388-top-team-public-refresh/audit.md), and [run log](../experiments/exp-388-top-team-public-refresh/run.log).
+
+## 2026-12-31 Exp-389 ranks 2–10 public-source refresh
+
+The 20:21:18 UTC snapshot records ranks 2–10. Refreshing 87 kernels, dataset, and model owner listings found zero new or updated artifacts compared with Exp-376/377. The only relevant sources remain the old rank-6 and rank-9 milestones. See the [Exp-389 receipt](../experiments/exp-389-rank2-10-public-refresh/eval_receipt.json), [audit](../experiments/exp-389-rank2-10-public-refresh/README.md), and [run log](../experiments/exp-389-rank2-10-public-refresh/run.log).
+
+## 2026-12-31 Exp-390 four-symbol BM prefix screen
+
+The exact DQI prefix check rejects dropping backup polynomial B: two prefixes with the same C, L, shift, and last discrepancy produce different next discrepancies for the same symbol. A 48-bit history code fits at Q=878, but it is not a BM-state transition and shows no gate savings. See the [Exp-390 receipt](2026-12-31-exp390-bm-prefix-extension.json) and [experiment](../experiments/exp-390-bm-prefix-extension/README.md).
+
+## 2026-12-31 Exp-387 InvSqrt guard lifetime
+
+The exact Step-A check covers 3,133,452 legal inputs. Both guard bits remain nonzero and neither is an affine function of the stable Step-B data, so a free CNOT/X cleanup cannot release the extra width. See the [experiment](../experiments/exp-387-invsqrt-gA2-width-coSchedule/README.md) and [result](../experiments/exp-387-invsqrt-gA2-width-coSchedule/result.json).
+
 ## 2026-12-31 19:33:40 UTC leaderboard
 
 Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **520 / 6,178 ranked teams**; Entangled Team leads at **38.57265**, a **4.53900** gap. See the [leaderboard receipt](2026-12-31-live-leaderboard-193340Z.json), [raw CSV](leaderboard-2026-12-31T193340Z.csv), and [run log](../log/2026-12-31-leaderboard-193340Z.md).
