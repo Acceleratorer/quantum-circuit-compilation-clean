@@ -1,3 +1,6 @@
+## 2026-12-31 22:54:29 UTC leaderboard refresh
+
+Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **576 / 6,184 ranked teams**; Entangled Team remains first at **38.57265**, a **4.53900** gap. No new submission beat the team best. See the [snapshot receipt](2026-12-31-live-leaderboard-225429Z.json), [raw CSV](leaderboard-2026-12-31T225429Z.csv), and [run log](../log/2026-12-31-leaderboard-225429Z.md).
 # Evaluation snapshots
 
 This directory separates local verifier estimates from Kaggle results.
