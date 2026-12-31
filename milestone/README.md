@@ -7,3 +7,5 @@ Latest confirmed team score: **34.03343**, ref `60762741`; its exact archive is 
 Latest source-owned rank-1 gate: [2026-12-31 Top-1 rebase](2026-12-31-top1-rebase.md). With the current leaderboard and other component costs fixed, the score-equivalent DQI target is 209.510B, about 217,126 mean Toffolis at Q=900 and fixed R.
 
 Latest audit: [2026-12-31 leaderboard source scan](../literature/2026-12-31-leaderboard-source-scan.md). No public kernel or model credibly tied to the current leader surfaced; source-owned work remains the active path.
+
+Exp-358 closed a direct public KMB rewrite port, and exp-359 found explicit zero-aware inverse flags in the active DQI paths (static audit only). See the [Top-1 rebase](2026-12-31-top1-rebase.md) for both gates.

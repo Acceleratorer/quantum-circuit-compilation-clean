@@ -1,0 +1,53 @@
+{
+  "experiment": "exp-359",
+  "checked_utc": "2026-12-31",
+  "status": "CLOSED_NO_MATCHING_UNFLAGGED_PATH_FOUND",
+  "public_report": {
+    "discussion": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/772837",
+    "reported_decoder": "M15-family compiled DQI decoder with transformed GF(2^24) inputs",
+    "reported_risk": "Some transformed inverse inputs are zero and trigger unflagged value errors.",
+    "reported_draw_estimate": "About 0.6 failures per 102400-shot run; related files were clean in 38-46% of a 48-draw sweep.",
+    "verified_for_tracked_source": false
+  },
+  "active_source": {
+    "entrypoint": "src/dqi/generate.py",
+    "decoder": "src/dqi/pro_q2_897/final_decoder/decode.py",
+    "expected_output_sha256": "b3354f60e459dcebe67910363e96498f8bb0aa7f699bc016ef962015c3732fd6",
+    "qubits": 897
+  },
+  "traced_paths": [
+    {
+      "source": "src/dqi/pro_q2_897/final_decoder/decode.py",
+      "path": "tail_finish -> guarded.inverse_zero -> guarded.erase",
+      "finding": "The zero flag controls tail correction and masked updates, then participates in inverse cleanup."
+    },
+    {
+      "source": "src/dqi/pro_q2_897/final_decoder/conversion.py",
+      "path": "look_root_cached -> old.inverse_zero -> cached_root_action -> erase_product_zero",
+      "finding": "The zero flag is passed into the root action and the zero-case product is erased explicitly."
+    },
+    {
+      "source": "src/dqi/pro_q2_897/exp/inverse12_escape/zero1.py",
+      "path": "inverse_zero -> inverse_apply_safe -> erase",
+      "finding": "The helper returns a zero flag; the caller conditions the action and performs phase-aware cleanup."
+    },
+    {
+      "source": "src/dqi/pro_q2_897/exp/arithmetic/division.py",
+      "path": "divide_zero",
+      "finding": "A separate zero-aware division path exists; the cheaper divide_preserving_factor documents the precondition x=0 when y=0."
+    }
+  ],
+  "decision": "Do not port the public M15 zero-safe patch into the tracked decoder. The inspected active paths already use explicit zero flags, and the reported compiled-circuit transform does not match this source.",
+  "limitations": [
+    "This was a static source trace, not a full-circuit proof.",
+    "No build, test suite, official verifier, or private-draw study was run.",
+    "The public failure rates and proposed overhead are not measurements of the tracked source."
+  ],
+  "actions": {
+    "source_changed": false,
+    "generator_build_run": false,
+    "tests_run": false,
+    "official_verifier_run": false,
+    "kaggle_submission_made": false
+  }
+}

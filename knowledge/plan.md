@@ -44,6 +44,7 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 - The 12:02 UTC audit found that the Alejandro Pacheco correction is already present on main and all six research branches; no cherry-pick was needed. See the [branch audit](../evals/2026-12-31-name-correction-branch-audit.json).
 - The public-method scan found no disclosure of Entangled Team's circuit in discussions #771192, #772707, or #772899. Its Schur/Bézout and M15 zero-divisor leads remain public estimates, not verified leader evidence. See the [discussion scan](../log/2026-12-31-public-leader-method-scan-1146Z.md).
 - Exp-358 found that LightningV08's public 266-gate KMB rewrite targets a different 900-qubit circuit and is not directly applicable to the pinned Q=897 generator. The optimistic total-score effect is about 0.0409%; the direct port is closed. See the [exp-358 receipt](../evals/2026-12-31-exp358-lightningv08-kmb-rewrite-screen.json).
+- Exp-359 traced the public M15 zero-divisor concern against the pinned source. The active tail and cached-root paths use explicit zero-aware inverse flags and phase-aware cleanup; no matching unflagged path was found. This is a static audit, not a correctness proof or verifier run. See the [exp-359 receipt](../evals/2026-12-31-exp359-m15-zero-guard-audit.json).
 
 ## Reopen conditions
 

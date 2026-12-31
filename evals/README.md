@@ -9,6 +9,11 @@ correction for team 17191692, and none contains a stale leaderboard row. No
 cherry-pick or branch update was needed. See the [branch audit](2026-12-31-name-correction-branch-audit.json)
 and [run log](../log/2026-12-31-name-correction-branch-audit.md).
 
+## 2026-12-31 DQI source screens
+
+- Exp-358 closes the direct LightningV08 KMB rewrite port because its reset-specific block layout does not match the pinned generator. See the [receipt](2026-12-31-exp358-lightningv08-kmb-rewrite-screen.json) and [experiment](../experiments/exp-358-lightningv08-kmb-rewrite-screen/README.md).
+- Exp-359 finds explicit zero-aware inversion flags in the active tail and cached-root paths. This is a static source audit, not a correctness proof. See the [receipt](2026-12-31-exp359-m15-zero-guard-audit.json) and [experiment](../experiments/exp-359-m15-zero-guard-audit/README.md).
+
 ## 2026-12-22 benign InvSqrt/Chemistry result
 
 [Exp-308](2026-12-22-exp308/remote_status.json) is COMPLETE at **33.81236**, submission **60284485**. The [post-result leaderboard](2026-12-22-exp308/leaderboard_after_result.json) places team ID17349145 at **228/5426**. [V11 full validation](2026-12-22-exp308/full_validation.json) binds both independent local 200,540,928-shot PASS checks to the submitted archive; these are not inferred from the server score. [Exp-302's full validation](2026-12-22-exp302/completed_validation.json) records the verified fallback. Other new screens are in the dated exp-309/310/311 directories.
