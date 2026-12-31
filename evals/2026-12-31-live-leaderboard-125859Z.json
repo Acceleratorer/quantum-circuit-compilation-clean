@@ -1,0 +1,50 @@
+{
+  "captured_utc": "2026-12-31T12:58:59Z",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "source": {
+    "command": "kaggle competitions leaderboard google-verifiable-quantum-circuit-compilation --download --path tmp/leaderboard-20261231T1258Z",
+    "cli_version": "2.2.5",
+    "download_zip_sha256": "b9cf3c0418acd16158860bdf18aa43f2b6ca1212b5d879349a8c6273f2a1c7b8",
+    "csv_member": "google-verifiable-quantum-circuit-compilation-publicleaderboard-2026-12-31T12:58:59.csv",
+    "snapshot_file": "leaderboard-2026-12-31T125859Z.csv",
+    "snapshot_csv_sha256": "8c07f2a1331edf9f782d9949bf8e849c5a135db97dfb92349399c177ca73e925"
+  },
+  "csv_row_count": 6158,
+  "ranked_team_count": 6157,
+  "unranked_sample_rows": 1,
+  "leader": {
+    "rank": 1,
+    "team_id": 17180610,
+    "team": "Entangled Team",
+    "score": 38.57265
+  },
+  "runner_up": {
+    "rank": 2,
+    "team_id": 17600665,
+    "team": "Cong Lu",
+    "score": 37.68415
+  },
+  "account_best": {
+    "team_id": 17349145,
+    "team": "AnhBaChaCu",
+    "members": ["accelra", "finnvnoi"],
+    "score": 34.03343,
+    "rank": 656,
+    "ranked_team_count": 6157,
+    "last_submission_utc": "2026-12-31T08:58:25Z"
+  },
+  "gap_to_leader": 4.53922,
+  "comparison_to_121705Z": {
+    "new_ranked_team_ids": 5,
+    "existing_teams_with_higher_best_score": 47,
+    "leader_unchanged": true,
+    "account_score_unchanged": true,
+    "account_rank_previous": 643,
+    "account_rank_current": 656
+  },
+  "notes": [
+    "The CSV includes one unranked sample row; 6157 teams are ranked.",
+    "Team T-Hans7 (team ID 17665794) is rank 508 at 34.03347, 0.00004 above the account best; no matching public kernel was found for username thans7.",
+    "The leaderboard CSV does not include submission IDs or component archives."
+  ]
+}

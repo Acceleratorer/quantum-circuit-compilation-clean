@@ -8,7 +8,7 @@ latest_audit: live 38.57265 leader; no public leader source found; DQI gate reba
 
 ## Objective
 
-Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03343 (ref 60762741); the 2026-12-31 12:17:05 UTC snapshot places AnhBaChaCu at 643 / 6,152 ranked teams with leader 38.57265. Its archive provenance is not recorded here. Exp-350 completed at 33.98149 and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
+Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03343 (ref 60762741); the 2026-12-31 12:58:59 UTC snapshot places AnhBaChaCu at 656 / 6,157 ranked teams with leader 38.57265. Its archive provenance is not recorded here. Exp-350 completed at 33.98149 and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
 
 ## Current engineering gate
 
@@ -47,6 +47,8 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 - Exp-359 traced the public M15 zero-divisor concern against the pinned source. The active tail and cached-root paths use explicit zero-aware inverse flags and phase-aware cleanup; no matching unflagged path was found. This is a static audit, not a correctness proof or verifier run. See the [exp-359 receipt](../evals/2026-12-31-exp359-m15-zero-guard-audit.json).
 - Exp-360 screened the public Bezout-Schur v16 manifest. It reports a 305.012B default-salt DQI cost and 29 fewer static Toffolis, while the pinned source already has a Bezout lookahead. The direct port misses the 209.510B gate and lacks multi-draw reliability evidence. See the [exp-360 receipt](../evals/2026-12-31-exp360-bezout-schur-public-gate.json).
 - Exp-361 traced Exp-351's Schur identity to the active order-17, two-payload converter. The pinned reversible decoder already uses a phase-aware recursive lookahead at this dimension, while Exp-351 supplies no reversible W/H_Q map or cost delta. This is a closed feasibility screen pending a mapped, phase-correct circuit and a full-width mean-T result; it is not a proof against every Schur design. See the [exp-361 receipt](../evals/2026-12-31-exp361-schur-map-feasibility.json).
+- Exp-362 refreshed the leaderboard and screened the latest public portfolio output. The account remains at 34.03343 and the leader at 38.57265; the inspected public assembly predicts 34.02427 and is marked not submit-worthy. No source-owned candidate surfaced. See the [live receipt](../evals/2026-12-31-live-leaderboard-125859Z.json) and [exp-362 receipt](../evals/2026-12-31-exp362-public-frontier-screen.json).
+- Exp-363 found an exact public portfolio archive with an upstream score of 34.03347 and submitted it as ref 60772056. The first poll was PENDING; the score is not yet confirmed. DQI `0442e3c9` has one public 102,400-shot zero-error receipt but no private-salt robustness evidence. See the [exp-363 receipt](../evals/2026-12-31-exp363-public-portfolio-reproduction.json).
 - The 12:17:05 UTC leaderboard refresh retains the best score 34.03343 at rank 643 / 6,152 ranked teams; the leader remains 38.57265. The CSV contains one unranked sample row. See the [receipt](../evals/2026-12-31-live-leaderboard-121705Z.json).
 - Kaggle Models API searches for VQCC and DQI terms returned one negative-result FeMoCo factorization model with no circuit or score; the DQI-specific query returned none. See the [model scan](../log/2026-12-31-kaggle-model-scan-123330Z.md).
 

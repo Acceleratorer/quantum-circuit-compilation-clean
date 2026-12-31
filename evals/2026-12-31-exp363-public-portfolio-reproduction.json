@@ -1,0 +1,71 @@
+{
+  "experiment": "exp-363",
+  "checked_utc": "2026-12-31T13:17:44Z",
+  "status": "SUBMITTED_PENDING",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "submission": {
+    "ref": 60772056,
+    "submitted_utc": "2026-12-31T13:17:44Z",
+    "status_last_polled": "SubmissionStatus.PENDING",
+    "public_score": null,
+    "private_score": null,
+    "message": "exp-363: public 34.03347 reproduction; goodpjw2008 v53 / Mizeroluckygall; 18-member archive 733a0ef8; credited Apache-2.0 parts; DQI 0442e3c9",
+    "remaining_submissions_reported_today": 2
+  },
+  "archive": {
+    "source_notebook": "mizeroluckygall/quantum-circuits-one-norm-kink-v53-fast",
+    "verification_ledger": "katsudonchan/road-to-259th-34-03347-quantum-public-lab",
+    "upstream_notebook": "goodpjw2008/qcc-past-the-one-norm-kink-lb-34-0335",
+    "upstream_version": 53,
+    "license_claimed_by_source": "Apache-2.0",
+    "sha256": "733a0ef8570d3c4b8b95dc46fc486fb213aa4b7ee80628807ac121ca17340f22",
+    "bytes": 93271117,
+    "members": 18,
+    "zip_crc_check": "PASS",
+    "member_sha256": {
+      "invsqrt.kmb": "54879dd23bfb291e5bb74963ac31430bacc6dbb319b57ec6a978a92be398b0fe",
+      "dqi.kmb": "0442e3c90eac694eaff15fd6998f582bf2c2825285f6b65b780c59abd1430917",
+      "dfthcsos/angle_k_0.kmb": "e6eab89709785a2980b26ec95f5bc4639420eb3a23a0f3cbbdc6139d6c35aa40",
+      "dfthcsos/angle_k_1.kmb": "f41a390734ce8f17b85c2b9eb5beac193e53ce2fb3fa1cc687725c1ad154cc9a",
+      "dfthcsos/angle_k_2.kmb": "6637b07a6318cc94d93ad8b3bb48858c34ae7e6c07dca56168908f2b4ff3e9d5",
+      "dfthcsos/angle_k_3.kmb": "2086211b933dbf96cb9c66874ac34f500bb537eb5d760c55a061df509f95d5ad",
+      "dfthcsos/angle_k_4.kmb": "f1612ae521b36b96cf1161bf0476f9fa6bf8dd33af97c3b23907dbff2a83f16d",
+      "dfthcsos/angle_k_5.kmb": "3275cc162a2a6dd28d81ee8db6ea17e001a7cacc9528098ecc0e538c084735f3",
+      "dfthcsos/angle_k_6.kmb": "f340a97be5458975dfbc2e1e8c0d708d491716d8cec8ce6205beadd3d5f27e83",
+      "dfthcsos/angle_k_7.kmb": "608b3cc81ed3a7617eafc2f1033a829716f576260647f3466d868b4fcc0887a5",
+      "dfthcsos/angle_k_8.kmb": "cb9829ef9101d4338728dc88bf84114bb224272b64afa337ad1c32f1e24f8f2a",
+      "dfthcsos/angle_k_9.kmb": "8c436320c5646ea4fa99d92395ab97d2a142ed8c284fa3234167db329adb95f6",
+      "dfthcsos/angle_k_10.kmb": "f64e80e4efc285fdb63dda4c3b24e9d4c43ba1c6b0510c8e38abc1080d57e409",
+      "dfthcsos/angle_k_11.kmb": "76f7804fe357857811128fea70893c52d536c1740b8c5dc9c171afb8919a9278",
+      "dfthcsos/angle_k_12.kmb": "dd10863e301bab376300f867ab0e19ad2967866c6e094aaecf366b8bf5f1e454",
+      "dfthcsos/angle_k_13.kmb": "a755fb787abdb407b40017f45aaa228105ad8e154b99bf68507a08aa8e8de62e",
+      "dfthcsos/angle_k_14.kmb": "596778e36c18df84def59a9e1f4869e0392be3bf051a6fdb33df689169da9359",
+      "dfthcsos/submission.npz": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
+    },
+    "component_hash_prefixes": {
+      "invsqrt": "54879dd2",
+      "dqi": "0442e3c9",
+      "chemistry_npz": "31f132eb"
+    }
+  },
+  "upstream_evidence": {
+    "public_submission_ref": 60767353,
+    "public_score": 34.03347,
+    "verifiers": {
+      "invsqrt": {"status": "PASS", "verified_shots": 200540928},
+      "dqi": {"status": "PASS", "verified_shots": 102400, "value_errors": 0, "phase_errors": 0},
+      "chemistry": {"status": "PASS", "verified_shots": 78016}
+    },
+    "private_salt_robustness": "not established"
+  },
+  "account_baseline": {
+    "submission_ref": 60762741,
+    "public_score": 34.03343,
+    "expected_public_delta": 0.00004
+  },
+  "actions": {
+    "local_verifier_run": false,
+    "kaggle_submission_made": true,
+    "final_score_confirmed": false
+  }
+}

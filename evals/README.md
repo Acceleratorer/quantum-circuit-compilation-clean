@@ -20,6 +20,12 @@ and [run log](../log/2026-12-31-name-correction-branch-audit.md).
 
 AnhBaChaCu remains at **34.03343**, now rank **643 / 6,152 ranked teams**; Entangled Team remains first at **38.57265**. The raw CSV has one extra unranked sample row. See the [receipt](2026-12-31-live-leaderboard-121705Z.json), [raw CSV](leaderboard-2026-12-31T121705Z.csv), and [run log](../log/2026-12-31-live-leaderboard-121705Z.md).
 
+## 2026-12-31 12:58:59 UTC leaderboard refresh
+
+AnhBaChaCu remains at **34.03343**, now rank **656 / 6,157 ranked teams**; Entangled Team remains first at **38.57265**. The CSV has one unranked sample row. Exp-362 screened the newest public portfolio outputs and found one marginal 34.03347 archive; exp-363 records its account submission. See the [receipt](2026-12-31-live-leaderboard-125859Z.json), [raw CSV](leaderboard-2026-12-31T125859Z.csv), [public scan receipt](2026-12-31-exp362-public-frontier-screen.json), and [run log](../log/2026-12-31-exp362-public-frontier-screen.md).
+
+Exp-363 submitted the exact byte-pinned public 34.03347 archive as ref `60772056`; Kaggle last reported it `PENDING`. See the [submission receipt](2026-12-31-exp363-public-portfolio-reproduction.json) and [run log](../log/2026-12-31-exp363-public-portfolio-reproduction.md).
+
 ## 2026-12-22 benign InvSqrt/Chemistry result
 
 [Exp-308](2026-12-22-exp308/remote_status.json) is COMPLETE at **33.81236**, submission **60284485**. The [post-result leaderboard](2026-12-22-exp308/leaderboard_after_result.json) places team ID17349145 at **228/5426**. [V11 full validation](2026-12-22-exp308/full_validation.json) binds both independent local 200,540,928-shot PASS checks to the submitted archive; these are not inferred from the server score. [Exp-302's full validation](2026-12-22-exp302/completed_validation.json) records the verified fallback. Other new screens are in the dated exp-309/310/311 directories.

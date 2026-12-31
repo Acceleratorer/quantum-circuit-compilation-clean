@@ -2,11 +2,15 @@
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
-Latest confirmed team score: **34.03343**, submission **60762741** (Kaggle description: kozykappa; its exact archive provenance is not recorded here). The 2026-12-31 12:17:05 UTC snapshot places AnhBaChaCu **643 / 6,152 ranked teams**; the leader is at **38.57265**, a **4.53922** gap. See [the latest leaderboard receipt](evals/2026-12-31-live-leaderboard-121705Z.json) and [the raw snapshot](evals/leaderboard-2026-12-31T121705Z.csv). Top 1 remains unachieved.
+Latest confirmed team score: **34.03343**, submission **60762741** (Kaggle description: kozykappa; its exact archive provenance is not recorded here). The 2026-12-31 12:58:59 UTC snapshot places AnhBaChaCu **656 / 6,157 ranked teams**; the leader is at **38.57265**, a **4.53922** gap. See [the latest leaderboard receipt](evals/2026-12-31-live-leaderboard-125859Z.json) and [the raw snapshot](evals/leaderboard-2026-12-31T125859Z.csv). Top 1 remains unachieved.
 
 Independent verification: V11 now passes **two own full 200,540,928-shot checks**, each with all 12,241 tasks and exact official raw-result reaggregation, plus native scheduler and checkpoint-reuse comparisons. [Exp-307](experiments/exp-307/README.md) records the full runs; [exp-308](experiments/exp-308/README.md) binds them to the exact submitted ZIP and the separate COMPLETE Kaggle result. [Exp-302](experiments/exp-302/README.md) also has two full local PASS receipts as a fallback. [Exp-309](experiments/exp-309/README.md) finds only sub-display-unit Chemistry coefficient gains; [exp-310](experiments/exp-310/README.md) finds no scoring-resource gain from the existing V11 rewrite templates, and [exp-311](experiments/exp-311/README.md) finds no better InvSqrt among its screened outputs.
 
 The latest DQI screen, [exp-361](experiments/exp-361-schur-map-feasibility/README.md), maps the active Bézout solve to order 17 with two payloads. The Schur identity still has no reversible W/H_Q construction or measured cost reduction, so no candidate was built or submitted.
+
+The [12:58 UTC public frontier screen](experiments/exp-362-public-frontier-screen/README.md) checked the latest leaderboard and new public portfolio outputs. The initial assembly predicted 34.02427 and was not submit-worthy; a later byte-pinned public archive with an upstream 34.03347 score was submitted in exp-363.
+
+The follow-up [exp-363](experiments/exp-363-public-portfolio-reproduction/README.md) submitted an exact public 18-member archive with an upstream 34.03347 score as Kaggle ref `60772056`. Its account score is still pending; the DQI's public verification does not establish private-salt robustness.
 
 Previous confirmed result: **33.68499**, submission **60252445** ([exp-287](experiments/exp-287/README.md)), up 0.00380 from 33.68119. The historical [2026-12-22 post-completion leaderboard snapshot](evals/2026-12-22-exp287/leaderboard-after-completion.json) placed Accelra **378 of 5,384** competing teams; leader **36.97325**. The rank-zero sample row is excluded. Both independent local standard full exp-287 InvSqrt runs pass 200,540,928 shots each; retained Chemistry passes its full 78,016-shot check.
 

@@ -1,0 +1,85 @@
+{
+  "experiment": "exp-362",
+  "checked_utc": "2026-12-31T12:58:59Z",
+  "status": "PUBLIC_MARGINAL_CANDIDATE_SENT_TO_EXP363",
+  "leaderboard_receipt": "2026-12-31-live-leaderboard-125859Z.json",
+  "public_notebooks": [
+    {
+      "ref": "ghazarosbarseghyan91/vqcc-leaf-port-chemistry-swap",
+      "url": "https://www.kaggle.com/code/ghazarosbarseghyan91/vqcc-leaf-port-chemistry-swap",
+      "run_id": "2026-12-31 12UTC",
+      "finished_utc": "2026-12-31 12:36:38",
+      "assembled_parts": {
+        "invsqrt": "54879dd2",
+        "dqi": "8c412818",
+        "chemistry": "0fd9ad9c"
+      },
+      "predicted_score": 34.02426602536725,
+      "best_realized_at_run": 34.03312,
+      "submit_worthy": false,
+      "default_salt_verifier_status": {
+        "invsqrt": "PASS",
+        "dqi": "PASS",
+        "chemistry": "PASS"
+      },
+      "dqi_cost": 304327853918.24896,
+      "output_submission_zip_sha256": "759f07f747825cf692a0eb5d367af756434fddac119be3baee588debc21e160c",
+      "output_submission_zip_bytes": 93229934,
+      "observation": "Public compiled-part assembly; no new source-owned DQI design."
+    },
+    {
+      "ref": "moranzavdi/vqcc-carry-on-reuse",
+      "url": "https://www.kaggle.com/code/moranzavdi/vqcc-carry-on-reuse",
+      "last_run_utc": "2026-12-31T12:19:06Z",
+      "public_output_files_found": 0,
+      "observation": "Notebook references existing public portfolio parts; no new output evidence was available in this scan."
+    },
+    {
+      "ref": "katsudonchan/road-to-259th-34-03347-quantum-public-lab",
+      "url": "https://www.kaggle.com/code/katsudonchan/road-to-259th-34-03347-quantum-public-lab",
+      "observed_public_score": 34.03347,
+      "observed_submission_ref": 60767353,
+      "source_archive_ref": "mizeroluckygall/quantum-circuits-one-norm-kink-v53-fast",
+      "source_archive_sha256": "733a0ef8570d3c4b8b95dc46fc486fb213aa4b7ee80628807ac121ca17340f22",
+      "source_archive_bytes": 93271117,
+      "member_count": 18,
+      "parts": {
+        "invsqrt": "54879dd2",
+        "dqi": "0442e3c9",
+        "chemistry": "31f132eb"
+      },
+      "official_receipt": {
+        "invsqrt_status": "PASS",
+        "invsqrt_verified_shots": 200540928,
+        "dqi_status": "PASS",
+        "dqi_verified_shots": 102400,
+        "dqi_value_errors": 0,
+        "dqi_phase_errors": 0,
+        "chemistry_status": "PASS",
+        "chemistry_verified_shots": 78016
+      },
+      "private_salt_robustness": "not established",
+      "observation": "Public compiled portfolio, reproduced at 34.03347; only 0.00004 above the account's confirmed best. The public notebook explicitly warns that its one-salt zero-error result is not a private-salt guarantee."
+    }
+  ],
+  "frontier": {
+    "account_score": 34.03343,
+    "leader_score": 38.57265,
+    "gap": 4.53922,
+    "account_rank": 656,
+    "ranked_team_count": 6157,
+    "new_public_score_above_account": {
+      "team": "T-Hans7",
+      "team_id": 17665794,
+      "score": 34.03347,
+      "rank": 508,
+      "public_kernel_found": false
+    }
+  },
+  "decision": "The newly found public archive is a marginal verified public-score candidate, not a Top-1 or private-salt-robust result. It was submitted once; see exp-363 for its pending status.",
+  "actions": {
+    "local_verifier_run": false,
+    "submission_made": true,
+    "submission_ref": 60772056
+  }
+}
