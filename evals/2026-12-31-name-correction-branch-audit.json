@@ -1,9 +1,9 @@
 {
-  "checked_utc": "2026-12-31T12:02:44Z",
+  "checked_utc": "2026-12-31T15:38:35Z",
   "status": "ALREADY_CORRECTED_ON_ALL_REMOTE_BRANCHES",
   "team_id": 17191692,
   "requested_name": "Alejandro Pacheco",
-  "stale_name": "Alejandro Pacheco Bobillo",
+  "stale_name_rows": 0,
   "source_correction_commit": "d86efd97ef03f45c1b3839f508f7e817838c4983",
   "method": "Searched tracked CSV leaderboard exports on each current remote branch for the stale name.",
   "branches": [
@@ -11,48 +11,77 @@
       "branch": "main",
       "head": "615dc8f6ef6eb4a4b586f51e01e54920050561a3",
       "correction_commit": "5f516214da30da64a58438012632c27bdd68badc",
-      "stale_leaderboard_rows": 0
+      "stale_leaderboard_rows": 0,
+      "correction_files": 38,
+      "current_csv_files_scanned": 38,
+      "corrected_name_rows": 38,
+      "removed_or_anonymized_rows": 0
     },
     {
       "branch": "research/chemistry-coefficient-screen-exp320",
       "head": "705e52fe458737639fda790a6c542518756da810",
       "correction_commit": "705e52fe458737639fda790a6c542518756da810",
-      "stale_leaderboard_rows": 0
+      "stale_leaderboard_rows": 0,
+      "correction_files": 38,
+      "current_csv_files_scanned": 38,
+      "corrected_name_rows": 38,
+      "removed_or_anonymized_rows": 0
     },
     {
       "branch": "research/chemistry-continuous-gate-exp322",
       "head": "353d0b9d1cd9198f232a63a299ba3d9230ea42bd",
       "correction_commit": "353d0b9d1cd9198f232a63a299ba3d9230ea42bd",
-      "stale_leaderboard_rows": 0
+      "stale_leaderboard_rows": 0,
+      "correction_files": 38,
+      "current_csv_files_scanned": 38,
+      "corrected_name_rows": 38,
+      "removed_or_anonymized_rows": 0
     },
     {
       "branch": "research/invsqrt-frontier-exp324",
-      "head": "75d1278a239ef41d2785714a275185aec0b61455",
+      "head": "8fae663a3bf96c7d0e3c1ec4b69612a04678f429",
       "correction_commit": "d86efd97ef03f45c1b3839f508f7e817838c4983",
-      "stale_leaderboard_rows": 0
+      "stale_leaderboard_rows": 0,
+      "correction_files": 38,
+      "current_csv_files_scanned": 43,
+      "corrected_name_rows": 38,
+      "removed_or_anonymized_rows": 2
     },
     {
       "branch": "research/invsqrt-output-screen-exp317",
       "head": "801c1ed13cf4ba1d323b24726b518ea1d3887c19",
       "correction_commit": "801c1ed13cf4ba1d323b24726b518ea1d3887c19",
-      "stale_leaderboard_rows": 0
+      "stale_leaderboard_rows": 0,
+      "correction_files": 38,
+      "current_csv_files_scanned": 38,
+      "corrected_name_rows": 38,
+      "removed_or_anonymized_rows": 0
     },
     {
       "branch": "research/invsqrt-parity-completion-exp318",
       "head": "ff80d2678b1dbcf977b394bdd96b6a654655e34e",
       "correction_commit": "ff80d2678b1dbcf977b394bdd96b6a654655e34e",
-      "stale_leaderboard_rows": 0
+      "stale_leaderboard_rows": 0,
+      "correction_files": 38,
+      "current_csv_files_scanned": 38,
+      "corrected_name_rows": 38,
+      "removed_or_anonymized_rows": 0
     },
     {
       "branch": "research/invsqrt-rotation-screen-exp321",
       "head": "4f1d2998696f9bca1360dc1e20e7ca0c62feb694",
       "correction_commit": "4f1d2998696f9bca1360dc1e20e7ca0c62feb694",
-      "stale_leaderboard_rows": 0
+      "stale_leaderboard_rows": 0,
+      "correction_files": 38,
+      "current_csv_files_scanned": 38,
+      "corrected_name_rows": 38,
+      "removed_or_anonymized_rows": 0
     }
   ],
   "actions": {
     "cherry_pick_needed": false,
     "remote_branch_updates_made": false,
-    "reason": "The equivalent 38-row correction already exists in the history of all seven branches; another cherry-pick would duplicate the change."
-  }
+    "reason": "The correction commit or equivalent is already present on all seven current remote branches; current CSVs contain zero rows with the prior name."
+  },
+  "remote_check_method": "Fetched current remote heads; verified each correction commit is an ancestor and scanned tracked leaderboard CSVs for the exact prior name."
 }

@@ -2,6 +2,20 @@
 
 This directory separates local verifier estimates from Kaggle results.
 
+## 2026-12-31 15:44 UTC completed public kernel outputs
+
+Four completed kernel outputs did not produce a score improvement over exp-364 ref `60773620` at **34.03365**. Two archive hashes match existing scored submissions, one local estimate is lower, and one fork has no new archive. See the [output audit](2026-12-31-public-kernel-output-audit-154446Z.json) and [research note](../literature/2026-12-31-completed-kernel-output-audit-154446Z.md).
+
+## 2026-12-31 15:30:40 UTC leaderboard
+
+Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest public-board snapshot places AnhBaChaCu (**17349145**) at **465 / 6,163 ranked teams**; Entangled Team leads at **38.57265**, a **4.53900** gap. See the [leaderboard receipt](2026-12-31-live-leaderboard-153040Z.json), [raw CSV](leaderboard-2026-12-31T153040Z.csv), and [run log](../log/2026-12-31-leaderboard-153040Z.md).
+
+## 2026-12-31 14:59:49 UTC leaderboard and exp-364 result
+
+Exp-364 ref `60773620` is COMPLETE at **34.03365**. The matching public-board snapshot places team AnhBaChaCu (**17349145**) at **462 / 6,161 ranked teams**; Entangled Team leads at **38.57265**, a **4.53900** gap. See the [final score receipt](2026-12-31-exp364-final-score.json), [leaderboard receipt](2026-12-31-live-leaderboard-145949Z.json), [raw CSV](leaderboard-2026-12-31T145949Z.csv), and [run log](../log/2026-12-31-exp364-final-score.md).
+
+Exp-365 audited the missing reversible `S↔(D,H)` prefix between public PRs #246 and #247. The data widths match, but the full prefix, invalid-input extension, and cost evidence are absent; the gate remains open. See the [feasibility receipt](2026-12-31-exp365-dqi-halfbezout-bridge.json), [experiment](../experiments/exp-365-dqi-halfbezout-bridge/README.md), and [run log](../log/2026-12-31-exp365-dqi-halfbezout-bridge.md).
+
 ## 2026-12-31 name-correction branch audit
 
 All seven current remote branches already contain the requested 38-row
@@ -24,7 +38,7 @@ AnhBaChaCu remains at **34.03343**, now rank **643 / 6,152 ranked teams**; Entan
 
 AnhBaChaCu remains at **34.03343**, now rank **656 / 6,157 ranked teams**; Entangled Team remains first at **38.57265**. The CSV has one unranked sample row. Exp-362 screened the newest public portfolio outputs and found one marginal 34.03347 archive; exp-363 records its account submission. See the [receipt](2026-12-31-live-leaderboard-125859Z.json), [raw CSV](leaderboard-2026-12-31T125859Z.csv), [public scan receipt](2026-12-31-exp362-public-frontier-screen.json), and [run log](../log/2026-12-31-exp362-public-frontier-screen.md).
 
-Exp-363 submitted the exact byte-pinned public 34.03347 archive as ref `60772056`; Kaggle last reported it `PENDING`. See the [submission receipt](2026-12-31-exp363-public-portfolio-reproduction.json) and [run log](../log/2026-12-31-exp363-public-portfolio-reproduction.md).
+Exp-363 submitted the exact byte-pinned public 34.03347 archive as ref `60772056`; its final result is recorded in the experiment. Exp-364 ref `60773620` now holds the latest confirmed team score at 34.03365. See the [exp-363 submission receipt](2026-12-31-exp363-public-portfolio-reproduction.json), [exp-364 submission-time receipt](2026-12-31-exp364-avazaku-v4-cx-clean.json), and [exp-364 final score receipt](2026-12-31-exp364-final-score.json).
 
 ## 2026-12-22 benign InvSqrt/Chemistry result
 

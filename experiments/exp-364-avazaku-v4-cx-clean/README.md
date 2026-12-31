@@ -2,9 +2,9 @@
 id: exp-364
 title: V4 portfolio with CX-clean chemistry loaders
 task: portfolio
-status: submitted_pending_kaggle_score
+status: scored
 date: 2026-12-31
-result: Submitted the 18-member archive as Kaggle ref 60773620; score is pending.
+result: Kaggle ref 60773620 completed at 34.03365.
 ---
 
 # Exp-364 — V4 portfolio with CX-clean chemistry loaders
@@ -17,10 +17,10 @@ The 18-member candidate archive has SHA-256 `d3e4d4cf749f30a4073b5940f928081d104
 
 ## Verification evidence
 
-The source receipt reports official chemistry PASS on 78,016 shots, including a repeat with the V4 weights. It records 405 qubits, 12,798 Toffolis, and the same chemistry score as V4 (`242,895,129.74086997`), while reducing loader instructions from 782,123 to 471,763. The rewrite does not reduce paid Toffolis. InvSqrt and DQI are the exact V4 component hashes; the source's public V4 portfolio is reported at 34.03365. The rewritten archive itself had not been board-scored before this submission.
+The source receipt reports official chemistry PASS on 78,016 shots, including a repeat with the V4 weights. It records 405 qubits, 12,798 Toffolis, and the same chemistry score as V4 (`242,895,129.74086997`), while reducing loader instructions from 782,123 to 471,763. The rewrite does not reduce paid Toffolis. InvSqrt and DQI are the exact V4 component hashes. Kaggle later confirmed this exact submitted archive at 34.03365; the local full-archive verifier was not rerun.
 
 ## Account submission
 
-Submitted the exact archive to `google-verifiable-quantum-circuit-compilation` as Kaggle ref **60773620**. Kaggle reported `PENDING` at the last poll, so no score is claimed yet. The archive is a credited public reproduction, not an original-circuit claim.
+Submitted the exact archive to `google-verifiable-quantum-circuit-compilation` as Kaggle ref **60773620**. Kaggle status is **COMPLETE**, public score **34.03365**. This is **+0.00022** over the team's prior confirmed 34.03343 result (ref 60762741). The archive is a credited public reproduction, not an original-circuit claim.
 
-See the [structured receipt](../../evals/2026-12-31-exp364-avazaku-v4-cx-clean.json) and [run log](../../log/2026-12-31-exp364-avazaku-v4-cx-clean.md).
+See the [submission-time receipt](../../evals/2026-12-31-exp364-avazaku-v4-cx-clean.json), [final score receipt](../../evals/2026-12-31-exp364-final-score.json), and [run log](../../log/2026-12-31-exp364-final-score.md).

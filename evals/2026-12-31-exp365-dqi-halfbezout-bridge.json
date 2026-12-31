@@ -1,0 +1,56 @@
+{
+  "experiment": "exp-365",
+  "checked_utc": "2026-12-31T15:16:17Z",
+  "status": "OPEN_PREFIX_AND_COST_UNVERIFIED",
+  "source_changes": false,
+  "circuit_built": false,
+  "official_verifier_run": false,
+  "submission_made": false,
+  "pinned_sources": {
+    "pr_246_head": "f88814465d71ec05d9585efb78a7da1aca560e8d",
+    "pr_247_head": "945c1a3ea8f34d0fb007dce04833a5a296842590",
+    "pr_693_head": "db984818322aa3838f55a43986034090b15e8103"
+  },
+  "registers": {
+    "pr_247": {
+      "syndrome_words": 70,
+      "bits_per_word": 12,
+      "data_qubits": 840,
+      "other_qubits": 60,
+      "total_qubits": 900
+    },
+    "pr_246_phase_stage": {
+      "D_words": 35,
+      "H_words": 35,
+      "bits_per_word": 12,
+      "data_qubits": 840,
+      "work_qubits": 11,
+      "total_qubits": 851
+    }
+  },
+  "pr_246_stage": {
+    "static_paid_gates": 94017,
+    "mean_paid_gates": 75816.714,
+    "diagnostic_cases": 406,
+    "diagnostic_cases_passed": 406,
+    "official_scoring_distribution": false
+  },
+  "pr_247_full_tape": {
+    "static_paid_gates": 318333,
+    "mean_paid_gates": 316130.0954,
+    "shots": 102400,
+    "qubits": 900,
+    "correctness_errors_remain": true
+  },
+  "budget_screen": {
+    "mean_gate_target": 316000,
+    "max_total_mean_gates_for_two_prefix_passes": 240183.286,
+    "symmetric_mean_gates_per_prefix_pass": 120091.643,
+    "top1_fixed_component_mean_gate_target": 217126,
+    "symmetric_mean_gates_per_prefix_pass_at_top1": 70654.643,
+    "static_gate_target": 316000,
+    "symmetric_static_gates_per_prefix_pass": 110991.5,
+    "interpretation": "Planning ceilings only; the prefix was not built or measured."
+  },
+  "next_gate": "Build and measure an in-place reversible (D,N) <-> (D,H) transform, including invalid-domain extension, before attempting the full S <-> (D,H) decoder."
+}

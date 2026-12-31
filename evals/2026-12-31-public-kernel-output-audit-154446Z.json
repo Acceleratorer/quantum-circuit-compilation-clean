@@ -1,0 +1,45 @@
+{
+  "checked_utc": "2026-12-31T15:44:46Z",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "incumbent": {
+    "submission_ref": 60773620,
+    "public_score": 34.03365,
+    "archive_sha256": "d3e4d4cf749f30a4073b5940f928081d10466010dcaeace1731f0dc13e4cfd38"
+  },
+  "decision": "NO_NEW_SUBMISSION",
+  "candidates": [
+    {
+      "kernel": "youdai0429/34-03365-phase-sharing-fork-check",
+      "status": "COMPLETE",
+      "artifact": "34-03365-phase-sharing-fork-check.ipynb",
+      "artifact_sha256": "d527e62e03d6952a11739cfe46ea43b71a7f3939f062276ca310ba0c8d3f4c0d",
+      "new_submission_archive": false,
+      "evidence": "The fork attributes the 34.03365 result to unchanged V4 construction; the final audit cell records execution_failed. No separate submission.zip was present."
+    },
+    {
+      "kernel": "moranzavdi/vqcc-carry-on-reuse",
+      "status": "COMPLETE",
+      "archive_sha256": "b74efcb254d18d4bdcf58de40f0c162146efa5fc9f87c5d6a7bf1a567329734e",
+      "local_score": 34.03349842066034,
+      "alternate_salt_value_errors": 2,
+      "evidence": "Default local portfolio verifiers pass; the alternate-salt DQI run reports two value errors. This local estimate is below the incumbent public score."
+    },
+    {
+      "kernel": "ibrahimbamieh/vqcc-veritas-multi-salt-verified-circuit-compiler",
+      "status": "COMPLETE",
+      "archive_sha256": "ece2573cfb16b389de5cec400298febbbf828143f923040be299f1d39335ac7a",
+      "existing_submission_ref": 60730552,
+      "existing_public_score": 34.03312,
+      "evidence": "The archive hash exactly matches the exp-348 archive already scored on Kaggle."
+    },
+    {
+      "kernel": "aiokajima/quantum-goodpjw-3403347-public-v1",
+      "status": "COMPLETE",
+      "archive_sha256": "733a0ef8570d3c4b8b95dc46fc486fb213aa4b7ee80628807ac121ca17340f22",
+      "existing_submission_ref": 60767353,
+      "existing_public_score": 34.03347,
+      "evidence": "The archive hash exactly matches the exp-363 public reproduction already scored on Kaggle."
+    }
+  ],
+  "submission_made": false
+}

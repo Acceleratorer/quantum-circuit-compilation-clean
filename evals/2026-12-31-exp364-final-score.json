@@ -1,0 +1,39 @@
+{
+  "experiment": "exp-364",
+  "checked_utc": "2026-12-31T15:01:55Z",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "submission": {
+    "ref": 60773620,
+    "submitted_utc": "2026-12-31T14:08:10.127Z",
+    "status": "COMPLETE",
+    "public_score": 34.03365,
+    "private_score": null
+  },
+  "portfolio": {
+    "archive_sha256": "d3e4d4cf749f30a4073b5940f928081d10466010dcaeace1731f0dc13e4cfd38",
+    "previous_team_submission_ref": 60762741,
+    "previous_team_score": 34.03343,
+    "score_delta": 0.00022,
+    "local_full_archive_verifier_rerun": false
+  },
+  "leaderboard": {
+    "snapshot_utc": "2026-12-31T14:59:49Z",
+    "team_id": 17349145,
+    "team_name": "AnhBaChaCu",
+    "team_member_usernames": ["accelra", "finnvnoi"],
+    "rank": 462,
+    "ranked_teams": 6161,
+    "leader_team_id": 17180610,
+    "leader_team_name": "Entangled Team",
+    "leader_score": 38.57265,
+    "gap_to_leader": 4.539,
+    "raw_csv": "leaderboard-2026-12-31T145949Z.csv",
+    "raw_csv_sha256": "599c6250cbde17a2b37f479954b3efc0f4dccc09f711056fb1aa80aa8ac4f57c",
+    "rows_including_unranked_sample": 6162
+  },
+  "source": {
+    "notebook": "avazaku/cx-cancellation-across-12-839-gates",
+    "license_claimed_by_source": "Apache-2.0",
+    "archive_is_public_compiled_circuit": true
+  }
+}
