@@ -5,8 +5,8 @@ This directory separates local verifier estimates from Kaggle results.
 ## 2026-12-31 name-correction branch audit
 
 All seven current remote branches already contain the requested 38-row
-correction for team 17191692, and none contains the stale name. No cherry-pick
-or branch update was needed. See the [branch audit](2026-12-31-name-correction-branch-audit.json)
+correction for team 17191692, and none contains a stale leaderboard row. No
+cherry-pick or branch update was needed. See the [branch audit](2026-12-31-name-correction-branch-audit.json)
 and [run log](../log/2026-12-31-name-correction-branch-audit.md).
 
 ## 2026-12-22 benign InvSqrt/Chemistry result
