@@ -17,10 +17,10 @@ Build a complete four-symbol BM-state map within the 78-qubit DQI budget, then p
 | p=3 | 78 | 717 | 4 | [receipt](../experiments/exp-393-dqi-state-oracle/pivot_state_p3.json) |
 | p=4 | 78 | 693 | 2 | [receipt](../experiments/exp-393-dqi-state-oracle/pivot_state_p4.json) |
 
-The Q=78 rows are separate circuits, not a combined input-to-state map. Exp-401 is verified only on its p=0,q!=0 branch and has no off-branch identity extension. The branch checks use sampled GF(2^12) inputs, so they are not an exhaustive full-field circuit proof. Exp-398/399 provide a separate streaming state through two symbols at Q=77. Exp-403 adds a complete S2 update only for old L=0 at Q=78 and 351 static paid Toffolis; its L=1/L=2 branches are identity, and it preserves pending S3 across 28,930 structured cases with zero phase flips.
+The Q=78 rows are separate circuits, not a combined input-to-state map. Exp-401 is verified only on its p=0,q!=0 branch and has no off-branch identity extension. The branch checks use sampled GF(2^12) inputs, so they are not an exhaustive full-field circuit proof. Exp-398/399 provide a separate streaming state through two symbols at Q=77. Exp-403 adds a complete S2 update only for old L=0 at Q=78 and 351 static paid Toffolis; its L=1/L=2 branches are identity, and it preserves pending S3 across 28,930 structured cases with zero phase flips. Exp-404 shows that the seven branch screens cannot be directly concatenated: each rebuilds the pivot-ratio prefix, and Exp-401's divider is not defined off its q!=0 branch.
 
 ## Next gate
 
-Complete the L=1/L=2 S2 update, implement S3, and compose the branch conditions and state rewrites into one reversible Q<=78 map with clean off-branch behavior. Verify the full DQI mapping over the official domain and salts, then integrate it into a complete archive.
+Build one shared pivot-ratio prefix, add mutually exclusive reversible branch-suffix dispatch, and make the p=0,q!=0 path q=0-safe within Q<=78. Then complete the L=1/L=2 S2 update and S3, verify clean off-branch behavior across the full DQI domain and salts, and integrate the map into a complete archive.
 
 The current confirmed public score is **34.03365** (ref `60773620`); the public leader is **38.57265**, a **4.53900** gap. V43 Frontier+ ref `60788999` is pending and does not yet change the confirmed score.

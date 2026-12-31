@@ -1,0 +1,110 @@
+{
+  "experiment": "exp-404-bm-branch-composition-audit",
+  "status": "BLOCKED_COMPOSITION_NOT_VERIFIED",
+  "assessment": "The seven Q78 receipts establish separate branch-domain rewrites, not a composed map. Every source rebuilds the pivot-ratio prefix, so concatenating full circuits repeats an encoder whose input contract is the original 48-bit prefix. The p0,q!=0 rewrite also divides and streams the inverse of q without a q=0 extension.",
+  "branch_receipts": [
+    {
+      "branch": "p0_q0_w0",
+      "status": "PASS_P0_Q0_W0_BRANCH_REWRITE_Q78",
+      "peak_qubits": 78,
+      "static_paid_toffolis": 803,
+      "rebuilds_pivot_ratio_prefix": true
+    },
+    {
+      "branch": "p0_q0_wnz",
+      "status": "PASS_P0_Q0_W_NONZERO_BRANCH_REWRITE_Q78_STREAMED_INVERSE",
+      "peak_qubits": 78,
+      "static_paid_toffolis": 1681,
+      "rebuilds_pivot_ratio_prefix": true
+    },
+    {
+      "branch": "p0_qnonzero",
+      "status": "PASS_P0_QNONZERO_BM_STATE_REWRITE_Q78",
+      "peak_qubits": 78,
+      "static_paid_toffolis": 1308,
+      "rebuilds_pivot_ratio_prefix": true
+    },
+    {
+      "branch": "p1",
+      "status": "PASS_P1_BRANCH_REWRITE_Q78",
+      "peak_qubits": 78,
+      "static_paid_toffolis": 719,
+      "rebuilds_pivot_ratio_prefix": true
+    },
+    {
+      "branch": "p2",
+      "status": "PASS_P2_BRANCH_REWRITE_Q78",
+      "peak_qubits": 78,
+      "static_paid_toffolis": 684,
+      "rebuilds_pivot_ratio_prefix": true
+    },
+    {
+      "branch": "p3",
+      "status": "PASS_P3_BRANCH_REWRITE_Q78",
+      "peak_qubits": 78,
+      "static_paid_toffolis": 717,
+      "rebuilds_pivot_ratio_prefix": true
+    },
+    {
+      "branch": "p4",
+      "status": "PASS_P4_BRANCH_REWRITE_Q78",
+      "peak_qubits": 78,
+      "static_paid_toffolis": 693,
+      "rebuilds_pivot_ratio_prefix": true
+    }
+  ],
+  "source_audit": {
+    "all_seven_rebuild_pivot_ratio_prefix": true,
+    "exp401_has_unconditional_divide_by_q": true,
+    "exp401_has_unconditional_streamed_inverse_of_q": true
+  },
+  "measured_off_branch_probe": {
+    "input_raw_prefix": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "derived_branch": {
+      "p": 0,
+      "q": 0,
+      "w": 0
+    },
+    "expected_pivot_code": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "actual_words_after_exp401": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "expected_pivot_flags": [
+      0,
+      0,
+      0
+    ],
+    "actual_added_bits_nonzero": [
+      0,
+      25,
+      28
+    ],
+    "matches_pivot_code_off_branch_extension": false,
+    "peak_qubits": 78,
+    "peak_borrowed_workspace": 22
+  },
+  "required_next_decomposition": [
+    "Build the all-domain pivot-ratio prefix exactly once.",
+    "Extract branch suffixes and make their selectors mutually exclusive, preserving a clean control on every non-selected branch.",
+    "Replace the p0,q!=0 denominator path with a reversible q=0-safe extension or prove a controlled-divider schedule that still fits Q78.",
+    "Verify all seven branch classes plus off-branch clean wires and zero phase before claiming a complete map."
+  ],
+  "composite_resources": null,
+  "limitations": [
+    "No seven-way Q78 composite was built or claimed.",
+    "The off-branch probe checks Exp-401 against the shared pivot-code extension on one deterministic q=0 input; it is not an exhaustive proof."
+  ]
+}
