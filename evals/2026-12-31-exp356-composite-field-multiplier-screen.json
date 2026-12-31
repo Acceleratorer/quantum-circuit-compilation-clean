@@ -1,0 +1,51 @@
+{
+  "experiment": "exp-356",
+  "status": "CLOSED_NO_GO_QUADRATIC_KARATSUBA",
+  "checked_utc": "2026-12-31",
+  "gate": {
+    "target_mean_toffoli_at_q900": 217126,
+    "source": "knowledge/plan.md current DQI-only score-equivalent tie gate"
+  },
+  "tracked_source": {
+    "generator_build_sha256": "b3354f60e459dcebe67910363e96498f8bb0aa7f699bc016ef962015c3732fd6",
+    "entrypoint": "src/dqi/generate.py",
+    "arithmetic_source": "src/dqi/pro_q2_897/exp/arithmetic/field.py",
+    "arithmetic_source_sha256": "c1b8b2ff583ffd5997856605c35d37f7116aa5811e52a3ce04a1ae7215d381c3",
+    "generator_script_sha256": "7ea841f410070376c153d9155d37d24f61848df96dd02e49e6294b1113ff33f9",
+    "exp352_context": {
+      "qubits": 897,
+      "ccx_gates": 430459,
+      "static_toffoli_like_gates": 454477,
+      "note": "Existing source census context; not used to infer multiplier-call count or per-call cost."
+    }
+  },
+  "baseline_composite_tensor": {
+    "field": "GF(2^12)",
+    "construction": "degree-four interpolation over GF(2^3)",
+    "subfield_rank": 6,
+    "evaluation_products": 7,
+    "bilinear_terms_per_product": 42,
+    "tracked_tensor_source": "src/dqi/pro_q2_897/exp/arithmetic/field.py"
+  },
+  "screened_quadratic_karatsuba_candidate": {
+    "field": "GF((2^6)^2)",
+    "construction": "three GF(2^6) Karatsuba products",
+    "subfield_rank": 15,
+    "subfield_products": 3,
+    "bilinear_terms_per_product_before_basis_and_cleanup": 45,
+    "difference_from_tracked_terms": 3,
+    "relative_term_increase": 0.0714285714285714,
+    "decision": "Worse than the tracked 42-term tensor before conversion overhead."
+  },
+  "dynamic_multiplier_call_count": {
+    "status": "NOT_MEASURED",
+    "reason": "The per-call static comparison rejects this exact construction without a full source-build trace."
+  },
+  "verification": {
+    "new_generator_build_run": false,
+    "official_verifier_run": false,
+    "kaggle_submission_made": false
+  },
+  "overall_decision": "Close the direct GF((2^6)^2) Karatsuba route. This does not rule out a different sub-42 bilinear tensor or a separately measured reversible implementation that beats the tracked kernel.",
+  "limits": "The rank arithmetic is a static, construction-specific comparison. Rank 42 is not claimed to be optimal, and bilinear terms are not a universal lower bound on a separately synthesized reversible circuit."
+}
