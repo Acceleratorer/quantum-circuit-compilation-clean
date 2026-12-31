@@ -1,0 +1,3 @@
+# 2026-12-31 — exp-375 complete four-symbol BM state floor
+
+The complete continuation state after `S0..S3` needs 78 output qubits: `C1..C4`, `B1`, `L`, `shift-1`, and last discrepancy. With the 840-bit syndrome bank live, the lower bound is Q=918, 18 over cap before scratch. The packed-state check passes 64 deterministic cases; exhaustive prefixes over a four-value alphabet confirm the coefficient-width bounds and that `B1` is required. No native circuit was synthesized. See the [experiment](../experiments/exp-375-dqi-prefix-four-complete-state/README.md) and [receipt](../evals/2026-12-31-exp375-dqi-prefix-four-complete-state.json).

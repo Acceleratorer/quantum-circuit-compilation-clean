@@ -26,6 +26,10 @@ Omitting the recoverable 12-bit last discrepancy reduces the two-symbol prefix i
 
 The partial three-symbol BM interface reaches **Q=900** with **695 paid Toffolis**. Its 28 retained bits match 64 reference cases and pass forward/inverse cleanup and phase checks; `C3` and last discrepancy are omitted. It does not establish the full recurrence or decoder. See the [receipt](2026-12-31-exp373-dqi-prefix-three-no-disc.json), [experiment](../experiments/exp-373-dqi-prefix-three-no-disc/README.md), and [run log](../log/2026-12-31-exp373-dqi-prefix-three-no-disc.md).
 
+## 2026-12-31 exp-375 complete four-symbol state floor
+
+The complete BM continuation state after four symbols needs 78 output bits. Together with the 840-bit live syndrome bank, the persistent interface floor is **Q=918**, 18 over the cap before scratch. The packed state passes 64 deterministic checks, and an exhaustive 256-prefix check confirms the coefficient bounds and that `B1` is needed for continuation; no native circuit was synthesized. See the [receipt](2026-12-31-exp375-dqi-prefix-four-complete-state.json), [experiment](../experiments/exp-375-dqi-prefix-four-complete-state/README.md), and [run log](../log/2026-12-31-exp375-dqi-prefix-four-complete-state.md).
+
 ## 2026-12-31 exp-367 DQI two-symbol prefix
 
 The 40-bit two-symbol prefix state matches the BM reference on 64 cases and passes forward/inverse cleanup and phase checks, but uses **911 qubits**, 11 above the cap. It does not build the full recurrence, locator, or frame. See the [receipt](2026-12-31-exp367-dqi-prefix-prototype.json), [experiment](../experiments/exp-367-dqi-prefix-prototype/README.md), and [run log](../log/2026-12-31-exp367-dqi-prefix-prototype.md).
