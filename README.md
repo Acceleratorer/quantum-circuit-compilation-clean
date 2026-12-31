@@ -2,7 +2,7 @@
 
 Research log and reproducible tooling for the Google Quantum AI Verifiable Quantum Circuit Compilation competition.
 
-Latest confirmed result: **33.81236**, submission **60284485** ([exp-308](experiments/exp-308/README.md)), up **0.12737** from 33.68499. The [post-result leaderboard download](evals/2026-12-22-exp308/leaderboard_after_result.json) places team ID 17349145 at **228 of 5,426**, with leader **36.97325**. The team's current display name is AnhBaChaCu, previously Accelra. Top 1 remains unachieved.
+Latest confirmed result: **34.03312**, submission **60730552** ([exp-348](experiments/exp-348/README.md)). Exp-350, a DQI replacement with a small estimated expected-cost improvement, is submitted as ref **60762967** and remains pending; its evidence and limits are in [the candidate receipt](evals/2026-12-31-exp350/candidate.json). Top 1 remains unachieved.
 
 Independent verification: V11 now passes **two own full 200,540,928-shot checks**, each with all 12,241 tasks and exact official raw-result reaggregation, plus native scheduler and checkpoint-reuse comparisons. [Exp-307](experiments/exp-307/README.md) records the full runs; [exp-308](experiments/exp-308/README.md) binds them to the exact submitted ZIP and the separate COMPLETE Kaggle result. [Exp-302](experiments/exp-302/README.md) also has two full local PASS receipts as a fallback. [Exp-309](experiments/exp-309/README.md) finds only sub-display-unit Chemistry coefficient gains; [exp-310](experiments/exp-310/README.md) finds no scoring-resource gain from the existing V11 rewrite templates, and [exp-311](experiments/exp-311/README.md) finds no better InvSqrt among its screened outputs.
 

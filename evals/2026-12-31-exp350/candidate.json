@@ -1,0 +1,98 @@
+{
+  "experiment": "exp350",
+  "decision": "SUBMITTED_PENDING",
+  "parent_experiment": "exp348",
+  "parent_submission_ref": 60730552,
+  "parent_public_score": 34.03312,
+  "source_kernel": "atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler",
+  "source_kernel_url": "https://www.kaggle.com/code/atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler",
+  "source_license": "Apache-2.0",
+  "source_archive_sha256": "ece2573cfb16b389de5cec400298febbbf828143f923040be299f1d39335ac7a",
+  "dqi_source_archive_sha256": "15efc0fb6e60de2e6229b08bcd3930494e2a6cbdab7578a2964566470cd609a1",
+  "archive_sha256": "147ed1b9b0c3851dfbddf62810946361a2aa5027828e4e0569fd386d85541690",
+  "archive_bytes": 93235401,
+  "archive_members": 18,
+  "zip_test": "PASS",
+  "changed_members": [
+    "dqi.kmb"
+  ],
+  "members": {
+    "dfthcsos/angle_k_0.kmb": "e6eab89709785a2980b26ec95f5bc4639420eb3a23a0f3cbbdc6139d6c35aa40",
+    "dfthcsos/angle_k_1.kmb": "f41a390734ce8f17b85c2b9eb5beac193e53ce2fb3fa1cc687725c1ad154cc9a",
+    "dfthcsos/angle_k_10.kmb": "d74fd68b80e036fdfa94684dd952405b0bac234f125b84a94b686bf5ec33eb99",
+    "dfthcsos/angle_k_11.kmb": "76f7804fe357857811128fea70893c52d536c1740b8c5dc9c171afb8919a9278",
+    "dfthcsos/angle_k_12.kmb": "f4a4e36040d8653e92e0d09d222a43e24a329255bec2f8078d8e2dfd1c41ad34",
+    "dfthcsos/angle_k_13.kmb": "6054ad887feb9ec7e77bef0b8b4da4ef1aff7440799ca8cf36b690268ebe41e2",
+    "dfthcsos/angle_k_14.kmb": "cdeb4478168f1a1926b37e2fa7a44f4001ed4f554fbcdde15f9367a939c72333",
+    "dfthcsos/angle_k_2.kmb": "d9b425d040fe6be37f8c8b22de63a474398ab13949569257e31f14866f428a19",
+    "dfthcsos/angle_k_3.kmb": "ac9cd53dd1c3706d2457bf99a1dd395bed9987bf436bbc890de0f79d2e2ec1b5",
+    "dfthcsos/angle_k_4.kmb": "ac7d256bc40e0740045fbd045cef8c31da5fba79dc09d6a9943f739f219c4b6c",
+    "dfthcsos/angle_k_5.kmb": "3275cc162a2a6dd28d81ee8db6ea17e001a7cacc9528098ecc0e538c084735f3",
+    "dfthcsos/angle_k_6.kmb": "e28c0deecd7e11dc48734dbe5a7e76c1de6722e089d7d31dc0fbabd53f19131f",
+    "dfthcsos/angle_k_7.kmb": "608b3cc81ed3a7617eafc2f1033a829716f576260647f3466d868b4fcc0887a5",
+    "dfthcsos/angle_k_8.kmb": "079cc6d64f4960ed5d841ab31db7da3a4be8953f983720d484545cf019cb65b3",
+    "dfthcsos/angle_k_9.kmb": "31a56f4df915256c9813044718af71ae93708a663e8d2a81d4289cb0f574a733",
+    "dfthcsos/submission.npz": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320",
+    "dqi.kmb": "cd2ff5ab58a6807d7d9c86cbd1884e65bd9e8a5074a3bdeb2963d44fe189fd41",
+    "invsqrt.kmb": "dfa07e50aeaf729281a1d58b92eb31249d8dd0fc1f7ee37b0ba81c099ce28a2e"
+  },
+  "official_verification": {
+    "dqi": {
+      "status": "PASS_IN_SOURCE_NOTEBOOK",
+      "circuit_sha256": "cd2ff5ab58a6807d7d9c86cbd1884e65bd9e8a5074a3bdeb2963d44fe189fd41",
+      "runs": [
+        {
+          "salt": "default",
+          "verified_shots": 102400,
+          "score": 304320195329.1509,
+          "value_errors": 0,
+          "phase_errors": 0
+        },
+        {
+          "salt": "notebook-verification",
+          "verified_shots": 102400,
+          "score": 304317160643.2567,
+          "value_errors": 0,
+          "phase_errors": 0
+        }
+      ],
+      "universal_correctness_proven": false
+    },
+    "invsqrt": {
+      "status": "PASS_RETAINED_FROM_EXP348",
+      "circuit_sha256": "dfa07e50aeaf729281a1d58b92eb31249d8dd0fc1f7ee37b0ba81c099ce28a2e"
+    },
+    "dfthcsos": {
+      "status": "PASS_RETAINED_FROM_EXP348",
+      "cost": 242895129.49325058
+    }
+  },
+  "dqi_expected_cost_evidence": {
+    "candidate_cost": 305017342366.90137,
+    "candidate_basis": "48-draw sweep in the public C43 manifest",
+    "candidate_manifest_source": "tmp/fresh_20261231_exp349/circuits/manifest.csv; matching row also appears in picks/manifest.csv",
+    "candidate_sampled_failure_rate": 0.520833,
+    "candidate_sampled_failure_draws": 25,
+    "raw_per_salt_receipts_available": false,
+    "pinned_comparator_sha256": "8c4128187f6f67f99f3fa631c19597c179ace9817f24e65afced15d5511d8df3",
+    "pinned_comparator_expected_cost": 305026390243.2541,
+    "estimated_cost_change": -9047876.35273,
+    "estimated_relative_cost_change": -0.00002966,
+    "estimated_score_gain": 0.0003235,
+    "projected_score": 34.0334435,
+    "scope": "Aggregate manifest estimate; not an independently inspectable third salt receipt or a Kaggle score."
+  },
+  "submission": {
+    "ref": 60762967,
+    "status": "PENDING",
+    "date": "2026-12-31 08:58:25.407000",
+    "archive_sha256": "147ed1b9b0c3851dfbddf62810946361a2aa5027828e4e0569fd386d85541690"
+  },
+  "guardrails": {
+    "other_pending_ref_present": true,
+    "duplicate_submission_while_same_candidate_pending": false,
+    "additional_submission_while_pending": false,
+    "restricted_content_inspected": false
+  },
+  "notes": "Kaggle also lists ref 60762741 as PENDING with a separate kozykappa description. It is not attributed to exp350. No duplicate exp350 submission was made."
+}
