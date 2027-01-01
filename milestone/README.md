@@ -2,7 +2,7 @@
 
 Milestones are outcome gates, not activity logs. Each file states the score target, the evidence required, and the artifact that must be public.
 
-Latest confirmed team score: **34.03373**, ref `60788999`, with the exact archive and component hashes recorded in [Exp-402](../experiments/exp-402-v43-frontier-plus/README.md). The latest 00:54:20 UTC snapshot is rank **543 / 6,184** with leader **38.59177**, a **4.55804** gap. This is a public compiled-circuit reproduction, not a source-owned circuit improvement. See the [score receipt](../evals/2026-12-31-exp402-v43-frontier-plus.json), [latest leaderboard snapshot](../evals/2027-01-01-live-leaderboard-005420Z.json), [public-source audit](../experiments/exp-388-top-team-public-refresh/audit.md), and [score milestone](2027-01-01-v43-score.md).
+Latest confirmed team score: **34.03373**, ref `60788999`, with the exact archive and component hashes recorded in [Exp-402](../experiments/exp-402-v43-frontier-plus/README.md). The latest 01:17:01 UTC snapshot is rank **559 / 6,187** with leader **38.59177**, a **4.55804** gap. This is a public compiled-circuit reproduction, not a source-owned circuit improvement. See the [score receipt](../evals/2026-12-31-exp402-v43-frontier-plus.json), [latest leaderboard snapshot](../evals/2027-01-01-live-leaderboard-011701Z.json), [public-source audit](../experiments/exp-388-top-team-public-refresh/audit.md), and [score milestone](2027-01-01-v43-score.md).
 
 Latest source-owned rank-1 gate: [2026-12-31 Top-1 rebase](2026-12-31-top1-rebase.md). With the current leaderboard and exp-348 reference components fixed, the updated score-equivalent DQI target is 209.520B, about 217,136 mean Toffolis at Q=900 and fixed R.
 

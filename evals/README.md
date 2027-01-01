@@ -1,3 +1,7 @@
+## 2027-01-01 01:17:01 UTC leaderboard refresh
+
+Kaggle CLI snapshot: AnhBaChaCu (**17349145**) is **559 / 6,187 ranked teams** at **34.03373** (best submission `60788999`). Entangled Team leads at **38.59177**, a **4.55804** gap. V43 Frontier+ remains COMPLETE. See the [receipt](2027-01-01-live-leaderboard-011701Z.json), [raw CSV](leaderboard-2027-01-01T011701Z.csv), and [run log](../log/2027-01-01-leaderboard-011701Z.md).
+
 ## 2027-01-01 00:54:20 UTC leaderboard refresh
 
 Kaggle CLI snapshot: AnhBaChaCu (**17349145**) is **543 / 6,184 ranked teams** at **34.03373** (best submission `60788999`). Entangled Team leads at **38.59177**, a **4.55804** gap. V43 Frontier+ remains COMPLETE. See the [receipt](2027-01-01-live-leaderboard-005420Z.json), [raw CSV](leaderboard-2027-01-01T005420Z.csv), and [run log](../log/2027-01-01-exp408-live-refresh.md).
