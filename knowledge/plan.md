@@ -16,6 +16,9 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
+- [Exp-430](../experiments/exp-430-parked-decoder/README.md) composes the four branches at Q78 with 23,284 static Toffolis. Three seeds on the same 768 inputs gave zero mismatches and zero phase flips. Next, convert the 648 p2 pivot codes to prefixes while preserving 57 decoded prefixes and 63 residual states.
+- [Atakan V7 submission 60808334](../evals/2027-01-01-atakan-v7-60808334.json) is pending. The local DQI run passed 102,400 shots. The fork reports 16 value errors on 6,144 targeted shots. Its displayed score is external evidence only.
+
 - The 08:35:35 UTC full leaderboard has 6,206 rows. AnhBaChaCu is rank 747 at 34.03373; the leader remains 38.59177, a 4.55804-point gap. Submission 60788999 remains our best completed entry. Atakan V5 ref 60801528 completed at 33.86291 on the 06:32:23Z check, below our best by 0.17082. See the [aggregate receipt](../evals/2027-01-01-live-leaderboard-083535Z.json).
 - Exp-426 matches the pinned half-Bezout map on 203 supported fixtures, with 200 unique syndrome vectors, 200 unique packed (D,H) outputs, and zero collisions. It records an out-of-domain BM-complexity-70 example but does not build a reversible bridge or establish a DQI score; see [the experiment record](../experiments/exp-426-dqi-syndrome-dh-fixture-gate/README.md).
 - Exp-419 independently rebuilt the public c821 InvSqrt KMB byte-for-byte (Q36, 33,618 instructions). Kozykappa's later public audit reports two full-domain 200,540,928-shot passes for the same hash; our local full run timed out. The same notebook's two local portfolio estimates are 34.0336458 and 34.0336123, below our 34.03373 best, so no score improvement is claimed. See [the experiment record](../experiments/exp-419-invsqrt-c821/README.md) and [public frontier scan](../literature/2027-01-01-public-frontier-rescan-0356Z.md).

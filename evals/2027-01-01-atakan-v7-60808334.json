@@ -1,0 +1,133 @@
+{
+  "candidate": {
+    "archive": "tmp/exp426-atakan-20270101T0504Z/submission.zip",
+    "archive_sha256": "a1ba8d81aa00652fb32acf620ca540233a304c86ec7a5c9dc4791fbc7236cf6b",
+    "archive_bytes": 104619982,
+    "member_count": 18,
+    "zip_crc_error": null,
+    "changed_vs_v5": [
+      {
+        "name": "dqi.kmb",
+        "old_sha256": "2ec1a5bbd2b22d4870e1e7555a9eeaba0beb644ec1cd8a1363783a211e6cdec8",
+        "new_sha256": "85ce563cc62f6f1e8bbd4c7ba00cc20e3db6c24d9e01ea10603e8f04ffd54bf0",
+        "new_bytes": 980818351
+      }
+    ]
+  },
+  "upstream_provenance": {
+    "atakan_kernel": "atakanaldemir/qcc-measure-early-fix-the-phase-later",
+    "atakan_latest_run_utc": "2027-01-01T05:04:19.697Z",
+    "fork_kernel": "youdai0429/34-03634-phase-fix-v7-fork-check",
+    "fork_title": "34.03634 Phase Fix V7 Fork Check",
+    "fork_source_kernel": "atakanaldemir/qcc-carry-paths-and-phase-budgets",
+    "fork_pinned_dqi_sha256": "85ce563cc62f6f1e8bbd4c7ba00cc20e3db6c24d9e01ea10603e8f04ffd54bf0",
+    "pinned_hash_matches_archive_member": true,
+    "upstream_displayed_public_score": 34.03634,
+    "reference_public_best": 34.03373,
+    "upstream_displayed_delta": 0.00261,
+    "reported_saving_vs_v6_toffolis_per_shot": 49.875,
+    "reported_matched_verification_shots": 28672,
+    "unchanged_components": [
+      "invsqrt.kmb",
+      "dfthcsos/submission.npz",
+      "15 chemistry angle KMBs"
+    ],
+    "targeted_stress_audit": {
+      "paired_shots": 6144,
+      "paired_value_errors": 16,
+      "phase_errors_on_valid_outputs": 0,
+      "all_three_decoder_variants_shared_errors": true,
+      "estimates_unseen_input_error_rate": false
+    }
+  },
+  "public_dqi_panels": {
+    "v5_dqi_sha256": "2ec1a5bbd2b22d4870e1e7555a9eeaba0beb644ec1cd8a1363783a211e6cdec8",
+    "v7_dqi_sha256": "85ce563cc62f6f1e8bbd4c7ba00cc20e3db6c24d9e01ea10603e8f04ffd54bf0",
+    "v5": [
+      {
+        "panel": "default",
+        "verified_shots": 102400,
+        "toffoli_count": 315357.7942480469,
+        "score": 304295350771.886,
+        "value_errors": 0,
+        "phase_errors": 0
+      },
+      {
+        "panel": "notebook-verification",
+        "verified_shots": 102400,
+        "toffoli_count": 315356.7316894531,
+        "score": 304294325486.8101,
+        "value_errors": 0,
+        "phase_errors": 0
+      }
+    ],
+    "v7": [
+      {
+        "panel": "default",
+        "verified_shots": 102400,
+        "toffoli_count": 315309.5542285156,
+        "score": 304248802965.1336,
+        "value_errors": 0,
+        "phase_errors": 0
+      },
+      {
+        "panel": "notebook-verification",
+        "verified_shots": 102400,
+        "toffoli_count": 315304.8269335937,
+        "score": 304244241499.10144,
+        "value_errors": 0,
+        "phase_errors": 0
+      }
+    ],
+    "v5_mean_score_cost": 304294838129.348,
+    "v7_mean_score_cost": 304246522232.11755,
+    "score_cost_delta": -48315897.23046875,
+    "score_cost_delta_percent": -0.015877987785628545,
+    "projected_composite_score_delta_holding_other_tasks_fixed": 0.0018015243922292615
+  },
+  "local_dqi": {
+    "status": "PASS",
+    "score": 304248154442.12225,
+    "m": 4095,
+    "n": 70,
+    "degree": 12,
+    "r": 2016,
+    "verified_shots": 102400,
+    "value_errors": 0,
+    "phase_errors": 0,
+    "empirical_error_rate": 0.0,
+    "effective_error_rate": 0.0008660587301657926,
+    "log2_delta": -128.0,
+    "repetition_factor": 1.1912604648115832,
+    "mean_error_weight": 31.046737331746634,
+    "toffoli_count": 315308.88212890626,
+    "max_toffoli_count": 317939,
+    "reaction_depth": 20085,
+    "num_ops": 162489710,
+    "shot_operation_counts": {
+      "NEG": 2507509,
+      "BIT_INVERT": 532521909707,
+      "BIT_STORE0": 24440545884,
+      "BIT_STORE1": 73817277152,
+      "X": 14551781918,
+      "Z": 3123646343,
+      "HMR": 9136861949,
+      "CX": 4115524226094,
+      "CZ": 65643995267,
+      "SWAP": 650654559,
+      "CCX": 31625641287,
+      "CCZ": 661988243,
+      "POP_CONDITION": 3236067635200,
+      "PUSH_CONDITION": 3236067635200
+    },
+    "num_qubits": 900,
+    "num_bits": 106024,
+    "circuit_sha256": "85ce563cc62f6f1e8bbd4c7ba00cc20e3db6c24d9e01ea10603e8f04ffd54bf0"
+  },
+  "submission": {
+    "ref": 60808334,
+    "utc": "2027-01-01T08:53:03.743Z",
+    "status": "PENDING",
+    "public_score": null
+  }
+}

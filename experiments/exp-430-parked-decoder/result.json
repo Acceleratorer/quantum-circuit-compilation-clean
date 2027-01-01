@@ -1,0 +1,53 @@
+{
+  "sha256": "c5c185930648957456c6f096f52bea84da7c213314e063505ad41b8a30d23d2b",
+  "targets": {
+    "p3_p4": 6,
+    "p0": 14,
+    "p1": 37,
+    "p2": 648
+  },
+  "sources": {
+    "p3_p4": "72e4d27e1366c90730c0257f05cefaca6e5c54e09dfae53e5fee89a980334c16",
+    "p3": "9605e3b2f82cc137e1998bba98cd645da3ab80ec21ce48af95c52e8c20ee62f4",
+    "p4": "a375377b88e25480b6726a6ab687eb01d02e6510f41849f49fe7a472835d40f2",
+    "p0": "a71c24e9183d2970ee7b13a6b01856c2e5ff96549d0db6be9cce8c776e2ceb36",
+    "p1": "1b4842255d2348f9ad1b8e3d7a0e81b0df1c5f1bc6882afbee4838789be0879c",
+    "p2": "e2eda79a323302bd12b6d2033adf176afe2b9f1991b443577c1e24d00ba06454"
+  },
+  "scratch": [
+    31,
+    33,
+    34,
+    39,
+    40,
+    41,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "qubits": 78,
+  "static": 23284,
+  "rows": 768,
+  "panels": [
+    {
+      "seed": 430,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 22952.321614583332
+    },
+    {
+      "seed": 20270101,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 22950.8984375
+    },
+    {
+      "seed": 263,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 22952.4296875
+    }
+  ]
+}
