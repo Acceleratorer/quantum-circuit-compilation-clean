@@ -1,0 +1,133 @@
+{
+  "sha256": "e426a39215d03b57e7e1e0b83f08d725d1cb9611d93d7d3bc81ad83567e58b8b",
+  "qubits": 78,
+  "scale_peak": 25,
+  "static": 6224,
+  "blocks": 447,
+  "saved": 2221,
+  "pre_pass": 8445,
+  "stage": 3379,
+  "tail": 5062,
+  "panels": [
+    {
+      "seed": 431,
+      "rows": 768,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 5769.33203125,
+      "baseline": 25101.639322916668
+    },
+    {
+      "seed": 20270101,
+      "rows": 768,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 5770.963541666667,
+      "baseline": 25097.432291666668
+    },
+    {
+      "seed": 263,
+      "rows": 768,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 5772.608072916667,
+      "baseline": 25097.815104166668
+    }
+  ],
+  "4312027": {
+    "(1, 4)": {
+      "rows": 258,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(2, 2)": {
+      "rows": 257,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(2, 3)": {
+      "rows": 257,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(3, 1)": {
+      "rows": 257,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(3, 2)": {
+      "rows": 257,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(4, 1)": {
+      "rows": 250,
+      "value_errors": 0,
+      "phase_errors": 0
+    }
+  },
+  "4312028": {
+    "(1, 4)": {
+      "rows": 582,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(2, 2)": {
+      "rows": 1188,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(2, 3)": {
+      "rows": 878,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(3, 1)": {
+      "rows": 594,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(3, 2)": {
+      "rows": 582,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(4, 1)": {
+      "rows": 272,
+      "value_errors": 0,
+      "phase_errors": 0
+    }
+  },
+  "4322029": {
+    "(1, 4)": {
+      "rows": 1140,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(2, 2)": {
+      "rows": 2448,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(2, 3)": {
+      "rows": 1751,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(3, 1)": {
+      "rows": 1225,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(3, 2)": {
+      "rows": 1139,
+      "value_errors": 0,
+      "phase_errors": 0
+    },
+    "(4, 1)": {
+      "rows": 489,
+      "value_errors": 0,
+      "phase_errors": 0
+    }
+  }
+}

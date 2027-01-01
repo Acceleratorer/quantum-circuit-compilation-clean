@@ -20,7 +20,7 @@ def protect():
     return b.finish_circuit()
 
 
-def normalize(b, q, words):
+def normalize(b, q, words, multiply, lift):
     last = km.array(q[60:72])
     # Clear the all-zero sentinel and the duplicated p3 fourth word.
     b.ccx(q[77], q[75], last[0])
@@ -46,12 +46,12 @@ def normalize(b, q, words):
     for x, y in zip(words[0], q[48:60]):
         b.ccx(flag, x, y)
     pool = p.exp411.ScratchPool(b, km.array(q[12:24] + q[36:48] + q[49:60]))
-    cb = p.DirtySerialHMRControlledBuilder(b, flag, pool, q[48], q)
+    cb = lift(b, flag, pool, q[48], q)
     inv = p.ar.inverse(cb, words[2])
     temp = cb.alloc_qubits(12)
-    p.exp406.controlled_mul_xor(b, last, inv, temp, flag, q[48])
+    multiply(b, last, inv, temp, flag, q[48])
     b.cswap(flag, last, temp)
-    p.exp406.controlled_mul_xor(b, last, words[2], temp, flag, q[48])
+    multiply(b, last, words[2], temp, flag, q[48])
     cb.free(temp)
     p.division.erase_inverse_releasing(cb, words[2], inv)
     pool.assert_released()
@@ -65,7 +65,7 @@ def normalize(b, q, words):
     for i, col in enumerate(p.ar.square_columns(12)):
         for j in p.ar.bits(col):
             b.ccx(flag, words[1][i], words[2][j])
-    p.exp406.controlled_mul_xor(b, words[1], words[2], words[3], flag, q[48])
+    multiply(b, words[1], words[2], words[3], flag, q[48])
     toggle(ctrl)
 
 
@@ -145,11 +145,12 @@ def clear_tags(b, q, words):
     p.exp406.pivot.zero_xor(b, a, first_zero, ladder)
 
 
-def build_tail():
+def build_tail(*, multiply=p.exp406.controlled_mul_xor,
+               lift=p.DirtySerialHMRControlledBuilder, scale=None):
     b = km.CircuitBuilder()
     q = list(b.alloc_qubits(78))
     words = [km.array(q[i:i+12]) for i in range(0, 48, 12)]
-    normalize(b, q, words)
+    normalize(b, q, words, multiply, lift)
     clean, selector = q[72], q[74]
 
     def toggle_clean():
@@ -178,16 +179,19 @@ def build_tail():
     toggle_clean()
     toggle_selector()
     pool = p.exp411.ScratchPool(b, km.array(q[48:72]))
-    controlled = p.DirtySerialHMRControlledBuilder(b, selector, pool, clean, q)
-    a = words[0]
-    inv = p.ar.inverse(controlled, a)
-    tmp = controlled.alloc_qubits(12)
-    for ratio in words[1:]:
-        p.exp406.controlled_mul_xor(b, a, ratio, tmp, selector, clean)
-        b.cswap(selector, tmp, ratio)
-        p.exp406.controlled_mul_xor(b, inv, ratio, tmp, selector, clean)
-    controlled.free(tmp)
-    p.division.erase_inverse_releasing(controlled, a, inv)
+    if scale is not None:
+        scale(b, words, pool, selector, clean)
+    else:
+        controlled = p.DirtySerialHMRControlledBuilder(b, selector, pool, clean, q)
+        a = words[0]
+        inv = p.ar.inverse(controlled, a)
+        tmp = controlled.alloc_qubits(12)
+        for ratio in words[1:]:
+            p.exp406.controlled_mul_xor(b, a, ratio, tmp, selector, clean)
+            b.cswap(selector, tmp, ratio)
+            p.exp406.controlled_mul_xor(b, inv, ratio, tmp, selector, clean)
+        controlled.free(tmp)
+        p.division.erase_inverse_releasing(controlled, a, inv)
     pool.assert_released()
     toggle_selector()
     toggle_clean()

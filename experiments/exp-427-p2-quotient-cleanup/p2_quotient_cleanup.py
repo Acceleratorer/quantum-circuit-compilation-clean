@@ -225,7 +225,8 @@ def prepare_corpus():
     }
 
 
-def build_stage(corpus):
+def build_stage(corpus, *, multiply=mul_xor_safe, cube=cube_xor_controlled,
+                lift=DirtySerialHMRControlledBuilder, cancel_cubes=False):
     builder = km.CircuitBuilder()
     words = [builder.alloc_qubits(12) for _ in range(4)]
     added = builder.alloc_qubits(30)
@@ -250,7 +251,7 @@ def build_stage(corpus):
     ]
     work_wires = [wires[index] for index in work_indices]
     pool = exp411.ScratchPool(builder, km.array(work_wires))
-    controlled = DirtySerialHMRControlledBuilder(
+    controlled = lift(
         builder, selector, pool, hmr_wire, wires
     )
 
@@ -262,7 +263,7 @@ def build_stage(corpus):
     # In-place reversible forward map of C1,C2,B1,last into alpha,q,r,a.
     for left, target in zip(r, alpha):
         controlled.cx(left, target)
-    mul_xor_safe(pool, controlled, alpha, r, q)
+    multiply(pool, controlled, alpha, r, q)
 
     inverse_target = words[3]
     pool_reserve(pool, inverse_target)
@@ -274,25 +275,24 @@ def build_stage(corpus):
     t = list(words[2])
     t[7], t[9] = temporary_t[0], temporary_t[1]
     temporary_a = controlled.alloc_qubits(12)
-    mul_xor_safe(pool, controlled, last, inverse_q, temporary_a)
+    multiply(pool, controlled, last, inverse_q, temporary_a)
     controlled.swap(last, temporary_a)
-    mul_xor_safe(pool, controlled, last, q, temporary_a)
+    multiply(pool, controlled, last, q, temporary_a)
     controlled.free(temporary_a)
 
     # The t register is temporary u storage while inverse_q lives in word 3.
     # Keep its ten ordinary output wires out of the arithmetic scratch pool.
     t_data = [t[index] for index in range(12) if index not in (7, 9)]
     pool_reserve(pool, t_data)
-    mul_xor_safe(pool, controlled, alpha, q, t)
+    multiply(pool, controlled, alpha, q, t)
+    if not cancel_cubes:
+        for _ in range(2):
+            cube_work = controlled.alloc_qubits(4)
+            cube(controlled, r, t, square, cube_work)
+            controlled.free(cube_work)
+    multiply(pool, controlled, t, inverse_q, alpha)
     cube_work = controlled.alloc_qubits(4)
-    cube_xor_controlled(controlled, r, t, square, cube_work)
-    controlled.free(cube_work)
-    cube_work = controlled.alloc_qubits(4)
-    cube_xor_controlled(controlled, r, t, square, cube_work)
-    controlled.free(cube_work)
-    mul_xor_safe(pool, controlled, t, inverse_q, alpha)
-    cube_work = controlled.alloc_qubits(4)
-    cube_xor_controlled(controlled, r, t, square, cube_work)
+    cube(controlled, r, t, square, cube_work)
     controlled.free(cube_work)
 
     # Move the completed u word aside, then let inverse erasure reuse t and

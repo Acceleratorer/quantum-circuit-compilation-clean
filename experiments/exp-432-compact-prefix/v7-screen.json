@@ -1,0 +1,85 @@
+{
+  "archive_sha256": "a1ba8d81aa00652fb32acf620ca540233a304c86ec7a5c9dc4791fbc7236cf6b",
+  "members": {
+    "dfthcsos/angle_k_0.kmb": {
+      "static": 243,
+      "blocks": 0,
+      "saved": 0
+    },
+    "dfthcsos/angle_k_1.kmb": {
+      "static": 237,
+      "blocks": 0,
+      "saved": 0
+    },
+    "dfthcsos/angle_k_10.kmb": {
+      "static": 198,
+      "blocks": 0,
+      "saved": 0
+    },
+    "dfthcsos/angle_k_11.kmb": {
+      "static": 237,
+      "blocks": 0,
+      "saved": 0
+    },
+    "dfthcsos/angle_k_12.kmb": {
+      "static": 202,
+      "blocks": 0,
+      "saved": 0
+    },
+    "dfthcsos/angle_k_13.kmb": {
+      "static": 198,
+      "blocks": 0,
+      "saved": 0
+    },
+    "dfthcsos/angle_k_14.kmb": {
+      "static": 198,
+      "blocks": 0,
+      "saved": 0
+    },
+    "dfthcsos/angle_k_2.kmb": {
+      "static": 202,
+      "blocks": 0,
+      "saved": 0
+    },
+    "dfthcsos/angle_k_3.kmb": {
+      "static": 197,
+      "blocks": 0,
+      "saved": 0
+    },
+    "dfthcsos/angle_k_4.kmb": {
+      "static": 202,
+      "blocks": 0,
+      "saved": 0
+    },
+    "dfthcsos/angle_k_5.kmb": {
+      "static": 236,
+      "blocks": 0,
+      "saved": 0
+    },
+    "dfthcsos/angle_k_6.kmb": {
+      "static": 202,
+      "blocks": 0,
+      "saved": 0
+    },
+    "dfthcsos/angle_k_7.kmb": {
+      "static": 237,
+      "blocks": 0,
+      "saved": 0
+    },
+    "dfthcsos/angle_k_8.kmb": {
+      "static": 202,
+      "blocks": 0,
+      "saved": 0
+    },
+    "dfthcsos/angle_k_9.kmb": {
+      "static": 197,
+      "blocks": 0,
+      "saved": 0
+    },
+    "invsqrt.kmb": {
+      "static": 1543,
+      "blocks": 0,
+      "saved": 0
+    }
+  }
+}
