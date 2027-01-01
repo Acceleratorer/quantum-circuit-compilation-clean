@@ -27,8 +27,12 @@ bytes; 18 members; ZIP CRC passes). The member hashes are pinned in
   This targeted audit is distinct from the official panels, which both report
   zero value and phase errors. The raw record is
   [`phase-audit-targeted.json`](reports/phase-audit-targeted.json).
-- The fresh local DQI salt is still running. Kaggle ref `60801528` is now
-  COMPLETE at 33.86291, which is 0.17082 below our best 34.03373. The exact receipt is
+- A fresh local DQI salt completed with 1 value error and 0 phase errors in
+  102,400 shots. The verifier returned PASS, but the zero-error gate failed;
+  its cost was 305,692,626,847.86 and mean Toffoli count was 315,357.54.
+  The full report is [`dqi-local-codex-exp425.json`](reports/dqi-local-codex-exp425.json).
+- Kaggle ref `60801528` is COMPLETE at 33.86291, which is 0.17082 below our
+  best 34.03373. The exact receipt is
   [`kaggle-submission-60801528.json`](reports/kaggle-submission-60801528.json).
 
 The two public portfolio panels estimate scores of 34.0345253 and 34.0345669,
@@ -36,6 +40,9 @@ mean 34.0345461. That is about 0.000816 above our current public best, but the
 measured Kaggle score is 33.86291. This is a 0.17082 regression; no cause is
 established. Atakan's notebook notes rare DQI replay failures, so the extra
 local DQI gate remains useful.
+Across the two public DQI panels and the fresh local run, cost mean is
+304.761B (range 304.294B–305.693B); effective error-rate mean is 0.00088085
+(range 0.00086606–0.00091042).
 
 ## Reproduce
 
@@ -44,18 +51,20 @@ From `tmp/github_publish` in PowerShell:
 ```powershell
 & '..\..\.venv\Scripts\python.exe' experiments\exp-425-atakan-v5-dqi-portfolio-audit\audit_candidate.py `
   --extra-chemistry-report experiments\exp-425-atakan-v5-dqi-portfolio-audit\reports\dfthcsos-local-codex-salt.json `
+  --extra-dqi-report experiments\exp-425-atakan-v5-dqi-portfolio-audit\reports\dqi-local-codex-exp425.json `
   --targeted-dqi-audit experiments\exp-425-atakan-v5-dqi-portfolio-audit\reports\phase-audit-targeted.json `
   --submission-receipt experiments\exp-425-atakan-v5-dqi-portfolio-audit\reports\kaggle-submission-60801528.json
 ```
 
 The audit checks archive SHA-256, all member hashes, ZIP CRC, public verifier
 receipts, the targeted DQI caveat, the local chemistry report, and the Kaggle
-submission receipt. After the local DQI run finishes, pass its JSON with
-`--extra-dqi-report` and update the submission receipt from Kaggle CLI output.
-`result.json` records the current audit output.
+submission receipt. It records the mean and range across the two public DQI
+panels plus the local salt. A nonzero local error count is saved as a failed
+zero-error gate instead of dropping the result. `result.json` records the
+current audit output.
 
 ## Limits
 
 This is a public compiled-circuit portfolio, not a source-owned generator.
 The Kaggle score is recorded, but it did not improve our best. The independent
-local DQI salt is still running.
+local DQI salt found one value error, so the zero-error gate failed.

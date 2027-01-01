@@ -71,11 +71,17 @@ def main() -> None:
         for inv, dqi, chem in zip(inv_panels, dqi_panels, (chemistry, chemistry_alt), strict=True)
     ]
     extra_dqi = None
+    extra_dqi_gate = None
     if args.extra_dqi_report is not None:
         extra_dqi = json.loads(args.extra_dqi_report.read_text(encoding="utf-8"))
-        if not (extra_dqi["status"] == "PASS" and extra_dqi["circuit_sha256"] == dqi_hash
-                and extra_dqi["value_errors"] == 0 and extra_dqi["phase_errors"] == 0):
-            raise SystemExit("Extra local DQI report does not pass for the archived circuit.")
+        if extra_dqi["circuit_sha256"] != dqi_hash:
+            raise SystemExit("Extra local DQI report does not match the archived circuit.")
+        if extra_dqi["status"] != "PASS":
+            extra_dqi_gate = "FAIL_VERIFIER_STATUS"
+        elif extra_dqi["value_errors"] or extra_dqi["phase_errors"]:
+            extra_dqi_gate = "FAIL_NONZERO_ERRORS"
+        else:
+            extra_dqi_gate = "PASS_ZERO_ERRORS"
     extra_chemistry = None
     if args.extra_chemistry_report is not None:
         extra_chemistry = json.loads(args.extra_chemistry_report.read_text(encoding="utf-8"))
@@ -101,8 +107,18 @@ def main() -> None:
         submission = json.loads(args.submission_receipt.read_text(encoding="utf-8"))
         if submission.get("archive_sha256") != archive_hash:
             raise SystemExit("Kaggle submission receipt does not identify the audited archive.")
+    dqi_runs = dqi_panels + ([extra_dqi] if extra_dqi is not None else [])
+    dqi_costs = [r["score"] for r in dqi_runs]
+    dqi_error_rates = [r["effective_error_rate"] for r in dqi_runs]
+    dqi_toffoli_counts = [r["toffoli_count"] for r in dqi_runs]
+    if extra_dqi_gate and extra_dqi_gate.startswith("FAIL_"):
+        audit_status = "PUBLIC_PANELS_PASS_LOCAL_DQI_ZERO_ERROR_GATE_FAIL"
+    elif extra_dqi_gate == "PASS_ZERO_ERRORS":
+        audit_status = "PASS_ARCHIVE_AND_THREE_DQI_RUNS"
+    else:
+        audit_status = "PASS_ARCHIVE_AND_TWO_PANEL_REPORTS"
     result = {
-        "status": "PASS_ARCHIVE_AND_TWO_PANEL_REPORTS",
+        "status": audit_status,
         "archive_sha256": archive_hash,
         "archive_bytes": args.archive.stat().st_size,
         "member_count": len(members),
@@ -110,6 +126,15 @@ def main() -> None:
         "components": {"invsqrt_sha256": inv_hash, "dqi_sha256": dqi_hash, "chemistry_npz_sha256": npz_hash},
         "invsqrt_full_domain_shots_each": [r["verified_shots"] for r in inv_panels],
         "dqi_reports": [{"score": r["score"], "shots": r["verified_shots"], "value_errors": r["value_errors"], "phase_errors": r["phase_errors"]} for r in dqi_panels],
+        "dqi_run_summary": {
+            "run_count": len(dqi_runs),
+            "cost_mean": sum(dqi_costs) / len(dqi_costs),
+            "cost_range": [min(dqi_costs), max(dqi_costs)],
+            "effective_error_rate_mean": sum(dqi_error_rates) / len(dqi_error_rates),
+            "effective_error_rate_range": [min(dqi_error_rates), max(dqi_error_rates)],
+            "toffoli_count_mean": sum(dqi_toffoli_counts) / len(dqi_toffoli_counts),
+            "toffoli_count_range": [min(dqi_toffoli_counts), max(dqi_toffoli_counts)],
+        },
         "chemistry_costs": [chemistry["score"], chemistry_alt["score"]],
         "chemistry_submission_sha256": [chemistry["submission_sha256"], chemistry_alt["submission_sha256"]],
         "panel_composite_estimates": estimates,
@@ -117,6 +142,7 @@ def main() -> None:
         "team_best_public_score": TEAM_BEST,
         "mean_estimate_delta": sum(estimates) / len(estimates) - TEAM_BEST,
         "extra_local_dqi_report": extra_dqi,
+        "extra_local_dqi_gate": extra_dqi_gate,
         "extra_local_chemistry_report": extra_chemistry,
         "targeted_dqi_audit": targeted_dqi,
         "kaggle_submission": submission,

@@ -1,5 +1,5 @@
 {
-  "status": "PASS_ARCHIVE_AND_TWO_PANEL_REPORTS",
+  "status": "PUBLIC_PANELS_PASS_LOCAL_DQI_ZERO_ERROR_GATE_FAIL",
   "archive_sha256": "522817d4e4c1e0f0c9d32cc050bdbc0e5140f9b7f2911b28cf900f5fdd06af32",
   "archive_bytes": 104599579,
   "member_count": 18,
@@ -27,6 +27,24 @@
       "phase_errors": 0
     }
   ],
+  "dqi_run_summary": {
+    "run_count": 3,
+    "cost_mean": 304760767702.1846,
+    "cost_range": [
+      304294325486.8101,
+      305692626847.85767
+    ],
+    "effective_error_rate_mean": 0.0008808457395512144,
+    "effective_error_rate_range": [
+      0.0008660587301657926,
+      0.0009104197583220583
+    ],
+    "toffoli_count_mean": 315357.35618489585,
+    "toffoli_count_range": [
+      315356.7316894531,
+      315357.7942480469
+    ]
+  },
   "chemistry_costs": [
     242895129.74086997,
     242895129.74086997
@@ -42,7 +60,48 @@
   "mean_panel_estimate": 34.03454611439609,
   "team_best_public_score": 34.03373,
   "mean_estimate_delta": 0.000816114396094747,
-  "extra_local_dqi_report": null,
+  "extra_local_dqi_report": {
+    "status": "PASS",
+    "run_salt": "codex-exp425-dqi-screen",
+    "execution": "local Windows official DQI verifier",
+    "score": 305692626847.85767,
+    "m": 4095,
+    "n": 70,
+    "degree": 12,
+    "r": 2016,
+    "verified_shots": 102400,
+    "value_errors": 1,
+    "phase_errors": 0,
+    "empirical_error_rate": 9.765625e-06,
+    "effective_error_rate": 0.0009104197583220583,
+    "log2_delta": -128.0,
+    "repetition_factor": 1.1967314991687559,
+    "mean_error_weight": 31.046737331746634,
+    "toffoli_count": 315357.5426171875,
+    "max_toffoli_count": 317114,
+    "reaction_depth": 19662,
+    "num_ops": 162473188,
+    "shot_operation_counts": {
+      "NEG": 2508280,
+      "BIT_INVERT": 532678978481,
+      "BIT_STORE0": 24670184114,
+      "BIT_STORE1": 73817309064,
+      "X": 14536136908,
+      "Z": 3133670471,
+      "HMR": 9145635090,
+      "CX": 4114239155269,
+      "CZ": 65644173624,
+      "SWAP": 649330417,
+      "CCX": 31637576250,
+      "CCZ": 655036114,
+      "POP_CONDITION": 3236132659200,
+      "PUSH_CONDITION": 3236132659200
+    },
+    "num_qubits": 900,
+    "num_bits": 106024,
+    "circuit_sha256": "2ec1a5bbd2b22d4870e1e7555a9eeaba0beb644ec1cd8a1363783a211e6cdec8"
+  },
+  "extra_local_dqi_gate": "FAIL_NONZERO_ERRORS",
   "extra_local_chemistry_report": {
     "status": "PASS",
     "score": 242895129.74086994,
