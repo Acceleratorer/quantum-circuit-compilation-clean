@@ -1,6 +1,6 @@
 ---
 id: exp-428
-title: p2 HMR stability on other decoded branch outputs
+title: p2 cross-output stability audit
 task: dqi
 status: measured-fail
 date: 2027-01-01
@@ -40,10 +40,9 @@ preceding KMB, and the combined circuit must remain Q=78. Pin and verify every
 input KMB hash before simulation. Record exact failing row values and bit
 indices if any condition fails.
 
-This audit specifically tests the scratch-clean invariant: p2's serial HMR
-measures wire 33 even when the p2 selector is false, so that wire must be zero
-on every preceding output for this composition order to preserve identity.
-The known p0 dense target is `(4095,4095,4095,4095)`; it is included as an
+This audit probes two separate failure modes: selector reconstruction after an
+upstream decoder clears the added flags, and the serial HMR phase when wire 33
+is nonzero. The known p0 dense target `(4095,4095,4095,4095)` is included as an
 explicit wire-33 conflict probe.
 
 ## Measured result
@@ -83,8 +82,14 @@ or submit to Kaggle.
 
 ## Reproduce
 
-Run from `tmp/github_publish`:
+The four source KMBs are generated artifacts ignored by `.gitignore`; recreate
+them before running the audit. Run from `tmp/github_publish`:
 
 ```powershell
-& '..\..\.venv\Scripts\python.exe' experiments\exp-428-p2-cross-output-audit\cross_output_audit.py
+$pythonExe = '..\..\.venv\Scripts\python.exe'
+& $pythonExe experiments\exp-421-p0-selective-decoder-tail\p0_selective_tail.py
+& $pythonExe experiments\exp-423-p1-selective-decoder-tail\p1_selective_tail.py
+& $pythonExe experiments\exp-418-p3-p4-composed-selective-decoder\compose_selective.py
+& $pythonExe experiments\exp-427-p2-quotient-cleanup\p2_quotient_cleanup.py
+& $pythonExe experiments\exp-428-p2-cross-output-audit\cross_output_audit.py
 ```
