@@ -226,7 +226,8 @@ def prepare_corpus():
 
 
 def build_stage(corpus, *, multiply=mul_xor_safe, cube=cube_xor_controlled,
-                lift=DirtySerialHMRControlledBuilder, cancel_cubes=False):
+                lift=DirtySerialHMRControlledBuilder, cancel_cubes=False,
+                invert=ar.inverse, erase=division.erase_inverse_releasing):
     builder = km.CircuitBuilder()
     words = [builder.alloc_qubits(12) for _ in range(4)]
     added = builder.alloc_qubits(30)
@@ -267,7 +268,7 @@ def build_stage(corpus, *, multiply=mul_xor_safe, cube=cube_xor_controlled,
 
     inverse_target = words[3]
     pool_reserve(pool, inverse_target)
-    inverse_q = ar.inverse(controlled, q, target=inverse_target)
+    inverse_q = invert(controlled, q, target=inverse_target)
     # Reserve the two cleared p2 marker wires only after inverse construction
     # has finished using the full borrowed pool as transient workspace.
     temporary_t = km.array([wires[73], wires[76]])
@@ -300,7 +301,7 @@ def build_stage(corpus, *, multiply=mul_xor_safe, cube=cube_xor_controlled,
     controlled.swap(t, alpha)
     pool.free(t_data)
     controlled.free(temporary_t)
-    division.erase_inverse_releasing(controlled, q, inverse_q)
+    erase(controlled, q, inverse_q)
 
     controlled.swap(alpha, inverse_target)
     controlled.swap(alpha, last)

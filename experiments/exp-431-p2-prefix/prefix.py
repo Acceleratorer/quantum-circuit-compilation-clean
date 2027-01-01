@@ -20,7 +20,7 @@ def protect():
     return b.finish_circuit()
 
 
-def normalize(b, q, words, multiply, lift):
+def normalize(b, q, words, multiply, lift, invert, erase):
     last = km.array(q[60:72])
     # Clear the all-zero sentinel and the duplicated p3 fourth word.
     b.ccx(q[77], q[75], last[0])
@@ -47,13 +47,13 @@ def normalize(b, q, words, multiply, lift):
         b.ccx(flag, x, y)
     pool = p.exp411.ScratchPool(b, km.array(q[12:24] + q[36:48] + q[49:60]))
     cb = lift(b, flag, pool, q[48], q)
-    inv = p.ar.inverse(cb, words[2])
+    inv = invert(cb, words[2])
     temp = cb.alloc_qubits(12)
     multiply(b, last, inv, temp, flag, q[48])
     b.cswap(flag, last, temp)
     multiply(b, last, words[2], temp, flag, q[48])
     cb.free(temp)
-    p.division.erase_inverse_releasing(cb, words[2], inv)
+    erase(cb, words[2], inv)
     pool.assert_released()
     b.cswap(flag, words[2], words[3])
     toggle(p1)
@@ -146,11 +146,12 @@ def clear_tags(b, q, words):
 
 
 def build_tail(*, multiply=p.exp406.controlled_mul_xor,
-               lift=p.DirtySerialHMRControlledBuilder, scale=None):
+               lift=p.DirtySerialHMRControlledBuilder, scale=None,
+               invert=p.ar.inverse, erase=p.division.erase_inverse_releasing):
     b = km.CircuitBuilder()
     q = list(b.alloc_qubits(78))
     words = [km.array(q[i:i+12]) for i in range(0, 48, 12)]
-    normalize(b, q, words, multiply, lift)
+    normalize(b, q, words, multiply, lift, invert, erase)
     clean, selector = q[72], q[74]
 
     def toggle_clean():

@@ -1,0 +1,20 @@
+{
+  "encoder": {
+    "sha256": "b6738249ab903281f4ac23376ff1586410275e62fb67a88c9683641855f308cc",
+    "qubits": 870,
+    "rows": 768,
+    "mean_toffolis": 8150.0,
+    "suffix_words": 65,
+    "value_errors": 0,
+    "phase_errors": 0
+  },
+  "decoder": {
+    "sha256": "23d0487d073288285c518ef9a83fd99f5ee57b053615ec2b1ca40f3d1cf2db7e",
+    "qubits": 870,
+    "rows": 768,
+    "mean_toffolis": 8150.0,
+    "suffix_words": 65,
+    "value_errors": 0,
+    "phase_errors": 0
+  }
+}

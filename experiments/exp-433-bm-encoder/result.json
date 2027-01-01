@@ -1,0 +1,94 @@
+{
+  "encoder": {
+    "sha256": "056284ffd343d39f84c04663cc9b0a92c90350a3311297781d7efe5941a206ef",
+    "qubits": 78,
+    "static": 7836
+  },
+  "decoder": {
+    "sha256": "83d7f0e3b084f1af404b2e97bd2a25f212428eb5dc1bc34c5627245e09fb46a2",
+    "qubits": 78,
+    "static": 7836
+  },
+  "panels": [
+    {
+      "name": "encoder",
+      "seed": 433,
+      "rows": 768,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 7836.0
+    },
+    {
+      "name": "decoder",
+      "seed": 433,
+      "rows": 768,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 7836.0
+    },
+    {
+      "name": "encoder",
+      "seed": 4312027,
+      "rows": 1536,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 7836.0
+    },
+    {
+      "name": "decoder",
+      "seed": 4312027,
+      "rows": 1536,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 7836.0
+    },
+    {
+      "name": "encoder",
+      "seed": 4312028,
+      "rows": 4096,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 7836.0
+    },
+    {
+      "name": "decoder",
+      "seed": 4312028,
+      "rows": 4096,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 7836.0
+    },
+    {
+      "name": "encoder",
+      "seed": 4322029,
+      "rows": 8192,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 7836.0
+    },
+    {
+      "name": "decoder",
+      "seed": 4322029,
+      "rows": 8192,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 7836.0
+    },
+    {
+      "name": "encoder",
+      "seed": 4332030,
+      "rows": 16384,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 7836.0
+    },
+    {
+      "name": "decoder",
+      "seed": 4332030,
+      "rows": 16384,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "mean_toffolis": 7836.0
+    }
+  ]
+}

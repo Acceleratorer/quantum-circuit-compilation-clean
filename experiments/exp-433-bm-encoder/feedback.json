@@ -1,0 +1,27 @@
+{
+  "encoder": {
+    "sha256": "a9210b5e94fa8d5067cbef9a55935ead40ec0c323a8b7a484646e96072f9d857",
+    "qubits": 90,
+    "static": 8150,
+    "rows": 6912,
+    "value_errors": 0,
+    "phase_errors": 0
+  },
+  "decoder": {
+    "sha256": "352b514533c880771e61c6336cc3e70cd5e6ae8df368195b3f5ebb679e525c8a",
+    "qubits": 90,
+    "static": 8150,
+    "rows": 6912,
+    "value_errors": 0,
+    "phase_errors": 0
+  },
+  "signatures": {
+    "(0, 5)": 2,
+    "(4, 1)": 1028,
+    "(3, 2)": 1037,
+    "(2, 3)": 1074,
+    "(1, 4)": 1038,
+    "(3, 1)": 1062,
+    "(2, 2)": 1671
+  }
+}
