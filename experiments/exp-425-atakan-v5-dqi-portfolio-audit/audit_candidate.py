@@ -33,6 +33,7 @@ def main() -> None:
     parser.add_argument("archive", nargs="?", type=Path, default=DEFAULT_ARCHIVE)
     parser.add_argument("--extra-dqi-report", type=Path)
     parser.add_argument("--extra-chemistry-report", type=Path)
+    parser.add_argument("--targeted-dqi-audit", type=Path)
     args = parser.parse_args()
 
     manifest = json.loads((HERE / "archive_manifest.json").read_text(encoding="utf-8"))
@@ -80,6 +81,20 @@ def main() -> None:
         if not (extra_chemistry["status"] == "PASS"
                 and extra_chemistry["submission_sha256"] == chemistry["submission_sha256"]):
             raise SystemExit("Extra local chemistry report does not pass for the archived submission.")
+    targeted_dqi = None
+    if args.targeted_dqi_audit is not None:
+        targeted = json.loads(args.targeted_dqi_audit.read_text(encoding="utf-8"))
+        if targeted.get("members", {}).get("dqi.kmb") != dqi_hash:
+            raise SystemExit("Targeted DQI audit does not identify the archived circuit.")
+        split = targeted["split_readout"]
+        targeted_dqi = {
+            "audit_sha256": digest(args.targeted_dqi_audit.read_bytes()),
+            "dqi_sha256": dqi_hash,
+            "paired_shots": split["paired_shots"],
+            "paired_value_errors": split["paired_value_errors"],
+            "previous_dqi_sha256": split["previous_dqi"],
+            "scope": "Targeted paired-readout audit, separate from the official verifier panels.",
+        }
     result = {
         "status": "PASS_ARCHIVE_AND_TWO_PANEL_REPORTS",
         "archive_sha256": archive_hash,
@@ -97,6 +112,7 @@ def main() -> None:
         "mean_estimate_delta": sum(estimates) / len(estimates) - TEAM_BEST,
         "extra_local_dqi_report": extra_dqi,
         "extra_local_chemistry_report": extra_chemistry,
+        "targeted_dqi_audit": targeted_dqi,
         "scope": "Reference-cost estimates from two upstream full verifier panels; not a Kaggle leaderboard score.",
     }
     (HERE / "result.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")

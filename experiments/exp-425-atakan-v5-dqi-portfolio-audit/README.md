@@ -20,6 +20,13 @@ bytes; 18 members; ZIP CRC passes). The member hashes are pinned in
 - A fresh local chemistry salt also passes: 78,016 shots, cost
   242,895,129.74086994, and the verifier's submission digest matches both
   public chemistry receipts.
+- The separate public targeted readout audit records 12 paired value errors
+  over 5,120 targeted shots and names the earlier DQI hash `0ace79af` as its
+  comparison baseline. It does not include a per-circuit error breakdown, so
+  those errors cannot be assigned entirely to the archived `2ec1a5bb` circuit.
+  This targeted audit is distinct from the official panels, which both report
+  zero value and phase errors. The raw record is
+  [`phase-audit-targeted.json`](reports/phase-audit-targeted.json).
 - A fresh local DQI salt is still running. This archive is not eligible for
   submission until that run finishes without value or phase errors.
 
@@ -35,7 +42,8 @@ From `tmp/github_publish` in PowerShell:
 
 ```powershell
 & '..\..\.venv\Scripts\python.exe' experiments\exp-425-atakan-v5-dqi-portfolio-audit\audit_candidate.py `
-  --extra-chemistry-report experiments\exp-425-atakan-v5-dqi-portfolio-audit\reports\dfthcsos-local-codex-salt.json
+  --extra-chemistry-report experiments\exp-425-atakan-v5-dqi-portfolio-audit\reports\dfthcsos-local-codex-salt.json `
+  --targeted-dqi-audit experiments\exp-425-atakan-v5-dqi-portfolio-audit\reports\phase-audit-targeted.json
 ```
 
 The audit checks archive SHA-256, all member hashes, ZIP CRC, public verifier

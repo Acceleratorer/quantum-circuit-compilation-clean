@@ -94,5 +94,13 @@
       "gap_in_domain": true
     }
   },
+  "targeted_dqi_audit": {
+    "audit_sha256": "95e9b3a87c41fe48da4af2f01738f42eed58dbe4b66b613da237dffc5bf40307",
+    "dqi_sha256": "2ec1a5bbd2b22d4870e1e7555a9eeaba0beb644ec1cd8a1363783a211e6cdec8",
+    "paired_shots": 5120,
+    "paired_value_errors": 12,
+    "previous_dqi_sha256": "0ace79afe56467951eb891743bb7fe2946393da5f4d7aefb32f8e48a600d83fe",
+    "scope": "Targeted paired-readout audit, separate from the official verifier panels."
+  },
   "scope": "Reference-cost estimates from two upstream full verifier panels; not a Kaggle leaderboard score."
 }
