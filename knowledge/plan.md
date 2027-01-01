@@ -16,7 +16,9 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
-- [Exp-434](../experiments/exp-434-fifth-update/README.md) reaches the full six-symbol state at Q898 and 12,132 Toffolis per direction. The 15,360-row checks cover 14 transitions. Next, budget B3, shift eight and arithmetic workspace for the seventh symbol.
+- [Exp-435](../experiments/exp-435-seventh-feedback/README.md) reaches seven symbols at Q900 and 15,618 Toffolis each way. All 34,816 rows passed. Direct reciprocal expansion prices at 1,616,748 Toffolis on the 35-point example. Prioritize shared work across steps. The remaining conditional allowance averages under 1,473 per direction per symbol before the phase oracle.
+
+- [Exp-434](../experiments/exp-434-fifth-update/README.md) reaches the full six-symbol state at Q898 and 12,132 Toffolis per direction. The 15,360-row checks cover 14 transitions.
 
 - [Exp-433](../experiments/exp-433-bm-encoder/README.md) encodes the first four symbols and computes the fifth discrepancy in 8,150 Toffolis. The 870-wire bank placement preserved all 65 trailing words on 768 rows in each direction.
 

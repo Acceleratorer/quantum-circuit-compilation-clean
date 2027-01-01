@@ -1,0 +1,40 @@
+{
+  "seed": 43570,
+  "words": 70,
+  "sequences": 21,
+  "discrepancy_mismatches": 0,
+  "direct_nonzero_products": {
+    "uniform": [
+      38497,
+      38492,
+      38484,
+      38472,
+      38459,
+      38468,
+      38497,
+      38443
+    ],
+    "delayed": [
+      38296,
+      38010,
+      37075,
+      31827,
+      5474,
+      0,
+      0
+    ],
+    "power_sum": [
+      205,
+      2265,
+      22777,
+      38191,
+      38499,
+      38494
+    ]
+  },
+  "assumed_toffolis_per_product": 42,
+  "dense_example": 1616748,
+  "assumed_total_budget": 216804,
+  "prefix_roundtrip": 31236,
+  "remaining_per_step_per_direction": 1472.7619047619048
+}

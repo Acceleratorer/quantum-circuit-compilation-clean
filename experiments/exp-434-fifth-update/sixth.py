@@ -41,9 +41,9 @@ def extra(b, words, tmp, case23):
     b.cx(residual, case23)
 
 
-def initial_bank():
+def initial_bank(extra_fn=extra):
     enc, _ = encoder.build(p.prepare_corpus(),
-                           scaling=partial(feedback.scale_feedback, extra=extra),
+                           scaling=partial(feedback.scale_feedback, extra=extra_fn),
                            before_stage=feedback.p2_feedback())
 
     def place(match):
@@ -56,6 +56,10 @@ def initial_bank():
             return f"q{i-30}"
         if i == 102:
             return "q870"
+        if i < 115:
+            return f"q{i-31}"
+        if i < 127:
+            return f"q{i+756}"
         raise ValueError(i)
 
     return km.Circuit(re.sub(r"\bq(\d+)\b", place, str(enc)))
