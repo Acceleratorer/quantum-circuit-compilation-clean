@@ -27,8 +27,15 @@
   "public_candidate_under_review": {
     "source_notebook": "atakanaldemir/qcc-measure-early-fix-the-phase-later",
     "fork_check_notebook": "youdai0429/34-03634-phase-fix-v7-fork-check",
+    "fork_check_url": "https://www.kaggle.com/code/youdai0429/34-03634-phase-fix-v7-fork-check",
     "displayed_public_score": 34.03634,
     "delta_vs_team_best": 0.00261,
+    "targeted_stress": {
+      "shots": 6144,
+      "value_errors": 16,
+      "phase_errors_on_valid_outputs": 0,
+      "interpretation": "selected stress set, not an unseen-input error-rate estimate"
+    },
     "local_dqi_verification": "running",
     "submitted_by_this_team": false
   }
