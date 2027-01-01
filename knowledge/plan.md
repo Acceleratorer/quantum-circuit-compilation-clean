@@ -16,6 +16,8 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
+- [Exp-441](../experiments/exp-441-gap-ratio/README.md) covers shifts 3 through 33 after noninitial growth with reversible B/C correction kernels. A 35-point power sum incurs 178,416 one-way gates for repeated recursive corrections alone. Test reuse across the gap before integrating. Layout and incoming squared feedback remain host supplied.
+
 - [Exp-440](../experiments/exp-440-sparse-pairs/README.md) cuts the 7,840-pair feedback subtotal to 65,280 each way at Q889 using host-selected slices. An optional Q900 shift-two window passes 2,304 additional pairs. Longer gaps after noninitial growth and coherent selection remain open.
 
 - [Exp-439](../experiments/exp-439-pair-closure/README.md) resolves all 333 high-complexity pairs in Q889 windows with host-supplied coefficients. Reusing the pivot reciprocal saves 216 gates per first factor. Direct convolution alone costs 222,600 round trip, above target. Keep the paired identity and reject a dense full traversal.

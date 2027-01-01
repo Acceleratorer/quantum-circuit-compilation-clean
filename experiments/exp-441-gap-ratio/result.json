@@ -1,0 +1,199 @@
+{
+  "cases_each_way": 5456,
+  "steps": [
+    {
+      "shift": 3,
+      "cases": 496,
+      "gates": 588,
+      "width": 900
+    },
+    {
+      "shift": 4,
+      "cases": 465,
+      "gates": 924,
+      "width": 900
+    },
+    {
+      "shift": 5,
+      "cases": 435,
+      "gates": 1344,
+      "width": 900
+    },
+    {
+      "shift": 6,
+      "cases": 406,
+      "gates": 1848,
+      "width": 900
+    },
+    {
+      "shift": 7,
+      "cases": 378,
+      "gates": 2436,
+      "width": 900
+    },
+    {
+      "shift": 8,
+      "cases": 351,
+      "gates": 3108,
+      "width": 900
+    },
+    {
+      "shift": 9,
+      "cases": 325,
+      "gates": 3864,
+      "width": 900
+    },
+    {
+      "shift": 10,
+      "cases": 300,
+      "gates": 4704,
+      "width": 900
+    },
+    {
+      "shift": 11,
+      "cases": 276,
+      "gates": 5628,
+      "width": 900
+    },
+    {
+      "shift": 12,
+      "cases": 253,
+      "gates": 6636,
+      "width": 900
+    },
+    {
+      "shift": 13,
+      "cases": 231,
+      "gates": 7728,
+      "width": 900
+    },
+    {
+      "shift": 14,
+      "cases": 210,
+      "gates": 8904,
+      "width": 900
+    },
+    {
+      "shift": 15,
+      "cases": 190,
+      "gates": 10164,
+      "width": 900
+    },
+    {
+      "shift": 16,
+      "cases": 171,
+      "gates": 11508,
+      "width": 900
+    },
+    {
+      "shift": 17,
+      "cases": 153,
+      "gates": 12936,
+      "width": 900
+    },
+    {
+      "shift": 18,
+      "cases": 136,
+      "gates": 14448,
+      "width": 900
+    },
+    {
+      "shift": 19,
+      "cases": 120,
+      "gates": 16044,
+      "width": 900
+    },
+    {
+      "shift": 20,
+      "cases": 105,
+      "gates": 17724,
+      "width": 900
+    },
+    {
+      "shift": 21,
+      "cases": 91,
+      "gates": 19488,
+      "width": 900
+    },
+    {
+      "shift": 22,
+      "cases": 78,
+      "gates": 21336,
+      "width": 900
+    },
+    {
+      "shift": 23,
+      "cases": 66,
+      "gates": 23268,
+      "width": 900
+    },
+    {
+      "shift": 24,
+      "cases": 55,
+      "gates": 25284,
+      "width": 900
+    },
+    {
+      "shift": 25,
+      "cases": 45,
+      "gates": 27384,
+      "width": 900
+    },
+    {
+      "shift": 26,
+      "cases": 36,
+      "gates": 29568,
+      "width": 900
+    },
+    {
+      "shift": 27,
+      "cases": 28,
+      "gates": 31836,
+      "width": 900
+    },
+    {
+      "shift": 28,
+      "cases": 21,
+      "gates": 34188,
+      "width": 900
+    },
+    {
+      "shift": 29,
+      "cases": 15,
+      "gates": 36624,
+      "width": 900
+    },
+    {
+      "shift": 30,
+      "cases": 10,
+      "gates": 39144,
+      "width": 900
+    },
+    {
+      "shift": 31,
+      "cases": 6,
+      "gates": 41748,
+      "width": 900
+    },
+    {
+      "shift": 32,
+      "cases": 3,
+      "gates": 44436,
+      "width": 900
+    },
+    {
+      "shift": 33,
+      "cases": 1,
+      "gates": 47208,
+      "width": 900
+    }
+  ],
+  "host_inputs": [
+    "packed coefficients",
+    "pivot",
+    "B squared feedback",
+    "layout"
+  ],
+  "phase_errors": 0,
+  "value_errors": 0
+}
