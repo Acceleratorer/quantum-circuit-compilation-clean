@@ -1,0 +1,344 @@
+{
+  "experiment": "exp-429-shared-output-tag-minimum",
+  "status": "STOP_MINIMUM_TWO_TAG_BITS",
+  "scope": "Collision and ordered-pair composition audit for the four existing decoded-output classes; no tag circuit is built.",
+  "corpus": {
+    "rows": 768,
+    "classes": {
+      "p0": 14,
+      "p1": 37,
+      "p2": 648,
+      "p3_p4": 6
+    },
+    "unique_input_states": 763,
+    "target_output_rows": 705,
+    "unique_target_output_states": 678,
+    "within_class_duplicate_output_groups": {
+      "p0": [
+        [
+          64,
+          260
+        ]
+      ],
+      "p1": [],
+      "p2": [],
+      "p3_p4": [
+        [
+          0,
+          256
+        ],
+        [
+          1,
+          257
+        ]
+      ]
+    }
+  },
+  "source_kmbs": {
+    "p0": {
+      "path": "experiments\\exp-421-p0-selective-decoder-tail\\p0_selective_tail.kmb",
+      "sha256": "a71c24e9183d2970ee7b13a6b01856c2e5ff96549d0db6be9cce8c776e2ceb36",
+      "num_qubits": 78,
+      "target_rows": 14,
+      "target_phase_flips": 0
+    },
+    "p1": {
+      "path": "experiments\\exp-423-p1-selective-decoder-tail\\p1_selective_tail.kmb",
+      "sha256": "1b4842255d2348f9ad1b8e3d7a0e81b0df1c5f1bc6882afbee4838789be0879c",
+      "num_qubits": 78,
+      "target_rows": 37,
+      "target_phase_flips": 0
+    },
+    "p2": {
+      "path": "experiments\\exp-427-p2-quotient-cleanup\\p2_quotient_cleanup.kmb",
+      "sha256": "e2eda79a323302bd12b6d2033adf176afe2b9f1991b443577c1e24d00ba06454",
+      "num_qubits": 78,
+      "target_rows": 648,
+      "target_phase_flips": 0
+    },
+    "p3_p4": {
+      "path": "experiments\\exp-418-p3-p4-composed-selective-decoder\\p3_p4_composed_selective_decoder.kmb",
+      "sha256": "72e4d27e1366c90730c0257f05cefaca6e5c54e09dfae53e5fee89a980334c16",
+      "num_qubits": 78,
+      "target_rows": 6,
+      "target_phase_flips": 0
+    }
+  },
+  "cross_class_collisions": {
+    "p0/p1": {
+      "shared_output_states": 0,
+      "row_pairs": []
+    },
+    "p0/p2": {
+      "shared_output_states": 6,
+      "row_pairs": [
+        [
+          158,
+          167
+        ],
+        [
+          170,
+          191
+        ],
+        [
+          182,
+          155
+        ],
+        [
+          219,
+          246
+        ],
+        [
+          231,
+          222
+        ],
+        [
+          255,
+          234
+        ]
+      ]
+    },
+    "p0/p3_p4": {
+      "shared_output_states": 0,
+      "row_pairs": []
+    },
+    "p1/p2": {
+      "shared_output_states": 18,
+      "row_pairs": [
+        [
+          156,
+          164
+        ],
+        [
+          157,
+          166
+        ],
+        [
+          159,
+          165
+        ],
+        [
+          168,
+          188
+        ],
+        [
+          169,
+          190
+        ],
+        [
+          171,
+          189
+        ],
+        [
+          180,
+          152
+        ],
+        [
+          181,
+          154
+        ],
+        [
+          183,
+          153
+        ],
+        [
+          216,
+          244
+        ],
+        [
+          217,
+          247
+        ],
+        [
+          218,
+          245
+        ],
+        [
+          228,
+          220
+        ],
+        [
+          229,
+          223
+        ],
+        [
+          230,
+          221
+        ],
+        [
+          252,
+          232
+        ],
+        [
+          253,
+          235
+        ],
+        [
+          254,
+          233
+        ]
+      ]
+    },
+    "p1/p3_p4": {
+      "shared_output_states": 0,
+      "row_pairs": []
+    },
+    "p2/p3_p4": {
+      "shared_output_states": 0,
+      "row_pairs": []
+    }
+  },
+  "one_bit_collision_colorings": [
+    {
+      "p0": 1,
+      "p1": 1,
+      "p2": 0,
+      "p3_p4": 0
+    },
+    {
+      "p0": 0,
+      "p1": 0,
+      "p2": 1,
+      "p3_p4": 0
+    },
+    {
+      "p0": 1,
+      "p1": 1,
+      "p2": 0,
+      "p3_p4": 1
+    },
+    {
+      "p0": 0,
+      "p1": 0,
+      "p2": 1,
+      "p3_p4": 1
+    }
+  ],
+  "target_output_vs_raw_input_collisions": {
+    "p0": {
+      "shared_output_input_states": 0,
+      "row_pairs": []
+    },
+    "p1": {
+      "shared_output_input_states": 0,
+      "row_pairs": []
+    },
+    "p2": {
+      "shared_output_input_states": 0,
+      "row_pairs": []
+    },
+    "p3_p4": {
+      "shared_output_input_states": 0,
+      "row_pairs": []
+    }
+  },
+  "tag_setter_separability": {
+    "72": {
+      "target_rows_colliding_with_raw_inputs_without_tag_wire": 0,
+      "shared_reduced_states": 0
+    },
+    "74": {
+      "target_rows_colliding_with_raw_inputs_without_tag_wire": 0,
+      "shared_reduced_states": 0
+    }
+  },
+  "candidate_tag_wires": {
+    "all_zero_across_target_outputs": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77
+    ],
+    "p2_residual_cleanup_global_wires": [
+      72,
+      74,
+      75,
+      77
+    ],
+    "proposed_decoded_guard_wire": 72,
+    "proposed_p2_discriminator_wire": 74
+  },
+  "ordered_pair_composition": {
+    "p0->p1": {
+      "changed_upstream_target_rows": 14,
+      "upstream_target_rows": 14,
+      "combined_phase_flips": 0,
+      "upstream_target_phase_delta": 0,
+      "peak_qubits": 78
+    },
+    "p0->p2": {
+      "changed_upstream_target_rows": 14,
+      "upstream_target_rows": 14,
+      "combined_phase_flips": 1,
+      "upstream_target_phase_delta": 1,
+      "peak_qubits": 78
+    },
+    "p0->p3_p4": {
+      "changed_upstream_target_rows": 14,
+      "upstream_target_rows": 14,
+      "combined_phase_flips": 0,
+      "upstream_target_phase_delta": 0,
+      "peak_qubits": 78
+    },
+    "p1->p2": {
+      "changed_upstream_target_rows": 37,
+      "upstream_target_rows": 37,
+      "combined_phase_flips": 0,
+      "upstream_target_phase_delta": 0,
+      "peak_qubits": 78
+    },
+    "p1->p3_p4": {
+      "changed_upstream_target_rows": 37,
+      "upstream_target_rows": 37,
+      "combined_phase_flips": 0,
+      "upstream_target_phase_delta": 0,
+      "peak_qubits": 78
+    },
+    "p2->p3_p4": {
+      "changed_upstream_target_rows": 648,
+      "upstream_target_rows": 648,
+      "combined_phase_flips": 0,
+      "upstream_target_phase_delta": 0,
+      "peak_qubits": 78
+    }
+  },
+  "minimum_invariant": {
+    "bits": 2,
+    "decoded_guard": "1 for every p0, p1, p2, and p3/p4 decoded output; 0 for raw BM states so later branch KMBs can skip completed outputs.",
+    "p2_discriminator": "1 for p2 outputs and 0 for p0, p1, and p3/p4 outputs; required by the 6 p0/p2 and 18 p1/p2 output-state collisions.",
+    "why_one_bit_fails": "A one-bit p2-vs-rest coloring can separate the cross-class output collisions, but it does not mark every decoded output for later decoders. A common decoded-output guard alone leaves the p0/p2 and p1/p2 collisions unresolved. The required ABI carries both independent invariants.",
+    "why_no_third_class_bit_is_required": "p0, p1, and p3/p4 output-state sets are pairwise disjoint on this corpus; p2 is the only class that collides with them.",
+    "implementation_note": "Both tag bits must be captured before each branch decoder erases its selector. This audit does not prove that the existing KMBs can emit or preserve the proposed tags."
+  },
+  "limits": [
+    "Computational-basis checks only on the 768-row corpus.",
+    "No tag setter, cleanup prototype, decoder modification, or Kaggle submission was run.",
+    "The separate Exp-428 wire-33 HMR phase conflict remains unresolved."
+  ]
+}
