@@ -5,7 +5,7 @@ task: dqi
 tests: ["768-row p2/off-branch simulator corpus"]
 status: pass
 date: 2027-01-01
-commit: pending
+commit: f0ff2a0
 result: PASS_REVERSIBLE_P2_QUOTIENT_CLEANUP_Q78
 ---
 
@@ -86,4 +86,15 @@ untested.
 The implementation uses the q-dependent reversible quotient and product
 arithmetic, a serial HMR scratch wire, and dirty-wire decompositions for the
 selector-controlled Toffoli operations. It contains no per-row lookup fallback.
-The circuit and machine-readable receipt are in this experiment directory.
+
+## Reproduce
+
+From the `tmp/github_publish` checkout, run:
+
+```powershell
+& '..\..\.venv\Scripts\python.exe' experiments\exp-427-p2-quotient-cleanup\p2_quotient_cleanup.py
+```
+
+This regenerates `result.json` and the KMB circuit. The KMB is ignored by the
+repository's generated-artifact rule; its SHA-256 is recorded above and in the
+receipt.

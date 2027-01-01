@@ -183,7 +183,6 @@ def prepare_corpus():
     assert len(set(denominators)) == 483 and all(denominators)
 
     input_bits = packed_bits(input_words, input_added)
-    target_bits = packed_bits(expected_words[target_mask], expected_added[target_mask])
     global_zero = [index for index in range(78) if not np.any(input_bits[:, index])]
     target_zero = [index for index in range(78) if not np.any(input_bits[target_mask, index])]
     assert SELECTOR_INDEX in global_zero and HMR_INDEX in global_zero
