@@ -2,9 +2,9 @@
 id: exp-428
 title: p2 HMR stability on other decoded branch outputs
 task: dqi
-status: preregistered
+status: measured-fail
 date: 2027-01-01
-result: pending
+result: FAIL_P2_CROSS_OUTPUT_IDENTITY
 ---
 
 # Exp-428 — p2 cross-output stability audit
@@ -45,6 +45,34 @@ measures wire 33 even when the p2 selector is false, so that wire must be zero
 on every preceding output for this composition order to preserve identity.
 The known p0 dense target is `(4095,4095,4095,4095)`; it is included as an
 explicit wire-33 conflict probe.
+
+## Measured result
+
+The gate failed. Every upstream KMB matched its registered map, the p2 flag
+signature still selected the same 648 target rows, and all p2 target rows
+still matched Exp-406's pivot code. The p2 KMB nevertheless changed every
+preceding decoded output:
+
+| Upstream KMB | Prior target rows | Changed by p2 | Phase flips in combined circuit |
+| --- | ---: | ---: | ---: |
+| p0 | 14 | 14 | 1 |
+| p1 | 37 | 37 | 0 |
+| p3/p4 | 6 | 6 | 0 |
+
+For the 56 non-dense rows, the p2 KMB sets word bit 31 (`words[2][7]`) and
+added bit 25. The p0 dense row 263 changes from `(4095,4095,4095,4095)` to
+`(0,0,2627,2465)`, changes word bits `0–23, 26–29, 31–32, 34, 37–40, 42,
+45–46`, and is the sole phase-flipped row. Its HMR wire 33 is `1` both before
+and after p2, exposing the nonzero-HMR phase conflict. All three upstream
+runs alone had zero phase flips. Exact per-row words, added-bit changes,
+wire-33 values, and phase counts are in [`result.json`](result.json).
+
+The 56-row pattern is consistent with selector cleanup losing its branch
+distinction after an upstream decoder clears the added flags: those outputs
+share the all-zero residual marker used by p2's cleanup logic. The dense p0
+row also exercises the nonzero HMR scratch conflict. This experiment therefore
+rejects direct composition in this order; it does not establish whether a
+different cleanup or wire allocation can compose safely.
 
 ## Limits
 
