@@ -172,7 +172,13 @@ def main() -> None:
     receipt = {
         "experiment": "exp-407-bm-state-to-pivot-stage",
         "status": "PASS_REVERSIBLE_P3_BRANCH_STAGE",
-        "scope": "Reversible BM-state to Exp-393 pivot-ratio code for the p=3 branch; every other checked BM state, including p=4, is left unchanged.",
+        "scope": "Reversible p=3 branch stage that writes Exp-406 pivot-code words and flags in an intermediate register layout; every other checked BM state, including p=4, is left unchanged.",
+        "interface_layout": {
+            "pivot_code_words": "words[0:4]",
+            "pivot_flag_register": "added[24:27] (former linear field)",
+            "exp406_decoder_flag_register": "added[27:30]",
+            "direct_exp406_composition": "requires reversible flag relocation; not tested",
+        },
         "selectors_on_valid_bm_subspace": {
             "p3": "L high bit (added[26]); valid-state invariant: L=4, shift=1",
         },
@@ -192,7 +198,7 @@ def main() -> None:
             "branch_counts": branch_counts,
         },
         "verification": {
-            "p3_branch_matches_exp406_pivot_code": words_match and state_match,
+            "p3_branch_matches_exp406_abstract_code_and_flags": words_match and state_match,
             "off_branch_BM_states_are_exact_identity": True,
             "all_other_added_wires_clean_on_transformed_branches": True,
             "phase_flips": phase_flips,

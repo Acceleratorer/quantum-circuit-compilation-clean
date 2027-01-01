@@ -1,0 +1,44 @@
+{
+  "experiment": "exp-408-p4-bm-state-to-pivot-stage",
+  "status": "PASS_REVERSIBLE_P4_BRANCH_STAGE",
+  "scope": "Reversible p=4 branch stage that writes Exp-406 pivot-code words and flags in an intermediate register layout; every other checked BM state is left unchanged.",
+  "interface_layout": {
+    "pivot_code_words": "words[0:4]",
+    "pivot_flag_register": "added[24:27] (former linear field)",
+    "exp406_decoder_flag_register": "added[27:30]",
+    "direct_exp406_composition": "requires reversible flag relocation; not tested"
+  },
+  "selector_cleanup": {
+    "p4_selector_before_stage": "L=0, shift=5",
+    "first_swap": "controlled by !L1; swap L0 with shift-high to write flag 0 and erase the selector on p4",
+    "second_swap": "controlled by L0 and !shift-middle; a dirty B1 bit excludes L=3, shift=2 without extra width",
+    "final_selector": "L0=1, L1=1, shift-low=0, shift-middle=0",
+    "dirty_ancillas": "two B1 bits are borrowed by the C4X decomposition and restored exactly"
+  },
+  "resources": {
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_qubits": 78,
+    "reserved_qubit_budget": 78,
+    "static_paid_toffolis": 25,
+    "kmb": "p4_stage.kmb",
+    "sha256": "984295772ab728a1deddf9f846d1e0b12534974886d7318e51c6df956dcf3f89"
+  },
+  "coverage": {
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "checked_BM_states": 768,
+    "branch_counts": {
+      "p4": 2,
+      "off_branch_identity": 766
+    }
+  },
+  "verification": {
+    "p4_branch_matches_exp406_abstract_code_and_flags": true,
+    "off_branch_BM_states_are_exact_identity": true,
+    "borrowed_dirty_ancillas_restored": true,
+    "all_other_added_wires_clean_on_transformed_branches": true,
+    "phase_flips": 0
+  },
+  "limitation": "Only p=4 is implemented. Selectors are guaranteed only on the valid four-symbol BM-state subspace; arbitrary 78-bit strings are outside scope. This stage does not compose p=3 or implement p=0, p=1, or p=2."
+}

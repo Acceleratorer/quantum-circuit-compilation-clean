@@ -1,0 +1,126 @@
+{
+  "experiment": "exp-409-bm-s2-composition-audit",
+  "status": "BLOCKED_NO_SELECTOR_CONTROLLED_COMPOSITION",
+  "domain": {
+    "deterministic_prefixes": 768,
+    "distinct_prefixes": 768,
+    "old_L0": 256,
+    "old_L1": 256,
+    "old_L2": 256,
+    "old_L_distribution": {
+      "0": 256,
+      "1": 256,
+      "2": 256
+    }
+  },
+  "per_suffix_off_branch_checks": {
+    "L0": {
+      "target_old_L": 0,
+      "resource_scope": "Exp-399 base plus this one suffix",
+      "target_cases": 256,
+      "off_branch_cases": 512,
+      "target_model_matches": true,
+      "off_branch_identity_matches": true,
+      "off_branch_mismatches": 0,
+      "S3_preserved": true,
+      "phase_flips": 0,
+      "target_phase_flips": 0,
+      "off_branch_phase_flips": 0,
+      "peak_qubits": 78,
+      "static_paid_toffolis": 351
+    },
+    "L1": {
+      "target_old_L": 1,
+      "resource_scope": "Exp-399 base plus this one suffix",
+      "target_cases": 256,
+      "off_branch_cases": 512,
+      "target_model_matches": true,
+      "off_branch_identity_matches": false,
+      "off_branch_mismatches": 512,
+      "S3_preserved": true,
+      "phase_flips": 122,
+      "target_phase_flips": 0,
+      "off_branch_phase_flips": 122,
+      "peak_qubits": 78,
+      "static_paid_toffolis": 790
+    },
+    "L2": {
+      "target_old_L": 2,
+      "resource_scope": "Exp-399 base plus this one suffix",
+      "target_cases": 256,
+      "off_branch_cases": 512,
+      "target_model_matches": true,
+      "off_branch_identity_matches": false,
+      "off_branch_mismatches": 511,
+      "S3_preserved": true,
+      "phase_flips": 133,
+      "target_phase_flips": 0,
+      "off_branch_phase_flips": 133,
+      "peak_qubits": 77,
+      "static_paid_toffolis": 472
+    }
+  },
+  "naive_unconditional_composition": {
+    "order": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "peak_qubits": 78,
+    "static_paid_toffolis": 1029,
+    "full_bm_state_matches": false,
+    "mismatched_prefixes": 768,
+    "first_mismatch": {
+      "input": [
+        0,
+        0,
+        0,
+        19
+      ],
+      "actual_prefix": [
+        0,
+        1,
+        0,
+        19
+      ],
+      "expected_prefix": [
+        0,
+        0,
+        0,
+        19
+      ]
+    },
+    "S3_preserved": true,
+    "phase_flips": 240
+  },
+  "L1_safe_multiply_workspace_probe": {
+    "24_clean_wires": {
+      "workspace_wires": 24,
+      "dedicated_selector": false,
+      "build_succeeded": false,
+      "error": "need 1 clean wires; only 0 remain"
+    },
+    "25_clean_wires": {
+      "workspace_wires": 25,
+      "dedicated_selector": false,
+      "build_succeeded": true,
+      "peak_qubits": 78,
+      "peak_borrowed_wires": 25
+    },
+    "25_wire_pool_plus_dedicated_selector": {
+      "workspace_wires": 25,
+      "dedicated_selector": true,
+      "build_succeeded": true,
+      "peak_qubits": 79,
+      "peak_borrowed_wires": 25
+    },
+    "scope_note": "The Q79 figure is for a dedicated persistent selector in addition to the existing 25-wire L1 scratch pool. Reusing an existing control bit may avoid that width; it is not ruled out here."
+  },
+  "controlled_cleanup_obstruction": {
+    "inverse_stream_forward_hmr_on_input_register": true,
+    "controlled_hmr_builder_method_available": false,
+    "off_branch_risk": "The current L1/L2 divide invokes inverse_stream_forward on last; an unconditional HMR would measure a data word when its branch selector is false."
+  },
+  "assessment": "The L0 suffix is identity off its branch, but the Exp-405 L1/L2 suffixes are not. Appending them unconditionally therefore fails the all-branch state map even though the naive circuit stays within the measured width. A controlled implementation must gate their reversible operations and their measurement-based cleanup.",
+  "limitation": "This is a blocked composition audit, not a selector-controlled S2 map. No impossibility result is claimed."
+}

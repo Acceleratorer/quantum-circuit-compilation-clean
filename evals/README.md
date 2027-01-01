@@ -1,10 +1,10 @@
+## 2027-01-01 00:54:20 UTC leaderboard refresh
+
+Kaggle CLI snapshot: AnhBaChaCu (**17349145**) is **543 / 6,184 ranked teams** at **34.03373** (best submission `60788999`). Entangled Team leads at **38.59177**, a **4.55804** gap. V43 Frontier+ remains COMPLETE. See the [receipt](2027-01-01-live-leaderboard-005420Z.json), [raw CSV](leaderboard-2027-01-01T005420Z.csv), and [run log](../log/2027-01-01-exp408-live-refresh.md).
+
 ## 2027-01-01 00:38:03 UTC leaderboard refresh
 
 Kaggle CLI snapshot: AnhBaChaCu (**17349145**) is **531 / 6,184 ranked teams** at **34.03373** (best submission `60788999`). Entangled Team leads at **38.59177**, a **4.55804** gap. V43 Frontier+ remains COMPLETE. See the [receipt](2027-01-01-live-leaderboard-003803Z.json), [raw CSV](leaderboard-2027-01-01T003803Z.csv), and [run log](../log/2027-01-01-leaderboard-003803Z.md).
-
-## 2027-01-01 00:38:03 UTC leaderboard refresh
-
-Kaggle CLI snapshot: AnhBaChaCu (**17349145**) is **531 / 6,184 ranked teams** at **34.03373** (best submission 60788999). Entangled Team leads at **38.59177**, a **4.55804** gap. V43 Frontier+ remains COMPLETE. See the [receipt](2027-01-01-live-leaderboard-003803Z.json), [raw CSV](leaderboard-2027-01-01T003803Z.csv), and [run log](../log/2027-01-01-leaderboard-003803Z.md).
 
 ## 2027-01-01 00:00:54 UTC leaderboard refresh
 
@@ -18,11 +18,15 @@ The latest Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **589 / 6,184
 
 V43 Frontier+ was submitted as ref `60788999` and is still PENDING. Its local default estimate is **34.03364060**; the source notebook estimates **34.03376179** on the public component score. No official score is claimed yet. See the [receipt](2026-12-31-exp402-v43-frontier-plus.json), [experiment note](../experiments/exp-402-v43-frontier-plus/README.md), and [submission log](../log/2026-12-31-exp402-v43-frontier-plus.md).
 
-## 2026-12-31 DQI encoder experiments
+## 2026-12-31–2027-01-01 DQI encoder experiments
 
 Exp-393/400/401 now have separate Q=78 branch-domain circuits for all seven BM cases; Exp-401 only claims behavior on its selected branch, and the circuits are not composed into one encoder. Exp-398/399 stream through two symbols at Q=77 and 292 static T. Exp-403 measures the complete S2 update only on old L=0 at Q=78 and 351 static T. Exp-405 adds separate old-L=1 (Q=78, 790 T) and old-L=2 (Q=77, 472 T) S2 updates, but no universal selector; S3 remains pending. Exp-404 found that every branch source rebuilds the pivot-ratio prefix and Exp-401 lacks a q=0-safe extension, so the seven standalone screens cannot simply be concatenated. Exp-406 measures a Q=78 pivot-code-to-input decoder at 2,734 static T and checks the BM-state-to-pivot formulas on 768 samples; the reversible BM-state-to-pivot stage remains unbuilt. These are intermediate circuits, not a complete DQI candidate. See the [progress log](../log/2026-12-31-dqi-encoder-progress.md), [Exp-393/400](../experiments/exp-393-dqi-state-oracle/README.md), [Exp-401](../experiments/exp-401-p0-qnonzero/README.md), [Exp-398](../experiments/exp-398-bm-streaming-schedule/README.md), [Exp-399](../experiments/exp-399-bm-streaming-second-step/README.md), [Exp-403](../experiments/exp-403-bm-streaming-third-step/README.md), [Exp-404](../experiments/exp-404-bm-branch-composition/README.md), [Exp-405](../experiments/exp-405-bm-streaming-third-branches/README.md), and [Exp-406](../experiments/exp-406-pivot-code-decoder/README.md).
 
-Exp-407 implements the reversible p=3 BM-state-to-pivot-code branch at 24 static paid Toffolis and 76 active qubits within a 78-qubit reserved budget. It matches 4 p=3 states and preserves the other 764 checked BM states exactly; p=0/p=1/p=2/p=4 remain incomplete. See [Exp-407](../experiments/exp-407-bm-state-to-pivot-stage/README.md).
+Exp-407 implements the reversible p=3 BM-state-to-pivot-code branch at 24 static paid Toffolis and 76 active qubits within a 78-qubit reserved budget. Exp-408 implements p=4 at 25 static paid Toffolis and 78 qubits. Both write abstract flags in `added[24:27]`, while Exp-406's decoder expects `added[27:30]`; flag relocation and full composition remain open. Exp-408 matches both checked p=4 states and preserves the other 766 checked BM states exactly. See [Exp-407](../experiments/exp-407-bm-state-to-pivot-stage/README.md) and [Exp-408](../experiments/exp-408-p4-bm-state-to-pivot-stage/README.md).
+
+## 2027-01-01 Exp-409 S2 composition audit
+
+Across 768 prefixes, the naive L0→L1→L2 suffix composition mismatched all 768 and had 240 phase flips. The standalone L1/L2 suffixes also changed off-branch states and produced 122/133 off-branch phase flips. Their streamed inverse uses HMR on `last`, so unconditional cleanup cannot preserve the other branches. A selector-controlled implementation is still open; this audit does not prove a Q78 solution impossible. See [Exp-409](../experiments/exp-409-bm-s2-composition-audit/README.md) and its [receipt](../experiments/exp-409-bm-s2-composition-audit/result.json).
 
 ## 2026-12-31 22:54:29 UTC leaderboard refresh
 

@@ -11,6 +11,11 @@ pivot-ratio-code map. It leaves every other checked BM state unchanged.
 - Static paid Toffolis: 24; phase flips: 0.
 - Result receipt and circuit digest: [`result.json`](result.json).
 
+The circuit writes the abstract pivot flags into `added[24:27]`, the former
+linear field. Exp-406's decoder reads them from `added[27:30]`, so a reversible
+flag relocation is still required before direct decoder composition. This
+experiment checks the branch map and intermediate layout only.
+
 ## Run
 
 ```powershell
