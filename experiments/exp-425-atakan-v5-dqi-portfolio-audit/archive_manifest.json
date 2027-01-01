@@ -1,0 +1,96 @@
+{
+  "archive_sha256": "522817d4e4c1e0f0c9d32cc050bdbc0e5140f9b7f2911b28cf900f5fdd06af32",
+  "archive_bytes": 104599579,
+  "members": [
+    {
+      "name": "dfthcsos/angle_k_0.kmb",
+      "bytes": 410400,
+      "sha256": "5a6210db9527c43f84db9a6b97270b133f30080a14f3ea60f35cf9eafb4f8782"
+    },
+    {
+      "name": "dfthcsos/angle_k_1.kmb",
+      "bytes": 590027,
+      "sha256": "8ecf112ca282c8b76bdd9f3ea7ba5174325614a130f2f0860ee09bc065c2a365"
+    },
+    {
+      "name": "dfthcsos/angle_k_10.kmb",
+      "bytes": 554815,
+      "sha256": "7fd7ea1f9611cbcad060d519039c67587e9b72f232ef518268904f8c9dc3d5c8"
+    },
+    {
+      "name": "dfthcsos/angle_k_11.kmb",
+      "bytes": 593437,
+      "sha256": "20dc9cf21d66f9620b2e54f3225197f1d55ded541dc2c46bbde60debbd529145"
+    },
+    {
+      "name": "dfthcsos/angle_k_12.kmb",
+      "bytes": 527599,
+      "sha256": "034b58c539f69700bb6396faca5478aadb77dc6ef8fdf312a5a37c0cdb0be51b"
+    },
+    {
+      "name": "dfthcsos/angle_k_13.kmb",
+      "bytes": 536980,
+      "sha256": "f28e04ef7c262b3d8cec8afbdd056334a376387cfadd9ea17d608ca949100fd7"
+    },
+    {
+      "name": "dfthcsos/angle_k_14.kmb",
+      "bytes": 547674,
+      "sha256": "8cb3696d08b6fef4a48e70d6fad1af6f15706bed398e7490b60cf5c8c38fb4c3"
+    },
+    {
+      "name": "dfthcsos/angle_k_2.kmb",
+      "bytes": 507599,
+      "sha256": "689bbcf36e425577816ca52db7d93b9d816782f361613b6e0bc597475b36c452"
+    },
+    {
+      "name": "dfthcsos/angle_k_3.kmb",
+      "bytes": 505468,
+      "sha256": "65abed4bc14399f84659c2f26a6b3501ccfcbe975a73a0a872ac48fbc52e1320"
+    },
+    {
+      "name": "dfthcsos/angle_k_4.kmb",
+      "bytes": 502966,
+      "sha256": "a87f838ee2376fc9671c6ebf72b71f4efe45e55001f1afee56d14f10cfa5a46c"
+    },
+    {
+      "name": "dfthcsos/angle_k_5.kmb",
+      "bytes": 588590,
+      "sha256": "95efdf0c486224f5d1947b2b469cf3cfe65f9e3d7972c02e59dd5bf1fde64fc2"
+    },
+    {
+      "name": "dfthcsos/angle_k_6.kmb",
+      "bytes": 557610,
+      "sha256": "21f6e6fa67ba98dc061feabd078148b6ad3d43a122d51f07edc6a8d0f3fabdfe"
+    },
+    {
+      "name": "dfthcsos/angle_k_7.kmb",
+      "bytes": 590703,
+      "sha256": "01a906802bfc7519aa9b34fa86e3aa1ce5e85dd19a34838945c77f6143be6664"
+    },
+    {
+      "name": "dfthcsos/angle_k_8.kmb",
+      "bytes": 506902,
+      "sha256": "2c847004d7a4b86771d9ccf4e2e73d6b0d968c5345149b7b10731b2de3791346"
+    },
+    {
+      "name": "dfthcsos/angle_k_9.kmb",
+      "bytes": 552350,
+      "sha256": "4e195712ada33327759dc27a1d681acab1726b505f023403691cb4dfebacabbf"
+    },
+    {
+      "name": "dfthcsos/submission.npz",
+      "bytes": 1855700,
+      "sha256": "0fd9ad9c1d4ad2d4a29a2347d23c9231e0cbb806f90de6d29512e3166f3d3881"
+    },
+    {
+      "name": "dqi.kmb",
+      "bytes": 980620181,
+      "sha256": "2ec1a5bbd2b22d4870e1e7555a9eeaba0beb644ec1cd8a1363783a211e6cdec8"
+    },
+    {
+      "name": "invsqrt.kmb",
+      "bytes": 301975,
+      "sha256": "c821176aab85ad06070ca202c02bc91e0e0747f5c20cdcd89730e6c2b361481e"
+    }
+  ]
+}
