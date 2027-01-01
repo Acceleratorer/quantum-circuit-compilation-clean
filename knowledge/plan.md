@@ -1,14 +1,14 @@
 ---
 id: plan
-updated: 2026-12-31
+updated: 2027-01-01
 direction: source_owned_dqi_large_reduction
 status: public_exp350_complete_loser; no_current_source_owned_route_clears_dqi_gate
-latest_audit: live 38.57265 leader; no public leader source found; DQI gate rebased
+latest_audit: live 38.59177 leader; team 34.03373 at 651/6194; no candidate submitted
 ---
 
 ## Objective
 
-Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03343 (ref 60762741); the 2026-12-31 12:58:59 UTC snapshot places AnhBaChaCu at 656 / 6,157 ranked teams with leader 38.57265. Its archive provenance is not recorded here. Exp-350 completed at 33.98149 and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
+Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03373 (ref 60788999); the 2027-01-01 03:36:10 UTC snapshot places AnhBaChaCu at 651 / 6,194 ranked teams with leader 38.59177. Exp-350 completed at 33.98149 and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
 
 ## Current engineering gate
 
@@ -16,6 +16,10 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
+- The 03:36:10 UTC refresh places AnhBaChaCu at 651 / 6,194 ranked teams with 34.03373; Entangled Team leads at 38.59177. Submission 60788999 remains COMPLETE. No candidate was submitted; one withdrawn team row is omitted from the [redacted CSV](../evals/leaderboard-redacted-2027-01-01T033610Z.csv). See the [receipt](../evals/2027-01-01-live-leaderboard-033610Z.json).
+- Exp-419 independently rebuilt the public c821 InvSqrt KMB byte-for-byte (Q36, 33,618 instructions). Its reported default-salt component cost is 0.02679 lower than V43, but full-domain verification timed out and the alternate-salt pass covers only 100,000 of 3,133,452 inputs. This bounded screen is not submission evidence; see [the experiment record](../experiments/exp-419-invsqrt-c821/README.md).
+- Exp-421 independently passed all 768 checked BM corpus states: 14/14 p0 targets, 754/754 off-branch exact identities, no phase flips, Q78, and 4,803 static paid Toffolis. This is a p0-only tail, not a complete BM decoder; see [the experiment record](../experiments/exp-421-p0-selective-decoder-tail/README.md).
+- Exp-422 independently passed the 768-prefix corpus with the shared base, L0 map, L1 update, and controlled L2 S2 update: all model states match, scratch is clean, S3 is preserved, and there are zero phase flips. Resources are Q78, 18,838 static paid Toffolis, 28 peak borrowed wires, and 12 peak HMR scratch wires; see [the experiment record](../experiments/exp-422-l2-selector-schedule/README.md).
 - Exp-350 used public C43 DQI output and completed at 33.98149, below its 34.03312 exp-348 parent. Its exact candidate archive and limitations are recorded in [the exp-350 receipt](../evals/2026-12-31-exp350/candidate.json); it is not source-owned.
 - Separate team ref 60762741 completed at 34.03343. Its description names a kozykappa public bundle, but its archive provenance is not recorded in this repo; see [the leaderboard snapshot](../evals/2026-12-31-exp350/leaderboard-after-60762741.json).
 - The latest [leaderboard source scan](../literature/2026-12-31-leaderboard-source-scan.md) found no public kernel or model credibly tied to Entangled Team's 38.57265 result. Public notebook changes remain around 34.0335.

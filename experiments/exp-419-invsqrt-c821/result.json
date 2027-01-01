@@ -1,0 +1,64 @@
+{
+  "experiment": "exp-419-invsqrt-c821",
+  "status": "REBUILD_PASS_ALT_SALT_SAMPLE_PASS_DEFAULT_TIMEOUT",
+  "source": {
+    "author": "Atakan Aldemir",
+    "kernel": "atakanaldemir/qcc-measure-early-fix-the-phase-later",
+    "notebook_license": "Apache-2.0",
+    "public_run_time_utc": "2026-12-31T19:22:41.207Z",
+    "independent_frontier_audit": "alexchilton/34-03-lb-which-circuits-survive-private-salt"
+  },
+  "candidate": {
+    "file": "invsqrt.kmb",
+    "sha256": "c821176aab85ad06070ca202c02bc91e0e0747f5c20cdcd89730e6c2b361481e",
+    "bytes": 301975,
+    "qubits": 36,
+    "instructions": 33618,
+    "toffoli_like": 1543
+  },
+  "comparison": {
+    "v43_component_sha256": "7a57c23aea027d5c67e0c14fa510bfa6aeee51074126287407189ac580e447a2",
+    "v43_default_cost_reported": 58449.13259,
+    "c821_default_cost_reported": 58449.1058,
+    "cost_reduction": 0.02679,
+    "scope": "InvSqrt component only; DQI and chemistry unchanged in the public notebook's v182 portfolio."
+  },
+  "verification": {
+    "rebuild_exact_source_hash": true,
+    "one_shot_full_domain_attempt": "REJECTED_BEFORE_EVALUATION_TOTAL_SHOTS_NOT_MULTIPLE_OF_256",
+    "standard_full_default": "TIMEOUT_STOPPED_AFTER_30_MIN_NO_OUTPUT",
+    "alternate_salt": {
+      "status": "PASS_BOUNDED_SAMPLE_ONLY",
+      "salt": "exp419-alternate-salt-screen",
+      "x_start_inclusive": 0,
+      "x_end_exclusive": 100000,
+      "domain_inputs_total": 3133452,
+      "coverage_fraction": 0.03191368497,
+      "shots_per_x": 64,
+      "verified_shots": 6400000,
+      "score": 58449.028458617584,
+      "toffoli_equivalent": 1623.5841238504884,
+      "toffoli_count": 1384.53302375,
+      "max_toffoli_count": 1543,
+      "t_count": 5.500375,
+      "rotation_count": 33.0,
+      "rotation_eps": 2.3042989981717077e-13,
+      "reaction_depth": 2171,
+      "num_ops": 33618,
+      "worst_error_over_tolerance": 0.9987437422238269,
+      "worst_x": 957,
+      "circuit_sha256": "c821176aab85ad06070ca202c02bc91e0e0747f5c20cdcd89730e6c2b361481e"
+    },
+    "kaggle_submission": "NOT_MADE"
+  },
+  "limitations": [
+    "c821176a is not in the public notebook's multi-salt study.",
+    "The full-domain official verifier was stopped after 30 minutes without output or a result.",
+    "The alternate-salt result covers only x=0..99,999 with 64 shots per x (3.19% of the domain).",
+    "The bounded sample is insufficient evidence to recommend a Kaggle submission.",
+    "The public cost report is not a Kaggle score receipt."
+  ],
+  "source_notebook_sha256": "5495f1a6506216ad7248ddf41d2695270d14914a9165647c35f5fe3ab002df0c",
+  "carry_v4_audit_sha256": "942a3f9dd1eccdea0f9f0d57a9f3a3fc626f4818ae775f836418b31a59808b15",
+  "carry_v4_archive_sha256": "5835ea266ef2aa13c3bbc91cea97286490e1a01e1c4a62712b4fcf5a19b93a8f"
+}

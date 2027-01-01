@@ -1,0 +1,165 @@
+{
+  "experiment": "exp-421-p0-selective-decoder-tail",
+  "status": "PASS_P0_SELECTIVE_REVERSIBLE_TAIL_Q78",
+  "scope": "Compose Exp-410 with a p0-only reversible prefix tail. The tail restores every off-branch corpus state and phase exactly.",
+  "coverage": {
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "checked_BM_states": 768,
+    "p0_targets": 14,
+    "off_branch_states": 754,
+    "unique_p0_mappings": 13,
+    "nontrivial_p0_mappings": 7
+  },
+  "selector": {
+    "post_Exp410_signature": "added[24:30] == 000000",
+    "branch_marker_word_bit": 47,
+    "case_selector_word_bit": 46,
+    "small_case_predicates": {
+      "(70, 71, 70, 1)": {
+        "input_bits": [
+          0,
+          12,
+          24
+        ],
+        "output_bits": [
+          0,
+          13,
+          25
+        ],
+        "target": [
+          70,
+          1,
+          71,
+          70
+        ]
+      },
+      "(70, 1, 1, 1)": {
+        "input_bits": [
+          0,
+          13,
+          36
+        ],
+        "output_bits": [
+          0,
+          12,
+          37
+        ],
+        "target": [
+          70,
+          70,
+          70,
+          70
+        ]
+      },
+      "(70, 70, 71, 1)": {
+        "input_bits": [
+          0,
+          12,
+          24
+        ],
+        "output_bits": [
+          0,
+          13,
+          25
+        ],
+        "target": [
+          70,
+          71,
+          1,
+          70
+        ]
+      },
+      "(71, 70, 71, 1)": {
+        "input_bits": [
+          0,
+          1,
+          12,
+          25
+        ],
+        "output_bits": [
+          0,
+          13,
+          25
+        ],
+        "target": [
+          71,
+          1,
+          70,
+          71
+        ]
+      },
+      "(71, 71, 70, 1)": {
+        "input_bits": [
+          0,
+          1,
+          13,
+          24
+        ],
+        "output_bits": [
+          0,
+          12,
+          37
+        ],
+        "target": [
+          71,
+          70,
+          1,
+          71
+        ]
+      },
+      "(71, 1, 1, 1)": {
+        "input_bits": [
+          0,
+          1,
+          3,
+          12,
+          25
+        ],
+        "output_bits": [
+          0,
+          3,
+          12,
+          13,
+          24
+        ],
+        "target": [
+          71,
+          71,
+          71,
+          71
+        ]
+      }
+    },
+    "dense_case": {
+      "source": [
+        4095,
+        1,
+        1,
+        1
+      ],
+      "target": [
+        4095,
+        4095,
+        4095,
+        4095
+      ],
+      "stable_input_bit": 3
+    }
+  },
+  "verification": {
+    "target_prefixes_match": true,
+    "target_added_wires_clean": true,
+    "off_branch_exact_identity": true,
+    "phase_flips": 0,
+    "all_768_rows_match": true
+  },
+  "resources": {
+    "peak_qubits": 78,
+    "stage_static_paid_toffolis": 1393,
+    "tail_static_paid_toffolis": 3410,
+    "static_paid_toffolis": 4803,
+    "kmb": "p0_selective_tail.kmb",
+    "sha256": "a71c24e9183d2970ee7b13a6b01856c2e5ff96549d0db6be9cce8c776e2ceb36"
+  }
+}

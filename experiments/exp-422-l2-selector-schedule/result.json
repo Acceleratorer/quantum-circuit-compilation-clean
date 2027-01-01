@@ -1,0 +1,39 @@
+{
+  "experiment": "exp-422-l2-selector-schedule",
+  "status": "PASS_L2_S2_UPDATE_ON_SHARED_BASE",
+  "failure_reasons": [],
+  "scope": "Shared Exp-399 base plus Exp-403 L0 map plus Exp-416 L1 update plus selector-controlled Exp-405 L2 S2 update.",
+  "coverage": {
+    "prefixes": 768,
+    "old_L0": 256,
+    "old_L1": 256,
+    "old_L2": 256
+  },
+  "resources": {
+    "peak_qubits": 78,
+    "static_paid_toffolis": 18838,
+    "peak_borrowed_wires": 28,
+    "peak_hmr_scratch_wires": 12
+  },
+  "selector_plan": {
+    "selector_wire": "q74",
+    "input_signature": "prefix[0]==0, L==2, shift==1",
+    "output_signature": "L==2, shift==2; prefix[0] may contain any ratio",
+    "zero_test": "exact 12-bit prefix[0]==0, with B1 temporarily cleared and used as reversible ladder scratch"
+  },
+  "verification": {
+    "matches_target_model_all_768": true,
+    "L2_target_cases_match": true,
+    "L2_target_mismatch_count": 0,
+    "first_L2_target_mismatch": null,
+    "off_branch_identity_matches": true,
+    "off_branch_mismatches": 0,
+    "off_branch_phase_flips": 0,
+    "L2_target_phase_flips": 0,
+    "total_phase_flips": 0,
+    "no_phase_flips": true,
+    "S3_preserved": true,
+    "borrowed_scratch_released": true,
+    "temporary_high_L_bit_clean": true
+  }
+}
