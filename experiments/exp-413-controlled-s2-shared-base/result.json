@@ -1,0 +1,30 @@
+{
+  "experiment": "exp-413-controlled-s2-shared-base",
+  "status": "PASS_CONTROLLED_L1_CLEANUP_ROUNDTRIP_ONLY",
+  "scope": "Controlled inverse-stream roundtrip on the old-L1 last-discrepancy register; this preserves the shared base-plus-L0 state and is not the full L1 S2 arithmetic update.",
+  "coverage": {
+    "prefixes": 768,
+    "old_L0": 256,
+    "old_L1": 256,
+    "old_L2": 256
+  },
+  "selector": "Existing shift[1] wire; after the L0 map it is one exactly on the old-L1 branch.",
+  "resources": {
+    "peak_qubits": 78,
+    "static_paid_toffolis": 3685,
+    "peak_borrowed_wires": 27,
+    "universally_clean_hmr_wires": 13,
+    "peak_hmr_scratch_wires": 6
+  },
+  "verification": {
+    "matches_base_plus_l0_model_all_768": true,
+    "off_branch_identity_after_l0_matches": true,
+    "off_branch_mismatches": 0,
+    "off_branch_phase_flips": 0,
+    "total_phase_flips": 0,
+    "S3_preserved": true,
+    "borrowed_scratch_released": true,
+    "temporary_L_bit_clean": true
+  },
+  "limitation": "This only probes the selector-controlled cleanup roundtrip; it does not implement the L1 or L2 S2 update. No Q78 impossibility is claimed."
+}

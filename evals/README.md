@@ -1,3 +1,18 @@
+## 2027-01-01 01:49:29 UTC leaderboard refresh
+
+Kaggle CLI snapshot: AnhBaChaCu (17349145) is **582 / 6,189 ranked teams**
+at **34.03373** (best submission 60788999, COMPLETE). Entangled Team leads
+at **38.59177**, a **4.55804** gap. No new submission was made. See the
+[receipt](2027-01-01-live-leaderboard-014929Z.json), [raw CSV](leaderboard-2027-01-01T014929Z.csv),
+and [run log](../log/2027-01-01-exp413-exp414-leaderboard-014929Z.md).
+
+Exp-413 independently reruns as a Q78/T3685 controlled L1 cleanup-only pass
+with zero off-branch mismatches or phase flips across 768 BM states. Exp-414
+independently reproduces the p=1 wrapper workspace blocker: 10 globally
+clean wires remain after selector reservation, versus 27 required. Neither
+experiment produces a complete candidate for submission. See
+[Exp-413](../experiments/exp-413-controlled-s2-shared-base/README.md) and
+[Exp-414](../experiments/exp-414-p1-bm-state-to-pivot-audit/README.md).
 ## 2027-01-01 01:33:35 UTC leaderboard refresh
 
 Kaggle CLI snapshot: AnhBaChaCu (**17349145**) is **573 / 6,189 ranked teams** at **34.03373** (best submission `60788999`). Entangled Team leads at **38.59177**, a **4.55804** gap. V43 Frontier+ remains COMPLETE. See the [receipt](2027-01-01-live-leaderboard-013335Z.json), [raw CSV](leaderboard-2027-01-01T013335Z.csv), and [run log](../log/2027-01-01-leaderboard-013335Z.md).
