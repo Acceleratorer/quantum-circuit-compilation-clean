@@ -1,0 +1,47 @@
+[
+  {
+    "sites": [
+      20179,
+      20185
+    ],
+    "columns_rank": 1476,
+    "added_rank": 2,
+    "nullity": 0
+  },
+  {
+    "sites": [
+      20450,
+      20484
+    ],
+    "columns_rank": 1210,
+    "added_rank": 2,
+    "nullity": 0
+  },
+  {
+    "sites": [
+      20744,
+      20785
+    ],
+    "columns_rank": 1415,
+    "added_rank": 2,
+    "nullity": 0
+  },
+  {
+    "sites": [
+      33513,
+      33524,
+      33531,
+      33542,
+      33557,
+      33572,
+      33583,
+      33591,
+      33606,
+      33621,
+      33633
+    ],
+    "columns_rank": 4342,
+    "added_rank": 11,
+    "nullity": 0
+  }
+]

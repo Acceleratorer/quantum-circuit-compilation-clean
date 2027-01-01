@@ -16,6 +16,8 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
+- [Exp-445](../experiments/exp-445-phase-window/README.md) rules out moving c821 CCZ corrections within the tested fixed-guard spans. All 25 relaxed sample fits disappear with guard timing enforced. Four joint groups add full rank across 17 sites. No submission.
+
 - [Exp-444](../experiments/exp-444-invsqrt-span/README.md) found no fixed affine CCX/CSWAP or quadratic CCZ replacement at any of 1,518 active c821 sites. The remaining 25 are under an unwritten condition. Pruning them retained identical executed counts with the HMR skeleton preserved. No submit.
 
 - [Exp-443](../experiments/exp-443-jacobi/README.md) connects all 70 raw words through a Q864 Jacobi fraction encoder for 183/224 fixtures in both directions. Reject repeated whole-tail reciprocals at 1,090,602 gates each way. Even normalization plus folding exceeds budget. The variable-degree classical recurrence handles 39 more cases and identifies two over-half inputs.

@@ -1,0 +1,254 @@
+[
+  {
+    "site": 13045,
+    "samples": 8192,
+    "rank": 1134,
+    "fit": null,
+    "start": 13043,
+    "end": 13238,
+    "relaxed_fit": true
+  },
+  {
+    "site": 13939,
+    "samples": 8192,
+    "rank": 847,
+    "fit": null,
+    "start": 13928,
+    "end": 14132,
+    "relaxed_fit": false
+  },
+  {
+    "site": 19199,
+    "samples": 6151,
+    "rank": 622,
+    "fit": null,
+    "start": 19176,
+    "end": 19392,
+    "relaxed_fit": true
+  },
+  {
+    "site": 19717,
+    "samples": 3142,
+    "rank": 747,
+    "fit": null,
+    "start": 19670,
+    "end": 19910,
+    "relaxed_fit": true
+  },
+  {
+    "site": 19958,
+    "samples": 3093,
+    "rank": 1082,
+    "fit": null,
+    "start": 19919,
+    "end": 20151,
+    "relaxed_fit": true
+  },
+  {
+    "site": 20179,
+    "samples": 1589,
+    "rank": 826,
+    "fit": null,
+    "start": 20127,
+    "end": 20372,
+    "relaxed_fit": true
+  },
+  {
+    "site": 20185,
+    "samples": 1538,
+    "rank": 654,
+    "fit": null,
+    "start": 20182,
+    "end": 20378,
+    "relaxed_fit": true
+  },
+  {
+    "site": 20359,
+    "samples": 3006,
+    "rank": 653,
+    "fit": null,
+    "start": 20323,
+    "end": 20552,
+    "relaxed_fit": false
+  },
+  {
+    "site": 20450,
+    "samples": 3043,
+    "rank": 686,
+    "fit": null,
+    "start": 20445,
+    "end": 20643,
+    "relaxed_fit": false
+  },
+  {
+    "site": 20484,
+    "samples": 8192,
+    "rank": 1027,
+    "fit": null,
+    "start": 20459,
+    "end": 20677,
+    "relaxed_fit": true
+  },
+  {
+    "site": 20744,
+    "samples": 8192,
+    "rank": 1264,
+    "fit": null,
+    "start": 20734,
+    "end": 20937,
+    "relaxed_fit": true
+  },
+  {
+    "site": 20785,
+    "samples": 8192,
+    "rank": 1381,
+    "fit": null,
+    "start": 20772,
+    "end": 20978,
+    "relaxed_fit": true
+  },
+  {
+    "site": 20960,
+    "samples": 8192,
+    "rank": 853,
+    "fit": null,
+    "start": 20908,
+    "end": 21153,
+    "relaxed_fit": true
+  },
+  {
+    "site": 21436,
+    "samples": 8192,
+    "rank": 868,
+    "fit": null,
+    "start": 21435,
+    "end": 21629,
+    "relaxed_fit": true
+  },
+  {
+    "site": 22696,
+    "samples": 8192,
+    "rank": 1019,
+    "fit": null,
+    "start": 22687,
+    "end": 22889,
+    "relaxed_fit": true
+  },
+  {
+    "site": 27496,
+    "samples": 8192,
+    "rank": 1293,
+    "fit": null,
+    "start": 27463,
+    "end": 27689,
+    "relaxed_fit": true
+  },
+  {
+    "site": 32539,
+    "samples": 8192,
+    "rank": 460,
+    "fit": null,
+    "start": 32536,
+    "end": 32732,
+    "relaxed_fit": true
+  },
+  {
+    "site": 33513,
+    "samples": 65905,
+    "rank": 646,
+    "fit": null,
+    "start": 33510,
+    "end": 33641,
+    "relaxed_fit": true
+  },
+  {
+    "site": 33524,
+    "samples": 65529,
+    "rank": 501,
+    "fit": null,
+    "start": 33518,
+    "end": 33641,
+    "relaxed_fit": true
+  },
+  {
+    "site": 33531,
+    "samples": 8192,
+    "rank": 465,
+    "fit": null,
+    "start": 33528,
+    "end": 33641,
+    "relaxed_fit": true
+  },
+  {
+    "site": 33542,
+    "samples": 8192,
+    "rank": 455,
+    "fit": null,
+    "start": 33539,
+    "end": 33641,
+    "relaxed_fit": true
+  },
+  {
+    "site": 33557,
+    "samples": 8192,
+    "rank": 485,
+    "fit": null,
+    "start": 33549,
+    "end": 33641,
+    "relaxed_fit": true
+  },
+  {
+    "site": 33572,
+    "samples": 8192,
+    "rank": 458,
+    "fit": null,
+    "start": 33568,
+    "end": 33641,
+    "relaxed_fit": true
+  },
+  {
+    "site": 33583,
+    "samples": 8192,
+    "rank": 336,
+    "fit": null,
+    "start": 33579,
+    "end": 33641,
+    "relaxed_fit": true
+  },
+  {
+    "site": 33591,
+    "samples": 8192,
+    "rank": 295,
+    "fit": null,
+    "start": 33588,
+    "end": 33641,
+    "relaxed_fit": true
+  },
+  {
+    "site": 33606,
+    "samples": 8192,
+    "rank": 328,
+    "fit": null,
+    "start": 33597,
+    "end": 33641,
+    "relaxed_fit": true
+  },
+  {
+    "site": 33621,
+    "samples": 8192,
+    "rank": 295,
+    "fit": null,
+    "start": 33617,
+    "end": 33641,
+    "relaxed_fit": true
+  },
+  {
+    "site": 33633,
+    "samples": 8192,
+    "rank": 253,
+    "fit": null,
+    "start": 33630,
+    "end": 33641,
+    "relaxed_fit": true
+  }
+]
