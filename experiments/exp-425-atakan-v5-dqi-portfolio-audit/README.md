@@ -27,16 +27,15 @@ bytes; 18 members; ZIP CRC passes). The member hashes are pinned in
   This targeted audit is distinct from the official panels, which both report
   zero value and phase errors. The raw record is
   [`phase-audit-targeted.json`](reports/phase-audit-targeted.json).
-- The fresh local DQI salt is still running. The archive was submitted as
-  Kaggle ref `60801528` after the two public official panels and local
-  chemistry check passed; its score is pending. The exact upload receipt is
+- The fresh local DQI salt is still running. Kaggle ref `60801528` is now
+  COMPLETE at 33.86291, which is 0.17082 below our best 34.03373. The exact receipt is
   [`kaggle-submission-60801528.json`](reports/kaggle-submission-60801528.json).
 
 The two public portfolio panels estimate scores of 34.0345253 and 34.0345669,
-mean 34.0345461. That is about 0.000816 above our current public best of
-34.03373, but it is a reference-cost estimate rather than a Kaggle score.
-Atakan's notebook also notes rare DQI replay failures, so the extra local DQI
-gate is important.
+mean 34.0345461. That is about 0.000816 above our current public best, but the
+measured Kaggle score is 33.86291. This is a 0.17082 regression; no cause is
+established. Atakan's notebook notes rare DQI replay failures, so the extra
+local DQI gate remains useful.
 
 ## Reproduce
 
@@ -58,5 +57,5 @@ submission receipt. After the local DQI run finishes, pass its JSON with
 ## Limits
 
 This is a public compiled-circuit portfolio, not a source-owned generator.
-The projected score is not a leaderboard receipt. No Kaggle submission is
-recorded until the fresh DQI run is complete.
+The Kaggle score is recorded, but it did not improve our best. The independent
+local DQI salt is still running.

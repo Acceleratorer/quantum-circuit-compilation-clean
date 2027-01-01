@@ -1,9 +1,10 @@
 {
   "ref": 60801528,
-  "status": "PENDING",
-  "public_score": null,
+  "status": "COMPLETE",
+  "public_score": 33.86291,
   "private_score": null,
   "date_utc": "2027-01-01T05:32:08.057Z",
+  "status_checked_at_utc": "2027-01-01T06:32:23Z",
   "description": "exp425: Atakan V5 archive 522817d4; two public DQI panels pass, fresh chemistry pass; local DQI salt pending",
   "archive_sha256": "522817d4e4c1e0f0c9d32cc050bdbc0e5140f9b7f2911b28cf900f5fdd06af32",
   "evidence_at_submission": {
