@@ -16,6 +16,8 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
+- [Exp-444](../experiments/exp-444-invsqrt-span/README.md) found no fixed affine CCX/CSWAP or quadratic CCZ replacement at any of 1,518 active c821 sites. The remaining 25 are under an unwritten condition. Pruning them retained identical executed counts with the HMR skeleton preserved. No submit.
+
 - [Exp-443](../experiments/exp-443-jacobi/README.md) connects all 70 raw words through a Q864 Jacobi fraction encoder for 183/224 fixtures in both directions. Reject repeated whole-tail reciprocals at 1,090,602 gates each way. Even normalization plus folding exceeds budget. The variable-degree classical recurrence handles 39 more cases and identifies two over-half inputs.
 
 - [Exp-442](../experiments/exp-442-gap-block/README.md) replaces repeated long-gap solves on the 35-point witness with one block reciprocal. The raw 70-word BM encoder passes 1,121 rows per direction at Q876 and 25,596 gates. Growth at 0 and 35 is assumed. General factors passed classical checks, with most fixture blocks only one step long. Prioritize the short-block update and coherent growth selection.

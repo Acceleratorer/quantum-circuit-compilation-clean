@@ -1,0 +1,22 @@
+{
+  "shots": 8192,
+  "before": 1543,
+  "after": 1518,
+  "original": {
+    "toffolis": 11342129,
+    "t": 44986,
+    "rotations": 270336
+  },
+  "pruned": {
+    "toffolis": 11342422,
+    "t": 45036,
+    "rotations": 270336
+  },
+  "retaining_hmr": {
+    "toffolis": 11342129,
+    "t": 44986,
+    "rotations": 270336
+  },
+  "value_errors": 0,
+  "phase_differences": 0
+}
