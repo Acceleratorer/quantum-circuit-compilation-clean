@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2027-01-01T00:14:49Z",
+  "checked_utc": "2027-01-01T04:25:04Z",
   "status": "ALREADY_CORRECTED_ON_ALL_REMOTE_BRANCHES",
   "team_id": 17191692,
   "requested_name": "Alejandro Pacheco",
@@ -39,13 +39,13 @@
     },
     {
       "branch": "research/invsqrt-frontier-exp324",
-      "head": "eef113b583a0d0ba661790c2381d2af1138293b7",
+      "head": "5bfc30b652a2acb0fe4b39ca6044daabd0154701",
       "correction_commit": "d86efd97ef03f45c1b3839f508f7e817838c4983",
       "stale_leaderboard_rows": 0,
       "correction_files": 38,
-      "current_csv_files_scanned": 56,
+      "current_csv_files_scanned": 64,
       "corrected_name_rows": 38,
-      "removed_or_anonymized_rows": 15
+      "removed_or_anonymized_rows": 23
     },
     {
       "branch": "research/invsqrt-output-screen-exp317",
@@ -83,5 +83,5 @@
     "remote_branch_updates_made": false,
     "reason": "The correction commit or equivalent is already present on all seven current remote branches; current CSVs contain zero rows with the prior name."
   },
-  "remote_check_method": "Fetched current remote heads and scanned tracked CSVs under evals/ and kaggle/snapshots for the exact prior name, Alejandro Pacheco Bobillo. All seven branches have 0 stale rows and 38 exact Alejandro Pacheco rows. The frontier branch also has 15 later CSV rows anonymized by Kaggle as [Deleted]."
+  "remote_check_method": "Fetched current remote heads and scanned tracked CSVs under evals/ and kaggle/snapshots for the prior name variant. All seven branches have 0 stale rows and 38 exact Alejandro Pacheco rows. The frontier branch has 23 later CSV rows anonymized by Kaggle as [Deleted]."
 }
