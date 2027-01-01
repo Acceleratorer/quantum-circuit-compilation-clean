@@ -1,0 +1,99 @@
+{
+  "experiment": "exp-412-p3-p4-flag-relocation",
+  "status": "PASS_BRANCH_STAGES_ADAPTER; DECODER_COMPOSITION_HAS_OFF_BRANCH_SELECTOR_BLOCKER",
+  "scope": "Compose the Exp-407 p3 stage and Exp-408 p4 stage separately with a reversible adapter that moves intermediate flags from added[24:27] to Exp-406 decoder slots added[27:30].",
+  "adapter": {
+    "signature": "source flags L=7 in added[24:27], with intermediate shift=0 in added[27:30]",
+    "operation": "six 3-control X gates move the three flags in sequence",
+    "dirty_ancilla": "added[0] borrowed as dirty and restored by every 3-control decomposition",
+    "extra_qubits_allocated": 0,
+    "kmb": "flag_relocation_adapter.kmb"
+  },
+  "coverage": {
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "checked_BM_states": 768
+  },
+  "decoder_workspace": {
+    "streamed_inverse_forward_peak_borrowed_qubits": 13,
+    "streamed_inverse_reverse_peak_borrowed_qubits": 22
+  },
+  "stage_plus_adapter": {
+    "p3": {
+      "composition": "Exp-407 stage + flag adapter",
+      "input_signature": {
+        "L": 4,
+        "shift": 1
+      },
+      "selected_states": 4,
+      "off_branch_identity_states": 764,
+      "all_words_and_added_bits_match_expected": true,
+      "phase_flips": 0,
+      "peak_qubits": 78,
+      "static_paid_toffolis": 48,
+      "kmb": "p3_stage_plus_adapter.kmb",
+      "sha256": "bb3c990c5addcde6f9ae6dc4d00fc087381c9381791e3cf03649826422214db5"
+    },
+    "p4": {
+      "composition": "Exp-408 stage + flag adapter",
+      "input_signature": {
+        "L": 0,
+        "shift": 5
+      },
+      "selected_states": 2,
+      "off_branch_identity_states": 766,
+      "all_words_and_added_bits_match_expected": true,
+      "phase_flips": 0,
+      "peak_qubits": 78,
+      "static_paid_toffolis": 49,
+      "kmb": "p4_stage_plus_adapter.kmb",
+      "sha256": "9e08c56a1b3a599fbb0bc71284ee7e9eec4aac0002212e6dbb4a95ae32da6ba3"
+    }
+  },
+  "stage_adapter_decoder": {
+    "p3": {
+      "composition": "Exp-407 stage + flag adapter + Exp-406 decoder",
+      "target_states": 4,
+      "target_states_decoded_to_original_prefix_with_clean_added": 4,
+      "off_branch_identity_states": 764,
+      "off_branch_identity_matches": 0,
+      "phase_flips": 386,
+      "target_phase_flips": 0,
+      "off_branch_phase_flips": 386,
+      "peak_qubits": 78,
+      "static_paid_toffolis": 2782,
+      "kmb": "p3_stage_adapter_decoder.kmb",
+      "first_off_branch_mismatch": {
+        "shot": 1,
+        "kind": "words",
+        "index": 1
+      },
+      "sha256": "53417b9f4d6bdf71eebdd60da912448d70d08788580973d45bee131ae5e515b2"
+    },
+    "p4": {
+      "composition": "Exp-408 stage + flag adapter + Exp-406 decoder",
+      "target_states": 2,
+      "target_states_decoded_to_original_prefix_with_clean_added": 2,
+      "off_branch_identity_states": 766,
+      "off_branch_identity_matches": 0,
+      "phase_flips": 386,
+      "target_phase_flips": 0,
+      "off_branch_phase_flips": 386,
+      "peak_qubits": 78,
+      "static_paid_toffolis": 2783,
+      "kmb": "p4_stage_adapter_decoder.kmb",
+      "first_off_branch_mismatch": {
+        "shot": 0,
+        "kind": "words",
+        "index": 2
+      },
+      "sha256": "c0c387f2260dfb560740bd3c77796606a6370cd036764ca010649a84faf8f7da"
+    }
+  },
+  "decoder_blocker": "The Exp-406 decoder is an all-domain pivot-code decoder. After a branch stage plus adapter, the other BM branches remain identity BM states, not pivot codes; running the decoder globally therefore violates the required off-branch identity. A branch-selective decoder wrapper is not implemented in this experiment.",
+  "limitations": [
+    "Selector correctness is checked on the seven valid BM-state classes, not arbitrary 78-bit strings.",
+    "The p3 and p4 stages are composed separately. Their naive sequential composition is not claimed.",
+    "No complete BM-state decoder or encoder is claimed."
+  ]
+}
