@@ -1,0 +1,15 @@
+{
+  "rows_each_way": 183,
+  "width": 864,
+  "costs": {
+    "normalize": 110460,
+    "reciprocal": 900900,
+    "fold": 79242
+  },
+  "total_each_way": 1090602,
+  "stages": 164,
+  "kmb_digest_chain": "d492bd87488890ddf9a687c6c2b05e06955fbebb70d38e3082f7a2e07eeb9328",
+  "value_errors": 0,
+  "phase_errors": 0,
+  "excluded": 41
+}

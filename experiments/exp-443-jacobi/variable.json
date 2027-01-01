@@ -1,0 +1,13 @@
+{
+  "gf4": {
+    "unit": 22621,
+    "beyond_half": 13107,
+    "mixed": 29808
+  },
+  "gf4096": {
+    "unit": 183,
+    "mixed": 39,
+    "beyond_half": 2
+  },
+  "coefficient_errors": 0
+}
