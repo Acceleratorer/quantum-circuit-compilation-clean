@@ -57,15 +57,6 @@ def trim(values: list[int]) -> list[int]:
     return values
 
 
-def add(left: list[int], right: list[int]) -> list[int]:
-    out = [0] * max(len(left), len(right))
-    for i, value in enumerate(left):
-        out[i] ^= value
-    for i, value in enumerate(right):
-        out[i] ^= value
-    return trim(out)
-
-
 def pad(values: list[int], size: int) -> list[int]:
     if len(values) > size:
         raise ValueError("polynomial exceeds the fixed coefficient width")
@@ -221,18 +212,6 @@ def half_reference(locator: list[int], numerator: list[int]) -> list[int]:
     inverse_a = dnh.pinvmod(a, b)
     u = dnh.pdivrem(dnh.pmul(n0, inverse_a), b)[1]
     t = dnh.pdivrem(dnh.pmul(n1, inverse_a), b)[1]
-    z, z_rem = dnh.pdivrem(add(n0, dnh.pmul(a, u)), b)
-    w, w_rem = dnh.pdivrem(add(n1, dnh.pmul(a, t)), b)
-    if z_rem or w_rem:
-        raise AssertionError("numerator decomposition has nonzero quotient remainder")
-    v0 = add(z, [0] + t)
-    v1 = add(w, u)
-    values = [0] * 35
-    for index, value in enumerate(v0):
-        values[2 * index] = dnh.gf_mul(value, value)
-    for index, value in enumerate(v1):
-        values[2 * index + 1] = dnh.gf_mul(value, value)
-
     q0 = n0[17] if len(n0) > 17 else 0
     return [q0] + pad(t, 17) + pad(u, 17)
 

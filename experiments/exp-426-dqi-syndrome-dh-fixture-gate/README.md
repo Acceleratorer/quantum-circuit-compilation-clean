@@ -2,8 +2,10 @@
 id: exp-426
 title: DQI #246 syndrome-to-DH fixture and injectivity gate
 task: dqi
-status: verified_classical_injective_bridge_not_built
+tests: []
+status: done
 date: 2027-01-01
+commit: b64b122
 result: All 203 fixtures match the half-coordinate reference; the 200 unique syndrome vectors produce 200 distinct packed (D,H) values. No reversible KMB bridge is claimed.
 ---
 
@@ -48,17 +50,16 @@ BM prefix but no full BM recurrence or `D,H` construction and exceeds the
 workspace schedule, and its paid-gate cost remain open.
 
 No KMB, official verifier run, leaderboard score, or submission is planned in
-this gate. The fixture run found zero packed-output collisions across 200
-unique syndrome vectors; the three repeated zero-weight inputs map consistently.
-That clears this finite classical injectivity check, but does not prove
-injectivity beyond these fixtures or provide a reversible bridge.
+this gate. If supported fixture outputs collide, stop and record the required
+disambiguating state before considering native synthesis.
 
 ## Result
 
 `fixture_gate.py` reproduces all 203 fixtures (144 random, 35
 constant-numerator, and 24 all-pole). Its BM recurrence agrees with the local
 Exp-045 BM state model; all 203 padded locator/frame results match the
-independent Exp-365 `(D,N) <-> (D,H)` semantics and round-trip the numerator.
+independent Exp-365 `(D,N) <-> (D,H)` semantics; Exp-365's forward/inverse
+mapping round-trips all 35 numerator coefficients on every fixture.
 The fixtures contain three duplicate zero-weight syndromes, leaving 200 unique
 syndromes and 200 distinct packed outputs, with zero collisions.
 
@@ -68,6 +69,10 @@ complexity 70. PR #246's degree-35 classical reference does not define its
 cleanup; the missing reversible 70-symbol BM-to-`(D,H)` circuit remains the
 blocker. Exp-367's only native prefix is two symbols at Q=911, above the 900Q
 cap.
+
+## Status
+
+- 2027-01-01 06:18:19 UTC: fixture checker and finite classical injectivity gate done; the reversible syndrome-to-(D,H) bridge remains unbuilt. Next: price a reversible bridge within the 60-ancilla allowance and Q≤900.
 
 ## Reproduce
 
