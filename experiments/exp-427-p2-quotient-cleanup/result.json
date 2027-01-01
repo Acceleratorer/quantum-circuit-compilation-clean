@@ -1,0 +1,50 @@
+{
+  "experiment": "exp-427-p2-quotient-cleanup",
+  "status": "PASS_REVERSIBLE_P2_QUOTIENT_CLEANUP_Q78",
+  "scope": "Corpus-scoped reversible p2 BM-state-to-pivot-code island. It uses the q-dependent field quotient and preserves all 120 off-branch checked states. No arbitrary-state or selector-superposition claim is made.",
+  "formula": {
+    "branch": "L=2, shift=2",
+    "r": "B1",
+    "alpha": "C1 + r",
+    "q": "C2 + alpha*r",
+    "a": "last/q",
+    "t": "q + r^2",
+    "u": "alpha*q + r^3",
+    "target_flags": "000"
+  },
+  "coverage": {
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "checked_BM_states": 768,
+    "p2_targets": 648,
+    "off_branch_states": 120,
+    "distinct_nonzero_q_values": 483,
+    "flag_clear_subsignature_rows": {
+      "25": 648,
+      "28": 648
+    }
+  },
+  "verification": {
+    "target_pivot_codes_match_exp406": true,
+    "target_added_wires_clean": true,
+    "off_branch_exact_identity": true,
+    "borrowed_nonoutput_workspace_clean": true,
+    "phase_flips": 0,
+    "all_768_rows_match": true,
+    "selector_superposition": "not tested; basis-state corpus only"
+  },
+  "resources": {
+    "peak_qubits": 78,
+    "target_clean_borrow_pool_wires": 26,
+    "peak_borrowed_work_wires": 28,
+    "static_paid_toffolis": 14979,
+    "dynamic_paid_toffolis_total_over_768_rows": 11250494,
+    "dynamic_paid_toffolis_mean_per_row": 14649.080729166666,
+    "kmb": "p2_quotient_cleanup.kmb",
+    "sha256": "e2eda79a323302bd12b6d2033adf176afe2b9f1991b443577c1e24d00ba06454"
+  },
+  "limitations": [
+    "The circuit is specialized to the checked 768-row BM-state corpus, not all valid or arbitrary BM states.",
+    "No selector-superposition evolution, full BM prefix circuit, full DQI circuit, official verifier, or Kaggle score was tested."
+  ]
+}

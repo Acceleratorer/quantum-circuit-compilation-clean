@@ -3,10 +3,10 @@ id: exp-427
 title: Reversible p2 quotient and cleanup island
 task: dqi
 tests: ["768-row p2/off-branch simulator corpus"]
-status: preregistered
+status: pass
 date: 2027-01-01
 commit: pending
-result: pending
+result: PASS_REVERSIBLE_P2_QUOTIENT_CLEANUP_Q78
 ---
 
 # Exp-427 — reversible p2 quotient and cleanup island
@@ -65,3 +65,25 @@ claim.
 
 No Kaggle action, full DQI build, official verifier run, leaderboard score, or
 submission is part of this experiment.
+
+## Result
+
+**PASS** on the preregistered 768-row basis-state corpus. All 648 p2 targets
+match the Exp-406 pivot code, all 120 off-branch states are exact identity, all
+30 target added wires and borrowed non-output workspace are clean, and the
+simulator reports zero phase flips. The selector-superposition case remains
+untested.
+
+| Metric | Result |
+| --- | ---: |
+| Peak qubits | 78 |
+| Peak borrowed work wires | 28 |
+| Static paid Toffolis | 14,979 |
+| Dynamic paid Toffolis, all 768 rows | 11,250,494 |
+| Dynamic mean per row | 14,649.08 |
+| KMB SHA-256 | `e2eda79a323302bd12b6d2033adf176afe2b9f1991b443577c1e24d00ba06454` |
+
+The implementation uses the q-dependent reversible quotient and product
+arithmetic, a serial HMR scratch wire, and dirty-wire decompositions for the
+selector-controlled Toffoli operations. It contains no per-row lookup fallback.
+The circuit and machine-readable receipt are in this experiment directory.
