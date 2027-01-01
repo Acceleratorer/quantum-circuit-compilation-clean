@@ -1,0 +1,45 @@
+{
+  "parent": "85ce563cc62f6f1e8bbd4c7ba00cc20e3db6c24d9e01ea10603e8f04ffd54bf0",
+  "live": 0,
+  "inactive": 759,
+  "simplified": 0,
+  "repeated": 3482,
+  "positive_slack": 0,
+  "forward": [
+    0,
+    44,
+    2972,
+    0,
+    35,
+    431,
+    0
+  ],
+  "backward": [
+    0,
+    44,
+    273,
+    0,
+    2313,
+    852,
+    0
+  ],
+  "phase_free_forward": [
+    0,
+    44,
+    3438,
+    0,
+    0,
+    0,
+    0
+  ],
+  "phase_free_backward": [
+    0,
+    44,
+    283,
+    800,
+    2355,
+    0,
+    0
+  ],
+  "examples": []
+}

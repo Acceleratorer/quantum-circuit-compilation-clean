@@ -16,6 +16,8 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
+- [Exp-446](../experiments/exp-446-dqi-width/README.md) tracks V7 affine width and tests 3,482 recurring product pairs. No individual target difference survives direct transport even with phase costs waived. Test combined differences before attempting product caching.
+
 - [Exp-445](../experiments/exp-445-phase-window/README.md) rules out moving c821 CCZ corrections within the tested fixed-guard spans. All 25 relaxed sample fits disappear with guard timing enforced. Four joint groups add full rank across 17 sites. No submission.
 
 - [Exp-444](../experiments/exp-444-invsqrt-span/README.md) found no fixed affine CCX/CSWAP or quadratic CCZ replacement at any of 1,518 active c821 sites. The remaining 25 are under an unwritten condition. Pruning them retained identical executed counts with the HMR skeleton preserved. No submit.
