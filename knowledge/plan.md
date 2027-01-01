@@ -16,7 +16,9 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
-- [Exp-430](../experiments/exp-430-parked-decoder/README.md) composes the four branches at Q78 with 23,284 static Toffolis. Three seeds on the same 768 inputs gave zero mismatches and zero phase flips. Next, convert the 648 p2 pivot codes to prefixes while preserving 57 decoded prefixes and 63 residual states.
+- [Exp-431](../experiments/exp-431-p2-prefix/README.md) recovers all four prefix words and clears all 30 auxiliary bits at Q78 and 25,884 static Toffolis. Zero value and phase errors on the 768 original rows, 1,536 development rows and 4,096 disjoint holdout rows. The full DQI cost and longer sequences remain open.
+
+- [Exp-430](../experiments/exp-430-parked-decoder/README.md) composes the four branches at Q78 with 23,284 static Toffolis. Three seeds on the same 768 inputs gave zero mismatches and zero phase flips.
 - [Atakan V7 submission 60808334](../evals/2027-01-01-atakan-v7-60808334.json) is pending. The local DQI run passed 102,400 shots. The fork reports 16 value errors on 6,144 targeted shots. Its displayed score is external evidence only.
 
 - The 08:35:35 UTC full leaderboard has 6,206 rows. AnhBaChaCu is rank 747 at 34.03373; the leader remains 38.59177, a 4.55804-point gap. Submission 60788999 remains our best completed entry. Atakan V5 ref 60801528 completed at 33.86291 on the 06:32:23Z check, below our best by 0.17082. See the [aggregate receipt](../evals/2027-01-01-live-leaderboard-083535Z.json).
