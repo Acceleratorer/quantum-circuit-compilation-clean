@@ -1,0 +1,62 @@
+{
+  "panels": {
+    "roots35": {
+      "rows": 1,
+      "transitions": {
+        "35": 1
+      },
+      "forward": {
+        "value_errors": 0,
+        "phase_errors": 0,
+        "mean_toffolis": 25596.0
+      },
+      "reverse": {
+        "value_errors": 0,
+        "phase_errors": 0,
+        "mean_toffolis": 25596.0
+      }
+    },
+    "random_tails": {
+      "rows": 1024,
+      "transitions": {
+        "35": 1024
+      },
+      "forward": {
+        "value_errors": 0,
+        "phase_errors": 0,
+        "mean_toffolis": 25596.0
+      },
+      "reverse": {
+        "value_errors": 0,
+        "phase_errors": 0,
+        "mean_toffolis": 25596.0
+      }
+    },
+    "cancelled": {
+      "rows": 96,
+      "transitions": {
+        "34": 96
+      },
+      "forward": {
+        "value_errors": 0,
+        "phase_errors": 0,
+        "mean_toffolis": 25596.0
+      },
+      "reverse": {
+        "value_errors": 0,
+        "phase_errors": 0,
+        "mean_toffolis": 25596.0
+      }
+    }
+  },
+  "forward": {
+    "sha256": "de815c01d46bc5a504bc0e8b945f104aec9f66e5d80f7d3ec7ed86281076b05c",
+    "width": 876,
+    "static": 25596
+  },
+  "reverse": {
+    "sha256": "3d5e74cc5ff74e3582ee03589286015392b6ca4922bf61817d2db737cc05f010",
+    "width": 876,
+    "static": 25596
+  }
+}

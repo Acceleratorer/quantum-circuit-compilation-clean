@@ -16,6 +16,8 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
+- [Exp-442](../experiments/exp-442-gap-block/README.md) replaces repeated long-gap solves on the 35-point witness with one block reciprocal. The raw 70-word BM encoder passes 1,121 rows per direction at Q876 and 25,596 gates. Growth at 0 and 35 is assumed. General factors passed classical checks, with most fixture blocks only one step long. Prioritize the short-block update and coherent growth selection.
+
 - [Exp-441](../experiments/exp-441-gap-ratio/README.md) covers shifts 3 through 33 after noninitial growth with reversible B/C correction kernels. A 35-point power sum incurs 178,416 one-way gates for repeated recursive corrections alone. Test reuse across the gap before integrating. Layout and incoming squared feedback remain host supplied.
 
 - [Exp-440](../experiments/exp-440-sparse-pairs/README.md) cuts the 7,840-pair feedback subtotal to 65,280 each way at Q889 using host-selected slices. An optional Q900 shift-two window passes 2,304 additional pairs. Longer gaps after noninitial growth and coherent selection remain open.
