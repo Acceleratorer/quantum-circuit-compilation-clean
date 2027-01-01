@@ -60,6 +60,8 @@ def initial_bank(extra_fn=extra):
             return f"q{i-31}"
         if i < 127:
             return f"q{i+756}"
+        if i < 139:
+            return f"q{i-43}"
         raise ValueError(i)
 
     return km.Circuit(re.sub(r"\bq(\d+)\b", place, str(enc)))

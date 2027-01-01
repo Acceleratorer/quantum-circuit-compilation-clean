@@ -93,14 +93,14 @@ def build():
     return sixth.initial_bank(extra) + update(fifth) + update(sixth_step, sixth=True)
 
 
-def check(circuit, panels, width, reference, stem):
+def check(circuit, panels, width, reference, stem, out=OUT):
     lines = str(circuit).splitlines()
     if any(line.split()[0] not in {"X", "CX", "CCX", "CSWAP", "SWAP"} for line in lines):
         raise ValueError("not a permutation")
     report = {"panels": {}}
     circuits = {}
     for name, c in (("forward", circuit), ("reverse", km.Circuit("\n".join(reversed(lines))))):
-        path = OUT / (stem + "_" + name + ".kmb")
+        path = out / (stem + "_" + name + ".kmb")
         c.to_file(path, format="kmb")
         c = km.Circuit.from_file(path, format="kmb")
         if c.num_qubits != width or c.num_bits:
@@ -128,7 +128,7 @@ def check(circuit, panels, width, reference, stem):
                                mean_toffolis=s.operation_statistics().num_toffoli_like/len(rows))
         print(label, len(rows), len(counts), flush=True)
         report["panels"][label] = stats
-    (OUT / (stem + ".json")).write_text(json.dumps(report, indent=2) + "\n", encoding="utf8")
+    (out / (stem + ".json")).write_text(json.dumps(report, indent=2) + "\n", encoding="utf8")
 
 
 def reference(rows):

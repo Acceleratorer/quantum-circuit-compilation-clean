@@ -16,6 +16,8 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
+- [Exp-437](../experiments/exp-437-eighth-feedback/README.md) connects the eighth discrepancy and state update at Q900. All 98,304 rows passed each direction, including 24 transitions. The eighth step adds 5,166 Toffoli-like gates against a remaining budget of about 1,413 per word per direction. Prioritize sharing arithmetic before extending the prefix.
+
 - [V7 submission](../evals/2027-01-01-atakan-v7-60808334.json) completed at 34.03634, up 0.00261. The [09:44:40 UTC leaderboard](../evals/2027-01-01-live-leaderboard-094440Z.json) shows rank 582/6210 and a gap of 4.55543. The public circuit still has targeted stress errors.
 - [Exp-436](../experiments/exp-436-shared-feedback/README.md) checked two 70-word schedules. The native Q889 paired window passes 7,283 eligible pairs with host-supplied coefficients. Coherent coefficient access and 333 fallback pairs remain open.
 

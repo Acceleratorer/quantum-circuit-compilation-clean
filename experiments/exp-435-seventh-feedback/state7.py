@@ -5,7 +5,7 @@ import itertools
 import numpy as np
 
 
-def update7():
+def update7(correction=None):
     b = km.CircuitBuilder()
     q = b.alloc_qubits(900)
     c1, c2, c3, c4, c5, c6, f = (q[i:i+12] for i in range(0, 84, 12))
@@ -38,6 +38,8 @@ def update7():
     product(b, f, last, tmp)
     pool.free(tmp)
     erase(pool, last, inv)
+    if correction is not None:
+        correction(b, q)
     zero(f)
     match([(l2, 0), (flag, 0)], grow)
     zero(f)
