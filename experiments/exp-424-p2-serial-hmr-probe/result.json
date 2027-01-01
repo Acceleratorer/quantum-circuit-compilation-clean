@@ -1,0 +1,71 @@
+{
+  "experiment": "exp-424-p2-serial-hmr-probe",
+  "status": "P2_MAPPING_ANALYSIS_AND_SERIAL_HMR_PROBE_PASS_STAGE_NOT_BUILT",
+  "scope": "Classically verify the 648 p2 pivot-code mappings, then test whether one-wire-at-a-time selector-aware HMR preserves both branches while fitting a 27-wire workspace. This does not build the BM-state-to-pivot stage or full p2 decoder tail.",
+  "p2_mapping": {
+    "prefixes_total": 768,
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "p2_target_rows": 648,
+    "off_branch_rows": 120,
+    "distinct_p2_codes": 648,
+    "distinct_target_prefixes": 648,
+    "classical_exp406_decoder_matches_all_targets": true,
+    "identity_mappings": 48,
+    "nonidentity_mappings": 600,
+    "source_target_value_union_size": 1176,
+    "greedy_source_signature_controls": {
+      "min": 6,
+      "median": 7.0,
+      "max": 10,
+      "total": 4395
+    },
+    "greedy_output_signature_controls": {
+      "min": 6,
+      "median": 7.0,
+      "max": 10,
+      "total": 4402
+    },
+    "affine_fit": {
+      "input_rank_with_constant": 49,
+      "contradictory_rows": 558
+    },
+    "p2_formula": "q=C2+(C1+B1)*B1; a=last/q; r=B1; t=q+r^2; u=(C1+B1)*q+r^3"
+  },
+  "serial_hmr_workspace_probe": {
+    "workspace_wires_including_serial_hmr": 27,
+    "workspace_pool_wires": 26,
+    "peak_pool_in_use": 23,
+    "serial_hmr_wire_peak": 1,
+    "single_bit_hmr_calls": 201,
+    "basis_values_per_selector": 4096,
+    "selector_cases": {
+      "false": 4096,
+      "true": 4096
+    },
+    "Q": 40,
+    "static_paid_toffolis": 3334,
+    "dynamic_paid_toffolis": 25396889,
+    "data_restored_off_branch": true,
+    "data_restored_on_branch": true,
+    "workspace_clean_all_shots": true,
+    "phase_flips": 0
+  },
+  "verification": {
+    "all_p2_code_to_prefix_mappings_match_classical_decoder": true,
+    "serial_wrapper_off_branch_identity": true,
+    "serial_wrapper_on_branch_roundtrip": true,
+    "serial_wrapper_workspace_clean": true,
+    "serial_wrapper_zero_phase_flips": true
+  },
+  "resources": {
+    "probe_kmb": "serial_hmr_roundtrip.kmb",
+    "probe_kmb_sha256": "0a5b8207191f43678892cf82ae01872828e26496bfb347cc1f13883a775131cc"
+  },
+  "remaining_blocker": "The p2 branch still needs a reversible BM-state-to-pivot-code stage. The closed-form map requires a variable-denominator division by q; this probe does not compose that arithmetic with the p2 selector or claim all-768 BM-state behavior.",
+  "limitations": [
+    "The 648 target-code-to-prefix checks are classical model checks, not a p2 quantum circuit.",
+    "The serial-HMR circuit checks all 4,096 12-bit basis values with selector false and true, not coherent superpositions.",
+    "No end-to-end p2 BM-state stage or p2 selective decoder tail is claimed."
+  ]
+}

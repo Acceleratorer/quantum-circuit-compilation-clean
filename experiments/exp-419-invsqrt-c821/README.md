@@ -58,7 +58,8 @@ domain inputs (3.19%); it does not establish full-domain or multi-salt behavior.
 
 ## Limits
 
-The public notebook does not include c821176a in its multi-salt study. The
-bounded alternate-salt screen is not a full-domain result and is not enough to
-recommend a submission. No public leaderboard score, private score, or new
-submission is claimed in this checkpoint.
+## Later public verifier evidence
+
+Kydyrbek Kozykorpesh's later [precision notebook](https://www.kaggle.com/code/kozykappa/34-03373-adding-more-precision), run at 2027-01-01 03:25:32 UTC, reports two full-domain official InvSqrt verifier passes for the same c821 hash. Each report covers 200,540,928 shots; scores are 58,449.105803418315 and 58,449.088449529336. The worst error/tolerance ratio is 0.9987437422238269 in both reports. The downloaded audit JSON is [stored here](upstream-precision-audit.json) with SHA-256 `0093a709ec881037970746c61ee060a9133986267aa6c26d1cf1fe5f371354a9`.
+
+That notebook keeps DQI hash `0ace79af` and reports costs of 304.319B and 304.320B on its two panels. Its chemistry refit saves about 0.0072 cost units; its two local portfolio estimates are 34.0336458 and 34.0336123, both below our 34.03373 best. They are not Kaggle scores. Our own full-domain run still timed out locally, so the two-panel result is upstream evidence rather than an independent full replay. No submission is recommended from this marginal portfolio result.

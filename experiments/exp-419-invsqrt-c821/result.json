@@ -1,12 +1,13 @@
 {
   "experiment": "exp-419-invsqrt-c821",
-  "status": "REBUILD_PASS_ALT_SALT_SAMPLE_PASS_DEFAULT_TIMEOUT",
+  "status": "REBUILD_PASS_UPSTREAM_TWO_PANEL_FULL_DOMAIN_LOCAL_DEFAULT_TIMEOUT",
   "source": {
     "author": "Atakan Aldemir",
     "kernel": "atakanaldemir/qcc-measure-early-fix-the-phase-later",
     "notebook_license": "Apache-2.0",
     "public_run_time_utc": "2026-12-31T19:22:41.207Z",
-    "independent_frontier_audit": "alexchilton/34-03-lb-which-circuits-survive-private-salt"
+    "independent_frontier_audit": "alexchilton/34-03-lb-which-circuits-survive-private-salt",
+    "independent_multi_salt_audit": "kozykappa/34-03373-adding-more-precision"
   },
   "candidate": {
     "file": "invsqrt.kmb",
@@ -49,14 +50,56 @@
       "worst_x": 957,
       "circuit_sha256": "c821176aab85ad06070ca202c02bc91e0e0747f5c20cdcd89730e6c2b361481e"
     },
-    "kaggle_submission": "NOT_MADE"
+    "kaggle_submission": "NOT_MADE",
+    "public_two_panel_full_domain": {
+      "status": "UPSTREAM_REPORTED_PASS",
+      "kernel": "kozykappa/34-03373-adding-more-precision",
+      "last_run_time_utc": "2027-01-01T03:25:32.633Z",
+      "artifact": "upstream-precision-audit.json",
+      "artifact_sha256": "0093a709ec881037970746c61ee060a9133986267aa6c26d1cf1fe5f371354a9",
+      "circuit_sha256": "c821176aab85ad06070ca202c02bc91e0e0747f5c20cdcd89730e6c2b361481e",
+      "panels": [
+        {
+          "status": "PASS",
+          "score": 58449.105803418315,
+          "verified_shots": 200540928,
+          "worst_error_over_tolerance": 0.9987437422238269
+        },
+        {
+          "status": "PASS",
+          "score": 58449.088449529336,
+          "verified_shots": 200540928,
+          "worst_error_over_tolerance": 0.9987437422238269
+        }
+      ]
+    },
+    "public_dqi_same_hash_two_panels": {
+      "circuit_sha256": "0ace79afe56467951eb891743bb7fe2946393da5f4d7aefb32f8e48a600d83fe",
+      "scores": [
+        304318943118.0305,
+        304319931606.0711
+      ],
+      "verified_shots_each": 102400,
+      "value_errors_each": 0,
+      "phase_errors_each": 0
+    },
+    "public_chemistry_refit": {
+      "previous_cost": 242895129.5053282,
+      "candidate_cost": 242895129.49810514,
+      "toffoli_count": 12798,
+      "candidate_sha256": "2c009198c7daa8258ee57af215a84b9bcbef361b8ac0bb5f2dbc9dac990dbae6",
+      "local_portfolio_panel_estimates": [
+        34.03364579666598,
+        34.03361231567232
+      ],
+      "team_best_public_score": 34.03373
+    }
   },
   "limitations": [
-    "c821176a is not in the public notebook's multi-salt study.",
-    "The full-domain official verifier was stopped after 30 minutes without output or a result.",
-    "The alternate-salt result covers only x=0..99,999 with 64 shots per x (3.19% of the domain).",
-    "The bounded sample is insufficient evidence to recommend a Kaggle submission.",
-    "The public cost report is not a Kaggle score receipt."
+    "Our own full-domain verifier process was stopped after 30 minutes without output; the two full-domain passes are upstream notebook evidence, not an independent full replay.",
+    "The worst reported InvSqrt error/tolerance ratio is 0.9987437422238269, close to the verifier limit.",
+    "The two upstream local portfolio panel estimates are below the team best of 34.03373; no Kaggle score improvement is claimed.",
+    "The public audit is not a Kaggle leaderboard score receipt."
   ],
   "source_notebook_sha256": "5495f1a6506216ad7248ddf41d2695270d14914a9165647c35f5fe3ab002df0c",
   "carry_v4_audit_sha256": "942a3f9dd1eccdea0f9f0d57a9f3a3fc626f4818ae775f836418b31a59808b15",
