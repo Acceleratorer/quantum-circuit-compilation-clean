@@ -67,7 +67,7 @@ def initial_bank(extra_fn=extra):
     return km.Circuit(re.sub(r"\bq(\d+)\b", place, str(enc)))
 
 
-def correction(b, q):
+def correction(b, q, *, multiply=multiply):
     # f already equals d4 / last. C and B still contain the four-word state.
     c, f, nxt = q[:12], q[48:60], q[60:72]
     r, last, tmp = q[840:852], q[852:864], q[870:882]

@@ -6,10 +6,10 @@ from pathlib import Path
 OUT = Path(__file__).resolve().parent
 PREV = OUT.parent / "exp-433-bm-encoder"
 sys.path.insert(0, str(PREV))
-from encoder import audit, erase, invert, km, multiply, p, product
+from encoder import masked_product, routed_scale, audit, erase, invert, km, multiply, p, product
 
 
-def update(correction=None, *, sixth=False):
+def update(correction=None, *, sixth=False, routed=False):
     b = km.CircuitBuilder()
     q = b.alloc_qubits(898)
     c1, c2, c3, c4, f = (q[i:i+12] for i in range(0, 60, 12))
@@ -61,12 +61,22 @@ def update(correction=None, *, sixth=False):
     inv = invert(pool, f)
     tmp = pool.alloc_qubits(12)
     for word in (last, r):
+        if routed:
+            routed_scale(b, word, f, inv, tmp, grow)
+            continue
         multiply(b, word, f, tmp, grow, scratch)
         b.cswap(grow, word, tmp)
         multiply(b, word, inv, tmp, grow, scratch)
     pool.free(tmp)
     erase(pool, f, inv)
     pool.assert_released()
+
+    def conditional(x, y, dst):
+        if routed:
+            masked_product(b, x, y, dst, flag, q[882:894])
+        else:
+            multiply(b, x, y, dst, flag, scratch)
+
     b.cswap(grow, r, c4 if sixth else c3)
     copy_if(grow, c1, r)
     copy_if(grow, c2, b2)
@@ -78,9 +88,9 @@ def update(correction=None, *, sixth=False):
         return [(wire, (k >> j) & 1) for j, wire in enumerate((s0, s1, s2))]
 
     match(shift(1), flag)
-    multiply(b, f, r, c2, flag, scratch)
+    conditional(f, r, c2)
     if sixth:
-        multiply(b, f, b2, c3, flag, scratch)
+        conditional(f, b2, c3)
     copy_if(flag, f, c1)
     copy_if(flag, c1, f)
     copy_if(flag, r, f)
@@ -89,11 +99,11 @@ def update(correction=None, *, sixth=False):
     if sixth:
         # At shift two, the old C2 is (C1 + B1)*B1.
         match(shift(2), flag)
-        multiply(b, f, r, c3, flag, scratch)
+        conditional(f, r, c3)
         copy_if(flag, f, c2)
         copy_if(flag, c2, f)
         b.cx(r, c1)
-        multiply(b, c1, r, f, flag, scratch)
+        conditional(c1, r, f)
         b.cx(r, c1)
         match(shift(2), flag)
 

@@ -1,0 +1,28 @@
+{
+  "panels": {
+    "basis": {
+      "rows": 106483,
+      "transitions": {},
+      "forward": {
+        "value_errors": 0,
+        "phase_errors": 0,
+        "mean_toffolis": 186.0
+      },
+      "reverse": {
+        "value_errors": 0,
+        "phase_errors": 0,
+        "mean_toffolis": 186.0
+      }
+    }
+  },
+  "forward": {
+    "sha256": "6b17e3c5ba89c4ed6ae3e174b95df08a39c1dc62f90f22de9e51105b12955d64",
+    "width": 61,
+    "static": 186
+  },
+  "reverse": {
+    "sha256": "87437a02263620085c71f7ea9ff8f0a69543109e658bd40cc1a90564431d36ff",
+    "width": 61,
+    "static": 186
+  }
+}

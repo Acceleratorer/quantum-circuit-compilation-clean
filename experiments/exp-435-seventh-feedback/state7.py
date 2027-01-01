@@ -1,11 +1,11 @@
 """Update the prior six-symbol state with d6 from the seventh word."""
 from seventh import km, p, multiply, product, build, check, verify
-from encoder import invert, erase
+from encoder import masked_product, routed_scale, invert, erase
 import itertools
 import numpy as np
 
 
-def update7(correction=None):
+def update7(correction=None, *, routed=False):
     b = km.CircuitBuilder()
     q = b.alloc_qubits(900)
     c1, c2, c3, c4, c5, c6, f = (q[i:i+12] for i in range(0, 84, 12))
@@ -51,12 +51,22 @@ def update7(correction=None):
     inv = invert(pool, f)
     tmp = pool.alloc_qubits(12)
     for word in (last, r, b2):
+        if routed:
+            routed_scale(b, word, f, inv, tmp, grow)
+            continue
         multiply(b, word, f, tmp, grow, spare)
         b.cswap(grow, word, tmp)
         multiply(b, word, inv, tmp, grow, spare)
     pool.free(tmp)
     erase(pool, f, inv)
     pool.assert_released()
+
+    def conditional(x, y, dst):
+        if routed:
+            masked_product(b, x, y, dst, flag, c6)
+        else:
+            multiply(b, x, y, dst, flag, spare)
+
 
     # B2 can be nonzero on growth only at (3,2).
     copy(grow, c3, b3)
@@ -70,8 +80,8 @@ def update7(correction=None):
     copy(grow, c1, r)
 
     match(shift(1), flag)
-    multiply(b, f, r, c2, flag, spare)
-    multiply(b, f, b2, c3, flag, spare)
+    conditional(f, r, c2)
+    conditional(f, b2, c3)
     copy(flag, f, c1)
     copy(flag, c1, f)
     copy(flag, r, f)
@@ -80,11 +90,11 @@ def update7(correction=None):
     # At high L and shift two, C2=(C1+B1)*B1 before the update.
     high2 = [(l2, 1), *shift(2)]
     match(high2, flag)
-    multiply(b, f, r, c3, flag, spare)
+    conditional(f, r, c3)
     copy(flag, f, c2)
     copy(flag, c2, f)
     b.cx(r, c1)
-    multiply(b, c1, r, f, flag, spare)
+    conditional(c1, r, f)
     b.cx(r, c1)
     match(high2, flag)
     copy(h2, f, c2)

@@ -1,11 +1,11 @@
 """Advance the seven-symbol bank with the eighth discrepancy."""
 from eighth import OUT, build, km, p, product, multiply, seventh, state7
-from encoder import invert, erase
+from encoder import masked_product, routed_scale, invert, erase
 import itertools
 import numpy as np
 
 
-def update8():
+def update8(*, routed=False):
     b = km.CircuitBuilder()
     q = b.alloc_qubits(900)
     c1, c2, c3, c4, c5, c6, c7, f = (q[i:i+12] for i in range(0, 96, 12))
@@ -56,6 +56,9 @@ def update8():
     inv = invert(pool, f)
     tmp = pool.alloc_qubits(12)
     for word in (last, r, b2):
+        if routed:
+            routed_scale(b, word, f, inv, tmp, grow)
+            continue
         multiply(b, word, f, tmp, grow, spare)
         b.cswap(grow, word, tmp)
         multiply(b, word, inv, tmp, grow, spare)
@@ -63,16 +66,23 @@ def update8():
     erase(pool, f, inv)
     pool.assert_released()
 
+    def conditional(x, y, dst):
+        if routed:
+            masked_product(b, x, y, dst, flag, c7)
+        else:
+            multiply(b, x, y, dst, flag, spare)
+
+
     # Before the growth writes, C6 is available to reconstruct the
     # previous C3 = (C2 + (C1+B1)*B1)*B1 on the high-L shift-three path.
     high3 = [(l2, 1), *shift(3)]
     match(high3, flag)
-    multiply(b, f, r, c4, flag, spare)
+    conditional(f, r, c4)
     copy(flag, f, c3)
     copy(flag, c3, f)
     b.cx(r, c1)
     product(b, c1, r, c2)
-    multiply(b, c2, r, f, flag, spare)
+    conditional(c2, r, f)
     product(b, c1, r, c2)
     b.cx(r, c1)
     match(high3, flag)
@@ -87,12 +97,12 @@ def update8():
 
     # Only L=4 can have a real B3 here. L=6 parks C6 in that slot.
     match(length(4) + shift(1), flag)
-    multiply(b, f, b3, c4, flag, spare)
+    conditional(f, b3, c4)
     match(length(4) + shift(1), flag)
 
     match(shift(1), flag)
     for src, dst in ((r, c2), (b2, c3)):
-        multiply(b, f, src, dst, flag, spare)
+        conditional(f, src, dst)
     copy(flag, f, c1)
     copy(flag, c1, f)
     copy(flag, r, f)
@@ -100,13 +110,13 @@ def update8():
 
     # For L>=4 at shift two the old C2 is B2+(C1+B1)*B1.
     match(shift(2), flag)
-    multiply(b, f, r, c3, flag, spare)
-    multiply(b, f, b2, c4, flag, spare)
+    conditional(f, r, c3)
+    conditional(f, b2, c4)
     copy(flag, f, c2)
     copy(flag, c2, f)
     copy(flag, b2, f)
     b.cx(r, c1)
-    multiply(b, c1, r, f, flag, spare)
+    conditional(c1, r, f)
     b.cx(r, c1)
     match(shift(2), flag)
 

@@ -39,8 +39,8 @@ def extra(b, words, tmp, case23):
     b.cx(km.q(73), case23)
 
 
-def fifth(b, q):
-    sixth.correction(b, q)
+def fifth(b, q, *, multiply=multiply):
+    sixth.correction(b, q, multiply=multiply)
     c, e, f, dst = q[:12], q[12:24], q[48:60], q[72:84]
     last, work = q[852:864], q[870:882]
     low, mid, high = q[867:870]
@@ -77,7 +77,7 @@ def fifth(b, q):
     product(b, last, f, work)
 
 
-def sixth_step(b, q):
+def sixth_step(b, q, *, multiply=multiply):
     # The degree-one coefficient of 1/(C5*C6) is f5 at shift one.
     f, dst, last = q[60:72], q[72:84], q[852:864]
     flag, clean = q[896:898]

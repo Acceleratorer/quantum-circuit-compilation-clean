@@ -37,6 +37,25 @@ def multiply(b, *args):
     old.multiply(Exact(b), *args)
 
 
+def routed_scale(b, word, factor, inverse, tmp, grow):
+    """Multiply on growth, restoring a clean word on both paths."""
+    product(b, word, factor, tmp)
+    b.cswap(grow, word, tmp)
+    # Growth must cancel the old word, while non-growth cancels word*factor.
+    b.cswap(grow, factor, inverse)
+    product(b, word, factor, tmp)
+    b.cswap(grow, factor, inverse)
+
+
+def masked_product(b, x, y, dst, control, clean_word):
+    """Gate a whole operand once. The workspace must start at zero."""
+    for stage in range(2):
+        for a, z in zip(x, clean_word, strict=True):
+            b.ccx(control, a, z)
+        if stage == 0:
+            product(b, clean_word, y, dst)
+
+
 class Tape:
     def __init__(self):
         self.ops = []

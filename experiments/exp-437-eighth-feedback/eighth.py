@@ -57,8 +57,8 @@ def extra(b, words, tmp, case23):
     b.cx(km.q(73), case23)
 
 
-def fifth(b, q):
-    seventh.fifth(b, q)
+def fifth(b, q, *, multiply=multiply):
+    seventh.fifth(b, q, multiply=multiply)
     c, e, f, dst = q[:12], q[12:24], q[48:60], q[84:96]
     r, last, work = q[840:852], q[852:864], q[870:882]
     flag, scratch = q[896:898]
@@ -115,8 +115,8 @@ def fifth(b, q):
     ar.linear_inplace(b, f, ROOT)
 
 
-def sixth_step(b, q):
-    seventh.sixth_step(b, q)
+def sixth_step(b, q, *, multiply=multiply):
+    seventh.sixth_step(b, q, multiply=multiply)
     c, f, dst = q[:12], q[60:72], q[84:96]
     last, work = q[852:864], q[882:894]
     flag, scratch = q[896:898]
@@ -135,7 +135,7 @@ def sixth_step(b, q):
     product(b, last, f, work)
 
 
-def seventh_step(b, q):
+def seventh_step(b, q, *, multiply=multiply):
     f, dst, last = q[72:84], q[84:96], q[852:864]
     toggle(b, q, shift(q, 1))
     ar.linear_inplace(b, f, SQUARE)
