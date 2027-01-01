@@ -2,9 +2,9 @@
 id: exp-426
 title: DQI #246 syndrome-to-DH fixture and injectivity gate
 task: dqi
-status: preregistered_classical_fixture_gate
+status: verified_classical_injective_bridge_not_built
 date: 2027-01-01
-result: Pending the reproducible 203-case fixture and packed-output collision check; no reversible KMB bridge is claimed.
+result: All 203 fixtures match the half-coordinate reference; the 200 unique syndrome vectors produce 200 distinct packed (D,H) values. No reversible KMB bridge is claimed.
 ---
 
 # Exp-426 — syndrome-to-(D,H) fixture gate
@@ -48,13 +48,30 @@ BM prefix but no full BM recurrence or `D,H` construction and exceeds the
 workspace schedule, and its paid-gate cost remain open.
 
 No KMB, official verifier run, leaderboard score, or submission is planned in
-this gate. If the supported fixture outputs collide, stop and record the
-required disambiguating state before considering native synthesis.
+this gate. The fixture run found zero packed-output collisions across 200
+unique syndrome vectors; the three repeated zero-weight inputs map consistently.
+That clears this finite classical injectivity check, but does not prove
+injectivity beyond these fixtures or provide a reversible bridge.
+
+## Result
+
+`fixture_gate.py` reproduces all 203 fixtures (144 random, 35
+constant-numerator, and 24 all-pole). Its BM recurrence agrees with the local
+Exp-045 BM state model; all 203 padded locator/frame results match the
+independent Exp-365 `(D,N) <-> (D,H)` semantics and round-trip the numerator.
+The fixtures contain three duplicate zero-weight syndromes, leaving 200 unique
+syndromes and 200 distinct packed outputs, with zero collisions.
+
+The concrete out-of-domain counterexample `S0..S68=0, S69=1` has BM linear
+complexity 70. PR #246's degree-35 classical reference does not define its
+`(D,H)` output. This gate establishes no circuit `F;F†` round trip or scratch
+cleanup; the missing reversible 70-symbol BM-to-`(D,H)` circuit remains the
+blocker. Exp-367's only native prefix is two symbols at Q=911, above the 900Q
+cap.
 
 ## Reproduce
 
-The runnable fixture checker will be added after this preregistration is
-committed. Expected command:
+Run from the `tmp/github_publish` worktree:
 
 ```powershell
 & '..\..\.venv\Scripts\python.exe' experiments\exp-426-dqi-syndrome-dh-fixture-gate\fixture_gate.py

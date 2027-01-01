@@ -1,0 +1,91 @@
+{
+  "experiment": "exp-426",
+  "status": "PASS_CLASSICAL_FIXTURES_INJECTIVE_NATIVE_BRIDGE_NOT_BUILT",
+  "scope": "203 supported syndrome fixtures and classical D,N <-> D,H semantics; no KMB bridge",
+  "source_pins": {
+    "pr246": "f88814465d71ec05d9585efb78a7da1aca560e8d",
+    "local_exp365_semantics": "experiments/exp-365-dqi-halfbezout-bridge/dnh_semantics.py",
+    "local_bm_model_crosscheck": "experiments/exp-045/bm_state_model.py"
+  },
+  "field": {
+    "degree": 12,
+    "modulus": "0x1053",
+    "primitive_element": 2
+  },
+  "fixture_counts": {
+    "total": 203,
+    "groups": {
+      "random": 144,
+      "constant_numerator": 35,
+      "all_pole": 24
+    },
+    "weights": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  "checks": {
+    "canonical_locator_and_half_frame_match_reference": true,
+    "exp365_forward_matches_reference": true,
+    "exp365_inverse_roundtrips_dn": true,
+    "duplicate_syndrome_fixtures_consistent": true,
+    "packed_dh_outputs_injective_on_fixture_set": true
+  },
+  "injectivity": {
+    "duplicate_input_fixtures": 3,
+    "unique_syndromes": 200,
+    "unique_packed_dh_outputs": 200,
+    "collision_count": 0,
+    "collisions": []
+  },
+  "bm_complexity": {
+    "maximum_supported_fixture": 35
+  },
+  "out_of_domain_counterexample": {
+    "sequence": "S0..S68=0, S69=1",
+    "linear_complexity": 70,
+    "supported_by_degree35_reference": false
+  },
+  "native_bridge": {
+    "status": "NOT_BUILT",
+    "f_then_inverse_roundtrip": false,
+    "scratch_cleanup": false,
+    "blocker": "No reversible 70-symbol syndrome-to-D,N/BM update or in-place D,H packing circuit exists; Exp-367 only builds a two-symbol prefix at Q=911, above the 900-qubit cap.",
+    "workspace_cap_qubits": 60,
+    "gate_cost": null
+  }
+}
