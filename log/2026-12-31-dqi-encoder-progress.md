@@ -10,4 +10,6 @@ Exp-406 supplies an independent in-place Q=78 decoder from pivot-ratio code to t
 
 Exp-405 adds separate S2 updates for old L=1 and old L=2. The L=1 circuit fits Q=78 at 790 static paid Toffolis over 28,668 structured cases; L=2 fits Q=77 at 472 static paid Toffolis over 12,286 cases. Both match the BM state, preserve pending S3, clean borrowed scratch, and have zero phase flips. A universal selector combining these with Exp-403's old-L=0 circuit is not implemented. See [Exp-405](../experiments/exp-405-bm-streaming-third-branches/README.md).
 
+Exp-407 implements the p=3 branch of the reversible BM-state-to-pivot-code stage: 4/4 p=3 states match Exp-406, while 764 checked off-branch BM states remain exact identity. It uses 24 static paid Toffolis and 76 active qubits in a 78-qubit budget, with all stage scratch clean and zero phase flips. The p=0, p=1, p=2, and p=4 branches remain open. See [Exp-407](../experiments/exp-407-bm-state-to-pivot-stage/README.md).
+
 Composition of branch rewrites, L=1/L=2 S2 updates, the S3 update, and complete DQI input cleanup remain open. No DQI candidate has been submitted from these experiments.

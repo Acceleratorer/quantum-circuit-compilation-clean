@@ -1,0 +1,39 @@
+{
+  "experiment": "exp-407-bm-state-to-pivot-stage",
+  "status": "PASS_REVERSIBLE_P3_BRANCH_STAGE",
+  "scope": "Reversible BM-state to Exp-393 pivot-ratio code for the p=3 branch; every other checked BM state, including p=4, is left unchanged.",
+  "selectors_on_valid_bm_subspace": {
+    "p3": "L high bit (added[26]); valid-state invariant: L=4, shift=1"
+  },
+  "resources": {
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_qubits": 76,
+    "reserved_qubit_budget": 78,
+    "static_paid_toffolis": 24,
+    "kmb": "p3_stage.kmb",
+    "sha256": "7cd1b5b0aaaa355bfc489753da21e6e2c7894fa1e741c48321011aa50afd3c7d"
+  },
+  "coverage": {
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "checked_BM_states": 768,
+    "branch_counts": {
+      "p3": 4,
+      "off_branch_identity": 764
+    }
+  },
+  "verification": {
+    "p3_branch_matches_exp406_pivot_code": true,
+    "off_branch_BM_states_are_exact_identity": true,
+    "all_other_added_wires_clean_on_transformed_branches": true,
+    "phase_flips": 0
+  },
+  "remaining_branches": {
+    "p0_L1_shift4": "a=last; r=C1; t=r^2; u=r^3; flags=000. Polynomial field operations, no division.",
+    "p1_L3_shift1": "w=C3; a=last/w; r=C1; t=r^2; u=r^3+w; flags=000. Requires division by nonzero C3 on this branch.",
+    "p2_L2_shift2": "r=B1; alpha=C1+r; q=C2+alpha*r; w=alpha*q; a=last/q; t=q+r^2; u=w+r^3; flags=000. Requires division by nonzero q on this branch.",
+    "p4_L0_shift5": "a=0; flags=111. Its shift-high-bit selector is also the bit that must be erased; a reversible independent selector predicate or clean scratch schedule is still needed to preserve off-branch identity."
+  },
+  "limitation": "Only p=3 is implemented. The p=0 branch still needs its polynomial field products and cleanup; p=1 and p=2 additionally need denominator-dependent division. Selectors are guaranteed only on the valid four-symbol BM-state subspace; arbitrary 78-bit strings are outside scope. No full BM-state-to-code bridge or Q<=78 claim for the missing branches is made."
+}
