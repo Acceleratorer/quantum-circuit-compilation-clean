@@ -1,0 +1,57 @@
+{
+  "experiment": "exp-405-bm-streaming-third-branches",
+  "status": "PASS_S2_BM_UPDATES_ON_L1_AND_L2_SUBSPACES_SEPARATELY",
+  "limitation": "These are separate subspace circuits, not one selector-controlled S2 update valid for all old-L branches. L=0 is covered by Exp-403. A universal branch selector and shared cleanup schedule are not implemented; no width impossibility is claimed.",
+  "branches": {
+    "L1": {
+      "scope": "Complete S2 BM update on the old-L=1 subspace only; S3 remains pending.",
+      "resources": {
+        "prefix_bits": 48,
+        "added_qubits": 30,
+        "peak_qubits": 78,
+        "peak_borrowed_workspace": 25,
+        "static_paid_toffolis": 790,
+        "kmb": "l1_subspace.kmb",
+        "sha256": "73dfdc5d3be240d30ee4776f639469d7c601502d716588c5ee5792593470c660"
+      },
+      "coverage": {
+        "all_nonzero_last_values_with_ratios_0_and_1": 4095,
+        "unit_last_all_ratios_for_first_ratios_0_1_4095": 12288,
+        "simulated_prefixes": 28668
+      },
+      "verification": {
+        "every_case_enters_requested_old_L_subspace": true,
+        "matches_bm_state_model_after_S2": true,
+        "S3_pending_word_preserved": true,
+        "B1_matches_model": true,
+        "borrowed_scratch_released": true,
+        "phase_flips": 0
+      }
+    },
+    "L2": {
+      "scope": "Complete S2 BM update on the old-L=2 subspace only; S3 remains pending.",
+      "resources": {
+        "prefix_bits": 48,
+        "added_qubits": 30,
+        "peak_qubits": 77,
+        "peak_borrowed_workspace": 22,
+        "static_paid_toffolis": 472,
+        "kmb": "l2_subspace.kmb",
+        "sha256": "5086cc1eed70a933e4610541e4698ec1f282590646d8700154fe86064db9ef04"
+      },
+      "coverage": {
+        "all_nonzero_last_values_with_ratios_0_and_1": 4095,
+        "unit_last_all_ratios": 4096,
+        "simulated_prefixes": 12286
+      },
+      "verification": {
+        "every_case_enters_requested_old_L_subspace": true,
+        "matches_bm_state_model_after_S2": true,
+        "S3_pending_word_preserved": true,
+        "B1_matches_model": true,
+        "borrowed_scratch_released": true,
+        "phase_flips": 0
+      }
+    }
+  }
+}

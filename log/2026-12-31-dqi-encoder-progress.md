@@ -8,4 +8,6 @@ Exp-404 audited composition and reproduced an off-branch counterexample: all sev
 
 Exp-406 supplies an independent in-place Q=78 decoder from pivot-ratio code to the four input symbols at 2,734 static paid Toffolis. Its closed-form BM-state-to-pivot-code formulas match 768 checked states, but that bridge is only classical so far; no complete BM-state encoder is claimed. See [Exp-406](../experiments/exp-406-pivot-code-decoder/README.md).
 
+Exp-405 adds separate S2 updates for old L=1 and old L=2. The L=1 circuit fits Q=78 at 790 static paid Toffolis over 28,668 structured cases; L=2 fits Q=77 at 472 static paid Toffolis over 12,286 cases. Both match the BM state, preserve pending S3, clean borrowed scratch, and have zero phase flips. A universal selector combining these with Exp-403's old-L=0 circuit is not implemented. See [Exp-405](../experiments/exp-405-bm-streaming-third-branches/README.md).
+
 Composition of branch rewrites, L=1/L=2 S2 updates, the S3 update, and complete DQI input cleanup remain open. No DQI candidate has been submitted from these experiments.

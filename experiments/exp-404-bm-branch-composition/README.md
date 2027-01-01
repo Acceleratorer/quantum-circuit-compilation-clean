@@ -36,10 +36,10 @@ These are standalone branch measurements from Exp-393 and Exp-401. They are not 
 
 ## Reproduction
 
-From the repository worktree:
+From the repository root:
 
 ```powershell
-& ..\..\.venv\Scripts\python.exe experiments\exp-404-bm-branch-composition\composition_audit.py
+& .\.venv\Scripts\python.exe experiments\exp-404-bm-branch-composition\composition_audit.py
 ```
 
 The measured receipt is in [result.json](result.json). No composite circuit, submission, commit, or push is included in this experiment.
