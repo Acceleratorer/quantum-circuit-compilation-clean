@@ -1,0 +1,76 @@
+{
+  "experiment": "exp-411-controlled-hmr-feasibility",
+  "status": "CONTROLLED_INVERSE_STREAM_ROUNDTRIP_BASIS_PASS_WITH_SUPERPOSITION_UNTESTED",
+  "probe": {
+    "controlled_word_bits": 6,
+    "selector_cases": {
+      "false": 64,
+      "true": 64
+    },
+    "Q": 13,
+    "static_paid_toffolis": 18,
+    "decomposition": "3 Fredkin Toffolis per bit, then unconditional HMR on the selected scratch word"
+  },
+  "verification": {
+    "off_branch_data_unchanged": true,
+    "on_branch_data_reset": true,
+    "scratch_clean_after_hmr": true,
+    "phase_flips": 31,
+    "off_branch_phase_flips": 0,
+    "on_branch_phase_flips": 31,
+    "off_branch_transcript_nonzero_shots": 64,
+    "off_branch_transcript_is_deterministic_zero": false
+  },
+  "installed_builder": {
+    "native_controlled_hmr": false,
+    "native_push_condition": true,
+    "push_condition_signature": "condition: km.b (classical bit)",
+    "quantum_selector_supported_by_push_condition": false,
+    "hmr_definition": "X-basis measure and Z-basis reset"
+  },
+  "inverse_stream_source": {
+    "input_register_hmr_calls": [
+      "raw=b.alloc_bits(n);b.hmr(x[k:],raw[k:])",
+      "mul_xor(b,x[:k],N,x[k:]);b.cx(outb,x[k:]);b.hmr(x[:k],raw[:k])"
+    ],
+    "controlled_hmr_method_available": false
+  },
+  "assessment": "The simple transfer exposes random off-branch transcript bits. The controlled inverse-stream roundtrip below gates transcript-dependent phase corrections by the selector and passes every 12-bit computational-basis input, with a substantial paid-Toffoli cost.",
+  "limitation": "This is a 12-bit inverse-stream roundtrip probe, not an L1/L2 S2 suffix or end-to-end BM circuit.",
+  "controlled_inverse_stream_roundtrip": {
+    "status": "BASIS_ROUNDTRIP_MEASURED",
+    "selector_superposition_supported_by_simulator": false,
+    "superposition_basis": "CircuitBuilder exposes no Hadamard or generic state-preparation gate; Simulator accepts computational-basis writes across shots.",
+    "coherent_measurement_argument": "For a computational-basis source word x, X-basis HMR returns each n-bit transcript m with probability 2^-n and leaves phase (-1)^(x dot m). A clean off-branch scratch word has the same uniform transcript distribution and no data-dependent phase. The wrapper selector-gates the transcript-dependent phase corrections, so the per-record phase is canceled on the active branch and absent on the inactive branch. If every HMR in a target circuit preserves this same per-record scalar identity property, the measurement record carries no selector information and the branches remain coherent. This simulator cannot directly verify that superposition claim.",
+    "coherence_claim_scope": "Argument only for this wrapper structure; direct superposition evolution is unverified.",
+    "cost_note": "The controlled wrapper conditions the streamed inverse gate by gate; its T count is not a lower bound for specialized controlled-HMR designs.",
+    "smallest_successful_workspace": 27,
+    "measurement": {
+      "workspace_wires": 27,
+      "Q": 40,
+      "static_paid_toffolis": 3334,
+      "workspace_peak_in_use": 27,
+      "basis_values_per_selector": 4096,
+      "selector_cases": {
+        "false": 4096,
+        "true": 4096
+      },
+      "data_restored_off_branch": true,
+      "data_restored_on_branch": true,
+      "workspace_clean_all_shots": true,
+      "phase_flips": 0,
+      "off_branch_phase_flips": 0,
+      "on_branch_phase_flips": 0
+    },
+    "failed_workspace_attempts": [
+      {
+        "workspace_wires": 25,
+        "build_error": "AssertionError: need 6 clean wires; only 4 remain"
+      },
+      {
+        "workspace_wires": 26,
+        "build_error": "AssertionError: need 6 clean wires; only 5 remain"
+      }
+    ]
+  }
+}

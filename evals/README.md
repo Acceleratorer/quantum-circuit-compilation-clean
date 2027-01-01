@@ -36,6 +36,10 @@ Exp-412 also appends Exp-406 after the p3/p4 stage-plus-adapter. The target stat
 
 Across 768 prefixes, the naive L0→L1→L2 suffix composition mismatched all 768 and had 240 phase flips. The standalone L1/L2 suffixes also changed off-branch states and produced 122/133 off-branch phase flips. Their streamed inverse uses HMR on `last`, so unconditional cleanup cannot preserve the other branches. A selector-controlled implementation is still open; this audit does not prove a Q78 solution impossible. See [Exp-409](../experiments/exp-409-bm-s2-composition-audit/README.md) and its [receipt](../experiments/exp-409-bm-s2-composition-audit/result.json).
 
+## 2027-01-01 Exp-411 controlled HMR round trip
+
+Exp-411 wraps the 12-bit streamed inverse and reverse behind a quantum selector. It passes all 4,096 computational-basis inputs for both selector values at Q40 and 3,334 static paid Toffolis, with clean workspace and zero phase flips. The simulator cannot prepare selector superpositions, so coherence is argued for this wrapper structure but not directly measured. This is a primitive probe, not the full L1/L2 S2 suffix. See [Exp-411](../experiments/exp-411-controlled-hmr-feasibility/README.md) and its [receipt](../experiments/exp-411-controlled-hmr-feasibility/result.json).
+
 ## 2026-12-31 22:54:29 UTC leaderboard refresh
 
 Exp-364 ref `60773620` remains COMPLETE at **34.03365**. The latest Kaggle CLI snapshot places AnhBaChaCu (**17349145**) at **576 / 6,184 ranked teams**; Entangled Team remains first at **38.57265**, a **4.53900** gap. No new submission beat the team best. See the [snapshot receipt](2026-12-31-live-leaderboard-225429Z.json), [raw CSV](leaderboard-2026-12-31T225429Z.csv), and [run log](../log/2026-12-31-leaderboard-225429Z.md).
