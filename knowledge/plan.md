@@ -16,7 +16,9 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
-- [Exp-433](../experiments/exp-433-bm-encoder/README.md) encodes the first four symbols and computes the fifth discrepancy in 8,150 Toffolis. The 870-wire bank placement preserved all 65 trailing words on 768 rows in each direction. Next, implement the fifth state update without losing the prior branch information.
+- [Exp-434](../experiments/exp-434-fifth-update/README.md) reaches the full six-symbol state at Q898 and 12,132 Toffolis per direction. The 15,360-row checks cover 14 transitions. Next, budget B3, shift eight and arithmetic workspace for the seventh symbol.
+
+- [Exp-433](../experiments/exp-433-bm-encoder/README.md) encodes the first four symbols and computes the fifth discrepancy in 8,150 Toffolis. The 870-wire bank placement preserved all 65 trailing words on 768 rows in each direction.
 
 - [Exp-432](../experiments/exp-432-compact-prefix/README.md) reduces the four-symbol BM decoder from 25,884 to 6,224 static Toffolis at Q78. All measured panels passed, including 8,192 new inputs.
 

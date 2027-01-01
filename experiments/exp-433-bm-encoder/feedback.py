@@ -6,7 +6,7 @@ import numpy as np
 from encoder import OUT, p, km, prev, audit, ar, product, multiply, scale, build
 
 
-def scale_feedback(b, words, pool, selector, clean):
+def scale_feedback(b, words, pool, selector, clean, *, extra=None):
     nxt = b.alloc_qubits(12)
     a, _, t, u = words
     residual, odd = km.q(73), km.q(75)
@@ -30,6 +30,8 @@ def scale_feedback(b, words, pool, selector, clean):
     ar.linear_inplace(b, t, square)
     product(b, a, t, tmp)
     product(b, tmp, factor, nxt)
+    if extra is not None:
+        extra(b, words, tmp, clean)
     product(b, a, t, tmp)
     ar.linear_inplace(b, t, ar.inverse_columns(square))
     for x, y in zip(t, factor):
