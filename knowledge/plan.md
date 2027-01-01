@@ -3,12 +3,12 @@ id: plan
 updated: 2027-01-01
 direction: source_owned_dqi_large_reduction
 status: public_exp350_complete_loser; no_current_source_owned_route_clears_dqi_gate
-latest_audit: live 38.59177 leader; team best 34.03373 at rank 721/6205; Atakan V5 submission 60801528 scored 33.86291
+latest_audit: live 38.59177 leader; team best 34.03373 at rank 747/6206; Atakan V5 submission 60801528 scored 33.86291
 ---
 
 ## Objective
 
-Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03373 (ref 60788999); the 2027-01-01 07:46:36 UTC snapshot places AnhBaChaCu at 721 / 6,205 ranked teams with leader 38.59177. Exp-350 completed at 33.98149 and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
+Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03373 (ref 60788999); the 2027-01-01 08:35:35 UTC snapshot places AnhBaChaCu at 747 / 6,206 ranked teams with leader 38.59177. Exp-350 completed at 33.98149 and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
 
 ## Current engineering gate
 
@@ -16,7 +16,7 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
-- The 07:46:36 UTC full leaderboard has 6,205 rows. AnhBaChaCu is rank 721 at 34.03373; the leader remains 38.59177, a 4.55804-point gap. Submission 60788999 remains our best completed entry. Atakan V5 ref 60801528 completed at 33.86291 on the 06:32:23Z check, below our best by 0.17082. See the [aggregate receipt](../evals/2027-01-01-live-leaderboard-074636Z.json).
+- The 08:35:35 UTC full leaderboard has 6,206 rows. AnhBaChaCu is rank 747 at 34.03373; the leader remains 38.59177, a 4.55804-point gap. Submission 60788999 remains our best completed entry. Atakan V5 ref 60801528 completed at 33.86291 on the 06:32:23Z check, below our best by 0.17082. See the [aggregate receipt](../evals/2027-01-01-live-leaderboard-083535Z.json).
 - Exp-426 matches the pinned half-Bezout map on 203 supported fixtures, with 200 unique syndrome vectors, 200 unique packed (D,H) outputs, and zero collisions. It records an out-of-domain BM-complexity-70 example but does not build a reversible bridge or establish a DQI score; see [the experiment record](../experiments/exp-426-dqi-syndrome-dh-fixture-gate/README.md).
 - Exp-419 independently rebuilt the public c821 InvSqrt KMB byte-for-byte (Q36, 33,618 instructions). Kozykappa's later public audit reports two full-domain 200,540,928-shot passes for the same hash; our local full run timed out. The same notebook's two local portfolio estimates are 34.0336458 and 34.0336123, below our 34.03373 best, so no score improvement is claimed. See [the experiment record](../experiments/exp-419-invsqrt-c821/README.md) and [public frontier scan](../literature/2027-01-01-public-frontier-rescan-0356Z.md).
 - Exp-421 independently passed all 768 checked BM corpus states: 14/14 p0 targets, 754/754 off-branch exact identities, no phase flips, Q78, and 4,803 static paid Toffolis. This is a p0-only tail, not a complete BM decoder; see [the experiment record](../experiments/exp-421-p0-selective-decoder-tail/README.md).

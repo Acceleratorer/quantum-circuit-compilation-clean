@@ -1,0 +1,42 @@
+{
+  "experiment": "live-leaderboard-20270101T083535Z",
+  "captured_at_utc": "2027-01-01T08:35:35Z",
+  "source": "Kaggle CLI competitions leaderboard --download",
+  "competition_slug": "google-verifiable-quantum-circuit-compilation",
+  "rows": 6206,
+  "ranked_teams": 6206,
+  "team": {
+    "id": 17349145,
+    "name": "AnhBaChaCu",
+    "rank": 747,
+    "score": 34.03373,
+    "best_submission_ref": "60788999"
+  },
+  "leader": {
+    "rank": 1,
+    "score": 38.59177
+  },
+  "score_gap": 4.55804,
+  "latest_completed_submission": {
+    "ref": "60801528",
+    "status": "COMPLETE",
+    "public_score": 33.86291,
+    "status_checked_at_utc": "2027-01-01T06:32:23Z",
+    "delta_vs_team_best": -0.17082
+  },
+  "public_candidate_under_review": {
+    "source_notebook": "atakanaldemir/qcc-measure-early-fix-the-phase-later",
+    "fork_check_notebook": "youdai0429/34-03634-phase-fix-v7-fork-check",
+    "fork_check_url": "https://www.kaggle.com/code/youdai0429/34-03634-phase-fix-v7-fork-check",
+    "displayed_public_score": 34.03634,
+    "delta_vs_team_best": 0.00261,
+    "targeted_stress": {
+      "shots": 6144,
+      "value_errors": 16,
+      "phase_errors_on_valid_outputs": 0,
+      "interpretation": "selected stress set, not an unseen-input error-rate estimate"
+    },
+    "local_dqi_verification": "running",
+    "submitted_by_this_team": false
+  }
+}
