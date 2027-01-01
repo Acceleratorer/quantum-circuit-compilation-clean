@@ -1,0 +1,54 @@
+{
+  "experiment": "exp-418-p3-p4-composed-selective-decoder",
+  "status": "PASS_P3_P4_COMPOSED_SELECTIVE_DECODER",
+  "scope": "Sequential composition of the existing Exp-415 branch-selective p3 and p4 KMB artifacts.",
+  "coverage": {
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "checked_BM_states": 768,
+    "decoded_target_states": 6,
+    "off_branch_identity_states": 762
+  },
+  "branches": {
+    "p3": {
+      "target_states": 4,
+      "target_prefix_matches": true,
+      "target_added_wires_clean": true,
+      "phase_flips": 0,
+      "other_selected_branch_states": 2
+    },
+    "p4": {
+      "target_states": 2,
+      "target_prefix_matches": true,
+      "target_added_wires_clean": true,
+      "phase_flips": 0,
+      "other_selected_branch_states": 4
+    }
+  },
+  "verification": {
+    "target_prefixes_match": true,
+    "target_added_wires_clean": true,
+    "off_branch_words_and_added_are_exact_identity": true,
+    "added24_added25_zero_predicate_matches_p3_p4_union": true,
+    "same_predicate_and_zero_word3_matches_p4": true,
+    "net_cleanup_toggle_matches_p3": true,
+    "all_words_and_added_match_union_model": true,
+    "total_phase_flips": 0,
+    "target_phase_flips": 0,
+    "off_branch_phase_flips": 0
+  },
+  "resources": {
+    "peak_qubits": 78,
+    "static_paid_toffolis": 12552,
+    "p3_standalone_toffolis": 110,
+    "p4_standalone_toffolis": 155
+  },
+  "artifact": {
+    "file": "p3_p4_composed_selective_decoder.kmb",
+    "sha256": "72e4d27e1366c90730c0257f05cefaca6e5c54e09dfae53e5fee89a980334c16"
+  },
+  "limitations": [
+    "This composes only p3 and p4 branch tails; p0, p1, p2, S3, and a complete BM decoder remain open.",
+    "Correctness is established on the 768-state basis corpus, not arbitrary 78-bit inputs or selector superpositions."
+  ]
+}

@@ -1,3 +1,28 @@
+## 2027-01-01 02:14:35 UTC leaderboard refresh
+
+Kaggle CLI snapshot: AnhBaChaCu (17349145) is **603 / 6,190 ranked teams**
+at **34.03373** (best submission 60788999, COMPLETE). Entangled Team leads
+at **38.59177**, a **4.55804** gap. No new submission was made. See the
+[receipt](2027-01-01-live-leaderboard-021435Z.json), [raw CSV](leaderboard-2027-01-01T021435Z.csv),
+and [run log](../log/2027-01-01-leaderboard-021435Z.md).
+
+## 2027-01-01 Q78 branch work through Exp-418
+
+Exp-413 independently verifies selector-controlled L1 cleanup only at Q78/T3685.
+Exp-416 independently passes the shared-base plus L0 and L1 S2 update at Q78/
+13,375T across all 768 states, with zero mismatches and zero phase flips. Exp-415
+passes p3 and p4 selective tails; Exp-418 composes them at Q78/12,552T, decoding
+6/6 selected targets and preserving 762/762 off-branch states with zero phase
+flips. Exp-414/417 confirm the p1/p2 pivot formulas but measure 17-wire
+shortfalls for Exp-411's unconditional-HMR workspace. These are branch-local
+results, not a complete BM decoder or submission candidate. See
+[Exp-413](../experiments/exp-413-controlled-s2-shared-base/README.md),
+[Exp-414](../experiments/exp-414-p1-bm-state-to-pivot-audit/README.md),
+[Exp-415](../experiments/exp-415-selective-bm-decoder/README.md),
+[Exp-416](../experiments/exp-416-l1-selector-schedule/README.md),
+[Exp-417](../experiments/exp-417-p2-wrapper-workspace-audit/README.md), and
+[Exp-418](../experiments/exp-418-p3-p4-composed-selective-decoder/README.md).
+
 ## 2027-01-01 01:49:29 UTC leaderboard refresh
 
 Kaggle CLI snapshot: AnhBaChaCu (17349145) is **582 / 6,189 ranked teams**
@@ -6,13 +31,6 @@ at **38.59177**, a **4.55804** gap. No new submission was made. See the
 [receipt](2027-01-01-live-leaderboard-014929Z.json), [raw CSV](leaderboard-2027-01-01T014929Z.csv),
 and [run log](../log/2027-01-01-exp413-exp414-leaderboard-014929Z.md).
 
-Exp-413 independently reruns as a Q78/T3685 controlled L1 cleanup-only pass
-with zero off-branch mismatches or phase flips across 768 BM states. Exp-414
-independently reproduces the p=1 wrapper workspace blocker: 10 globally
-clean wires remain after selector reservation, versus 27 required. Neither
-experiment produces a complete candidate for submission. See
-[Exp-413](../experiments/exp-413-controlled-s2-shared-base/README.md) and
-[Exp-414](../experiments/exp-414-p1-bm-state-to-pivot-audit/README.md).
 ## 2027-01-01 01:33:35 UTC leaderboard refresh
 
 Kaggle CLI snapshot: AnhBaChaCu (**17349145**) is **573 / 6,189 ranked teams** at **34.03373** (best submission `60788999`). Entangled Team leads at **38.59177**, a **4.55804** gap. V43 Frontier+ remains COMPLETE. See the [receipt](2027-01-01-live-leaderboard-013335Z.json), [raw CSV](leaderboard-2027-01-01T013335Z.csv), and [run log](../log/2027-01-01-leaderboard-013335Z.md).

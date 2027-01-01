@@ -1,0 +1,38 @@
+{
+  "experiment": "exp-416-l1-selector-schedule",
+  "status": "PASS_L1_S2_UPDATE_ON_SHARED_BASE",
+  "failure_reasons": [],
+  "scope": "Shared Exp-399 base plus Exp-403 L0 map plus selector-controlled Exp-405 L1 S2 update; old-L2 remains identity and is checked as an off branch.",
+  "coverage": {
+    "prefixes": 768,
+    "old_L0": 256,
+    "old_L1": 256,
+    "old_L2": 256
+  },
+  "resources": {
+    "peak_qubits": 78,
+    "static_paid_toffolis": 13375,
+    "peak_borrowed_wires": 31,
+    "peak_hmr_scratch_wires": 12
+  },
+  "selector_plan": {
+    "selector_copy_wire": "q74",
+    "selector_source_wire": "q76",
+    "selector_uncompute_note": "For the 768-case set, final prefix[0][0] is one on every old-L1 output and zero on every old-L0/L2 output."
+  },
+  "verification": {
+    "matches_target_model_all_768": true,
+    "L1_target_cases_match": true,
+    "L1_target_mismatch_count": 0,
+    "first_L1_target_mismatch": null,
+    "off_branch_identity_matches": true,
+    "off_branch_mismatches": 0,
+    "off_branch_phase_flips": 0,
+    "L1_target_phase_flips": 0,
+    "total_phase_flips": 0,
+    "no_phase_flips": true,
+    "S3_preserved": true,
+    "borrowed_scratch_released": true,
+    "temporary_high_L_bit_clean": true
+  }
+}

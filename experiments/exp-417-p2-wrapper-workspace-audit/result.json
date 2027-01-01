@@ -1,0 +1,80 @@
+{
+  "experiment": "exp-417-p2-wrapper-workspace-audit",
+  "status": "AUDIT_BLOCKED_EXP411_CLEAN_WORKSPACE_FOR_OFF_BRANCH_IDENTITY",
+  "scope": "Measure whether Exp-411's controlled streamed-inverse wrapper can supply p=2 pivot-code division while preserving all other checked BM states.",
+  "target_branch": {
+    "signature": "L=2, shift=2",
+    "checked_cases": 648,
+    "denominator": "q = C2 + (C1 + B1) * B1",
+    "denominator_zero_cases": 0,
+    "distinct_nonzero_denominators": 483,
+    "formula_matches_exp406": 648,
+    "pivot_outputs_unique": 648,
+    "flags": "000"
+  },
+  "wrapper_reference": {
+    "source_experiment": "exp-411-controlled-hmr-feasibility",
+    "minimum_measured_clean_workspace_wires": 27,
+    "scratch_hmr_behavior": "HMR is unconditional after selector-controlled Fredkin transfers."
+  },
+  "available_wires": {
+    "register_qubits": 78,
+    "wires_zero_on_all_768_checked_states": 11,
+    "globally_zero_wire_indices": [
+      31,
+      33,
+      34,
+      39,
+      40,
+      41,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "wires_zero_on_all_p2_target_states": 28,
+    "p2_target_clean_wire_indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      72,
+      74,
+      75,
+      77
+    ],
+    "global_clean_after_reserving_selector": 10,
+    "target_clean_after_reserving_selector": 27,
+    "clean_workspace_shortfall_for_27_wire_wrapper": 17
+  },
+  "coverage": {
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "checked_BM_states": 768,
+    "target_branch_count": 648,
+    "off_branch_count": 120
+  },
+  "blocker": "All p=2 targets have a nonzero q and the closed-form output matches Exp-406, but the wrapper's unconditional HMR needs 27 scratch wires to be clean on off-branch states too. Only 11 wires are zero across the full 768-state corpus; after reserving one clean selector, 10 remain, 17 short of the measured workspace. The p=2 subset has 28 clean wires, enough for target-only work, but those wires hold data on off-branch states and are unsafe for unconditional HMR.",
+  "limitation": "This is a workspace audit, not a p=2 circuit. No Q, output, off-branch-identity, scratch-clean, or phase claim is made for a p=2 stage. A selector-aware HMR design or reversible state-compaction stage remains possible."
+}

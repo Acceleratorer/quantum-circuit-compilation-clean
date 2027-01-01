@@ -1,0 +1,68 @@
+{
+  "experiment": "exp-415-selective-bm-decoder",
+  "status": "PASS_P3_P4_BRANCH_SELECTIVE_TAIL_Q78",
+  "scope": "Compose Exp-407 or Exp-408 plus Exp-412 flag relocation with a specialized selected-swap/flag-clear tail. Only the selected p3 or p4 BM branch is decoded.",
+  "algorithm": [
+    "use the relocated 111 flag signature as a branch selector; the signature is unique on all 768 checked BM states",
+    "for p4, reversibly normalize the unique p3 off-branch added[26]=1 marker before borrowing added[26] as selector storage, then restore it",
+    "perform the three selector-controlled swaps and clear the three selected flags",
+    "uncompute the selector from the zero L/shift signature left by a decoded target",
+    "omit Exp-406's trailing-ratio body because all three pivot flags are 111; its unconditional inverse-stream/restore pairs are identity"
+  ],
+  "coverage": {
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "checked_BM_states": 768
+  },
+  "branch_results": {
+    "p3": {
+      "target_signature": {
+        "L": 4,
+        "shift": 1
+      },
+      "target_states": 4,
+      "off_branch_states": 764,
+      "target_roundtrip_matches_original_prefix": true,
+      "all_added_wires_clean_on_target": true,
+      "off_branch_words_and_added_are_exact_identity": true,
+      "phase_flips": 0,
+      "target_phase_flips": 0,
+      "off_branch_phase_flips": 0,
+      "peak_qubits": 78,
+      "static_paid_toffolis": 110,
+      "kmb": "p3_stage_adapter_selective_decoder.kmb",
+      "sha256": "9605e3b2f82cc137e1998bba98cd645da3ab80ec21ce48af95c52e8c20ee62f4"
+    },
+    "p4": {
+      "target_signature": {
+        "L": 0,
+        "shift": 5
+      },
+      "target_states": 2,
+      "off_branch_states": 766,
+      "target_roundtrip_matches_original_prefix": true,
+      "all_added_wires_clean_on_target": true,
+      "off_branch_words_and_added_are_exact_identity": true,
+      "phase_flips": 0,
+      "target_phase_flips": 0,
+      "off_branch_phase_flips": 0,
+      "peak_qubits": 78,
+      "static_paid_toffolis": 155,
+      "kmb": "p4_stage_adapter_selective_decoder.kmb",
+      "sha256": "a375377b88e25480b6726a6ab687eb01d02e6510f41849f49fe7a472835d40f2"
+    }
+  },
+  "verification": {
+    "flag_111_is_unique_for_each_selected_branch": true,
+    "p4_dirty_marker_predicate_matches_exactly_added_26_ones": true,
+    "target_prefix_roundtrip": true,
+    "off_branch_identity": true,
+    "added_wires_clean_on_targets": true,
+    "phase_flips": 0,
+    "superposition_behavior": "not tested; basis-state corpus only"
+  },
+  "limitations": [
+    "This closes only the p3 and p4 branch tails. It does not implement p0, p1, p2, or a complete BM-state decoder.",
+    "Correctness is established on the 768 checked BM states, not arbitrary 78-bit strings."
+  ]
+}
