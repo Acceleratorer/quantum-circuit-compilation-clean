@@ -1,3 +1,11 @@
+## 2027-01-01 02:40:44 UTC leaderboard refresh
+
+Kaggle CLI snapshot: AnhBaChaCu (17349145) is **622 / 6,190 ranked teams**
+at **34.03373** (best submission 60788999, COMPLETE). Entangled Team leads
+at **38.59177**, a **4.55804** gap. No new submission was made. See the
+[receipt](2027-01-01-live-leaderboard-024044Z.json), [raw CSV](leaderboard-2027-01-01T024044Z.csv),
+and [run log](../log/2027-01-01-leaderboard-024044Z.md).
+
 ## 2027-01-01 02:14:35 UTC leaderboard refresh
 
 Kaggle CLI snapshot: AnhBaChaCu (17349145) is **603 / 6,190 ranked teams**
@@ -14,14 +22,17 @@ Exp-416 independently passes the shared-base plus L0 and L1 S2 update at Q78/
 passes p3 and p4 selective tails; Exp-418 composes them at Q78/12,552T, decoding
 6/6 selected targets and preserving 762/762 off-branch states with zero phase
 flips. Exp-414/417 confirm the p1/p2 pivot formulas but measure 17-wire
-shortfalls for Exp-411's unconditional-HMR workspace. These are branch-local
+shortfalls for Exp-411's unconditional-HMR workspace. Exp-420 confirms p0
+target decoding but measures the same 17-wire shortfall, with 367 off-branch
+phase flips from the unconditional Exp-406 decoder. These are branch-local
 results, not a complete BM decoder or submission candidate. See
 [Exp-413](../experiments/exp-413-controlled-s2-shared-base/README.md),
 [Exp-414](../experiments/exp-414-p1-bm-state-to-pivot-audit/README.md),
 [Exp-415](../experiments/exp-415-selective-bm-decoder/README.md),
 [Exp-416](../experiments/exp-416-l1-selector-schedule/README.md),
-[Exp-417](../experiments/exp-417-p2-wrapper-workspace-audit/README.md), and
-[Exp-418](../experiments/exp-418-p3-p4-composed-selective-decoder/README.md).
+[Exp-417](../experiments/exp-417-p2-wrapper-workspace-audit/README.md),
+[Exp-418](../experiments/exp-418-p3-p4-composed-selective-decoder/README.md), and
+[Exp-420](../experiments/exp-420-p0-selective-workspace-audit/README.md).
 
 ## 2027-01-01 01:49:29 UTC leaderboard refresh
 
