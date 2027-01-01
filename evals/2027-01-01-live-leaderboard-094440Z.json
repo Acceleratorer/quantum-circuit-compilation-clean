@@ -1,0 +1,16 @@
+{
+  "captured_at_utc": "2027-01-01T09:44:40Z",
+  "source": "Kaggle CLI competitions leaderboard --download",
+  "archive_sha256": "cef8a0c4639d5b5d58848f87dbb255419416473cfcd0113d696c0f0816f078e3",
+  "rows": 6210,
+  "ranked_teams": 6210,
+  "team": {
+    "id": 17349145,
+    "rank": 582,
+    "score": 34.03634,
+    "best_submission_ref": 60808334
+  },
+  "leader_score": 38.59177,
+  "gap": 4.55543,
+  "teams_above_previous_best": 610
+}

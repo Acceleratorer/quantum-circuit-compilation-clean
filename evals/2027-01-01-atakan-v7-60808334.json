@@ -127,7 +127,9 @@
   "submission": {
     "ref": 60808334,
     "utc": "2027-01-01T08:53:03.743Z",
-    "status": "PENDING",
-    "public_score": null
+    "status": "COMPLETE",
+    "public_score": 34.03634,
+    "delta_vs_previous_best": 0.00261,
+    "previous_best_ref": 60788999
   }
 }
