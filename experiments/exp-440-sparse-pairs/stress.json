@@ -1,0 +1,9 @@
+{
+  "width": 900,
+  "pairs_each_way": 2304,
+  "n": 6,
+  "gates": 870,
+  "value_errors": 0,
+  "phase_errors": 0,
+  "supported_extra_shift": 2
+}

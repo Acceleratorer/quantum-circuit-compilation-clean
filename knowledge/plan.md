@@ -16,6 +16,8 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
+- [Exp-440](../experiments/exp-440-sparse-pairs/README.md) cuts the 7,840-pair feedback subtotal to 65,280 each way at Q889 using host-selected slices. An optional Q900 shift-two window passes 2,304 additional pairs. Longer gaps after noninitial growth and coherent selection remain open.
+
 - [Exp-439](../experiments/exp-439-pair-closure/README.md) resolves all 333 high-complexity pairs in Q889 windows with host-supplied coefficients. Reusing the pivot reciprocal saves 216 gates per first factor. Direct convolution alone costs 222,600 round trip, above target. Keep the paired identity and reject a dense full traversal.
 
 - [Exp-438](../experiments/exp-438-factor-routing/README.md) reduces the Q900 eight-symbol prefix from 20,784 to 17,544 per direction. Both variants passed 98,304 rows each way. The isolated primitives passed 106,483 rows each way. A round trip leaves 181,716 for all remaining work.

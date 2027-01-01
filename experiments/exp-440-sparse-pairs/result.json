@@ -1,0 +1,67 @@
+{
+  "classical_gf4": {
+    "balanced": 223696,
+    "first_growth": 17136,
+    "recent_growth": 19008,
+    "long_gap": 2304
+  },
+  "native_gf4096": {
+    "balanced": 7507,
+    "first_growth": 332,
+    "recent_growth": 1
+  },
+  "pairs_each_way": 7840,
+  "gates_each_way": 65280,
+  "gates_by_pair": [
+    0,
+    534,
+    618,
+    702,
+    786,
+    870,
+    954,
+    1038,
+    1122,
+    1206,
+    1290,
+    1374,
+    1458,
+    1542,
+    1626,
+    1710,
+    1794,
+    1878,
+    1962,
+    2046,
+    2130,
+    2214,
+    2298,
+    2382,
+    2466,
+    2550,
+    2634,
+    2718,
+    2802,
+    2886,
+    2970,
+    3054,
+    3138,
+    3222,
+    3306
+  ],
+  "width": 889,
+  "host_supplied": [
+    "raw bank per pair",
+    "selected coefficient slices",
+    "pivot",
+    "a,e,x",
+    "shift == 1"
+  ],
+  "long_gap_native": false,
+  "phase_errors": 0,
+  "value_errors": 0,
+  "hashes": [
+    "3b1264b0657721a415e471b1c75477c0204dbd5834de4edac4a6580241c0f690",
+    "086a5bfc1287ca9b754cc7cf4df9f1a9bea07c20e3064440c304f570d09d47fb"
+  ]
+}
