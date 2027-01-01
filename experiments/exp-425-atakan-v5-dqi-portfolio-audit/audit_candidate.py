@@ -34,6 +34,7 @@ def main() -> None:
     parser.add_argument("--extra-dqi-report", type=Path)
     parser.add_argument("--extra-chemistry-report", type=Path)
     parser.add_argument("--targeted-dqi-audit", type=Path)
+    parser.add_argument("--submission-receipt", type=Path)
     args = parser.parse_args()
 
     manifest = json.loads((HERE / "archive_manifest.json").read_text(encoding="utf-8"))
@@ -95,6 +96,11 @@ def main() -> None:
             "previous_dqi_sha256": split["previous_dqi"],
             "scope": "Targeted paired-readout audit, separate from the official verifier panels.",
         }
+    submission = None
+    if args.submission_receipt is not None:
+        submission = json.loads(args.submission_receipt.read_text(encoding="utf-8"))
+        if submission.get("archive_sha256") != archive_hash:
+            raise SystemExit("Kaggle submission receipt does not identify the audited archive.")
     result = {
         "status": "PASS_ARCHIVE_AND_TWO_PANEL_REPORTS",
         "archive_sha256": archive_hash,
@@ -113,6 +119,7 @@ def main() -> None:
         "extra_local_dqi_report": extra_dqi,
         "extra_local_chemistry_report": extra_chemistry,
         "targeted_dqi_audit": targeted_dqi,
+        "kaggle_submission": submission,
         "scope": "Reference-cost estimates from two upstream full verifier panels; not a Kaggle leaderboard score.",
     }
     (HERE / "result.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")

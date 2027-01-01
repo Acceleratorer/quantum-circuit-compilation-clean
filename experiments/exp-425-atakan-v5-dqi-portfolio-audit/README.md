@@ -27,8 +27,10 @@ bytes; 18 members; ZIP CRC passes). The member hashes are pinned in
   This targeted audit is distinct from the official panels, which both report
   zero value and phase errors. The raw record is
   [`phase-audit-targeted.json`](reports/phase-audit-targeted.json).
-- A fresh local DQI salt is still running. This archive is not eligible for
-  submission until that run finishes without value or phase errors.
+- The fresh local DQI salt is still running. The archive was submitted as
+  Kaggle ref `60801528` after the two public official panels and local
+  chemistry check passed; its score is pending. The exact upload receipt is
+  [`kaggle-submission-60801528.json`](reports/kaggle-submission-60801528.json).
 
 The two public portfolio panels estimate scores of 34.0345253 and 34.0345669,
 mean 34.0345461. That is about 0.000816 above our current public best of
@@ -43,12 +45,15 @@ From `tmp/github_publish` in PowerShell:
 ```powershell
 & '..\..\.venv\Scripts\python.exe' experiments\exp-425-atakan-v5-dqi-portfolio-audit\audit_candidate.py `
   --extra-chemistry-report experiments\exp-425-atakan-v5-dqi-portfolio-audit\reports\dfthcsos-local-codex-salt.json `
-  --targeted-dqi-audit experiments\exp-425-atakan-v5-dqi-portfolio-audit\reports\phase-audit-targeted.json
+  --targeted-dqi-audit experiments\exp-425-atakan-v5-dqi-portfolio-audit\reports\phase-audit-targeted.json `
+  --submission-receipt experiments\exp-425-atakan-v5-dqi-portfolio-audit\reports\kaggle-submission-60801528.json
 ```
 
 The audit checks archive SHA-256, all member hashes, ZIP CRC, public verifier
-receipts, and the optional extra local report. `result.json` records the
-current audit output.
+receipts, the targeted DQI caveat, the local chemistry report, and the Kaggle
+submission receipt. After the local DQI run finishes, pass its JSON with
+`--extra-dqi-report` and update the submission receipt from Kaggle CLI output.
+`result.json` records the current audit output.
 
 ## Limits
 
