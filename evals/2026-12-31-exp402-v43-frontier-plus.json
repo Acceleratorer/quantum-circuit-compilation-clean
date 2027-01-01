@@ -2,10 +2,17 @@
   "experiment": "exp-402-v43-frontier-plus",
   "source": "https://www.kaggle.com/code/sameershaikh27/quantum-circuits-what-would-close-the-gap",
   "submission_ref": 60788999,
-  "submission_status": "PENDING",
-  "public_score": null,
-  "incumbent_ref": 60773620,
-  "incumbent_score": 34.03365,
+  "submission_status": "COMPLETE",
+  "public_score": 34.03373,
+  "incumbent_ref": 60788999,
+  "incumbent_score": 34.03373,
+  "previous_incumbent_ref": 60773620,
+  "previous_incumbent_score": 34.03365,
+  "official_result_checked_utc": "2027-01-01T00:01:57Z",
+  "leaderboard_rank": 516,
+  "ranked_teams": 6184,
+  "leader_score": 38.57265,
+  "score_gap": 4.53892,
   "local_gm_default": 34.03364059815515,
   "projected_public_lb": 34.033761788702876,
   "archive": {
@@ -20,5 +27,5 @@
     "chem_npz_sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
   },
   "verification_source": "Public notebook output log and v43_audit.json; component hashes independently matched against the downloaded archive.",
-  "decision": "SUBMITTED_FOR_OFFICIAL_PUBLIC_SCORE"
+  "decision": "OFFICIAL_PUBLIC_SCORE_CONFIRMED_NEW_TEAM_BEST"
 }

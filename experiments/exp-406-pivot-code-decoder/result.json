@@ -1,0 +1,43 @@
+{
+  "experiment": "exp-406-pivot-code-decoder",
+  "status": "PASS_INPLACE_ALL_DOMAIN_PIVOT_CODE_DECODER_Q78",
+  "scope": "In-place decode from Exp-393's all-domain pivot-ratio code to the original four-symbol prefix, clearing all three pivot flags and every other added wire.",
+  "algorithm": [
+    "for each trailing ratio, compute a*Rj into a 12-bit temporary under the not-after-pivot control",
+    "stream the pivot value a in place to 1/a using 13 borrowed clean qubits",
+    "swap the product into its output word and erase the old ratio with (a*Rj)/a",
+    "reverse the streamed inverse using 22 borrowed clean qubits",
+    "move a across the leading zero words according to pivot flags, then recompute zero predicates to erase those flags"
+  ],
+  "bm_state_to_pivot_code_formula_bridge": {
+    "L1_shift4": "a=last; r=C1; t=r^2; u=r^3; flags=000",
+    "L3_shift1": "r=C1; w=C3; a=last/w; t=r^2; u=r^3+w; flags=000",
+    "L2_shift2": "r=B1; alpha=C1+r; q=C2+alpha*r; w=alpha*q; a=last/q; t=q+r^2; u=w+r^3; flags=000",
+    "L2_shift3": "a=last; t=C1; u=C2+C1^2; flags=100",
+    "L3_shift2": "a=last; u=C1; flags=110",
+    "L4_shift1": "a=last; flags=111",
+    "L0_shift5": "a=0; flags=111"
+  },
+  "resources": {
+    "peak_qubits": 78,
+    "fits_78_qubit_target": true,
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_streamed_inverse_forward_borrowed_qubits": 13,
+    "peak_streamed_inverse_reverse_borrowed_qubits": 22,
+    "static_paid_toffolis": 2734,
+    "dynamic_paid_toffolis_over_samples": 2099712,
+    "kmb": "pivot_code_decoder.kmb",
+    "sha256": "948c2db7faddb8192fd72e1c7b335b8aaaea5d54e27dc4df6ce55f8259ec51bc"
+  },
+  "verification": {
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "BM_state_to_pivot_code_formula_matches": 768,
+    "quantum_decoded_prefixes_match": true,
+    "classical_pivot_code_roundtrip_match": true,
+    "all_added_wires_clean": true,
+    "phase_flips": 0
+  },
+  "limitation": "This is the final decoder stage for pivot-ratio code, not the BM-state-to-pivot-code conversion. It provides an independent low-width route only when a preceding stage can map BM state to this code."
+}

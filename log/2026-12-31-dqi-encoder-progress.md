@@ -6,4 +6,6 @@ Exp-398 and Exp-399 test a separate streaming route. Exp-398 computes the first 
 
 Exp-404 audited composition and reproduced an off-branch counterexample: all seven branch sources rebuild the pivot-ratio prefix, and Exp-401's q!=0 divider is not q=0-safe. The branch circuits need one shared prefix and reversible suffix dispatch; no impossibility result is claimed. See [Exp-404](../experiments/exp-404-bm-branch-composition/README.md).
 
+Exp-406 supplies an independent in-place Q=78 decoder from pivot-ratio code to the four input symbols at 2,734 static paid Toffolis. Its closed-form BM-state-to-pivot-code formulas match 768 checked states, but that bridge is only classical so far; no complete BM-state encoder is claimed. See [Exp-406](../experiments/exp-406-pivot-code-decoder/README.md).
+
 Composition of branch rewrites, L=1/L=2 S2 updates, the S3 update, and complete DQI input cleanup remain open. No DQI candidate has been submitted from these experiments.
