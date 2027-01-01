@@ -1,0 +1,45 @@
+{
+  "experiment": "exp-410-p0-bm-state-to-pivot-stage",
+  "status": "PASS_REVERSIBLE_P0_BRANCH_STAGE",
+  "scope": "Reversible BM-state to abstract pivot-code mapping for p=0 (L=1, shift=4); every other checked BM state is left unchanged.",
+  "abstract_code": "a=last; r=C1; t=r^2; u=r^3; flags=000",
+  "selectors_on_valid_bm_subspace": {
+    "branch_work": "L0 & shift-high; unique for L=1, shift=4",
+    "cleanup": "!L1 & !shift-low; unique for L=1, shift=4 and clears L0 plus shift-high together"
+  },
+  "intermediate_flag_layout": "The branch output sets flags in added[24:27], which is zero because p=0 flags are 000. Exp-406's decoder flag area at added[27:30] is also zero, so no flag relocation is needed for this branch. Nonzero-flag branches may still need relocation.",
+  "resources": {
+    "prefix_bits": 48,
+    "added_qubits": 30,
+    "peak_qubits": 78,
+    "reserved_qubit_budget": 78,
+    "static_paid_toffolis": 1393,
+    "kmb": "p0_stage.kmb",
+    "sha256": "148000971996c19a9442967fd985572d18a94f03cb13f2e6324d5f266b8727b8"
+  },
+  "coverage": {
+    "GF4_exhaustive_embedded_prefixes": 256,
+    "GF2_12_prefixes": 512,
+    "checked_BM_states": 768,
+    "branch_counts": {
+      "p0": 14,
+      "off_branch_identity": 754
+    }
+  },
+  "verification": {
+    "p0_branch_matches_exp406_abstract_code": true,
+    "off_branch_BM_states_are_exact_identity": true,
+    "borrowed_dirty_ancilla_restored": true,
+    "all_other_added_wires_clean_on_transformed_branches": true,
+    "phase_flips": 0,
+    "target_only_exp406_decoder_composition": {
+      "scope": "Target-only composition on p=0 BM states; no off-branch identity assertion is made after the unconditional Exp-406 decoder.",
+      "p0_cases": 14,
+      "prefix_roundtrip_match": true,
+      "all_added_wires_zero": true,
+      "phase_flips": 0,
+      "peak_qubits": 78
+    }
+  },
+  "limitation": "Only p=0 is implemented. Branch selectors are guaranteed only on valid four-symbol BM states, not arbitrary 78-bit strings. The decoder composition check covers only the 14 p=0 cases and does not assert off-branch identity after the unconditional decoder."
+}
