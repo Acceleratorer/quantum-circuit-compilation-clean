@@ -1,0 +1,101 @@
+{
+  "parent": "85ce563cc62f6f1e8bbd4c7ba00cc20e3db6c24d9e01ea10603e8f04ffd54bf0",
+  "clusters": [
+    {
+      "pair": [
+        1857,
+        1941,
+        42
+      ],
+      "instruction_range": [
+        111903081,
+        111905922
+      ],
+      "support_wires": 72,
+      "gates": {
+        "A": 900,
+        "gap": 1037,
+        "B": 905,
+        "full": 2842
+      },
+      "paired_ccx_tuples_identical": true,
+      "max_anf_terms": 1341,
+      "A_equals_B": false,
+      "A_is_involution": false,
+      "A_commutes_with_gap": false,
+      "full_window_is_identity": false
+    },
+    {
+      "pair": [
+        1815,
+        1983,
+        42
+      ],
+      "instruction_range": [
+        111902061,
+        111906847
+      ],
+      "support_wires": 84,
+      "gates": {
+        "A": 904,
+        "gap": 2981,
+        "B": 902,
+        "full": 4787
+      },
+      "paired_ccx_tuples_identical": true,
+      "max_anf_terms": 14886,
+      "A_equals_B": false,
+      "A_is_involution": false,
+      "A_commutes_with_gap": false,
+      "full_window_is_identity": false
+    },
+    {
+      "pair": [
+        314409,
+        314493,
+        42
+      ],
+      "instruction_range": [
+        161156053,
+        161158894
+      ],
+      "support_wires": 72,
+      "gates": {
+        "A": 900,
+        "gap": 1037,
+        "B": 905,
+        "full": 2842
+      },
+      "paired_ccx_tuples_identical": true,
+      "max_anf_terms": 1341,
+      "A_equals_B": false,
+      "A_is_involution": false,
+      "A_commutes_with_gap": false,
+      "full_window_is_identity": false
+    },
+    {
+      "pair": [
+        314367,
+        314535,
+        42
+      ],
+      "instruction_range": [
+        161155033,
+        161159819
+      ],
+      "support_wires": 84,
+      "gates": {
+        "A": 904,
+        "gap": 2981,
+        "B": 902,
+        "full": 4787
+      },
+      "paired_ccx_tuples_identical": true,
+      "max_anf_terms": 14886,
+      "A_equals_B": false,
+      "A_is_involution": false,
+      "A_commutes_with_gap": false,
+      "full_window_is_identity": false
+    }
+  ]
+}

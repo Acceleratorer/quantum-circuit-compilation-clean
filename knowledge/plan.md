@@ -1,22 +1,24 @@
 ---
 id: plan
-updated: 2027-01-01
+updated: 2027-01-02
 direction: source_owned_dqi_large_reduction
-status: public_exp350_complete_loser; no_current_source_owned_route_clears_dqi_gate
-latest_audit: Atakan V7 ref 60808334 complete at 34.03634, rank 582/6210, leader 38.59177
+status: public_exp350_complete_loser; exp447_grouped_products_rejected; no_current_source_owned_route_clears_dqi_gate
+latest_audit: Atakan V7 ref 60808334 complete at 34.03634, rank 1056/6258, leader 38.59177
 ---
 
 ## Objective
 
-Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03634 (ref 60808334). The 2027-01-01 09:44:40 UTC snapshot places AnhBaChaCu at 582 / 6,210 ranked teams with leader 38.59177. Exp-350 completed at 33.98149 and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
+Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03634 (ref 60808334). The 2027-01-02 07:32 UTC snapshot places AnhBaChaCu at 1,056 / 6,258 ranked teams with leader 38.59177. Exp-350 completed at 33.98149 and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
 
 ## Current engineering gate
 
-The official score is the geometric mean of the three reference-cost ratios. Holding the exp-348 non-DQI costs fixed, moving from 34.03312 to the current leader score 38.59177 requires a DQI cost near 209.199B. At Q=900 and fixed R=1.1912604648, that is about 216,804 mean Toffolis. This is a score-equivalent DQI-only tie target, not a measured leader component cost; the leader may also have lower costs in the other tasks. Ref 60762741 completed at 34.03343, but its component costs and exact archive are not available here, so the gate remains anchored to exp-348. The public exp-350 C43 manifest estimate is 305.017B with 25/48 sampled failure draws, far from this gate and without raw per-salt receipts.
+The official score is the geometric mean of the three reference-cost ratios. Holding the exp-348 non-DQI costs fixed, moving from 34.03312 to the current leader score 38.59177 requires a DQI cost near 209.199B. At Q=900 and fixed R=1.1912604648, that is about 216,804 mean Toffolis. This is a score-equivalent DQI-only tie target, not a measured leader component cost; the leader may also have lower costs in the other tasks. The 2027-01-02 07:32 UTC leaderboard snapshot shows the team at 34.03634 and rank 1,056 / 6,258; the leader is unchanged at 38.59177. See the [fresh leaderboard receipt](../evals/2027-01-02-live-leaderboard-073208Z.json). Ref 60762741 completed at 34.03343, but its component costs and exact archive are not available here, so the gate remains anchored to exp-348. The public exp-350 C43 manifest estimate is 305.017B with 25/48 sampled failure draws, far from this gate and without raw per-salt receipts.
 
 ## Latest evidence
 
 - [Exp-446](../experiments/exp-446-dqi-width/README.md) tracks V7 affine width and tests 3,482 recurring product pairs. No individual target difference survives direct transport even with phase costs waived. Test combined differences before attempting product caching.
+
+- [Exp-447](../experiments/exp-447-product-groups/README.md) tests the combined-product lead on four aligned groups of 42 repeated CCX tuples. Exact ANF checks of all four local CX/CCX windows show that the full spans differ, are not involutions, do not commute with their gaps, and are not identities. No rewrite or submission is justified. The 168 fingerprint contacts are only about 0.05% of the pinned circuit's static Toffoli-like sites, so this cannot close the score-equivalent DQI gap by itself.
 
 - [Exp-445](../experiments/exp-445-phase-window/README.md) rules out moving c821 CCZ corrections within the tested fixed-guard spans. All 25 relaxed sample fits disappear with guard timing enforced. Four joint groups add full rank across 17 sites. No submission.
 
