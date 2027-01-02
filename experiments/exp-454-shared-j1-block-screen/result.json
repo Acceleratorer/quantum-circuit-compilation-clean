@@ -1,0 +1,58 @@
+{
+  "experiment": "exp-454",
+  "status": "negative_resource_screen",
+  "source": "experiments/exp-442-gap-block/block.py::build(m)",
+  "m_values": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "branch_width_qubits": {
+    "2": 876,
+    "3": 876,
+    "4": 876,
+    "5": 876
+  },
+  "branch_operations": {
+    "2": {
+      "CCX": 1110,
+      "CX": 22160,
+      "SWAP": 178
+    },
+    "3": {
+      "CCX": 1236,
+      "CX": 26127,
+      "SWAP": 201
+    },
+    "4": {
+      "CCX": 1488,
+      "CX": 33994,
+      "SWAP": 224
+    },
+    "5": {
+      "CCX": 1740,
+      "CX": 42062,
+      "SWAP": 280
+    }
+  },
+  "exact_common_prefix_lines": 4109,
+  "exact_common_prefix_operations": {
+    "CCX": 192,
+    "CX": 3885,
+    "SWAP": 32
+  },
+  "controlled_suffix_operations": {
+    "CCX": 4806,
+    "CX": 108803,
+    "SWAP": 755
+  },
+  "minimum_controlled_suffix_toffoli_like": 109558,
+  "uncontrolled_shared_prefix_toffoli_like": 192,
+  "reserve_toffoli_like": 82056.065,
+  "minimum_modeled_toffoli_like": 109750,
+  "controlled_branch_ccx_and_selector_cost_included": false,
+  "simulator_run": false,
+  "official_verifier_run": false,
+  "conclusion": "Exact-prefix sharing plus quantum-controlled branch suffixes exceeds the reserve before controlled CCX and selector costs."
+}

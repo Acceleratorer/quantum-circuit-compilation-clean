@@ -1,3 +1,12 @@
+---
+id: exp-452
+title: J=1 variable-growth block resource screen
+task: dqi
+tests: compile Exp-442 build(m) for m=2..35
+status: negative_resource_screen
+result: 34 fixed-m branches total 351270T one way against an 82056T reserve; shared variable-length circuit unmeasured
+---
+
 # Exp-452 · J=1 variable-growth block screen
 
 **Decision: reject the direct fixed-`m` branch table; no general coherent block circuit is currently grounded inside budget.** This is a resource-only screen of the existing Exp-442 builder. It does not rule out a new shared variable-length circuit.

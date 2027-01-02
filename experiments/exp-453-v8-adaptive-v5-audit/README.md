@@ -1,3 +1,12 @@
+---
+id: exp-453
+title: V8 Adaptive V5 public archive audit
+task: portfolio
+tests: Kaggle CLI archive CRC and 18-member comparison; public notebook verifier log; leaderboard receipt
+status: rejected_error_and_score
+result: exact output archive fresh verifier GM 34.01885823; public audit reports one DQI value error
+---
+
 # Exp-453 · V8 Adaptive V5 archive audit
 
 The public [VQCC_V8_Adaptive V5 notebook](https://www.kaggle.com/code/computationalphysics/vqcc-v8-adaptive?scriptVersionId=391841763) has a public leaderboard-row lead: `computational_physics` was at `34.07097`, rank `366 / 6,281` in the 12:52 UTC snapshot. That is only `0.00034` above V40 and still `4.52080` below the leader. Kaggle does not expose the submitted archive hash, so the row is not independently tied to the downloaded output below.
