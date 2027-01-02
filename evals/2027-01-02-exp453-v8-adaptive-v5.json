@@ -1,0 +1,73 @@
+{
+  "experiment": "exp-453",
+  "source": {
+    "notebook": "computationalphysics/vqcc-v8-adaptive",
+    "url": "https://www.kaggle.com/code/computationalphysics/vqcc-v8-adaptive?scriptVersionId=391841763",
+    "version_label": "v5",
+    "title": "VQCC_V8_Adaptive",
+    "notebook_sha256": "3526fecb099da087c68107469f0c29c5cd33e8a764a5aeec5ca1c39cafc4db09",
+    "audit_notebook": "https://www.kaggle.com/code/areebbb/qai-hidden-costs-of-quantum-circuits-34-07097"
+  },
+  "candidate": {
+    "archive": "tmp/public-kernels/vqcc-v8-adaptive-v5/output-v5/submission.zip",
+    "archive_sha256": "7522894cda615252d30a814f74b8f46b929c2d9bf5bcc0a2e39c4f06091dc722",
+    "archive_bytes": 227787617,
+    "archive_crc": "PASS",
+    "member_count": 18,
+    "parent_archive_sha256": "e49888f4c5826375af109ef87a877e23977fb42fd0e563c750d81508c079a924",
+    "changed_member_count": 5,
+    "unchanged_member_count": 13,
+    "changed_members": [
+      {
+        "name": "dfthcsos/angle_k_0.kmb",
+        "candidate_sha256": "9c835fd678aecd02b4055638922da1ac2ddd64024981ee3af6bb75d8c0ca459a",
+        "v40_sha256": "8270fee2e5fa5a59851a0a5dc0248e5bc67c4c50c97ae4a19ea063cb226d9691"
+      },
+      {
+        "name": "dfthcsos/angle_k_9.kmb",
+        "candidate_sha256": "4e5a7d8cd1648eae779125d7a28fbf351f5aec8e0fe26482109d4467a1b4244b",
+        "v40_sha256": "50a590114b5b0285d78de57a5787d96fc54a9e9cfd584d0b2478bb1bae0821eb"
+      },
+      {
+        "name": "dfthcsos/angle_k_13.kmb",
+        "candidate_sha256": "ff1d1871ae3f2b200e8a6c2d08100ce31899e86adb071454ce5d457bd42274f1",
+        "v40_sha256": "10084aacec94ce672feea469191184fcbf8a0733e4069286c5492f8fd1c837e5"
+      },
+      {
+        "name": "dfthcsos/submission.npz",
+        "candidate_sha256": "821b314a3bb6b233e1faad617ea6eeffa9f586d6aa9dfda8d28eec673ec02818",
+        "v40_sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
+      },
+      {
+        "name": "dqi.kmb",
+        "candidate_sha256": "33443404d4d0cd505a82dc49025e24d9c677229c365162cf808dd8b35f7b78ca",
+        "v40_sha256": "e6f6c45afdd1f652aa1ff70019b1b092eacaa54d7b1642b85bf307d6c75cdee1"
+      }
+    ]
+  },
+  "leaderboard_context": {
+    "snapshot": "2027-01-02-live-leaderboard-1254Z.json",
+    "team_id": 17220161,
+    "team_name": "computational_physics",
+    "rank": 366,
+    "score": 34.07097,
+    "leader_score": 38.59177,
+    "gap": 4.5208,
+    "exact_archive_tied_to_public_row": false
+  },
+  "public_kernel_run": {
+    "run_directory_timestamp": "2027-01-02T10:03:19Z",
+    "dqi_verifier_status": "PASS",
+    "dqi_score_cost_printed": "3.05623428e+11",
+    "fresh_verifier_geometric_mean": 34.01885823,
+    "public_frontier_zero_failure_estimate": 34.07085754,
+    "audit_reported_value_errors": 1,
+    "audit_reported_phase_errors": null,
+    "receipt": "tmp/public-kernels/vqcc-v8-adaptive-v5/output-v5/vqcc-v8-adaptive.log"
+  },
+  "decision": {
+    "status": "REJECTED",
+    "reason": "The exact notebook run's fresh verifier portfolio score is below V40, and its audit reports one DQI value error. The 34.07097 leaderboard row is not cryptographically tied to this downloaded archive.",
+    "submitted": false
+  }
+}

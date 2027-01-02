@@ -2,7 +2,7 @@
 id: plan
 updated: 2027-01-02
 direction: source_owned_dqi_large_reduction
-status: exp450_rejected_mixed_salt_and_cost; exp451_a25_rejected; exp449_budget_open
+status: exp450_rejected_mixed_salt_and_cost; exp452_fixed_branch_table_rejected; exp453_v8_rejected; exp449_shared_block_open
 latest_audit: 2027-01-02 12:52 UTC leaderboard: 34.07063, rank 678/6281; leader 38.59177
 ---
 
@@ -19,6 +19,10 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 - [Exp-448](../experiments/exp-448-v40-bundle-identity/README.md) compared V40 with the latest Goodpjw output. Both archives have the same 18 member names and all 18 uncompressed member SHA-256 hashes match; only ZIP container hashes differ. Kaggle lists refs 60856815 and 60858121 COMPLETE at 34.07063. The latest leaderboard places the team at 678 / 6,281.
 
 - [Exp-450](../experiments/exp-450-phase-correction/README.md) found a public varianceofx DQI selector that changes only the DQI member of V40. The default panel had zero value/phase errors and estimated 34.0708592, but `val-salt-1` had one value error. Mean cost across all three panels is 304.693B versus V40's 304.235B reference, projecting 34.05346. It failed the robustness and cost gates and was not submitted.
+
+- [Exp-452](../experiments/exp-452-j1-variable-block-screen/README.md) rejects the direct fixed-`m` dispatch for Exp-442's reciprocal growth-block circuit: the 34 branch bodies total 351,270T one way against an 82,056T remaining reserve, before selector overhead. A new shared variable-length circuit remains unmeasured.
+
+- [Exp-453](../experiments/exp-453-v8-adaptive-v5-audit/README.md) retrieved the exact V8 Adaptive V5 output archive behind a nearby public lead. Five of 18 members differ from V40. The notebook's fresh verifier GM is 34.01885823, and its public audit reports one DQI value error. The public 34.07097 row is not tied to the downloaded hash; no submission was made.
 
 - The [12:52 UTC leaderboard receipt](../evals/2027-01-02-live-leaderboard-1254Z.json) places AnhBaChaCu at 678 / 6,281 with 34.07063; Entangled Team remains first at 38.59177. The [full CSV](../evals/leaderboard-2027-01-02T1254Z.csv) and [50-row submission status snapshot](../evals/2027-01-02-live-submissions-1254Z.json) are retained.
 
