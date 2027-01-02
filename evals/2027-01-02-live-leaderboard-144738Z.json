@@ -1,0 +1,38 @@
+{
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "captured_at_utc": "2027-01-02T14:47:38Z",
+  "source": "Kaggle CLI full public leaderboard download",
+  "ranked_rows": 6292,
+  "team": {
+    "Rank": "727",
+    "TeamId": "17349145",
+    "TeamName": "AnhBaChaCu",
+    "LastSubmissionDate": "2027-01-02 08:33:21",
+    "Score": "34.07063",
+    "SubmissionCount": "126",
+    "TeamMemberUserNames": "accelra,finnvnoi"
+  },
+  "leader": {
+    "Rank": "1",
+    "TeamId": "17180610",
+    "TeamName": "Entangled Team",
+    "LastSubmissionDate": "2026-12-31 23:29:26",
+    "Score": "38.59177",
+    "SubmissionCount": "179",
+    "TeamMemberUserNames": "jackvd,jsday96,maciejsypetkowski,tonylica,yeoyunsianggeremie"
+  },
+  "gap_to_leader": 4.52114,
+  "personal_submissions": [
+    {
+      "ref": 60858121,
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "34.07063"
+    },
+    {
+      "ref": 60856815,
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "34.07063"
+    }
+  ],
+  "note": "No new submission was made during this refresh."
+}
