@@ -1,3 +1,8 @@
+## 2027-01-02 12:52 UTC leaderboard and submission refresh
+
+- Kaggle CLI confirms refs `60858121` and `60856815` COMPLETE at `34.07063`. AnhBaChaCu is rank `678 / 6,281`; Entangled Team leads at `38.59177`, a `4.52114` gap. See the [leaderboard receipt](2027-01-02-live-leaderboard-1254Z.json), [raw CSV](leaderboard-2027-01-02T1254Z.csv), and [50-row submission snapshot](2027-01-02-live-submissions-1254Z.json).
+- Exp-450 failed the robustness and mean-cost gates and was not submitted; see its [candidate receipt](2027-01-02-exp450-varianceofx-phase-correction.json).
+
 ## 2027-01-01 02:40:44 UTC leaderboard refresh
 
 Kaggle CLI snapshot: AnhBaChaCu (17349145) is **622 / 6,190 ranked teams**

@@ -2,13 +2,13 @@
 id: plan
 updated: 2027-01-02
 direction: source_owned_dqi_large_reduction
-status: exp450_phase_candidate_pending_salts; exp451_a25_rejected; exp449_budget_open
-latest_audit: 2027-01-02 09:23 UTC leaderboard: 34.07063, rank 594/6266; leader 38.59177
+status: exp450_rejected_mixed_salt_and_cost; exp451_a25_rejected; exp449_budget_open
+latest_audit: 2027-01-02 12:52 UTC leaderboard: 34.07063, rank 678/6281; leader 38.59177
 ---
 
 ## Objective
 
-Continue toward Top 1 on the public leaderboard while tracking cash-prize eligibility separately. V40 ref 60858121 is COMPLETE at 34.07063, matching Goodpjw ref 60856815. The 2027-01-02 09:23 UTC snapshot places the team at 594 / 6,266; the leader is 38.59177, a 4.52114-point gap. V40's local archive scores 34.0705384 and its 18 member payloads match the latest downloaded Goodpjw archive. A newer public phase-correction candidate estimates 34.0708592 on its default panel, with 17 members unchanged and only DQI replaced. Its default DQI panel passes 102,400 shots with zero errors; two independent local validation salts are running before submission. The host allows public compiled-circuit reuse for leaderboard/medals but requires source-owned Apache-2.0 generators for cash prizes, so Exp-450 is not yet cash-prize eligible. See [Exp-448](../experiments/exp-448-v40-bundle-identity/README.md), [Exp-450](../experiments/exp-450-phase-correction/README.md), and the [fresh leaderboard receipt](../evals/2027-01-02-live-leaderboard-092315Z.json). The best previously recorded source-owned submission remains exp-065 at 28.71611.
+Continue toward Top 1 on the public leaderboard while tracking cash-prize eligibility separately. V40 refs 60858121 and 60856815 are COMPLETE at 34.07063. The 2027-01-02 12:52 UTC snapshot places the team at 678 / 6,281; the leader is 38.59177, a 4.52114-point gap. V40's local archive scores 34.0705384 and its 18 member payloads match the latest downloaded Goodpjw archive. Exp-450 changed only DQI and estimated 34.0708592 on its default panel, but one of two independent local salts had a value error and its three-panel mean cost was worse than V40. It was rejected without submission. The host allows public compiled-circuit reuse for leaderboard/medals but requires source-owned Apache-2.0 generators for cash prizes. See [Exp-448](../experiments/exp-448-v40-bundle-identity/README.md), [Exp-450](../experiments/exp-450-phase-correction/README.md), and the [fresh leaderboard receipt](../evals/2027-01-02-live-leaderboard-1254Z.json). The best previously recorded source-owned submission remains exp-065 at 28.71611.
 
 ## Current engineering gate
 
@@ -16,9 +16,11 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 ## Latest evidence
 
-- [Exp-448](../experiments/exp-448-v40-bundle-identity/README.md) compared V40 with the latest Goodpjw output. Both archives have the same 18 member names and all 18 uncompressed member SHA-256 hashes match; only ZIP container hashes differ. Kaggle lists refs 60856815 and 60858121 COMPLETE at 34.07063. The latest leaderboard places the team at 594 / 6,266.
+- [Exp-448](../experiments/exp-448-v40-bundle-identity/README.md) compared V40 with the latest Goodpjw output. Both archives have the same 18 member names and all 18 uncompressed member SHA-256 hashes match; only ZIP container hashes differ. Kaggle lists refs 60856815 and 60858121 COMPLETE at 34.07063. The latest leaderboard places the team at 678 / 6,281.
 
-- [Exp-450](../experiments/exp-450-phase-correction/README.md) found a public varianceofx DQI selector that changes only the DQI member of V40. Its official default panel has zero value/phase errors and estimates 34.0708592, a +0.0003208 gain over V40. Validation salts are still running; no Kaggle submission has been made for this candidate.
+- [Exp-450](../experiments/exp-450-phase-correction/README.md) found a public varianceofx DQI selector that changes only the DQI member of V40. The default panel had zero value/phase errors and estimated 34.0708592, but `val-salt-1` had one value error. Mean cost across all three panels is 304.693B versus V40's 304.235B reference, projecting 34.05346. It failed the robustness and cost gates and was not submitted.
+
+- The [12:52 UTC leaderboard receipt](../evals/2027-01-02-live-leaderboard-1254Z.json) places AnhBaChaCu at 678 / 6,281 with 34.07063; Entangled Team remains first at 38.59177. The [full CSV](../evals/leaderboard-2027-01-02T1254Z.csv) and [50-row submission status snapshot](../evals/2027-01-02-live-submissions-1254Z.json) are retained.
 
 - [Exp-449](../experiments/exp-449-paired-bm-budget/README.md) reconciles the paired-BM route with the current score gate. Exp-440's native pair stages cost 65,280T each way, leaving 86,395T under the tie target for all coherent-input, growth, state-update, phase, and cleanup work. Those costs are still unpriced and host-supplied, so no integrated candidate is supported yet.
 

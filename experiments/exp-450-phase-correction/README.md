@@ -14,6 +14,8 @@ This is a public compiled-circuit derivative. Kaggle host clarification says reu
 
 ## Validation and decision
 
-Two additional full 102,400-shot runs use the unchanged competition DQI verifier with `val-salt-1` and `val-salt-2`. Both are running with verifier SHA-256 `f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65` under Python 3.13.14. Submit only if both have zero value and phase errors and the measured mean cost remains below V40. The candidate's only completed correctness evidence is the public default panel, so it is not yet ready to submit.
+Two additional full 102,400-shot runs used the unchanged competition DQI verifier with verifier SHA-256 `f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65` under Python 3.13.14. `val-salt-1` passed the verifier but had one value error and zero phase errors, at cost 305,623,736,147.9561. `val-salt-2` had zero value/phase errors at cost 304,228,592,073.3592.
+
+Across the public default panel and both local salts, mean DQI cost is 304,692,835,956.5778, above V40's 304,234,774,173.1713 reference. The mean-cost portfolio projection is 34.053456457 versus V40's 34.070538402. This candidate fails the zero-error robustness gate and the cost gate. It was rejected and not submitted.
 
 The staged archive, default receipt, and kernel log are under the ignored local `tmp/public-kernels/varianceofx-output/` directory. The compact [receipt](../../evals/2027-01-02-exp450-varianceofx-phase-correction.json) records the pinned hashes and current validation state.

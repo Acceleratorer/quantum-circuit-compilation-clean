@@ -1,0 +1,452 @@
+[
+  {
+    "ref": 60858121,
+    "fileName": "submission.zip",
+    "date": "2027-01-02T08:33:21.557000",
+    "description": "Moran V40 verified archive e49888f4",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.07063",
+    "privateScore": ""
+  },
+  {
+    "ref": 60856815,
+    "fileName": "submission.zip",
+    "date": "2027-01-02T07:53:51.927000",
+    "description": "goodpjw2008 34.0706 public bundle (Apache-2.0, Syed Asad Ali lineage); all three official verifiers PASS, projected 34.07054",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.07063",
+    "privateScore": ""
+  },
+  {
+    "ref": 60856421,
+    "fileName": "submission.zip",
+    "date": "2027-01-02T07:42:26.510000",
+    "description": "frontier chemistry 31f132eb loaders + invsqrt c821176a: official verifiers PASS, projected 34.06743",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.06743",
+    "privateScore": ""
+  },
+  {
+    "ref": 60808334,
+    "fileName": "submission.zip",
+    "date": "2027-01-01T08:53:03.743000",
+    "description": "Atakan V7 a1ba8d81 DQI 85ce563c local 102400 clean, targeted stress errors reported",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.03634",
+    "privateScore": ""
+  },
+  {
+    "ref": 60801528,
+    "fileName": "submission.zip",
+    "date": "2027-01-01T05:32:08.057000",
+    "description": "exp425: Atakan V5 archive 522817d4; two public DQI panels pass, fresh chemistry pass; local DQI salt pending",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.86291",
+    "privateScore": ""
+  },
+  {
+    "ref": 60788999,
+    "fileName": "submission.zip",
+    "date": "2026-12-31T23:23:18.717000",
+    "description": "exp-402: V43 Frontier+; archive 980f8e657e87; projected public 34.03376179",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.03373",
+    "privateScore": ""
+  },
+  {
+    "ref": 60773620,
+    "fileName": "submission.zip",
+    "date": "2026-12-31T14:08:10.127000",
+    "description": "exp-364: CX-cleaned V4 chemistry; 18-member archive d3e4d4cf; Apache-2.0 components credited; official chemistry PASS",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.03365",
+    "privateScore": ""
+  },
+  {
+    "ref": 60772056,
+    "fileName": "submission.zip",
+    "date": "2026-12-31T13:17:44.343000",
+    "description": "exp-363: public 34.03347 reproduction; goodpjw2008 v53 / Mizeroluckygall; 18-member archive 733a0ef8; credited Apache-2.0 parts; DQI 0442e3c9",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.03347",
+    "privateScore": ""
+  },
+  {
+    "ref": 60762967,
+    "fileName": "submission.zip",
+    "date": "2026-12-31T08:58:25.407000",
+    "description": "exp350: C43 Joint-7 DQI cd2ff5ab, two full official 102400-shot zero-error salt checks; exp348 inverse and chemistry retained; archive 147ed1b9",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.98149",
+    "privateScore": ""
+  },
+  {
+    "ref": 60762741,
+    "fileName": "submission.zip",
+    "date": "2026-12-31T08:51:55.143000",
+    "description": "kozykappa 34.03343 public bundle (goodpjw2008 v52 lineage, Apache-2.0); all three official verifiers PASS",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.03343",
+    "privateScore": ""
+  },
+  {
+    "ref": 60730552,
+    "fileName": "submission.zip",
+    "date": "2026-12-30T17:47:32.843000",
+    "description": "exp348: Ibrahim Veritas V4 InvSqrt dfa07e50; full archive audit and 3.13M-shot official preflight PASS; DQI/Chemistry retained",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.03312",
+    "privateScore": ""
+  },
+  {
+    "ref": 60728995,
+    "fileName": "submission.zip",
+    "date": "2026-12-30T16:57:02.810000",
+    "description": "exp347: V42 fixed-point invsqrt compiler; official full PASS from mzishran output; invsqrt 7f2811c4; exp343 portfolio otherwise byte-identical",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.03311",
+    "privateScore": ""
+  },
+  {
+    "ref": 60723824,
+    "fileName": "submission.zip",
+    "date": "2026-12-30T14:22:12.427000",
+    "description": "exp343: measure early phase-later InvSqrt 9b6fc658; exp342 DQI/Chem unchanged; official verifier PASS",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.03311",
+    "privateScore": ""
+  },
+  {
+    "ref": 60711585,
+    "fileName": "submission.zip",
+    "date": "2026-12-30T09:09:48.223000",
+    "description": "exp342 official-pass invsqrt 2815380 with exp341 DQI chemistry",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.02963",
+    "privateScore": ""
+  },
+  {
+    "ref": 60691812,
+    "fileName": "submission.zip",
+    "date": "2026-12-30T01:03:51.127000",
+    "description": "frontier invsqrt 2815380b + chemistry e6eab897 (3188 CCX): official verifiers PASS, projected 34.02946",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.02947",
+    "privateScore": ""
+  },
+  {
+    "ref": 60671218,
+    "fileName": "submission.zip",
+    "date": "2026-12-29T15:10:15.340000",
+    "description": "exp341 public three carries one correction projected 34.02268",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.02263",
+    "privateScore": ""
+  },
+  {
+    "ref": 60666556,
+    "fileName": "submission.zip",
+    "date": "2026-12-29T13:09:14.597000",
+    "description": "exp340 public 34.01919 fast carry portfolio",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.01916",
+    "privateScore": ""
+  },
+  {
+    "ref": 60638806,
+    "fileName": "submission.zip",
+    "date": "2026-12-29T01:02:17.217000",
+    "description": "frontier invsqrt 2f3501ec: official verifiers PASS, projected 34.00997",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.00997",
+    "privateScore": ""
+  },
+  {
+    "ref": 60619172,
+    "fileName": "submission.zip",
+    "date": "2026-12-28T15:01:28.673000",
+    "description": "exp339 public 34.00784 matched DQI phase rewrite",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.00927",
+    "privateScore": ""
+  },
+  {
+    "ref": 60602349,
+    "fileName": "submission.zip",
+    "date": "2026-12-28T07:35:14.533000",
+    "description": "exp-c012 invsqrt 530d96b0 + chemistry loader mix 3193 CCX (official verifiers PASS) + DQI a2171054",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.83616",
+    "privateScore": ""
+  },
+  {
+    "ref": 60602339,
+    "fileName": "submission.zip",
+    "date": "2026-12-28T07:34:52.537000",
+    "description": "exp-c012 invsqrt 530d96b0 + chemistry loader mix 3193 CCX (official verifiers PASS) + DQI 84a27bda",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "34.00758",
+    "privateScore": ""
+  },
+  {
+    "ref": 60601647,
+    "fileName": "submission.zip",
+    "date": "2026-12-28T07:17:53.527000",
+    "description": "exp338 public 33.99155 C22 chemistry",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.99155",
+    "privateScore": ""
+  },
+  {
+    "ref": 60586271,
+    "fileName": "submission.zip",
+    "date": "2026-12-28T00:44:10.950000",
+    "description": "frontier chemistry 4dd560f0: official verifiers PASS, projected 33.98417",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.98416",
+    "privateScore": ""
+  },
+  {
+    "ref": 60571377,
+    "fileName": "submission.zip",
+    "date": "2026-12-27T17:54:07.840000",
+    "description": "exp-c009 invsqrt 9471ca02 + chemistry 31f132eb (official verifiers PASS) + DQI a2171054",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.81110",
+    "privateScore": ""
+  },
+  {
+    "ref": 60571362,
+    "fileName": "submission.zip",
+    "date": "2026-12-27T17:53:38.250000",
+    "description": "exp-c009 invsqrt 9471ca02 + chemistry 31f132eb (official verifiers PASS) + DQI 84a27bda",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.98240",
+    "privateScore": ""
+  },
+  {
+    "ref": 60550537,
+    "fileName": "submission.zip",
+    "date": "2026-12-27T09:45:09.460000",
+    "description": "exp336 public 33.98159 threshold InvSqrt DQI",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.98158",
+    "privateScore": ""
+  },
+  {
+    "ref": 60505317,
+    "fileName": "submission.zip",
+    "date": "2026-12-26T15:01:45.577000",
+    "description": "exp-c008 invsqrt 6e067667 + chemistry 91462ab8 + DQI a2171054 (second final pick, own private draw); projected 33.96842 clean",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.79697",
+    "privateScore": ""
+  },
+  {
+    "ref": 60505016,
+    "fileName": "submission.zip",
+    "date": "2026-12-26T14:52:31.080000",
+    "description": "exp-c008 invsqrt 6e067667 (verifier PASS 58583.97) + chemistry 91462ab8 (PASS 243730211.98) + DQI 84a27bda; projected 33.96817 clean",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.96819",
+    "privateScore": ""
+  },
+  {
+    "ref": 60476635,
+    "fileName": "submission.zip",
+    "date": "2026-12-26T03:27:02.193000",
+    "description": "exp-c006 DQI 84a27bda = a2171054 + X-X pair (own draw), invsqrt 064a11bf, chemistry c51abff3; verifiers PASS on 16 salts; projected 33.95350 clean",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.95324",
+    "privateScore": ""
+  },
+  {
+    "ref": 60474855,
+    "fileName": "submission.zip",
+    "date": "2026-12-26T02:34:29.860000",
+    "description": "exp-c005 DQI a2171054 (Aldemir), invsqrt 064a11bf, chemistry c51abff3; verifiers PASS on 16 salts; projected 33.95341 clean",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.78209",
+    "privateScore": ""
+  },
+  {
+    "ref": 60426655,
+    "fileName": "submission.zip",
+    "date": "2026-12-25T04:29:54.160000",
+    "description": "re-submit champion exp243 for score verification; archive_sha256=aeb4a9650b2167e71a88c00c2dc7313d9d256e86bc66aecdda04f254de70f25f",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.94667",
+    "privateScore": ""
+  },
+  {
+    "ref": 60424827,
+    "fileName": "submission.zip",
+    "date": "2026-12-25T03:40:46.793000",
+    "description": "exp252 new zero-error DQI deb7a173 + champion inverse 064a11bf + chemistry 0fd9ad9c; archive_sha256=215ae1f6dea2a4244f414c3609db304bdf11d273c51e1df32b36f5669f56bec6",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.89501",
+    "privateScore": ""
+  },
+  {
+    "ref": 60419248,
+    "fileName": "submission.zip",
+    "date": "2026-12-25T01:22:25.457000",
+    "description": "exp251 private-salt chemistry 87e0795b + exp243 inverse 064a11bf + DQI f49a1192; archive_sha256=03a2d507d43991c5a0c9efae0d4e7101828b83edf83c94efcb063865a37fd9ff",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.94667",
+    "privateScore": ""
+  },
+  {
+    "ref": 60417717,
+    "fileName": "submission.zip",
+    "date": "2026-12-25T00:45:32.740000",
+    "description": "exp250 LP2 inverse 5eb49253 + champion DQI f49a1192 + champion chemistry 0fd9ad9c; archive_sha256=ec8b1d1d12f98de103885d516dfecdf355d451c841b1b45edf40569fcd8c869f",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.94667",
+    "privateScore": ""
+  },
+  {
+    "ref": 60415659,
+    "fileName": "submission.zip",
+    "date": "2026-12-25T00:07:06.697000",
+    "description": "exp249 champion DQI f49a1192 + J5 chemistry 8d34195e + LP2 invsqrt 5eb49253; archive_sha256=8d2059c4fb52e6016c5b3ab5bc7e2643801f213e4e3a37641efa99d15c5e5427",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.94667",
+    "privateScore": ""
+  },
+  {
+    "ref": 60401238,
+    "fileName": "submission.zip",
+    "date": "2026-12-24T15:47:41.140000",
+    "description": "exp248 verified V23 e00da566 + J5 8d34195e + LP2 invsqrt 5eb49253; local chemistry PASS; projected 33.95311",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.85737",
+    "privateScore": ""
+  },
+  {
+    "ref": 60398704,
+    "fileName": "submission.zip",
+    "date": "2026-12-24T14:47:15.960000",
+    "description": "exp332 public chemistry weight refresh 33.94660",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.94667",
+    "privateScore": ""
+  },
+  {
+    "ref": 60398584,
+    "fileName": "submission.zip",
+    "date": "2026-12-24T14:43:59.747000",
+    "description": "exp-c003 DQI e00da566 (Lavrentev V23), invsqrt 064a11bf, chemistry c51abff3; official verifiers PASS, projected 33.95311",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.85737",
+    "privateScore": ""
+  },
+  {
+    "ref": 60396723,
+    "fileName": "submission.zip",
+    "date": "2026-12-24T13:46:31.797000",
+    "description": "exp331 public 33.94667 verified V12 DQI and InvSqrt",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.94667",
+    "privateScore": ""
+  },
+  {
+    "ref": 60388247,
+    "fileName": "submission.zip",
+    "date": "2026-12-24T09:48:45.040000",
+    "description": "exp-241 public V13 portfolio: invsqrt 064a11bf, DQI 8cc4841a, chemistry c51abff3, official receipt GM 33.94354586",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.94354",
+    "privateScore": ""
+  },
+  {
+    "ref": 60327337,
+    "fileName": "submission.zip",
+    "date": "2026-12-23T09:34:23.947000",
+    "description": "exp-229 full XOR chemistry 3415 CCX per pass, 78016 PASS, symbolic word and phase checks. Kaliden inverse and M15. Local GM 33.54925",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.54929",
+    "privateScore": ""
+  },
+  {
+    "ref": 60324981,
+    "fileName": "submission.zip",
+    "date": "2026-12-23T08:40:31.253000",
+    "description": "exp-225 Kaliden lower-cost inverse with verified M15 DQI and chemistry; projected 33.88501188",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.88501",
+    "privateScore": ""
+  },
+  {
+    "ref": 60322681,
+    "fileName": "submission.zip",
+    "date": "2026-12-23T07:59:15.487000",
+    "description": "exp-221 Areeb inverse plus independently verified exp212 chemistry",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.88501",
+    "privateScore": ""
+  },
+  {
+    "ref": 60321813,
+    "fileName": "submission.zip",
+    "date": "2026-12-23T07:39:17.577000",
+    "description": "exp-219 Areeb 33.88501 inverse replacement with retained M15",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.88501",
+    "privateScore": ""
+  },
+  {
+    "ref": 60319299,
+    "fileName": "submission.zip",
+    "date": "2026-12-23T06:52:13.110000",
+    "description": "exp-212 best verified portfolio; score probe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.83037",
+    "privateScore": ""
+  },
+  {
+    "ref": 60284485,
+    "fileName": "submission.zip",
+    "date": "2026-12-22T16:03:16.077000",
+    "description": "exp308: V11 InvSqrt3366a5da; own all-x1shot+two limited64shot PASS; native scheduler/reuse exact; full local pending; 17 members unchanged; archive73d766435b3c",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.81236",
+    "privateScore": ""
+  },
+  {
+    "ref": 60252445,
+    "fileName": "submission.zip",
+    "date": "2026-12-22T03:20:09.877000",
+    "description": "exp287: Atakan Apache InvSqrt5091a7c4; upstream2x200540928PASS, own all-x1shot+two64shot limitedPASS, exact scheduler comparisons;18member SHA/CRC,17 unchanged. Full local checks active.",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.68499",
+    "privateScore": ""
+  },
+  {
+    "ref": 60229460,
+    "fileName": "submission.zip",
+    "date": "2026-12-21T16:46:26.620000",
+    "description": "exp279: Atakan Apache InvSqrt2dc42c7a; upstream2x200540928PASS, local all-x1shot and two64shot limitedPASS;18member SHA/CRC, other17 unchanged. Local full64shot checks running.",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.68119",
+    "privateScore": ""
+  },
+  {
+    "ref": 60222171,
+    "fileName": "submission.zip",
+    "date": "2026-12-21T13:50:11.250000",
+    "description": "exp258: varianceofx Apache InvSqrt41ac2710+Chem06e259ba; upstream200M PASS, local all-x1shot and two64shot limited PASS, ownChem78016 PASS;18members SHA/CRC, other16 unchanged",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.67782",
+    "privateScore": ""
+  },
+  {
+    "ref": 60210108,
+    "fileName": "submission.zip",
+    "date": "2026-12-21T08:54:03.660000",
+    "description": "exp249: public Atakan v29 InvSqrt56938053; two upstream full PASS receipts, local1254400shots PASS;18members CRC/SHA verified, other17 unchanged",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "33.65717",
+    "privateScore": ""
+  }
+]

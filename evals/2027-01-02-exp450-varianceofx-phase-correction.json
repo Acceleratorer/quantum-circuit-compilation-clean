@@ -47,8 +47,36 @@
     "verifier_path": "tmp/competition_data_refresh/verifiers/dqi/verify_submission_dqi.py",
     "verifier_sha256": "f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65",
     "python_version": "3.13.14",
-    "val-salt-1": "RUNNING",
-    "val-salt-2": "RUNNING"
+    "runs": [
+      {
+        "salt": "val-salt-1",
+        "status": "PASS",
+        "verified_shots": 102400,
+        "value_errors": 1,
+        "phase_errors": 0,
+        "score_cost": 305623736147.9561,
+        "mean_toffolis": 315286.4738378906,
+        "log": "tmp/public-kernels/varianceofx-output/val-salt-1.log"
+      },
+      {
+        "salt": "val-salt-2",
+        "status": "PASS",
+        "verified_shots": 102400,
+        "value_errors": 0,
+        "phase_errors": 0,
+        "score_cost": 304228592073.3592,
+        "mean_toffolis": 315288.6085839844,
+        "log": "tmp/public-kernels/varianceofx-output/val-salt-2.log"
+      }
+    ],
+    "three_panel_mean_score_cost": 304692835956.5778,
+    "v40_reference_score_cost": 304234774173.1713,
+    "projected_portfolio_score_from_mean_cost": 34.05345645705298
+  },
+  "submission_decision": {
+    "status": "REJECTED",
+    "reason": "val-salt-1 had one value error, and the three-panel mean cost exceeded the V40 reference.",
+    "submitted": false
   },
   "kaggle_submission": null
 }
