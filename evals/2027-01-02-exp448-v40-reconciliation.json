@@ -1,0 +1,82 @@
+{
+  "experiment": "exp-448",
+  "captured_at_utc": "2027-01-02T08:50:41Z",
+  "candidate": {
+    "archive": "tmp/public-kernels/areeb-output/submission.zip",
+    "archive_sha256": "e49888f4c5826375af109ef87a877e23977fb42fd0e563c750d81508c079a924",
+    "local_receipt": "tmp/public-kernels/moran-output/verification.json",
+    "local_score": 34.0705384020389,
+    "default_tasks": {
+      "chemistry": "PASS",
+      "inverse": "PASS",
+      "dqi": "PASS"
+    },
+    "dqi_validation_salts": [
+      {"salt": "val-salt-1", "value_errors": 0, "phase_errors": 0},
+      {"salt": "val-salt-2", "value_errors": 0, "phase_errors": 0}
+    ]
+  },
+  "comparison": {
+    "archive": "tmp/public-kernels/goodpjw-output/submission.zip",
+    "archive_sha256": "001363b18e72a149d91073ac0dd70af5ec0b252e149c7db011ea552be7f59dbe",
+    "archive_hashes_match": false,
+    "member_count_each": 18,
+    "member_names_match": true,
+    "member_content_hashes_match": 18,
+    "member_sha256": {
+      "dfthcsos/angle_k_0.kmb": "8270fee2e5fa5a59851a0a5dc0248e5bc67c4c50c97ae4a19ea063cb226d9691",
+      "dfthcsos/angle_k_1.kmb": "1b5f60b42a56239cac09f427a60d927887f5e726045e9d16af99f68babedceb9",
+      "dfthcsos/angle_k_2.kmb": "689bbcf36e425577816ca52db7d93b9d816782f361613b6e0bc597475b36c452",
+      "dfthcsos/angle_k_3.kmb": "65abed4bc14399f84659c2f26a6b3501ccfcbe975a73a0a872ac48fbc52e1320",
+      "dfthcsos/angle_k_4.kmb": "a87f838ee2376fc9671c6ebf72b71f4efe45e55001f1afee56d14f10cfa5a46c",
+      "dfthcsos/angle_k_5.kmb": "a65c6598837052f57c2fd225386dcbb2de7589243f2395536957c56b35f52c20",
+      "dfthcsos/angle_k_6.kmb": "21f6e6fa67ba98dc061feabd078148b6ad3d43a122d51f07edc6a8d0f3fabdfe",
+      "dfthcsos/angle_k_7.kmb": "2124b0d9c38eb42603cf4ac3c6a3ac93067fe6d2570a80dabac6371445c0334e",
+      "dfthcsos/angle_k_8.kmb": "2c847004d7a4b86771d9ccf4e2e73d6b0d968c5345149b7b10731b2de3791346",
+      "dfthcsos/angle_k_9.kmb": "50a590114b5b0285d78de57a5787d96fc54a9e9cfd584d0b2478bb1bae0821eb",
+      "dfthcsos/angle_k_10.kmb": "7fd7ea1f9611cbcad060d519039c67587e9b72f232ef518268904f8c9dc3d5c8",
+      "dfthcsos/angle_k_11.kmb": "3b4ccd975c2375fe85c1205c6d3179322025a061145c1b4736a7a8cdff6ba21d",
+      "dfthcsos/angle_k_12.kmb": "034b58c539f69700bb6396faca5478aadb77dc6ef8fdf312a5a37c0cdb0be51b",
+      "dfthcsos/angle_k_13.kmb": "10084aacec94ce672feea469191184fcbf8a0733e4069286c5492f8fd1c837e5",
+      "dfthcsos/angle_k_14.kmb": "8cb3696d08b6fef4a48e70d6fad1af6f15706bed398e7490b60cf5c8c38fb4c3",
+      "dfthcsos/submission.npz": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320",
+      "dqi.kmb": "e6f6c45afdd1f652aa1ff70019b1b092eacaa54d7b1642b85bf307d6c75cdee1",
+      "invsqrt.kmb": "c821176aab85ad06070ca202c02bc91e0e0747f5c20cdcd89730e6c2b361481e"
+    }
+  },
+  "kaggle_submissions": [
+    {
+      "ref": 60856815,
+      "attribution": "goodpjw2008 public bundle",
+      "status": "COMPLETE",
+      "public_score": 34.07063
+    },
+    {
+      "ref": 60858121,
+      "attribution": "Moran V40 verified archive e49888f4",
+      "status": "PENDING",
+      "public_score": null
+    }
+  ],
+  "status_refresh": {
+    "captured_at_utc": "2027-01-02T09:24:04Z",
+    "source": "Kaggle CLI competitions submissions",
+    "ref": 60858121,
+    "status": "COMPLETE",
+    "public_score": 34.07063
+  },
+  "leaderboard": {
+    "receipt": "2027-01-02-live-leaderboard-092315Z.json",
+    "captured_at_utc": "2027-01-02T09:24:04Z",
+    "team_rank": 594,
+    "ranked_teams": 6266,
+    "team_score": 34.07063,
+    "leader_score": 38.59177,
+    "gap": 4.52114
+  },
+  "score_equivalent_dqi_tie_gate_holding_v40_other_tasks_fixed": {
+    "dqi_cost": 209344593300.6305,
+    "mean_toffolis_at_q900": 216955.1687647433
+  },
+  "conclusion": "The Goodpjw output and V40 have byte-identical uncompressed contents for all 18 ZIP members. The ZIP containers differ. Kaggle does not expose the server-side submission archive hash, so the complete ref 60856815 is not independently tied to the downloaded archive by server evidence. No new candidate or score improvement was produced."
+}

@@ -2,19 +2,29 @@
 id: plan
 updated: 2027-01-02
 direction: source_owned_dqi_large_reduction
-status: public_exp350_complete_loser; exp447_grouped_products_rejected; no_current_source_owned_route_clears_dqi_gate
-latest_audit: Atakan V7 ref 60808334 complete at 34.03634, rank 1056/6258, leader 38.59177
+status: exp450_phase_candidate_pending_salts; exp451_a25_rejected; exp449_budget_open
+latest_audit: 2027-01-02 09:23 UTC leaderboard: 34.07063, rank 594/6266; leader 38.59177
 ---
 
 ## Objective
 
-Continue toward a prize-eligible Top-1 result. The latest confirmed team score is 34.03634 (ref 60808334). The 2027-01-02 07:32 UTC snapshot places AnhBaChaCu at 1,056 / 6,258 ranked teams with leader 38.59177. Exp-350 completed at 33.98149 and does not satisfy the source-owned generator requirement. The best previously recorded source-owned submission remains exp-065 at 28.71611.
+Continue toward Top 1 on the public leaderboard while tracking cash-prize eligibility separately. V40 ref 60858121 is COMPLETE at 34.07063, matching Goodpjw ref 60856815. The 2027-01-02 09:23 UTC snapshot places the team at 594 / 6,266; the leader is 38.59177, a 4.52114-point gap. V40's local archive scores 34.0705384 and its 18 member payloads match the latest downloaded Goodpjw archive. A newer public phase-correction candidate estimates 34.0708592 on its default panel, with 17 members unchanged and only DQI replaced. Its default DQI panel passes 102,400 shots with zero errors; two independent local validation salts are running before submission. The host allows public compiled-circuit reuse for leaderboard/medals but requires source-owned Apache-2.0 generators for cash prizes, so Exp-450 is not yet cash-prize eligible. See [Exp-448](../experiments/exp-448-v40-bundle-identity/README.md), [Exp-450](../experiments/exp-450-phase-correction/README.md), and the [fresh leaderboard receipt](../evals/2027-01-02-live-leaderboard-092315Z.json). The best previously recorded source-owned submission remains exp-065 at 28.71611.
 
 ## Current engineering gate
 
-The official score is the geometric mean of the three reference-cost ratios. Holding the exp-348 non-DQI costs fixed, moving from 34.03312 to the current leader score 38.59177 requires a DQI cost near 209.199B. At Q=900 and fixed R=1.1912604648, that is about 216,804 mean Toffolis. This is a score-equivalent DQI-only tie target, not a measured leader component cost; the leader may also have lower costs in the other tasks. The 2027-01-02 07:32 UTC leaderboard snapshot shows the team at 34.03634 and rank 1,056 / 6,258; the leader is unchanged at 38.59177. See the [fresh leaderboard receipt](../evals/2027-01-02-live-leaderboard-073208Z.json). Ref 60762741 completed at 34.03343, but its component costs and exact archive are not available here, so the gate remains anchored to exp-348. The public exp-350 C43 manifest estimate is 305.017B with 25/48 sampled failure draws, far from this gate and without raw per-salt receipts.
+The official score is the geometric mean of the three reference-cost ratios. Holding V40's other two task costs fixed, tying 38.59177 requires DQI cost at or below about 209.345B, equivalent to about 216,955 mean Toffolis at Q=900 and the current repetition factor. This is a score-equivalent DQI-only tie target, not a measured leader component cost; the leader may also have lower costs in the other tasks. V40's verified default DQI cost is 304.235B and its local score is 34.0705384. The public 34.07063 row and the pending V40 submission are recorded separately because Kaggle does not expose the server-side archive hash. The public exp-350 C43 manifest estimate is 305.017B with 25/48 sampled failure draws, far from this gate and without raw per-salt receipts.
 
 ## Latest evidence
+
+- [Exp-448](../experiments/exp-448-v40-bundle-identity/README.md) compared V40 with the latest Goodpjw output. Both archives have the same 18 member names and all 18 uncompressed member SHA-256 hashes match; only ZIP container hashes differ. Kaggle lists refs 60856815 and 60858121 COMPLETE at 34.07063. The latest leaderboard places the team at 594 / 6,266.
+
+- [Exp-450](../experiments/exp-450-phase-correction/README.md) found a public varianceofx DQI selector that changes only the DQI member of V40. Its official default panel has zero value/phase errors and estimates 34.0708592, a +0.0003208 gain over V40. Validation salts are still running; no Kaggle submission has been made for this candidate.
+
+- [Exp-449](../experiments/exp-449-paired-bm-budget/README.md) reconciles the paired-BM route with the current score gate. Exp-440's native pair stages cost 65,280T each way, leaving 86,395T under the tie target for all coherent-input, growth, state-update, phase, and cleanup work. Those costs are still unpriced and host-supplied, so no integrated candidate is supported yet.
+
+- [Exp-451](../experiments/exp-451-a25-public-screen/README.md) checked the public “25% cheaper DQI decoder” lead. The 25% is an unachieved target, the notebook has no official DQI verifier receipt, and its reported archive score is 28.14701. Its estimated 346.4B DQI cost is worse than V40's 304.2B; no candidate was retained.
+
+- The [Jan 2 Kaggle discussion scan](../literature/2027-01-02-kaggle-discussion-scan.md) records the host's source-generator requirement for cash prizes and participant reports on rare M15-family salt failures. Keep Exp-450 scoped to leaderboard/medal use until generator provenance is rebuilt; keep multi-salt checks on every DQI candidate.
 
 - [Exp-446](../experiments/exp-446-dqi-width/README.md) tracks V7 affine width and tests 3,482 recurring product pairs. No individual target difference survives direct transport even with phase costs waived. Test combined differences before attempting product caching.
 

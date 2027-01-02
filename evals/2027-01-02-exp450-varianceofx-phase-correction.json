@@ -1,0 +1,54 @@
+{
+  "experiment": "exp-450",
+  "source": {
+    "kernel": "varianceofx/eight-choices-for-one-phase-correction",
+    "url": "https://www.kaggle.com/code/varianceofx/eight-choices-for-one-phase-correction",
+    "latest_run_utc": "2027-01-02T03:22:45.070Z",
+    "notebook_title": "Twelve choices for one phase correction"
+  },
+  "candidate": {
+    "archive": "tmp/public-kernels/varianceofx-output/submission.zip",
+    "archive_sha256": "6c94761ac647a423929981191c30cb423c4e835822307be49b0bab3e999f76ef",
+    "archive_bytes": 260356957,
+    "parent_archive_sha256": "e49888f4c5826375af109ef87a877e23977fb42fd0e563c750d81508c079a924",
+    "member_count": 18,
+    "changed_members": [
+      {
+        "name": "dqi.kmb",
+        "parent_sha256": "e6f6c45afdd1f652aa1ff70019b1b092eacaa54d7b1642b85bf307d6c75cdee1",
+        "candidate_sha256": "fd89f5dc12dd4291ac4525e786de64a2829742252fe04b1e5513618b0f83e729"
+      }
+    ],
+    "unchanged_member_count": 17
+  },
+  "public_default_dqi": {
+    "status": "PASS",
+    "verified_shots": 102400,
+    "value_errors": 0,
+    "phase_errors": 0,
+    "score_cost": 304226179648.4182,
+    "mean_toffolis": 315286.10845703125,
+    "qubits": 900,
+    "operations": 196686955
+  },
+  "portfolio_estimate": {
+    "score": 34.07085923496721,
+    "v40_score": 34.0705384020389,
+    "delta": 0.00032083292831,
+    "not_a_leaderboard_result": true
+  },
+  "eligibility_scope": {
+    "leaderboard_or_medal": "public compiled-circuit reuse allowed by host clarification",
+    "cash_prize_generator_requirement_met": false,
+    "source": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/768065"
+  },
+  "local_validation": {
+    "verifier": "unmodified competition DQI verifier",
+    "verifier_path": "tmp/competition_data_refresh/verifiers/dqi/verify_submission_dqi.py",
+    "verifier_sha256": "f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65",
+    "python_version": "3.13.14",
+    "val-salt-1": "RUNNING",
+    "val-salt-2": "RUNNING"
+  },
+  "kaggle_submission": null
+}

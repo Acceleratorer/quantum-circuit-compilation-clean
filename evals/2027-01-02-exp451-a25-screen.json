@@ -1,0 +1,29 @@
+{
+  "experiment": "exp-451",
+  "source": {
+    "kernel": "varianceofx/a-25-cheaper-dqi-decoder-is-not-a-rewrite",
+    "url": "https://www.kaggle.com/code/varianceofx/a-25-cheaper-dqi-decoder-is-not-a-rewrite",
+    "catalogued_run_utc": "2026-11-18T08:16:00Z",
+    "notebook_referenced_submission": {
+      "ref": 58453770,
+      "date": "2026-11-17",
+      "score": 28.14701
+    }
+  },
+  "archive_sha256_claimed_by_notebook": "e766c5e60c1b3b43f73132a3c68ea7bc51bb6cca79967f62d88ef46b8dc681d8",
+  "dqi_sha256_claimed_by_notebook": "61c8348d6e85bb0259c4b89f14be9a2834c77bf8a680cf79959bf5e1089cf5de",
+  "dqi_verifier_receipt_present": false,
+  "official_shots": null,
+  "value_errors": null,
+  "phase_errors": null,
+  "target_not_achieved": {
+    "baseline_mean_toffolis": 367118.17,
+    "target_mean_toffolis": 274434,
+    "target_reduction_percent": 25.25,
+    "gf12_multiplications_baseline": 7668,
+    "gf12_multiplications_target": 5462
+  },
+  "notebook_claimed_dqi_cost": "about 346.4B",
+  "v40_dqi_cost": "about 304.2B",
+  "decision": "Not actionable: no verified cost reduction or verifier receipt, and the notebook reports a lower archive score than V40."
+}

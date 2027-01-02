@@ -1,0 +1,24 @@
+{
+  "captured_at_utc": "2027-01-02T09:24:04Z",
+  "source": "Kaggle CLI competitions leaderboard --download",
+  "archive_sha256": "ba49aa6aeba692ced0184d805b57ba5b069a6b06839c62f9df70169a51bb9b98",
+  "archive_member": "google-verifiable-quantum-circuit-compilation-publicleaderboard-2027-01-02T09:23:52.csv",
+  "rows": 6266,
+  "ranked_teams": 6266,
+  "team": {
+    "id": 17349145,
+    "name": "AnhBaChaCu",
+    "rank": 594,
+    "score": 34.07063,
+    "submission_date": ""
+  },
+  "leader": {
+    "id": 17180610,
+    "name": "Entangled Team",
+    "rank": 1,
+    "score": 38.59177,
+    "submission_date": ""
+  },
+  "gap": 4.52114,
+  "teams_above_previous_best": 371
+}
