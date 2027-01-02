@@ -2,13 +2,13 @@
 id: plan
 updated: 2027-01-02
 direction: source_owned_dqi_large_reduction
-status: exp450_rejected_mixed_salt_and_cost; exp452_fixed_dispatch_rejected; exp454_exact_prefix_rejected; exp455_direct_shift_update_rejected; exp453_v8_rejected; exp456_16_choice_unverified; faster_reciprocal_sharing_open
-latest_audit: 2027-01-02 14:47 UTC leaderboard: 34.07063, rank 727/6292; leader 38.59177
+status: exp450_rejected_mixed_salt_and_cost; exp452_fixed_dispatch_rejected; exp454_exact_prefix_rejected; exp455_direct_shift_update_rejected; exp453_v8_rejected; exp456_16_choice_unverified; exp457_public_frontier_no_new_candidate; faster_reciprocal_sharing_open
+latest_audit: 2027-01-02 17:18 UTC leaderboard: 34.07063, rank 775/6301; leader 38.59177
 ---
 
 ## Objective
 
-Continue toward Top 1 on the public leaderboard while tracking cash-prize eligibility separately. V40 refs 60858121 and 60856815 are COMPLETE at 34.07063. The 2027-01-02 14:47:38 UTC snapshot places AnhBaChaCu at 727 / 6,292 with 34.07063; the leader is 38.59177, a 4.52114-point gap. V40's local archive scores 34.0705384 and its 18 member payloads match the latest downloaded Goodpjw archive. Exp-450 changed only DQI and estimated 34.0708592 on its default panel, but one of two independent local salts had a value error and its three-panel mean cost was worse than V40. It was rejected without submission. The host allows public compiled-circuit reuse for leaderboard/medals but requires source-owned Apache-2.0 generators for cash prizes. See [Exp-448](../experiments/exp-448-v40-bundle-identity/README.md), [Exp-450](../experiments/exp-450-phase-correction/README.md), and the [fresh leaderboard receipt](../evals/2027-01-02-live-leaderboard-144738Z.json). The best previously recorded source-owned submission remains exp-065 at 28.71611.
+Continue toward Top 1 on the public leaderboard while tracking cash-prize eligibility separately. V40 refs 60858121 and 60856815 are COMPLETE at 34.07063. The 2027-01-02 17:18:28 UTC snapshot places AnhBaChaCu at 775 / 6,301 with 34.07063; the leader is 38.59177, a 4.52114-point gap. V40's local archive scores 34.0705384 and its 18 member payloads match the latest downloaded Goodpjw archive. Exp-450 changed only DQI and estimated 34.0708592 on its default panel, but one of two independent local salts had a value error and its three-panel mean cost was worse than V40. Exp-457 confirms the public 34.07082 notebooks are the same rejected DQI hash or do not reproduce an archive; the fresh InvSqrt/Chemistry optimizer accepts no cost improvements. No new submission was made. The host allows public compiled-circuit reuse for leaderboard/medals but requires source-owned Apache-2.0 generators for cash prizes. See [Exp-448](../experiments/exp-448-v40-bundle-identity/README.md), [Exp-450](../experiments/exp-450-phase-correction/README.md), [Exp-457](../experiments/exp-457-public-frontier-refresh/README.md), and the [fresh leaderboard receipt](../evals/2027-01-02-live-leaderboard-171848Z.json). The best previously recorded source-owned submission remains exp-065 at 28.71611.
 
 ## Current engineering gate
 
@@ -28,7 +28,9 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 - [Exp-456](../experiments/exp-456-kozykappa-16-choice-audit/README.md) audited Kozykappa's 16-choice archive: 17 members match V40 and DQI hash `deb68417…`. Its latest run reuses hard-coded verifier records (`REPLAY=False`). A local 102,400-shot `val-salt-1` attempt was stopped after 45 minutes without a receipt; `val-salt-2` was not run. The candidate remains unverified and was not submitted.
 
-- The [13:33:45 UTC receipt](../evals/2027-01-02-live-leaderboard-133345Z.json) placed AnhBaChaCu at 695 / 6,285; the latest [14:47:38 UTC receipt](../evals/2027-01-02-live-leaderboard-144738Z.json) places the team at 727 / 6,292, still at 34.07063. Entangled Team remains first at 38.59177, a 4.52114-point gap. V40 refs 60858121 and 60856815 remain COMPLETE at 34.07063; no new submission was made.
+- [Exp-457](../experiments/exp-457-public-frontier-refresh/README.md) refreshed the full public leaderboard and checked the latest phase-correction and InvSqrt/Chemistry optimizer notebooks. AnhBaChaCu is 775 / 6,301 at 34.07063. The 34.07082 DQI is the Exp-450 `fd89f5dc…` candidate, which failed the additional-salt and mean-cost gates; the optimizer accepts no InvSqrt or Chemistry cost reduction. No new submission was made.
+
+- The [13:33:45 UTC receipt](../evals/2027-01-02-live-leaderboard-133345Z.json) placed AnhBaChaCu at 695 / 6,285; the [14:47:38 UTC receipt](../evals/2027-01-02-live-leaderboard-144738Z.json) placed it at 727 / 6,292. The latest [17:18:48 UTC receipt](../evals/2027-01-02-live-leaderboard-171848Z.json) places it at 775 / 6,301, still at 34.07063. Entangled Team remains first at 38.59177, a 4.52114-point gap. V40 refs 60858121 and 60856815 remain COMPLETE at 34.07063; no new submission was made.
 
 - [Exp-449](../experiments/exp-449-paired-bm-budget/README.md) reconciles the paired-BM route with the current score gate. Exp-440's native pair stages cost 65,280T each way, leaving 86,395T under the tie target for all coherent-input, growth, state-update, phase, and cleanup work. Those costs are still unpriced and host-supplied, so no integrated candidate is supported yet.
 

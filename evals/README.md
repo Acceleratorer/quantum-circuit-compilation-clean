@@ -1,3 +1,8 @@
+## 2027-01-02 17:18 UTC leaderboard and public frontier refresh
+
+- Kaggle's full leaderboard places AnhBaChaCu at **775 / 6,301** with **34.07063**; Entangled Team remains first at **38.59177**, a **4.52114** gap. Refs `60858121` and `60856815` remain COMPLETE at `34.07063`. See the [receipt](2027-01-02-live-leaderboard-171848Z.json) and [raw CSV](leaderboard-2027-01-02T171828Z.csv).
+- Exp-457 checked the 34.07082 phase-correction and InvSqrt/Chemistry optimizer leads. The DQI hash is the already rejected Exp-450 candidate; the optimizer keeps its baseline cost. No submission was made. See the [Exp-457 receipt](2027-01-02-exp457-public-frontier-refresh.json) and [experiment note](../experiments/exp-457-public-frontier-refresh/README.md).
+
 ## 2027-01-02 12:52 UTC leaderboard and submission refresh
 
 - Kaggle CLI confirms refs `60858121` and `60856815` COMPLETE at `34.07063`. AnhBaChaCu is rank `678 / 6,281`; Entangled Team leads at `38.59177`, a `4.52114` gap. See the [leaderboard receipt](2027-01-02-live-leaderboard-1254Z.json), [raw CSV](leaderboard-2027-01-02T1254Z.csv), and [50-row submission snapshot](2027-01-02-live-submissions-1254Z.json).

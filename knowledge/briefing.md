@@ -1,47 +1,58 @@
 ---
 id: briefing
-updated: 2026-11-27
+updated: 2027-01-02
 ---
 
 # Competition status
 
-## Where we stand
+## Current scoreboard
 
-| Task | Our best source-owned cost | Live frontier / target | Status |
-|---|---:|---:|---|
-| Invsqrt | 62,993.51 (exp-085) | Fixed in S-001 projection | Rebuilt and official-verifier clean |
-| DQI | 356,677.49 mean T (exp-063, Q=890) | <=275,518.87 mean T to tie | 22.75% reduction still needed |
-| Chemistry | 249,853,852.96 (exp-074) | Fixed in S-001 projection | Source-built and verifier clean |
-| Portfolio | 31.79818 projected (S-001) | Live leader 34.65589 | Not submitted; projection only |
+AnhBaChaCu (team 17349145, `accelra,finnvnoi`) is **775 / 6,301** at
+**34.07063**. Entangled Team leads at **38.59177**, a **4.52114** gap. Our
+best submissions, refs 60858121 and 60856815, are COMPLETE at 34.07063.
+The latest full leaderboard is captured in the
+[receipt](../evals/2027-01-02-live-leaderboard-171848Z.json) and
+[CSV](../evals/leaderboard-2027-01-02T171828Z.csv).
 
-## What changed
+## V40 reference costs
 
-- The 2026-11-27 11:20 UTC leaderboard snapshot puts Accelra at rank 928 with a best
-  public score of 33.17067; its latest submission scored 33.08801. The best
-  score is a public reproduction, outside our source-owned target. Rank 1 is
-  34.65589. The snapshot and derived DQI gate are recorded in
-  [the latest gate receipt](../evals/2026-11-27-live-gate-112015Z.json).
-- The public DQI profile screen found `paired-plain` already best among the
-  four published profiles. Re-running the other three cannot close the gap.
-- D-005 is closed before a kernel: its `109,515` return-stage count came from
-  a measurement-only dataset, and the pinned exp-063 builder screen did not
-  identify a corresponding BM state or stage. See the
-  [source-mapping receipt](../evals/2026-11-27-d005-source-mapping.json).
-- The full released reversible BM circuit is not a candidate at its published
-  `Q=1,837`, `442,397T` (`lit-reversible-bm-fit`).
+| Task | V40 local cost | Current read |
+|---|---:|---|
+| Invsqrt | 58,449.1058 | Exp-354's 64-bin seed plus one Newton correction exceeds its arithmetic budget by at least 122.45T before cleanup. |
+| DQI | 304.235B | 315,295 mean Toffolis at Q=900. Tying 38.59177 with other V40 costs fixed needs about 209.345B, or 216,955 mean Toffolis. |
+| Chemistry | 242.174M | Current V40 verifier reference. The latest exact optimizer accepted no loader reductions. |
+| Portfolio | 34.0705384 | V40 local verifier estimate; public Kaggle score is 34.07063. |
+
+The best recorded source-owned full portfolio is Exp-065 at 28.71611. V40 is
+the public leaderboard incumbent. Keep prize eligibility separate: public
+compiled-circuit reuse is allowed for leaderboard/medals, while cash-prize
+entries require source-owned Apache-2.0 generators for every submitted circuit.
+
+## Latest evidence
+
+- Exp-450's `fd89f5dc…` phase-correction DQI has a zero-error default panel,
+  but one value error on `val-salt-1` and a three-panel mean cost above V40.
+  It remains rejected.
+- Exp-456's 16-choice candidate has 17 V40-identical members, but the latest
+  notebook reuses embedded verification results and the local attempt ended
+  without a receipt. It remains unverified.
+- Exp-457 refreshed the leaderboard and checked new public kernels. The
+  34.07082 phase-correction lead is the Exp-450 hash; the InvSqrt/Chemistry
+  optimizer accepts no cost improvements. No new submission was made.
 
 ## Current focus
 
-- No experiment is queued. Select one source-owned DQI construction only
-  after it has an identified state and a credible estimate against
-  `Q<=890`, `T<=275,518.87` mean Toffolis. To take rank 1, the final score
-  must exceed the live leader; this tie gate alone is not enough.
+The open line is a source-owned DQI construction with a measured path toward
+the 216,955T score-equivalent tie gate at Q=900. Exp-455 verified a shifted
+reciprocal identity but rejected direct coefficient division at 299,838T
+against an 82,056T reserve. Faster algebraic sharing remains unmeasured; do
+not build or submit until a complete reversible cost and correctness plan
+clears the gate.
 
-## Worth reading
+## Start here
 
-- [D-005 proposal](directions/D-005-width-preserving-bm-history.md) — the
-  bounded next step and its kill gate.
-- [Reversible BM paper note](../literature/papers/lit-reversible-bm-fit.md) —
-  the algorithmic invariant and why its published circuit is too large.
-- [S-001 evaluation](../evals/2026-11-27-exp085-v20-portfolio.json) — exact
-  component receipts and the current score projection.
+- [Current plan](plan.md)
+- [Exp-449 paired-BM budget](../experiments/exp-449-paired-bm-budget/README.md)
+- [Exp-455 sliding reciprocal update](../experiments/exp-455-sliding-reciprocal-update-screen/README.md)
+- [Exp-457 public frontier refresh](../experiments/exp-457-public-frontier-refresh/README.md)
+- [Latest Kaggle discussion scan](../literature/2027-01-02-kaggle-discussion-scan.md)

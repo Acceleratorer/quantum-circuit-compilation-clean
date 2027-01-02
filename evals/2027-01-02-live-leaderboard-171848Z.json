@@ -1,0 +1,40 @@
+{
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "captured_at_utc": "2027-01-02T17:18:48Z",
+  "source": "Kaggle CLI full public leaderboard download",
+  "leaderboard_csv_member": "google-verifiable-quantum-circuit-compilation-publicleaderboard-2027-01-02T17:18:28.csv",
+  "leaderboard_csv_sha256": "f0202f77c4f33a8584d3a01b0b544acf5e53fbb408299937c6000b6e759fd3cc",
+  "ranked_rows": 6301,
+  "team": {
+    "Rank": "775",
+    "TeamId": "17349145",
+    "TeamName": "AnhBaChaCu",
+    "LastSubmissionDate": "2027-01-02 08:33:21",
+    "Score": "34.07063",
+    "SubmissionCount": "126",
+    "TeamMemberUserNames": "accelra,finnvnoi"
+  },
+  "leader": {
+    "Rank": "1",
+    "TeamId": "17180610",
+    "TeamName": "Entangled Team",
+    "LastSubmissionDate": "2026-12-31 23:29:26",
+    "Score": "38.59177",
+    "SubmissionCount": "179",
+    "TeamMemberUserNames": "jackvd,jsday96,maciejsypetkowski,tonylica,yeoyunsianggeremie"
+  },
+  "gap_to_leader": 4.52114,
+  "personal_submissions": [
+    {
+      "ref": 60858121,
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "34.07063"
+    },
+    {
+      "ref": 60856815,
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "34.07063"
+    }
+  ],
+  "note": "No new submission was made during this refresh."
+}
