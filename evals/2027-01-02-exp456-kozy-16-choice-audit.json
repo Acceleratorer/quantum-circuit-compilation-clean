@@ -1,0 +1,60 @@
+{
+  "experiment": "exp-456",
+  "source": {
+    "kernel": "kozykappa/16-choices-four-bits-fewer-toffolis",
+    "url": "https://www.kaggle.com/code/kozykappa/16-choices-four-bits-fewer-toffolis",
+    "latest_run_utc": "2027-01-02T13:37:18.657Z",
+    "notebook_sha256": "1f547d429d2a591a101f40a410e4275b334b62967e39211aaada6321093aa094",
+    "replay_off": true
+  },
+  "candidate": {
+    "archive": "tmp/public-kernels/kozy-16-choices-output/submission.zip",
+    "archive_sha256": "85d8a26df8a6eca882d4af6e1e7a0d6b93e429b98fbe72b1dcd35ce46833ffdc",
+    "archive_bytes": 293782485,
+    "member_count": 18,
+    "unchanged_member_count_vs_v40": 17,
+    "changed_members": [
+      {
+        "name": "dqi.kmb",
+        "v40_sha256": "e6f6c45afdd1f652aa1ff70019b1b092eacaa54d7b1642b85bf307d6c75cdee1",
+        "candidate_sha256": "deb68417495a6297ed80587e7e19f7c4037e30f58546601cfbe0d816ab0bbd17",
+        "uncompressed_bytes": 2133767809
+      }
+    ],
+    "archive_crc_and_member_hashes": "PASS"
+  },
+  "public_embedded_record": {
+    "status": "PASS",
+    "verified_shots_claimed": 102400,
+    "value_errors_claimed": 0,
+    "phase_errors_claimed": 0,
+    "mean_toffolis_claimed": 315285.7500878906,
+    "score_cost_claimed": 304225833850.5171,
+    "num_qubits": 900,
+    "num_ops": 245721296,
+    "local_gm_candidate": 34.070872143828375,
+    "local_gm_12_choice": 34.070859234967216,
+    "extra_classical_operations_vs_12_choice": 49034341,
+    "latest_run_reran_verifier": false
+  },
+  "local_validation": {
+    "verifier": "unmodified competition DQI verifier",
+    "verifier_path": "tmp/competition_data_refresh/verifiers/dqi/verify_submission_dqi.py",
+    "verifier_sha256": "f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65",
+    "python_version": "3.12.0",
+    "command": "python verify_submission_dqi.py dqi.kmb --salt val-salt-1 --max-workers 4",
+    "num_shots_requested": 102400,
+    "started_utc": "2027-01-02T13:56:47Z",
+    "stopped_utc": "2027-01-02T14:41:48Z",
+    "wall_time_minutes": 45,
+    "status": "stopped_without_receipt",
+    "value_errors": null,
+    "phase_errors": null,
+    "score_cost": null,
+    "val_salt_2": "not_run"
+  },
+  "submission": {
+    "status": "NOT_SUBMITTED",
+    "reason": "No completed local verifier receipt; the latest public run reuses hard-coded records."
+  }
+}

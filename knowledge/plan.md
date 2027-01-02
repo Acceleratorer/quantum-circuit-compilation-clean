@@ -2,7 +2,7 @@
 id: plan
 updated: 2027-01-02
 direction: source_owned_dqi_large_reduction
-status: exp450_rejected_mixed_salt_and_cost; exp452_fixed_dispatch_rejected; exp454_exact_prefix_rejected; exp455_direct_shift_update_rejected; exp453_v8_rejected; faster_reciprocal_sharing_open
+status: exp450_rejected_mixed_salt_and_cost; exp452_fixed_dispatch_rejected; exp454_exact_prefix_rejected; exp455_direct_shift_update_rejected; exp453_v8_rejected; exp456_16_choice_unverified; faster_reciprocal_sharing_open
 latest_audit: 2027-01-02 13:33 UTC leaderboard: 34.07063, rank 695/6285; leader 38.59177
 ---
 
@@ -25,6 +25,8 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 - [Exp-455](../experiments/exp-455-sliding-reciprocal-update-screen/README.md) checks the shifted-series identity on all 65,536 GF(4) sequences and 5,705 valid GF(4096) fixture shifts. Recomputing each shifted reciprocal with direct unit-series division costs 7,139 field products (299,838T) against the 82,056.065T reserve. No circuit, simulator, or verifier was run.
 
 - [Exp-453](../experiments/exp-453-v8-adaptive-v5-audit/README.md) retrieved the exact V8 Adaptive V5 output archive behind a nearby public lead. Five of 18 members differ from V40. The notebook's fresh verifier GM is 34.01885823, and its public audit reports one DQI value error. The public 34.07097 row is not tied to the downloaded hash; no submission was made.
+
+- [Exp-456](../experiments/exp-456-kozykappa-16-choice-audit/README.md) audited Kozykappa's 16-choice archive: 17 members match V40 and DQI hash `deb68417…`. Its latest run reuses hard-coded verifier records (`REPLAY=False`). A local 102,400-shot `val-salt-1` attempt was stopped after 45 minutes without a receipt; `val-salt-2` was not run. The candidate remains unverified and was not submitted.
 
 - The [13:33:45 UTC leaderboard receipt](../evals/2027-01-02-live-leaderboard-133345Z.json) places AnhBaChaCu (team 17349145; `accelra,finnvnoi`) at 695 / 6,285 with 34.07063; Entangled Team remains first at 38.59177. The [full CSV](../evals/leaderboard-2027-01-02T133345Z.csv) and [50-row personal submission snapshot](../evals/2027-01-02-live-submissions-133345Z.json) are retained. The 12:52 snapshot was 678 / 6,281 at the same score.
 
