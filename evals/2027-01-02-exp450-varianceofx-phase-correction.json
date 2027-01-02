@@ -4,7 +4,8 @@
     "kernel": "varianceofx/eight-choices-for-one-phase-correction",
     "url": "https://www.kaggle.com/code/varianceofx/eight-choices-for-one-phase-correction",
     "latest_run_utc": "2027-01-02T03:22:45.070Z",
-    "notebook_title": "Twelve choices for one phase correction"
+    "notebook_title": "Twelve choices for one phase correction",
+    "notebook_sha256": "fc39ef3cdd5228f993fb7fa85e7e0ec5115a10236393e0a09282307530d2d504"
   },
   "candidate": {
     "archive": "tmp/public-kernels/varianceofx-output/submission.zip",
@@ -36,6 +37,12 @@
     "v40_score": 34.0705384020389,
     "delta": 0.00032083292831,
     "not_a_leaderboard_result": true
+  },
+  "selector_audit": {
+    "coordinates": 12,
+    "comparison_pruning": "drops comparisons touching the first 70 assumed-zero padding lanes; notebook claims a zero lower lane cannot alter ascending-comparator output",
+    "development_claim": "7.30 fewer Toffolis per shot over 4096 independent random masks, assuming 11 Toffolis per skipped check",
+    "salt1_error_attribution": "not available; verifier receipts contain aggregate error counts and do not identify the failing shot"
   },
   "eligibility_scope": {
     "leaderboard_or_medal": "public compiled-circuit reuse allowed by host clarification",
