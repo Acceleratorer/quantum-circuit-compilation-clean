@@ -2,46 +2,46 @@
   "note": "Team best that scripts/frontier.py compares public circuits against. Update it when a submission beats team_best on the board.",
   "kaggle_user": "accelra",
   "team_best": {
-    "score": 34.03343,
-    "submission": 60762741,
-    "date": "2026-12-31"
+    "score": 34.07063,
+    "submission": 60856815,
+    "date": "2027-01-02"
   },
   "base_zip": "../daily-scan/base/submission.zip",
-  "base_zip_sha256": "885f515dccf10fb8c0c38bc8298249765965ae0760447527be98cbb369c6dfa3",
+  "base_zip_sha256": "001363b18e72a149d91073ac0dd70af5ec0b252e149c7db011ea552be7f59dbe",
   "tasks": {
     "invsqrt": {
-      "cost": 58450.37519126617,
-      "sha256": "54879dd23bfb291e5bb74963ac31430bacc6dbb319b57ec6a978a92be398b0fe"
+      "cost": 58449.105803418315,
+      "sha256": "c821176aab85ad06070ca202c02bc91e0e0747f5c20cdcd89730e6c2b361481e"
     },
     "dqi": {
-      "cost": 304317876427.07025,
-      "sha256": "fa058871a9c41d0f331b7043d50719c898f0432a31cf5d192ba8cb41af1dcbb1",
-      "fails_per_run": 1.0,
-      "mean_cost": 305715234212.1524
+      "cost": 304234774173.1713,
+      "sha256": "e6f6c45afdd1f652aa1ff70019b1b092eacaa54d7b1642b85bf307d6c75cdee1",
+      "fails_per_run": 0.0,
+      "mean_cost": 304234774173.1713
     },
     "chemistry": {
-      "cost": 242895129.49325058,
+      "cost": 242173921.88887927,
       "sha256": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
     }
   },
   "members": {
-    "dfthcsos/angle_k_0.kmb": "f2da07c60565958d49fc9814c632eb917aca3f830d879ad67ff9e5db4a652ee1",
-    "dfthcsos/angle_k_1.kmb": "f41a390734ce8f17b85c2b9eb5beac193e53ce2fb3fa1cc687725c1ad154cc9a",
-    "dfthcsos/angle_k_10.kmb": "879af0eed44bdfa43f12f6842227f406c8097d1b3d13d768c7e084ff2220619c",
-    "dfthcsos/angle_k_11.kmb": "76f7804fe357857811128fea70893c52d536c1740b8c5dc9c171afb8919a9278",
-    "dfthcsos/angle_k_12.kmb": "48ce74acbc6d44cee501d70d5502b7696d762bb4563d73a0d5d7c2cb63c3a77f",
-    "dfthcsos/angle_k_13.kmb": "d21fcc92c6b296095bdd879dc40d0c5ab6bbb13bc527facb97474244dd635091",
-    "dfthcsos/angle_k_14.kmb": "89f876d5b3ff14f86a054b840238b5464751fc4bb5f92a0decfe0ee563f846bd",
-    "dfthcsos/angle_k_2.kmb": "e7537e809c1a07ae5d661846e1bddca30961be90a60d869a2e4a367cefcf5524",
-    "dfthcsos/angle_k_3.kmb": "c9deefbd81b5838db978728e5b68c833564890c80f00335d496942393a63b9eb",
-    "dfthcsos/angle_k_4.kmb": "53d5abdb67879d09ba47a7f00b37d76f5f32fc197fbc6f466cbfd3330aa688a9",
-    "dfthcsos/angle_k_5.kmb": "3275cc162a2a6dd28d81ee8db6ea17e001a7cacc9528098ecc0e538c084735f3",
-    "dfthcsos/angle_k_6.kmb": "acb844e421a66f1843fe5ad40f50d8a8d65ebda2f7acb9b5ddded6e68293540d",
-    "dfthcsos/angle_k_7.kmb": "608b3cc81ed3a7617eafc2f1033a829716f576260647f3466d868b4fcc0887a5",
-    "dfthcsos/angle_k_8.kmb": "f9c00bf074b043f5123afd485c7f487fda15d08f9bc62051e4fd0b6d94d0c4ba",
-    "dfthcsos/angle_k_9.kmb": "a7b2a157753d50801d006050c0b87571a87c12204fef00fa934fa3c1e0707e4b",
-    "dfthcsos/submission.npz": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320",
-    "dqi.kmb": "fa058871a9c41d0f331b7043d50719c898f0432a31cf5d192ba8cb41af1dcbb1",
-    "invsqrt.kmb": "54879dd23bfb291e5bb74963ac31430bacc6dbb319b57ec6a978a92be398b0fe"
+    "invsqrt.kmb": "c821176aab85ad06070ca202c02bc91e0e0747f5c20cdcd89730e6c2b361481e",
+    "dqi.kmb": "e6f6c45afdd1f652aa1ff70019b1b092eacaa54d7b1642b85bf307d6c75cdee1",
+    "dfthcsos/angle_k_0.kmb": "8270fee2e5fa5a59851a0a5dc0248e5bc67c4c50c97ae4a19ea063cb226d9691",
+    "dfthcsos/angle_k_1.kmb": "1b5f60b42a56239cac09f427a60d927887f5e726045e9d16af99f68babedceb9",
+    "dfthcsos/angle_k_2.kmb": "689bbcf36e425577816ca52db7d93b9d816782f361613b6e0bc597475b36c452",
+    "dfthcsos/angle_k_3.kmb": "65abed4bc14399f84659c2f26a6b3501ccfcbe975a73a0a872ac48fbc52e1320",
+    "dfthcsos/angle_k_4.kmb": "a87f838ee2376fc9671c6ebf72b71f4efe45e55001f1afee56d14f10cfa5a46c",
+    "dfthcsos/angle_k_5.kmb": "a65c6598837052f57c2fd225386dcbb2de7589243f2395536957c56b35f52c20",
+    "dfthcsos/angle_k_6.kmb": "21f6e6fa67ba98dc061feabd078148b6ad3d43a122d51f07edc6a8d0f3fabdfe",
+    "dfthcsos/angle_k_7.kmb": "2124b0d9c38eb42603cf4ac3c6a3ac93067fe6d2570a80dabac6371445c0334e",
+    "dfthcsos/angle_k_8.kmb": "2c847004d7a4b86771d9ccf4e2e73d6b0d968c5345149b7b10731b2de3791346",
+    "dfthcsos/angle_k_9.kmb": "50a590114b5b0285d78de57a5787d96fc54a9e9cfd584d0b2478bb1bae0821eb",
+    "dfthcsos/angle_k_10.kmb": "7fd7ea1f9611cbcad060d519039c67587e9b72f232ef518268904f8c9dc3d5c8",
+    "dfthcsos/angle_k_11.kmb": "3b4ccd975c2375fe85c1205c6d3179322025a061145c1b4736a7a8cdff6ba21d",
+    "dfthcsos/angle_k_12.kmb": "034b58c539f69700bb6396faca5478aadb77dc6ef8fdf312a5a37c0cdb0be51b",
+    "dfthcsos/angle_k_13.kmb": "10084aacec94ce672feea469191184fcbf8a0733e4069286c5492f8fd1c837e5",
+    "dfthcsos/angle_k_14.kmb": "8cb3696d08b6fef4a48e70d6fad1af6f15706bed398e7490b60cf5c8c38fb4c3",
+    "dfthcsos/submission.npz": "31f132eb15e6eb3843a58e4f4238cc1918908ad52aa6746d4f4d8507b472c320"
   }
 }
