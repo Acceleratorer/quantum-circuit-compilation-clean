@@ -2,7 +2,7 @@
 id: plan
 updated: 2027-01-02
 direction: source_owned_dqi_large_reduction
-status: exp450_rejected_mixed_salt_and_cost; exp452_fixed_dispatch_rejected; exp454_exact_prefix_rejected; exp453_v8_rejected; exp449_deeper_sharing_open
+status: exp450_rejected_mixed_salt_and_cost; exp452_fixed_dispatch_rejected; exp454_exact_prefix_rejected; exp455_direct_shift_update_rejected; exp453_v8_rejected; faster_reciprocal_sharing_open
 latest_audit: 2027-01-02 13:33 UTC leaderboard: 34.07063, rank 695/6285; leader 38.59177
 ---
 
@@ -20,7 +20,9 @@ The official score is the geometric mean of the three reference-cost ratios. Hol
 
 - [Exp-450](../experiments/exp-450-phase-correction/README.md) found a public varianceofx DQI selector that changes only the DQI member of V40. The default panel had zero value/phase errors and estimated 34.0708592, but `val-salt-1` had one value error. Mean cost across all three panels is 304.693B versus V40's 304.235B reference, projecting 34.05346. It failed the robustness and cost gates and was not submitted.
 
-- [Exp-452](../experiments/exp-452-j1-variable-block-screen/README.md) rejects the direct fixed-`m` dispatch for Exp-442's reciprocal growth-block circuit: the 34 branch bodies total 351,270T one way against an 82,056T remaining reserve, before selector overhead. Exp-454 also rejects exact-prefix sharing plus controlled suffixes for m=2..5 at a minimum 109,750T. Deeper algebraic sharing remains unmeasured.
+- [Exp-452](../experiments/exp-452-j1-variable-block-screen/README.md) rejects the direct fixed-`m` dispatch for Exp-442's reciprocal growth-block circuit: the 34 branch bodies total 351,270T one way against an 82,056T remaining reserve, before selector overhead. Exp-454 rejects exact-prefix sharing plus controlled suffixes for m=2..5 at a minimum 109,750T. Exp-455 verifies a shifted reciprocal identity, then rejects its direct coefficient-division update at 299,838T; a faster algebraic update remains unmeasured.
+
+- [Exp-455](../experiments/exp-455-sliding-reciprocal-update-screen/README.md) checks the shifted-series identity on all 65,536 GF(4) sequences and 5,705 valid GF(4096) fixture shifts. Recomputing each shifted reciprocal with direct unit-series division costs 7,139 field products (299,838T) against the 82,056.065T reserve. No circuit, simulator, or verifier was run.
 
 - [Exp-453](../experiments/exp-453-v8-adaptive-v5-audit/README.md) retrieved the exact V8 Adaptive V5 output archive behind a nearby public lead. Five of 18 members differ from V40. The notebook's fresh verifier GM is 34.01885823, and its public audit reports one DQI value error. The public 34.07097 row is not tied to the downloaded hash; no submission was made.
 
