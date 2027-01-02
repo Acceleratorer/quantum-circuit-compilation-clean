@@ -1,3 +1,8 @@
+## 2027-01-02 17:54–18:08 UTC live frontier refresh
+
+- The leaderboard moved from **793** to **794 / 6,302** while AnhBaChaCu stayed at **34.07063**; Entangled Team remains first at **38.59177**, a **4.52114** gap. Submission ref `60876679` was still PENDING with no score at the 18:08 UTC status check; its description's `34.07097` is not a scored result. See the [Exp-458 receipt](2027-01-02-exp458-public-frontier-refresh.json), [latest live snapshot](2027-01-02-live-leaderboard-180852Z.json), and [raw CSV](leaderboard-2027-01-02T180852Z.csv).
+- The top 2–10 public-code refresh found no new reproducible high-score artifact. A separate reciprocal-inversion complexity note leaves the DQI route open pending an exact reversible schedule under budget. See [Exp-458](../experiments/exp-458-public-frontier-refresh/README.md) and the [literature note](../literature/2027-01-03-all-shift-reciprocal-complexity.md).
+
 ## 2027-01-02 17:18 UTC leaderboard and public frontier refresh
 
 - Kaggle's full leaderboard places AnhBaChaCu at **775 / 6,301** with **34.07063**; Entangled Team remains first at **38.59177**, a **4.52114** gap. Refs `60858121` and `60856815` remain COMPLETE at `34.07063`. See the [receipt](2027-01-02-live-leaderboard-171848Z.json) and [raw CSV](leaderboard-2027-01-02T171828Z.csv).

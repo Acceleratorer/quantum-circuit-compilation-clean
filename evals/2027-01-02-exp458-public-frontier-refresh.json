@@ -1,0 +1,68 @@
+{
+  "experiment": "exp-458",
+  "leaderboard_captured_at_utc": "2027-01-02T17:54:23Z",
+  "submission_status_checked_at_utc": "2027-01-02T18:08:42Z",
+  "leaderboard": {
+    "receipt": "evals/2027-01-02-live-leaderboard-175423Z.json",
+    "csv": "evals/leaderboard-2027-01-02T175423Z.csv",
+    "csv_sha256": "869f783e40dcff6eddb5a4858d46fba97a8907705ca5f89b82789fccb6c32f66",
+    "ranked_rows": 6302,
+    "team_id": 17349145,
+    "team_name": "AnhBaChaCu",
+    "team_rank": 793,
+    "team_score": 34.07063,
+    "leader_team_id": 17180610,
+    "leader_name": "Entangled Team",
+    "leader_score": 38.59177,
+    "gap": 4.52114
+  },
+  "latest_leaderboard_refresh": {
+    "receipt": "evals/2027-01-02-live-leaderboard-180852Z.json",
+    "csv": "evals/leaderboard-2027-01-02T180852Z.csv",
+    "csv_sha256": "74bdf7580fb7e3aa987ea2c324703e5d1a807d42b1bbf87b0654837d6e5b55c6",
+    "captured_at_utc": "2027-01-02T18:08:52Z",
+    "ranked_rows": 6302,
+    "team_rank": 794,
+    "team_score": 34.07063,
+    "leader_score": 38.59177,
+    "gap": 4.52114
+  },
+  "submissions": {
+    "pending": {
+      "ref": 60876679,
+      "status": "PENDING",
+      "public_score": null,
+      "description": "areebbb 34.07097 public bundle (Apache-2.0, Syed Asad Ali lineage); all three official verifiers PASS"
+    },
+    "latest_complete_refs": [
+      { "ref": 60858121, "status": "COMPLETE", "public_score": 34.07063 },
+      { "ref": 60856815, "status": "COMPLETE", "public_score": 34.07063 }
+    ],
+    "pending_description_score_is_not_a_scored_result": true
+  },
+  "public_frontier_scan": {
+    "top_2_to_10_team_member_set_matches": "literature/2026-12-31-top-2-to-10-kernel-audit-145949Z.md",
+    "latest_run_query_returned": 100,
+    "latest_run_results_owned_by_top_2_to_10_handles": 0,
+    "known_owner_scoped_vqcc_notebooks": [
+      "danishlynxthembones/gift-from-thembones-vqcc-31-67924",
+      "paritoshtripathi5/vqcc-milestone-submission-slow-and-steady"
+    ],
+    "known_notebook_last_run_date": "2026-11-20",
+    "sampled_owner_model_search": "no VQCC-specific model found",
+    "decision": "no new reproducible high-score candidate"
+  },
+  "dqi_fast_inverse_screen": {
+    "note": "literature/2027-01-03-all-shift-reciprocal-complexity.md",
+    "independent_shift_upper_bound_proxy_toffoli": 93555,
+    "remaining_reserve_toffoli": 82056.065,
+    "interpretation": "not an exact reversible cost or lower bound; no exact construction cleared the budget"
+  },
+  "decision": {
+    "new_candidate_cleared_correctness_and_cost": false,
+    "new_submission_made_by_exp458": false,
+    "retain_verified_baseline": "V40, score 34.07063",
+    "next_gate": "exact reversible all-shift schedule below the complete 82,056.065T reserve"
+  },
+  "scope_limit": "Public notebook/model scans cannot reveal private or unlisted source; the pending submission has no public score yet."
+}

@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2027-01-02T17:54:23Z",
+  "source": "Kaggle CLI competitions leaderboard --download",
+  "csv": "evals/leaderboard-2027-01-02T175423Z.csv",
+  "csv_sha256": "869f783e40dcff6eddb5a4858d46fba97a8907705ca5f89b82789fccb6c32f66",
+  "ranked_rows": 6302,
+  "team": {
+    "team_id": 17349145,
+    "team_name": "AnhBaChaCu",
+    "rank": 793,
+    "score": 34.07063,
+    "submission_count": 126
+  },
+  "leader": {
+    "team_id": 17180610,
+    "team_name": "Entangled Team",
+    "rank": 1,
+    "score": 38.59177,
+    "members": ["jackvd", "jsday96", "maciejsypetkowski", "tonylica", "yeoyunsianggeremie"]
+  },
+  "gap": 4.52114
+}
